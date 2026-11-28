@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "sahel",
-  "collectedAt": "2026-11-28T19:09:48.477Z",
+  "collectedAt": "2026-11-28T23:54:14.310Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 0
+      "count": 2
     },
     {
       "id": "aa-mali",
@@ -70,7 +70,7 @@
       "url": "https://rss.dw.com/xml/rss-en-africa",
       "status": "ok",
       "count": 0,
-      "filtered": 4
+      "filtered": 3
     },
     {
       "id": "gnews-jnim",
@@ -90,7 +90,7 @@
       "id": "gnews-niger",
       "url": "https://news.google.com/rss/search?q=Niger%20Niamey%20AES%20junta&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "count": 45,
+      "count": 10,
       "filtered": 0
     },
     {
@@ -101,8 +101,27 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 154,
+  "count": 156,
   "events": [
+    {
+      "id": "news-d894d6",
+      "kind": "news",
+      "date": "2026-11-28",
+      "isoDate": "2026-11-28T21:38:05.000Z",
+      "description": "Has global jihadism failed, or is it simply changing shape? (BBC Africa, 2026-11-28. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "BBC Africa",
+      "axis": "Other",
+      "tags": [
+        "BBC Africa",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "BBC Africa",
+      "source": "BBC Africa",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmx2x4e0n5jro?at_medium=RSS&at_campaign=rss"
+    },
     {
       "id": "gdelt-1335393598",
       "kind": "event",
@@ -1187,6 +1206,74 @@
         "quadClass": 4,
         "goldstein": -10,
         "tone": -6.49,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1335498517",
+      "kind": "event",
+      "date": "2026-11-28",
+      "isoDate": "2026-11-28T00:00:00.000Z",
+      "observedAt": "2026-11-28T23:00:00.000Z",
+      "description": "Disapproval — Niger → Unspecified near Niger. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 16,
+      "lng": 8,
+      "action": "Disapproval (GDELT 111)",
+      "actor": "Niger",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Niger",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://dailypost.ng/2026/11/28/niger-govt-condemns-fresh-borgu-attack-says-14-killed-property-destroyed/",
+      "gdelt": {
+        "globalEventId": "1335498517",
+        "eventCode": "111",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -5.95,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1335498560",
+      "kind": "event",
+      "date": "2026-11-28",
+      "isoDate": "2026-11-28T00:00:00.000Z",
+      "observedAt": "2026-11-28T23:00:00.000Z",
+      "description": "Fight — Armed Group → Unspecified near Niger. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 16,
+      "lng": 8,
+      "action": "Fight (GDELT 190)",
+      "actor": "Armed Group",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Niger",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://dailypost.ng/2026/11/28/niger-govt-condemns-fresh-borgu-attack-says-14-killed-property-destroyed/",
+      "gdelt": {
+        "globalEventId": "1335498560",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -5.95,
         "mentions": 5,
         "sources": 1
       }
@@ -4466,25 +4553,6 @@
         "mentions": 1,
         "sources": 1
       }
-    },
-    {
-      "id": "news-d894d6",
-      "kind": "news",
-      "date": "2026-11-26",
-      "isoDate": "2026-11-26T00:22:18.000Z",
-      "description": "Has global jihadism failed, or is it simply changing shape? (BBC Africa, 2026-11-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "BBC Africa",
-      "axis": "Other",
-      "tags": [
-        "BBC Africa",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "BBC Africa",
-      "source": "BBC Africa",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmx2x4e0n5jro?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "gdelt-1335079262",
