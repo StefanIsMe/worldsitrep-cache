@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "arctic",
-  "collectedAt": "2026-11-28T18:05:51.430Z",
+  "collectedAt": "2026-11-28T19:09:48.477Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 27
+      "count": 0
     },
     {
       "id": "rci-arctic",
@@ -61,9 +61,9 @@
     {
       "id": "gnews-nsr",
       "url": "https://news.google.com/rss/search?q=Northern%20Sea%20Route%20Russia%20Arctic&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-nsr request failed with HTTP 429"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "reliefweb",
@@ -73,8 +73,31 @@
       "note": "no single-country filter for this theatre"
     }
   ],
-  "count": 388,
+  "count": 390,
   "events": [
+    {
+      "id": "news-1g7plig",
+      "kind": "news",
+      "date": "2026-11-28",
+      "isoDate": "2026-11-28T16:00:00.000Z",
+      "description": "Norway Shuts Last Arctic Coal Mine, Upending Life on Svalbard - Newser (Newser, 2026-11-28. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Newser",
+      "axis": "Other",
+      "tags": [
+        "Newser",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Svalbard",
+      "source": "Newser",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNb3liS2hrZ0tVWF9DMi0tUEZKRG1sb2VSWDlPS3BIYmx3MklaVmFPZ0NSS2RqcnZKUUhsUm9CTmc5MkM3QkZaSVFXS0p1aFNnYzJISUhQWG16T3FhcTRGQ1NLel94TmFhblBWNkxnWXU4NjdxdXMwSXVhMENlQy1qdVYyamZHUGtPUG5rbGdLa0Q2OFJtV1hvMXNzWnRkYlNYR0dn?oc=5",
+      "lat": 78.5,
+      "lng": 16,
+      "coordsNote": "Headline gazetteer match: \"Svalbard\" (region); verify via source article."
+    },
     {
       "id": "news-mto5ru",
       "kind": "news",
@@ -97,6 +120,25 @@
       "lat": 72,
       "lng": -40,
       "coordsNote": "Headline gazetteer match: \"Greenland\" (region); verify via source article."
+    },
+    {
+      "id": "news-bsmcmz",
+      "kind": "news",
+      "date": "2026-11-28",
+      "isoDate": "2026-11-28T13:21:43.000Z",
+      "description": "Putin Approves New Russian Strategy For Arctic Development: Content & Analysis - russia's pivot to asia (russia's pivot to asia, 2026-11-28. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "russia's pivot to asia",
+      "axis": "Other",
+      "tags": [
+        "russia's pivot to asia",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "russia's pivot to asia",
+      "source": "russia's pivot to asia",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMld1Y0tGRjdiN1puMjVCWjN4TDNIWlVUQzNmM05kdk1xUVVGSW5TS0R4azUxeDZzRGI3bXJrZGxyY1dMVDZCSGMxVTlxV2FCRlBhWS1oR2VKanlBNDhXb3JySU9ZRGhaN3NyUkxocHU0eEp6TkNnTmRLNU1zTUV5SDJDU0wzT3kxQVdCRkhKU0pBNFJpNjNyTDlNMUd0cjNfVjdheXlFbTJjOUU?oc=5"
     },
     {
       "id": "news-1tmawvw",
@@ -2778,6 +2820,25 @@
       "locationStr": "Kuehne+Nagel",
       "source": "Kuehne+Nagel",
       "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNW5lQ0tlVFZ2dmx5VGE5X2hFeFRWTUdrUnEzV3A3QUFpR1I3dG82aTE0UmtNRVpLSk9VS1JFY0NWWDBYalRrU3NISEhrUzBNaXB3TXBDa0NpOE9fUWlwRnhWaFljdWdtWHYzOWJsaE5uZlMzVTB1REhnaVNpSHEzckdfN0E5QQ?oc=5"
+    },
+    {
+      "id": "news-bhccvi",
+      "kind": "news",
+      "date": "2026-11-27",
+      "isoDate": "2026-11-27T07:39:26.000Z",
+      "description": "Northern Sea Route Traffic Reaches Record Levels as Arctic Shipping Grows - Ships Monthly (Ships Monthly, 2026-11-27. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Ships Monthly",
+      "axis": "Other",
+      "tags": [
+        "Ships Monthly",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Ships Monthly",
+      "source": "Ships Monthly",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVzc2d2pJZ3A4SGFpRXk5ZHdGUFYzQ0FZNW1lczk5SDl1NkJrWC1mcUdhMkhWTlhfNUdfMEtlbEFkaUFyc3Y4UWhsdHlwN2RDeGFMUi1MT3NiRzctSjc4c2N2TmpiRUZuWk4zZ1lYd0FaU1F4dUhCMndVNW91TkpnM0xScGdnUm51VjAwOUtfZjBIZXJleU5fNjdTOWVmaHhxMUJsdWMxWWFkTzNlMVU0?oc=5"
     },
     {
       "id": "gdelt-1335237660",
@@ -13051,25 +13112,6 @@
       "lat": 68.96,
       "lng": 33.09,
       "coordsNote": "Headline gazetteer match: \"Murmansk\" (region); verify via source article."
-    },
-    {
-      "id": "news-kbzztn",
-      "kind": "news",
-      "date": "2026-11-25",
-      "isoDate": "2026-11-25T18:52:00.000Z",
-      "description": "Exclusive | Inside the Scramble to Avert Conflict With Russia in the Baltic - WSJ (WSJ, 2026-11-25. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "WSJ",
-      "axis": "Other",
-      "tags": [
-        "WSJ",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "WSJ",
-      "source": "WSJ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWXU1WDdhS2huZHA0c0owNzRTTVpyZklia2VLbWNUMk1nWk52TFlieHdwZ2dNSEZ5LUdKTl83WU9iWkhwTHFWVHg4RkpudTM3WjlFa1lzbnY5YThqOTVyNU11cThCWWp0aTJGeU1wTVM5akVzeWRuQzMyaTROaDVXREdTOHRsQ0luM3VKME9DODhRZFVJLWxZSmEyU1VlbWlmME9YbEVBbGY?oc=5"
     }
   ]
 }
