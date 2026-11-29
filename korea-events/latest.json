@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "korea",
-  "collectedAt": "2026-11-29T06:26:47.196Z",
+  "collectedAt": "2026-11-29T08:00:34.490Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 27
+      "count": 1
     },
     {
       "id": "yna-nk",
@@ -20,15 +20,15 @@
       "id": "yna-news",
       "url": "https://en.yna.co.kr/RSS/news.xml",
       "status": "ok",
-      "count": 22,
-      "filtered": 28
+      "count": 21,
+      "filtered": 29
     },
     {
       "id": "korea-times",
       "url": "https://feed.koreatimes.co.kr/k/allnews.xml",
       "status": "ok",
-      "count": 11,
-      "filtered": 27
+      "count": 13,
+      "filtered": 33
     },
     {
       "id": "gnews-korea",
@@ -68,9 +68,9 @@
     {
       "id": "gnews-missile",
       "url": "https://news.google.com/rss/search?q=North%20Korea%20missile%20launch&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-missile request failed with HTTP 429"
     },
     {
       "id": "gnews-nkru",
@@ -82,9 +82,9 @@
     {
       "id": "gnews-yongbyon",
       "url": "https://news.google.com/rss/search?q=North%20Korea%20Yongbyon%20nuclear&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-yongbyon request failed with HTTP 429"
     },
     {
       "id": "reliefweb",
@@ -94,13 +94,13 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 503,
+  "count": 486,
   "events": [
     {
       "id": "news-11ijvq7",
       "kind": "news",
       "date": "2026-11-29",
-      "isoDate": "2026-11-29T06:27:03.000Z",
+      "isoDate": "2026-11-29T07:57:03.000Z",
       "description": "Soaring borrowing costs deepen gap between Korea's chip-led growth, household finances (Korea Times, 2026-11-29. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -119,7 +119,7 @@
       "id": "news-16ie1cl",
       "kind": "news",
       "date": "2026-11-29",
-      "isoDate": "2026-11-29T06:27:03.000Z",
+      "isoDate": "2026-11-29T07:57:03.000Z",
       "description": "University of Seoul runs 12-session job preparation program for foreign companies (Korea Times, 2026-11-29. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -138,7 +138,7 @@
       "id": "news-1d8ib5v",
       "kind": "news",
       "date": "2026-11-29",
-      "isoDate": "2026-11-29T06:27:03.000Z",
+      "isoDate": "2026-11-29T07:57:03.000Z",
       "description": "30 years of Korean Studies Institute (Korea Times, 2026-11-29. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -157,7 +157,7 @@
       "id": "news-1df9fjp",
       "kind": "news",
       "date": "2026-11-29",
-      "isoDate": "2026-11-29T06:27:03.000Z",
+      "isoDate": "2026-11-29T07:57:03.000Z",
       "description": "PM orders all-out rescue efforts after 2 vessels collide off Incheon (Korea Times, 2026-11-29. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -180,7 +180,7 @@
       "id": "news-1ldjhpv",
       "kind": "news",
       "date": "2026-11-29",
-      "isoDate": "2026-11-29T06:27:03.000Z",
+      "isoDate": "2026-11-29T07:57:03.000Z",
       "description": "Number of cryptocurrency accounts in Korea tops 11 million: data (Korea Times, 2026-11-29. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -200,10 +200,29 @@
       "coordsNote": "OSM geocode: matched \"Korea\" → South Korea; © OpenStreetMap contributors."
     },
     {
+      "id": "news-1t72z1w",
+      "kind": "news",
+      "date": "2026-11-29",
+      "isoDate": "2026-11-29T07:57:03.000Z",
+      "description": "Apparent signs of preparation suggest possible upcoming trip to China by N. Korean leader (Korea Times, 2026-11-29. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Korea Times",
+      "axis": "Other",
+      "tags": [
+        "Korea Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Korea Times",
+      "source": "Korea Times",
+      "sourceUrl": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261129/apparent-signs-of-preparation-suggest-possible-upcoming-trip-to-china-by-n-korean-leader?utm_source=rss"
+    },
+    {
       "id": "news-1t7d26o",
       "kind": "news",
       "date": "2026-11-29",
-      "isoDate": "2026-11-29T06:27:03.000Z",
+      "isoDate": "2026-11-29T07:57:03.000Z",
       "description": "Korea's R&D spending up 6% year-on-year in 2025: report (Korea Times, 2026-11-29. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -222,7 +241,7 @@
       "id": "news-1xgj7r6",
       "kind": "news",
       "date": "2026-11-29",
-      "isoDate": "2026-11-29T06:27:03.000Z",
+      "isoDate": "2026-11-29T07:57:03.000Z",
       "description": "Asia's animation boom leaves Korea searching for its own blockbuster (Korea Times, 2026-11-29. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -241,7 +260,7 @@
       "id": "news-5gg55n",
       "kind": "news",
       "date": "2026-11-29",
-      "isoDate": "2026-11-29T06:27:03.000Z",
+      "isoDate": "2026-11-29T07:57:03.000Z",
       "description": "Korea-US shipbuilding cooperation must be a 2-way street (Korea Times, 2026-11-29. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -257,10 +276,29 @@
       "sourceUrl": "https://www.koreatimes.co.kr/opinion/20261129/korea-us-shipbuilding-cooperation-must-be-a-2-way-street?utm_source=rss"
     },
     {
+      "id": "news-7shat1",
+      "kind": "news",
+      "date": "2026-11-29",
+      "isoDate": "2026-11-29T07:57:03.000Z",
+      "description": "Xi-Kim talks appear imminent; Pyongyang seeks to bolster Beijing ties ahead of G20 summit (Korea Times, 2026-11-29. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Korea Times",
+      "axis": "Other",
+      "tags": [
+        "Korea Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Korea Times",
+      "source": "Korea Times",
+      "sourceUrl": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261129/xi-kim-talks-appear-imminent-pyongyang-seeks-to-bolster-beijing-ties-ahead-of-g20-summit?utm_source=rss"
+    },
+    {
       "id": "news-d51xnv",
       "kind": "news",
       "date": "2026-11-29",
-      "isoDate": "2026-11-29T06:27:03.000Z",
+      "isoDate": "2026-11-29T07:57:03.000Z",
       "description": "Warming seas hit Korean dinner tables, slashing sandfish, sand lance catches (Korea Times, 2026-11-29. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -279,7 +317,7 @@
       "id": "news-fqy4gu",
       "kind": "news",
       "date": "2026-11-29",
-      "isoDate": "2026-11-29T06:27:03.000Z",
+      "isoDate": "2026-11-29T07:57:03.000Z",
       "description": "Saudi Arabia intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites (Korea Times, 2026-11-29. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -298,7 +336,7 @@
       "id": "news-tx7j7f",
       "kind": "news",
       "date": "2026-11-29",
-      "isoDate": "2026-11-29T06:27:03.000Z",
+      "isoDate": "2026-11-29T07:57:03.000Z",
       "description": "Joint team of Korean, Cambodian police apprehends 289 scam suspects over past year (Korea Times, 2026-11-29. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -312,6 +350,25 @@
       "locationStr": "Korea Times",
       "source": "Korea Times",
       "sourceUrl": "https://www.koreatimes.co.kr/southkorea/law-crime/20261129/joint-team-of-korean-cambodian-police-apprehends-289-scam-suspects-over-past-year?utm_source=rss"
+    },
+    {
+      "id": "news-1k710cr",
+      "kind": "news",
+      "date": "2026-11-29",
+      "isoDate": "2026-11-29T06:41:40.000Z",
+      "description": "Apparent signs of preparation suggest possible upcoming trip to China by N. Korean leader (Yonhap, 2026-11-29. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Yonhap",
+      "axis": "Other",
+      "tags": [
+        "Yonhap",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Yonhap",
+      "source": "Yonhap",
+      "sourceUrl": "https://en.yna.co.kr/view/AEN20261129001900315"
     },
     {
       "id": "news-1f0mjur",
@@ -1463,6 +1520,40 @@
         "goldstein": -5,
         "tone": -4.68,
         "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1335527310",
+      "kind": "event",
+      "date": "2026-11-29",
+      "isoDate": "2026-11-29T00:00:00.000Z",
+      "observedAt": "2026-11-29T07:30:00.000Z",
+      "description": "Reduced relations — China → North Korea near Seoul, Soul-t'ukpyolsi, South Korea. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 37.5664,
+      "lng": 127,
+      "action": "Reduced relations (GDELT 160)",
+      "actor": "China",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Reduced relations"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Seoul, Soul-t'ukpyolsi, South Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.koreaherald.com/article/10952894",
+      "gdelt": {
+        "globalEventId": "1335527310",
+        "eventCode": "160",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -4,
+        "tone": 1.97,
+        "mentions": 1,
         "sources": 1
       }
     },
@@ -13952,405 +14043,6 @@
       "locationStr": "Hromadske",
       "source": "Hromadske",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPN2h3Wk8yem9sUUVneGlKdEM1S3VOU0xpZ0lOcTNZbFduOFFBelozWU9QWU04M1NReXpiTkR2cVVWbVM5b1F6b2RNQTJlNFR0ZVpia0dVQ2h2a1VrQ0pHbVRtaW1CQWw5d1d1VlFfdE5nU1V6anNuLVVNSjJiWDJ2SzJTS21EcnlVM0F6QWZmSkVENnlPb0NXM0F2dzVFZnNlUnUwSVRTVGhSRFVGSkZxaE5RbWI5WExyVEZKcjNSQlLSAcYBQVVfeXFMT0ZQcGllR2w3WTc5WDZ1RDJETjVXRF9JM2h5eTVqbVl5ejhrd0FnUW41Z0xZOTFKVnlLWG9WME1icDV1V1M0X1E0YU9ReTNsbXFlWGxYdDBUY19tREhnTl93TFRBM2dIZmNNNFU1Q3M4UnBDR3BvMEhJVV9PV0w0cHBlVmc3SGdXQUZGY2VwVlBaRHVhWVFwMmZzTFJTb1BlZVp6MGktMGFfSExadXMzdV96U3lXWVUtam1qRDhVWXhFRHBxZzF3?oc=5"
-    },
-    {
-      "id": "news-nem2pw",
-      "kind": "news",
-      "date": "2026-11-26",
-      "isoDate": "2026-11-26T07:55:44.000Z",
-      "description": "Kim Do-yeong joins elite company with 2nd career KBO MVP award (Yonhap, 2026-11-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yonhap",
-      "axis": "Other",
-      "tags": [
-        "Yonhap",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Yonhap",
-      "source": "Yonhap",
-      "sourceUrl": "https://en.yna.co.kr/view/AEN20261126010500315"
-    },
-    {
-      "id": "news-o1wvs5",
-      "kind": "news",
-      "date": "2026-11-26",
-      "isoDate": "2026-11-26T07:55:09.000Z",
-      "description": "S. Korea secures final victory in ISDS case brought by Iran's Dayyani family (Yonhap, 2026-11-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yonhap",
-      "axis": "Other",
-      "tags": [
-        "Yonhap",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Yonhap",
-      "source": "Yonhap",
-      "sourceUrl": "https://en.yna.co.kr/view/AEN20261126010600315"
-    },
-    {
-      "id": "news-9b8p66",
-      "kind": "news",
-      "date": "2026-11-26",
-      "isoDate": "2026-11-26T07:54:32.000Z",
-      "description": "Unification minister nominee vows low-key, practical approach to N. Korea relations (Yonhap, 2026-11-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yonhap",
-      "axis": "Other",
-      "tags": [
-        "Yonhap",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Yonhap",
-      "source": "Yonhap",
-      "sourceUrl": "https://en.yna.co.kr/view/AEN20261126009700315"
-    },
-    {
-      "id": "news-brv8y8",
-      "kind": "news",
-      "date": "2026-11-26",
-      "isoDate": "2026-11-26T07:50:02.000Z",
-      "description": "North Korea Conducted Ballistic Missile Engine Test While Trump Sent 'Love Call' to Kim Jong-un - news.sbs.co.kr (news.sbs.co.kr, 2026-11-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "news.sbs.co.kr",
-      "axis": "Other",
-      "tags": [
-        "news.sbs.co.kr",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "news.sbs.co.kr",
-      "source": "news.sbs.co.kr",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB1UnFMcWoyMnRQMnVJbEprTExNR3RvZFUyemJFVmY0QmtxbUFlMjFNejdwWjQ5WTg0Sy1uSHZuclVFQ2tKalFJZ0RFTjJQU2tqVkJwNUR6RHZjbVlUMnlobEtodkJxTWFWWTh1Y3l3?oc=5"
-    },
-    {
-      "id": "news-8nxw3x",
-      "kind": "news",
-      "date": "2026-11-26",
-      "isoDate": "2026-11-26T07:39:10.000Z",
-      "description": "FM Cho reaffirms S. Korea's non-involvement stance on U.S.-Iran war in call with Iranian counterpart (Yonhap, 2026-11-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yonhap",
-      "axis": "Other",
-      "tags": [
-        "Yonhap",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Yonhap",
-      "source": "Yonhap",
-      "sourceUrl": "https://en.yna.co.kr/view/AEN20261126009600315"
-    },
-    {
-      "id": "news-m50tq7",
-      "kind": "news",
-      "date": "2026-11-26",
-      "isoDate": "2026-11-26T07:35:28.000Z",
-      "description": "Kim Jong Un demands ideological control to guard youth against ‘impure ideas’ (NK News, 2026-11-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "NK News",
-      "axis": "Other",
-      "tags": [
-        "NK News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "NK News",
-      "source": "NK News",
-      "sourceUrl": "https://www.nknews.org/2026/11/kim-jong-un-demands-ideological-control-to-guard-youth-against-impure-ideas/"
-    },
-    {
-      "id": "news-1j774r1",
-      "kind": "news",
-      "date": "2026-11-26",
-      "isoDate": "2026-11-26T07:34:41.000Z",
-      "description": "(LEAD) Tigers superstar Kim Do-yeong claims 2nd KBO MVP award (Yonhap, 2026-11-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yonhap",
-      "axis": "Other",
-      "tags": [
-        "Yonhap",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Yonhap",
-      "source": "Yonhap",
-      "sourceUrl": "https://en.yna.co.kr/view/AEN20261126008151315"
-    },
-    {
-      "id": "news-1khtimk",
-      "kind": "news",
-      "date": "2026-11-26",
-      "isoDate": "2026-11-26T07:33:26.000Z",
-      "description": "(2nd LD) Seoul shares slightly rebound amid AI uncertainties (Yonhap, 2026-11-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yonhap",
-      "axis": "Other",
-      "tags": [
-        "Yonhap",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Yonhap",
-      "source": "Yonhap",
-      "sourceUrl": "https://en.yna.co.kr/view/AEN20261126008352320"
-    },
-    {
-      "id": "news-9yji97",
-      "kind": "news",
-      "date": "2026-11-26",
-      "isoDate": "2026-11-26T07:28:07.000Z",
-      "description": "S. Korean won gains slightly against U.S. dollar after BOK hikes key rate (Yonhap, 2026-11-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yonhap",
-      "axis": "Other",
-      "tags": [
-        "Yonhap",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Yonhap",
-      "source": "Yonhap",
-      "sourceUrl": "https://en.yna.co.kr/view/AEN20261126009800320"
-    },
-    {
-      "id": "news-w699dy",
-      "kind": "news",
-      "date": "2026-11-26",
-      "isoDate": "2026-11-26T07:23:42.000Z",
-      "description": "Dandong outlines plans to boost trade with North Korea over next 5 years (NK News, 2026-11-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "NK News",
-      "axis": "Other",
-      "tags": [
-        "NK News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "NK News",
-      "source": "NK News",
-      "sourceUrl": "https://www.nknews.org/2026/11/dandong-outlines-plans-to-boost-trade-with-north-korea-over-next-5-years/"
-    },
-    {
-      "id": "news-kqdlk6",
-      "kind": "news",
-      "date": "2026-11-26",
-      "isoDate": "2026-11-26T07:23:12.000Z",
-      "description": "(LEAD) U.S. expected to maintain agreed-upon 15 pct tariff rate for S. Korea, issues warning on chips (Yonhap, 2026-11-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yonhap",
-      "axis": "Other",
-      "tags": [
-        "Yonhap",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Yonhap",
-      "source": "Yonhap",
-      "sourceUrl": "https://en.yna.co.kr/view/AEN20261126003351320"
-    },
-    {
-      "id": "news-bszugr",
-      "kind": "news",
-      "date": "2026-11-26",
-      "isoDate": "2026-11-26T07:13:53.000Z",
-      "description": "General Staff: Russia has lost 1,645,899 troops in Ukraine since Feb. 24, 2022 - The Kyiv Independent (The Kyiv Independent, 2026-11-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Kyiv Independent",
-      "axis": "Other",
-      "tags": [
-        "The Kyiv Independent",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Kyiv Independent",
-      "source": "The Kyiv Independent",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVkdhekJkTndyX2M2UVE2YkRqUmlCXzlKOVk1NlEwRFM3UTdqWFlMME9WWi1pek11bTZqSXBkOGFYS2YwLUxDeVNTY05QcnF6Z1l2Ny1CcjYzbnJJUUwwaTFveHluZjZjNDJfUkZ0dkZWN3NtbUVTVUZpNU5reXcxZVEtWktnOXZFemRUUjhsekwydExfX2wxWGxBSTR6T1Riem1EbmVacw?oc=5"
-    },
-    {
-      "id": "news-7dc9zf",
-      "kind": "news",
-      "date": "2026-11-26",
-      "isoDate": "2026-11-26T07:11:18.000Z",
-      "description": "S. Korea, Russia discuss KADIZ issue after Russian warplanes' close approach (Yonhap, 2026-11-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yonhap",
-      "axis": "Other",
-      "tags": [
-        "Yonhap",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Yonhap",
-      "source": "Yonhap",
-      "sourceUrl": "https://en.yna.co.kr/view/AEN20261126009400315"
-    },
-    {
-      "id": "news-1khsqwb",
-      "kind": "news",
-      "date": "2026-11-26",
-      "isoDate": "2026-11-26T07:07:04.000Z",
-      "description": "(LEAD) Seoul shares slightly rebound amid AI uncertainties (Yonhap, 2026-11-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yonhap",
-      "axis": "Other",
-      "tags": [
-        "Yonhap",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Yonhap",
-      "source": "Yonhap",
-      "sourceUrl": "https://en.yna.co.kr/view/AEN20261126008351320"
-    },
-    {
-      "id": "news-1mc5b0s",
-      "kind": "news",
-      "date": "2026-11-26",
-      "isoDate": "2026-11-26T06:48:25.000Z",
-      "description": "S. Korea to hold meeting of overseas missions to discuss 'pragmatic' diplomacy (Yonhap, 2026-11-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yonhap",
-      "axis": "Other",
-      "tags": [
-        "Yonhap",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Yonhap",
-      "source": "Yonhap",
-      "sourceUrl": "https://en.yna.co.kr/view/AEN20261126008600315"
-    },
-    {
-      "id": "news-1ke8vut",
-      "kind": "news",
-      "date": "2026-11-26",
-      "isoDate": "2026-11-26T06:39:47.000Z",
-      "description": "Seoul shares slightly rebound amid AI uncertainties (Yonhap, 2026-11-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yonhap",
-      "axis": "Other",
-      "tags": [
-        "Yonhap",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Yonhap",
-      "source": "Yonhap",
-      "sourceUrl": "https://en.yna.co.kr/view/AEN20261126008300320"
-    },
-    {
-      "id": "news-1j3n9pj",
-      "kind": "news",
-      "date": "2026-11-26",
-      "isoDate": "2026-11-26T06:37:09.000Z",
-      "description": "Tigers superstar Kim Do-yeong claims 2nd KBO MVP award (Yonhap, 2026-11-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yonhap",
-      "axis": "Other",
-      "tags": [
-        "Yonhap",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Yonhap",
-      "source": "Yonhap",
-      "sourceUrl": "https://en.yna.co.kr/view/AEN20261126008100315"
-    },
-    {
-      "id": "news-xuahos",
-      "kind": "news",
-      "date": "2026-11-26",
-      "isoDate": "2026-11-26T06:36:25.000Z",
-      "description": "(LEAD) FM nominee Lim says S. Korea-U.S. alliance strong enough to overcome any challenges (Yonhap, 2026-11-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yonhap",
-      "axis": "Other",
-      "tags": [
-        "Yonhap",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Yonhap",
-      "source": "Yonhap",
-      "sourceUrl": "https://en.yna.co.kr/view/AEN20261126007151315"
-    },
-    {
-      "id": "news-11kesr",
-      "kind": "news",
-      "date": "2026-11-26",
-      "isoDate": "2026-11-26T06:33:37.000Z",
-      "description": "North Korea’s Kim urges wider tactical nuclear weapons deployment on facility tour, KCNA says - Daily Maverick (Daily Maverick, 2026-11-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Daily Maverick",
-      "axis": "Other",
-      "tags": [
-        "Daily Maverick",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Daily Maverick",
-      "source": "Daily Maverick",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUWp5Wi1Kdmo4RGxHMUVxRWpBM3VMeVBQMHdVekk0aFY1eUZVbEZKaGxHS0I0Z3hHX3ZuVXlWalhIei05T3g3Yk8tbWItYl8wMGFweTI5TEtud2xHay1qYkFXMDZJeUxQYzItTzRwYkQ4TEFsdUVqT0djb0R3MmhjQzM1Y0hRRGxpY2R4R3ZqSjdkRkFWUkR3N1pPWnpMZ2NUVjRBcUFMbDB6TE5tX29tc21qeF9pY1pwekJyOGplT0Q5N1BCZEJodW5wNWgybFZOZ2pmSG1hS25naG8?oc=5"
-    },
-    {
-      "id": "news-1igcgo2",
-      "kind": "news",
-      "date": "2026-11-26",
-      "isoDate": "2026-11-26T06:33:29.000Z",
-      "description": "(URGENT) Seoul shares slightly rebound amid AI doubt (Yonhap, 2026-11-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yonhap",
-      "axis": "Other",
-      "tags": [
-        "Yonhap",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Yonhap",
-      "source": "Yonhap",
-      "sourceUrl": "https://en.yna.co.kr/view/AEN20261126008000320"
-    },
-    {
-      "id": "news-195unj2",
-      "kind": "news",
-      "date": "2026-11-26",
-      "isoDate": "2026-11-26T06:32:26.000Z",
-      "description": "Russia, North Korea signed agreement on protecting classified information (NK News, 2026-11-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "NK News",
-      "axis": "Other",
-      "tags": [
-        "NK News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "NK News",
-      "source": "NK News",
-      "sourceUrl": "https://www.nknews.org/2026/11/russia-north-korea-signed-agreement-on-protecting-classified-information/"
     }
   ]
 }

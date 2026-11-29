@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "houthis",
-  "collectedAt": "2026-11-29T06:26:47.196Z",
+  "collectedAt": "2026-11-29T08:00:34.490Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 25
+      "count": 2
     },
     {
       "id": "gcaptain",
@@ -40,9 +40,9 @@
     {
       "id": "splash247",
       "url": "https://splash247.com/feed/",
-      "status": "ok",
+      "status": "failed",
       "count": 0,
-      "filtered": 10
+      "error": "RSS splash247 request failed with HTTP 415"
     },
     {
       "id": "loadstar",
@@ -82,6 +82,29 @@
   ],
   "count": 318,
   "events": [
+    {
+      "id": "news-mjkswy",
+      "kind": "news",
+      "date": "2026-11-29",
+      "isoDate": "2026-11-29T07:47:58.000Z",
+      "description": "LIVE: Iran says US drone struck boat; fighting rages in Yemen - Al Jazeera (Al Jazeera, 2026-11-29. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Al Jazeera",
+      "axis": "Other",
+      "tags": [
+        "Al Jazeera",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Yemen",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWVphYTl1YnpKYjg0WFJuOEVJTS1aOUZmTWN6TVFLSTIyMnlGUWM0VDNkSU9uSWdUVzdpa3F2bGFFMjBOUHQ2R3dZZnc3aG1KeTlLNENHeW05Y3BZcGZVWkQybkpPaks4bDl5T1oxYnlqRThkeUZwRWZFd2hRX0NMU2FRT21zQkFlcVNGY0F4b0FReFc1eWtIOXlKQUxlWXRCOU1hZ19QNlBNME13bHFNTHZBenNwYTlLWDZueNIBwgFBVV95cUxPLWFDMUlqZDJfaTV3Y2RmWlQwT0JZQ1ctUVgwelhQODRLSVlYa1dycjROUEE5VjlYemdHTHZJa1YzUWwwWE1fN0c0ZFJkYl92WUs5QkZrMmR6T1VyR3JTa3ZqN3c2YjhNSkE1Zmd3bDNibFkwSmhvX0J4UHpHcmFCbE1WbjBvck16SXZpclJRSXlvZ2djUWJKNVRXVjNiRFJyZ05HUFhzU2VlM0RpR3NXeENPUE8xVEdDbkVaVFlCR2RIUQ?oc=5",
+      "lat": 16.34712,
+      "lng": 47.89153,
+      "coordsNote": "OSM geocode: matched \"Yemen\" → Yemen; © OpenStreetMap contributors."
+    },
     {
       "id": "news-jqktbu",
       "kind": "news",
@@ -948,6 +971,74 @@
         "goldstein": -10,
         "tone": -5.29,
         "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1335523387",
+      "kind": "event",
+      "date": "2026-11-29",
+      "isoDate": "2026-11-29T00:00:00.000Z",
+      "observedAt": "2026-11-29T06:30:00.000Z",
+      "description": "Fight — Military → Saudi Arabia near Yemen. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Fight (GDELT 190)",
+      "actor": "Military",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.khaama.com/houthis-claim-attacks-on-riyadh-saudi-energy-sites/",
+      "gdelt": {
+        "globalEventId": "1335523387",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -5.87,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1335526818",
+      "kind": "event",
+      "date": "2026-11-29",
+      "isoDate": "2026-11-29T00:00:00.000Z",
+      "observedAt": "2026-11-29T07:15:00.000Z",
+      "description": "Fight — Yemen → Saudi Arabia near Yemen. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Fight (GDELT 193)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://english.aawsat.com/gulf/5346833-saudi-arabia-downs-houthi-missiles-headed-towards-riyadh-eastern-region",
+      "gdelt": {
+        "globalEventId": "1335526818",
+        "eventCode": "193",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -3.97,
+        "mentions": 10,
         "sources": 1
       }
     },
@@ -9732,67 +9823,6 @@
       "locationStr": "UNITED24 Media",
       "source": "UNITED24 Media",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVzFuekNiSHNnNlp4N21tNjduS0VLR3B4RHhwWVNIUnNzeTY3TzRJRzBaZmZyaWVwMTZEOE9WdnpIT0lJWjBKV3JBZnlCZHRndmpXTjJLdVN4YkdtWVlxZnJxMnRtRWVTZGM2bWs3LTI0S09HRmRKZzRGUWNzbFlvYzY4M3EtbVlydDRjU2wwYVU0RHp4cWhwcHJ1YUFmMUg1cFpiQ1MxVENHaDhvdDJLdGpJeEJ0ZHVGU1BWb1AzMDQ?oc=5"
-    },
-    {
-      "id": "news-1qnfmry",
-      "kind": "news",
-      "date": "2026-11-26",
-      "isoDate": "2026-11-26T07:51:38.000Z",
-      "description": "Houthi attacks on Saudi ports threaten global maritime trade - Traders Union (Traders Union, 2026-11-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Traders Union",
-      "axis": "Other",
-      "tags": [
-        "Traders Union",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Traders Union",
-      "source": "Traders Union",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdktGdTdMS1FFTm1Wc05vdF9xNWJ5NmdHWThlX3E1QzRfckhLZmR0MG1mZmZOM0xzdTYteDQtRGRwQzRQa3BzU3RWZmJSd2xaUG9wMHB5a2tRRXNvcHN4YVlUanJGQy0xUXRiaTFiWi1BS28tUlAtRGpmd3ZBMTZERVprOXZYcC1WYTlfUG93?oc=5"
-    },
-    {
-      "id": "news-1pzj48d",
-      "kind": "news",
-      "date": "2026-11-26",
-      "isoDate": "2026-11-26T07:42:00.000Z",
-      "description": "Red Sea Ritz-Carlton opens in spite of Houthi attacks - Arabian Gulf Business Insight | AGBI (Arabian Gulf Business Insight | AGBI, 2026-11-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Arabian Gulf Business Insight | AGBI",
-      "axis": "Other",
-      "tags": [
-        "Arabian Gulf Business Insight | AGBI",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Red Sea",
-      "source": "Arabian Gulf Business Insight | AGBI",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNjVjN1EzUlBwYVd0dE5relBIdzVUOU5fdGxKcFpYRWI2OUVWZzVyaXNjMm9iS1dCdHZoVE15UjVRa3g1YzdzVzdnbkd3bzg2YjEyUlhOZE9NQmFqcEVsRERiYXcyaFNTZmhoQmRkaXpJU3p0WXA3S3NfTEREcHViVWRKcG9yZFdIX0hobXJxbmN2aWV2cmxySGhoeDZQWXIwN0l1TTZB?oc=5",
-      "lat": 15.5,
-      "lng": 41.5,
-      "coordsNote": "Headline gazetteer match: \"Red Sea\" (region); verify via source article."
-    },
-    {
-      "id": "news-m0v4xh",
-      "kind": "news",
-      "date": "2026-11-26",
-      "isoDate": "2026-11-26T06:38:56.000Z",
-      "description": "Houthis Strike Saudi Arabia’s Jizan Port, Air Defences Intercept Drone and Two Missiles - Open Magazine (Open Magazine, 2026-11-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Open Magazine",
-      "axis": "Other",
-      "tags": [
-        "Open Magazine",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Open Magazine",
-      "source": "Open Magazine",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcmVNXzFqblEySVliZ0IxUmFyNHBFSXY3R3RHemlDVzlKN2ZfVVVJZjdFZHp5dy1UTE4yQ3ozRTRmQ1JYNXpZaThfekRHQThuYWxhQkdBcGJkZ3I1XzBIVC1IdXp5UlJlM3FWVWZBcFd4bVhlWU9PV0x0WUFxWi13aXhNRjIzdk9jNWp1eGhzU1BaRVhZUDBWTzZKRkVzNWJVSFlsdnZEMUpQWlJiY25qWVJEN1ZXUTRUV2Vj?oc=5"
     }
   ]
 }

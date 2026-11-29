@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
   "theatre": "iran",
-  "collectedAt": "2026-11-29T06:26:47.196Z",
+  "collectedAt": "2026-11-29T08:00:34.490Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 87
+      "count": 11
     },
     {
       "id": "gnews-iran",
       "url": "https://news.google.com/rss/search?q=Iran%20Hormuz%20nuclear&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-iran request failed with HTTP 429"
     },
     {
       "id": "gnews-unrest",
@@ -26,9 +26,9 @@
     {
       "id": "gnews-policy",
       "url": "https://news.google.com/rss/search?q=Tehran%20sanctions%20oil&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 41,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-policy request failed with HTTP 429"
     },
     {
       "id": "iranintl",
@@ -61,16 +61,16 @@
     {
       "id": "gnews-irgc",
       "url": "https://news.google.com/rss/search?q=Iran%20IRGC%20missile%20strike%20Israel&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-irgc request failed with HTTP 429"
     },
     {
       "id": "gnews-natanz",
       "url": "https://news.google.com/rss/search?q=Iran%20Natanz%20Fordow%20enrichment%20IAEA&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 18,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-natanz request failed with HTTP 429"
     },
     {
       "id": "reliefweb",
@@ -82,6 +82,124 @@
   ],
   "count": 1500,
   "events": [
+    {
+      "id": "news-trlzm5",
+      "kind": "news",
+      "date": "2026-11-29",
+      "isoDate": "2026-11-29T07:54:34.000Z",
+      "description": "IRGC commander hails Navy’s role in defending Iran (IRNA English, 2026-11-29. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "IRNA English",
+      "axis": "Other",
+      "tags": [
+        "IRNA English",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "IRNA English",
+      "source": "IRNA English",
+      "sourceUrl": "https://en.irna.ir/news/86335370/IRGC-commander-hails-Navy-s-role-in-defending-Iran"
+    },
+    {
+      "id": "news-pjd5vo",
+      "kind": "news",
+      "date": "2026-11-29",
+      "isoDate": "2026-11-29T07:28:01.000Z",
+      "description": "Pezeshkian congratulates Iran’s beach soccer team on fifth Asian title (IRNA English, 2026-11-29. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "IRNA English",
+      "axis": "Other",
+      "tags": [
+        "IRNA English",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "IRNA English",
+      "source": "IRNA English",
+      "sourceUrl": "https://en.irna.ir/news/86335415/Pezeshkian-congratulates-Iran-s-beach-soccer-team-on-fifth-Asian"
+    },
+    {
+      "id": "news-w1c8qg",
+      "kind": "news",
+      "date": "2026-11-29",
+      "isoDate": "2026-11-29T07:20:45.000Z",
+      "description": "Strait of Hormuz to remain closed until US respects Iran (Mehr News English, 2026-11-29. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Mehr News English",
+      "axis": "Other",
+      "tags": [
+        "Mehr News English",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Strait of Hormuz",
+      "source": "Mehr News English",
+      "sourceUrl": "https://en.mehrnews.com/news/249765/Strait-of-Hormuz-to-remain-closed-until-US-respects-Iran",
+      "lat": 26.57,
+      "lng": 56.25,
+      "coordsNote": "Headline gazetteer match: \"Strait of Hormuz\" (region); verify via source article."
+    },
+    {
+      "id": "news-12u4exy",
+      "kind": "news",
+      "date": "2026-11-29",
+      "isoDate": "2026-11-29T06:41:54.000Z",
+      "description": "Araghchi pays tribute to Iranian navy (IRNA English, 2026-11-29. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "IRNA English",
+      "axis": "Other",
+      "tags": [
+        "IRNA English",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "IRNA English",
+      "source": "IRNA English",
+      "sourceUrl": "https://en.irna.ir/news/86335260/Araghchi-pays-tribute-to-Iranian-navy"
+    },
+    {
+      "id": "news-9q9y81",
+      "kind": "news",
+      "date": "2026-11-29",
+      "isoDate": "2026-11-29T06:39:04.000Z",
+      "description": "SNSC secretary urges Iran, Iraq to guard ties from foreign interference (IRNA English, 2026-11-29. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "IRNA English",
+      "axis": "Other",
+      "tags": [
+        "IRNA English",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "IRNA English",
+      "source": "IRNA English",
+      "sourceUrl": "https://en.irna.ir/news/86335267/SNSC-secretary-urges-Iran-Iraq-to-guard-ties-from-foreign-interference"
+    },
+    {
+      "id": "news-jxnmkv",
+      "kind": "news",
+      "date": "2026-11-29",
+      "isoDate": "2026-11-29T06:36:35.000Z",
+      "description": "One missing after US drone strike on fishing boat in southern Iran: Army (IRNA English, 2026-11-29. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "IRNA English",
+      "axis": "Other",
+      "tags": [
+        "IRNA English",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "IRNA English",
+      "source": "IRNA English",
+      "sourceUrl": "https://en.irna.ir/news/86335318/One-missing-after-US-drone-strike-on-fishing-boat-in-southern"
+    },
     {
       "id": "news-1q4hlz4",
       "kind": "news",
@@ -4337,6 +4455,380 @@
         "quadClass": 4,
         "goldstein": -10,
         "tone": -4.85,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1335523312",
+      "kind": "event",
+      "date": "2026-11-29",
+      "isoDate": "2026-11-29T00:00:00.000Z",
+      "observedAt": "2026-11-29T06:30:00.000Z",
+      "description": "Fight — Israel → Iran near Tehran, Tehran, Iran. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 35.75,
+      "lng": 51.5148,
+      "action": "Fight (GDELT 190)",
+      "actor": "Israel",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Tehran, Tehran, Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://dailypioneer.com/world/iran-starlink-military-operations-us-forces-report",
+      "gdelt": {
+        "globalEventId": "1335523312",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -4.78,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1335523383",
+      "kind": "event",
+      "date": "2026-11-29",
+      "isoDate": "2026-11-29T00:00:00.000Z",
+      "observedAt": "2026-11-29T06:30:00.000Z",
+      "description": "Fight — Military Base → Unspecified near Tehran, Tehran, Iran. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 35.75,
+      "lng": 51.5148,
+      "action": "Fight (GDELT 194)",
+      "actor": "Military Base",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Tehran, Tehran, Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://dailypioneer.com/world/iran-starlink-military-operations-us-forces-report",
+      "gdelt": {
+        "globalEventId": "1335523383",
+        "eventCode": "194",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -4.78,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1335524203",
+      "kind": "event",
+      "date": "2026-11-29",
+      "isoDate": "2026-11-29T00:00:00.000Z",
+      "observedAt": "2026-11-29T06:45:00.000Z",
+      "description": "Threat — International Energy Agency → Europe near Iran. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 32,
+      "lng": 53,
+      "action": "Threat (GDELT 130)",
+      "actor": "International Energy Agency",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo",
+      "gdelt": {
+        "globalEventId": "1335524203",
+        "eventCode": "130",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -4.89,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1335524212",
+      "kind": "event",
+      "date": "2026-11-29",
+      "isoDate": "2026-11-29T00:00:00.000Z",
+      "observedAt": "2026-11-29T06:45:00.000Z",
+      "description": "Coercion — Iran → A Us near Iran. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 32,
+      "lng": 53,
+      "action": "Coercion (GDELT 172)",
+      "actor": "Iran",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.valuewalk.com/huawei-convicted-10-of-12-counts-us-jury/",
+      "gdelt": {
+        "globalEventId": "1335524212",
+        "eventCode": "172",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -7.8,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1335525212",
+      "kind": "event",
+      "date": "2026-11-29",
+      "isoDate": "2026-11-29T00:00:00.000Z",
+      "observedAt": "2026-11-29T07:00:00.000Z",
+      "description": "Reduced relations — United Nations → Unspecified near Iran. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 32,
+      "lng": 53,
+      "action": "Reduced relations (GDELT 160)",
+      "actor": "United Nations",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Reduced relations"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.jns.org/opinion/destiny-lugo/biased-and-blind-to-sexual-violence",
+      "gdelt": {
+        "globalEventId": "1335525212",
+        "eventCode": "160",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -4,
+        "tone": -7.42,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1335525344",
+      "kind": "event",
+      "date": "2026-11-29",
+      "isoDate": "2026-11-29T00:00:00.000Z",
+      "observedAt": "2026-11-29T07:00:00.000Z",
+      "description": "Rejection — Military → Iran near Tehran, Tehran, Iran. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 35.75,
+      "lng": 51.5148,
+      "action": "Rejection (GDELT 128)",
+      "actor": "Military",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Rejection"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Tehran, Tehran, Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.lahainanews.com/wire/?category=5041&ID=403253",
+      "gdelt": {
+        "globalEventId": "1335525344",
+        "eventCode": "128",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -5,
+        "tone": -5.39,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1335525434",
+      "kind": "event",
+      "date": "2026-11-29",
+      "isoDate": "2026-11-29T00:00:00.000Z",
+      "observedAt": "2026-11-29T07:00:00.000Z",
+      "description": "Assault — Hamas → Israel near Iran. Machine-coded by GDELT 2.1 (3 mentions, 1 source); open the source article for details.",
+      "type": "strike",
+      "lat": 32,
+      "lng": 53,
+      "action": "Assault (GDELT 1821)",
+      "actor": "Hamas",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Assault"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.jns.org/opinion/destiny-lugo/biased-and-blind-to-sexual-violence",
+      "gdelt": {
+        "globalEventId": "1335525434",
+        "eventCode": "1821",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -9,
+        "tone": -7.42,
+        "mentions": 3,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1335525435",
+      "kind": "event",
+      "date": "2026-11-29",
+      "isoDate": "2026-11-29T00:00:00.000Z",
+      "observedAt": "2026-11-29T07:00:00.000Z",
+      "description": "Assault — Hamas → Hamas near Iran. Machine-coded by GDELT 2.1 (7 mentions, 1 source); open the source article for details.",
+      "type": "strike",
+      "lat": 32,
+      "lng": 53,
+      "action": "Assault (GDELT 1821)",
+      "actor": "Hamas",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Assault"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.jns.org/opinion/destiny-lugo/biased-and-blind-to-sexual-violence",
+      "gdelt": {
+        "globalEventId": "1335525435",
+        "eventCode": "1821",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -9,
+        "tone": -7.42,
+        "mentions": 7,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1335526441",
+      "kind": "event",
+      "date": "2026-11-29",
+      "isoDate": "2026-11-29T00:00:00.000Z",
+      "observedAt": "2026-11-29T07:15:00.000Z",
+      "description": "Disapproval — Iran → American near Iran. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 32,
+      "lng": 53,
+      "action": "Disapproval (GDELT 1124)",
+      "actor": "Iran",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://en.apa.az/america/wp-iran-may-have-used-starlink-in-attacks-on-us-military-facilities-539169",
+      "gdelt": {
+        "globalEventId": "1335526441",
+        "eventCode": "1124",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -4,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1335526442",
+      "kind": "event",
+      "date": "2026-11-29",
+      "isoDate": "2026-11-29T00:00:00.000Z",
+      "observedAt": "2026-11-29T07:15:00.000Z",
+      "description": "Disapproval — Iran → American near Iran. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 32,
+      "lng": 53,
+      "action": "Disapproval (GDELT 1124)",
+      "actor": "Iran",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://en.apa.az/america/wp-iran-may-have-used-starlink-in-attacks-on-us-military-facilities-539169",
+      "gdelt": {
+        "globalEventId": "1335526442",
+        "eventCode": "1124",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -4,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1335526446",
+      "kind": "event",
+      "date": "2026-11-29",
+      "isoDate": "2026-11-29T00:00:00.000Z",
+      "observedAt": "2026-11-29T07:15:00.000Z",
+      "description": "Fight — Iraq → Iran near Tehran, Tehran, Iran. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 35.75,
+      "lng": 51.5148,
+      "action": "Fight (GDELT 190)",
+      "actor": "Iraq",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Tehran, Tehran, Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://news.az/news/why-iraq-is-reinforcing-its-border-with-iran",
+      "gdelt": {
+        "globalEventId": "1335526446",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -2.7,
         "mentions": 2,
         "sources": 1
       }
@@ -48378,539 +48870,6 @@
         "mentions": 5,
         "sources": 1
       }
-    },
-    {
-      "id": "gdelt-1335385471",
-      "kind": "event",
-      "date": "2026-11-27",
-      "isoDate": "2026-11-27T00:00:00.000Z",
-      "observedAt": "2026-11-27T22:30:00.000Z",
-      "description": "Fight — Pakistani → Italian near Iran. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
-      "type": "combat",
-      "lat": 32,
-      "lng": 53,
-      "action": "Fight (GDELT 190)",
-      "actor": "Pakistani",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Fight"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
-      "locationStr": "Iran",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://www.freemalaysiatoday.com/category/highlight/2026/11/28/un-chief-condemns-deadly-drone-attack-in-kuwait",
-      "gdelt": {
-        "globalEventId": "1335385471",
-        "eventCode": "190",
-        "geoType": 1,
-        "quadClass": 4,
-        "goldstein": -10,
-        "tone": -16.15,
-        "mentions": 5,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1335385498",
-      "kind": "event",
-      "date": "2026-11-27",
-      "isoDate": "2026-11-27T00:00:00.000Z",
-      "observedAt": "2026-11-27T22:30:00.000Z",
-      "description": "Disapproval — Antonio Guterres → Iran near Iran. Machine-coded by GDELT 2.1 (3 mentions, 1 source); open the source article for details.",
-      "type": "other",
-      "lat": 32,
-      "lng": 53,
-      "action": "Disapproval (GDELT 112)",
-      "actor": "Antonio Guterres",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Disapproval"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
-      "locationStr": "Iran",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://www.freemalaysiatoday.com/category/highlight/2026/11/28/un-chief-condemns-deadly-drone-attack-in-kuwait",
-      "gdelt": {
-        "globalEventId": "1335385498",
-        "eventCode": "112",
-        "geoType": 1,
-        "quadClass": 3,
-        "goldstein": -2,
-        "tone": -16.15,
-        "mentions": 3,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1335385499",
-      "kind": "event",
-      "date": "2026-11-27",
-      "isoDate": "2026-11-27T00:00:00.000Z",
-      "observedAt": "2026-11-27T22:30:00.000Z",
-      "description": "Fight — Antonio Guterres → Iran near Iran. Machine-coded by GDELT 2.1 (3 mentions, 1 source); open the source article for details.",
-      "type": "combat",
-      "lat": 32,
-      "lng": 53,
-      "action": "Fight (GDELT 190)",
-      "actor": "Antonio Guterres",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Fight"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
-      "locationStr": "Iran",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://www.freemalaysiatoday.com/category/highlight/2026/11/28/un-chief-condemns-deadly-drone-attack-in-kuwait",
-      "gdelt": {
-        "globalEventId": "1335385499",
-        "eventCode": "190",
-        "geoType": 1,
-        "quadClass": 4,
-        "goldstein": -10,
-        "tone": -16.15,
-        "mentions": 3,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1335385500",
-      "kind": "event",
-      "date": "2026-11-27",
-      "isoDate": "2026-11-27T00:00:00.000Z",
-      "observedAt": "2026-11-27T22:30:00.000Z",
-      "description": "Disapproval — Antonio Guterres → Kuwait near Iran. Machine-coded by GDELT 2.1 (3 mentions, 1 source); open the source article for details.",
-      "type": "other",
-      "lat": 32,
-      "lng": 53,
-      "action": "Disapproval (GDELT 111)",
-      "actor": "Antonio Guterres",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Disapproval"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
-      "locationStr": "Iran",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://www.freemalaysiatoday.com/category/highlight/2026/11/28/un-chief-condemns-deadly-drone-attack-in-kuwait",
-      "gdelt": {
-        "globalEventId": "1335385500",
-        "eventCode": "111",
-        "geoType": 1,
-        "quadClass": 3,
-        "goldstein": -2,
-        "tone": -16.15,
-        "mentions": 3,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1335385665",
-      "kind": "event",
-      "date": "2026-11-27",
-      "isoDate": "2026-11-27T00:00:00.000Z",
-      "observedAt": "2026-11-27T22:30:00.000Z",
-      "description": "Disapproval — The Us → Unspecified near Iran. Machine-coded by GDELT 2.1 (2 mentions, 2 sources); open the source article for details.",
-      "type": "other",
-      "lat": 32,
-      "lng": 53,
-      "action": "Disapproval (GDELT 110)",
-      "actor": "The Us",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Disapproval"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
-      "locationStr": "Iran",
-      "source": "GDELT 2.1",
-      "sourceUrl": "http://www.sierraleonetimes.com/news/279468536/zelensky-libya-attack-merz-freezes-battle-in-brussels-the-usaid-propaganda-machine-exposed-rt-top-stories-of-the-week",
-      "gdelt": {
-        "globalEventId": "1335385665",
-        "eventCode": "110",
-        "geoType": 1,
-        "quadClass": 3,
-        "goldstein": -2,
-        "tone": -4.76,
-        "mentions": 2,
-        "sources": 2
-      }
-    },
-    {
-      "id": "gdelt-1335386423",
-      "kind": "event",
-      "date": "2026-11-27",
-      "isoDate": "2026-11-27T00:00:00.000Z",
-      "observedAt": "2026-11-27T22:45:00.000Z",
-      "description": "Threat — Regime → Unspecified near Iran. Machine-coded by GDELT 2.1 (6 mentions, 1 source); open the source article for details.",
-      "type": "other",
-      "lat": 32,
-      "lng": 53,
-      "action": "Threat (GDELT 130)",
-      "actor": "Regime",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Threat"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
-      "locationStr": "Iran",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://redstate.com/nick-arama/2026/11/27/bessent-delivers-a-savage-shot-to-iranian-president-n2209862",
-      "gdelt": {
-        "globalEventId": "1335386423",
-        "eventCode": "130",
-        "geoType": 1,
-        "quadClass": 3,
-        "goldstein": -4.4,
-        "tone": -9.51,
-        "mentions": 6,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1335386476",
-      "kind": "event",
-      "date": "2026-11-27",
-      "isoDate": "2026-11-27T00:00:00.000Z",
-      "observedAt": "2026-11-27T22:45:00.000Z",
-      "description": "Reduced relations — Iran → Iran near Gulf Of Oman, Iran (general), Iran. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
-      "type": "other",
-      "lat": 25.4489,
-      "lng": 57.7939,
-      "action": "Reduced relations (GDELT 160)",
-      "actor": "Iran",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Reduced relations"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
-      "locationStr": "Gulf Of Oman, Iran (general), Iran",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://redstate.com/nick-arama/2026/11/27/centcom-remarks-on-vessel-that-tried-to-run-blockade-n2209864",
-      "gdelt": {
-        "globalEventId": "1335386476",
-        "eventCode": "160",
-        "geoType": 4,
-        "quadClass": 4,
-        "goldstein": -4,
-        "tone": -4.66,
-        "mentions": 4,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1335386480",
-      "kind": "event",
-      "date": "2026-11-27",
-      "isoDate": "2026-11-27T00:00:00.000Z",
-      "observedAt": "2026-11-27T22:45:00.000Z",
-      "description": "Reduced relations — Iran → Unspecified near Gulf Of Oman, Iran (general), Iran. Machine-coded by GDELT 2.1 (6 mentions, 1 source); open the source article for details.",
-      "type": "other",
-      "lat": 25.4489,
-      "lng": 57.7939,
-      "action": "Reduced relations (GDELT 160)",
-      "actor": "Iran",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Reduced relations"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
-      "locationStr": "Gulf Of Oman, Iran (general), Iran",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://redstate.com/nick-arama/2026/11/27/centcom-remarks-on-vessel-that-tried-to-run-blockade-n2209864",
-      "gdelt": {
-        "globalEventId": "1335386480",
-        "eventCode": "160",
-        "geoType": 4,
-        "quadClass": 4,
-        "goldstein": -4,
-        "tone": -4.66,
-        "mentions": 6,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1335386758",
-      "kind": "event",
-      "date": "2026-11-27",
-      "isoDate": "2026-11-27T00:00:00.000Z",
-      "observedAt": "2026-11-27T22:45:00.000Z",
-      "description": "Coercion — New York → Iran near Iran. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
-      "type": "other",
-      "lat": 32,
-      "lng": 53,
-      "action": "Coercion (GDELT 173)",
-      "actor": "New York",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Coercion"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
-      "locationStr": "Iran",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://worldtribune.com/federal-jury-convicts-huawei-of-criminal-fraud-in-u-s-secret-assistance-to-iran/",
-      "gdelt": {
-        "globalEventId": "1335386758",
-        "eventCode": "173",
-        "geoType": 1,
-        "quadClass": 4,
-        "goldstein": -5,
-        "tone": -6.41,
-        "mentions": 1,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1335388728",
-      "kind": "event",
-      "date": "2026-11-27",
-      "isoDate": "2026-11-27T00:00:00.000Z",
-      "observedAt": "2026-11-27T23:15:00.000Z",
-      "description": "Rejection — The Us → Unspecified near Iran. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
-      "type": "other",
-      "lat": 32,
-      "lng": 53,
-      "action": "Rejection (GDELT 128)",
-      "actor": "The Us",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Rejection"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
-      "locationStr": "Iran",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://www.israelnationalnews.com/flashes/698736",
-      "gdelt": {
-        "globalEventId": "1335388728",
-        "eventCode": "128",
-        "geoType": 1,
-        "quadClass": 3,
-        "goldstein": -5,
-        "tone": -10.26,
-        "mentions": 10,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1335389625",
-      "kind": "event",
-      "date": "2026-11-27",
-      "isoDate": "2026-11-27T00:00:00.000Z",
-      "observedAt": "2026-11-27T23:30:00.000Z",
-      "description": "Disapproval — Iran → The Us near Bandar Abbas, Hormozgan, Iran. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
-      "type": "other",
-      "lat": 27.1865,
-      "lng": 56.2808,
-      "action": "Disapproval (GDELT 110)",
-      "actor": "Iran",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Disapproval"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
-      "locationStr": "Bandar Abbas, Hormozgan, Iran",
-      "source": "GDELT 2.1",
-      "sourceUrl": "http://www.bignewsnetwork.com/news/279468796/breaking-through-enemy-blockade-is-underway-iran-navy-chief-dismisses-us-blockade-in-strait-of-hormuz",
-      "gdelt": {
-        "globalEventId": "1335389625",
-        "eventCode": "110",
-        "geoType": 4,
-        "quadClass": 3,
-        "goldstein": -2,
-        "tone": -8.77,
-        "mentions": 2,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1335389629",
-      "kind": "event",
-      "date": "2026-11-27",
-      "isoDate": "2026-11-27T00:00:00.000Z",
-      "observedAt": "2026-11-27T23:30:00.000Z",
-      "description": "Disapproval — Iran → Unspecified near Bandar Abbas, Hormozgan, Iran. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
-      "type": "other",
-      "lat": 27.1865,
-      "lng": 56.2808,
-      "action": "Disapproval (GDELT 110)",
-      "actor": "Iran",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Disapproval"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
-      "locationStr": "Bandar Abbas, Hormozgan, Iran",
-      "source": "GDELT 2.1",
-      "sourceUrl": "http://www.bignewsnetwork.com/news/279468796/breaking-through-enemy-blockade-is-underway-iran-navy-chief-dismisses-us-blockade-in-strait-of-hormuz",
-      "gdelt": {
-        "globalEventId": "1335389629",
-        "eventCode": "110",
-        "geoType": 4,
-        "quadClass": 3,
-        "goldstein": -2,
-        "tone": -8.77,
-        "mentions": 5,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1335390767",
-      "kind": "event",
-      "date": "2026-11-27",
-      "isoDate": "2026-11-27T00:00:00.000Z",
-      "observedAt": "2026-11-27T23:45:00.000Z",
-      "description": "Disapproval — Authorities → Unspecified near Kurdistan, Khuzestan, Iran. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
-      "type": "other",
-      "lat": 30.6693,
-      "lng": 50.2055,
-      "action": "Disapproval (GDELT 111)",
-      "actor": "Authorities",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Disapproval"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
-      "locationStr": "Kurdistan, Khuzestan, Iran",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://news.webindia123.com/news/Articles/World/20261128/4525482.html",
-      "gdelt": {
-        "globalEventId": "1335390767",
-        "eventCode": "111",
-        "geoType": 4,
-        "quadClass": 3,
-        "goldstein": -2,
-        "tone": -2.01,
-        "mentions": 2,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1335390833",
-      "kind": "event",
-      "date": "2026-11-27",
-      "isoDate": "2026-11-27T00:00:00.000Z",
-      "observedAt": "2026-11-27T23:45:00.000Z",
-      "description": "Fight — Iran → The Us near Tehran, Tehran, Iran. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
-      "type": "combat",
-      "lat": 35.75,
-      "lng": 51.5148,
-      "action": "Fight (GDELT 191)",
-      "actor": "Iran",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Fight"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
-      "locationStr": "Tehran, Tehran, Iran",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://news.webindia123.com/news/Articles/World/20261128/4525488.html",
-      "gdelt": {
-        "globalEventId": "1335390833",
-        "eventCode": "191",
-        "geoType": 4,
-        "quadClass": 4,
-        "goldstein": -9.5,
-        "tone": -8.8,
-        "mentions": 2,
-        "sources": 1
-      }
-    },
-    {
-      "id": "news-1yslolw",
-      "kind": "news",
-      "date": "2026-11-26",
-      "isoDate": "2026-11-26T22:00:00.000Z",
-      "description": "Iran faces global condemnation over Kuwait attack that killed two Italians (Iran International, 2026-11-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Iran International",
-      "axis": "Other",
-      "tags": [
-        "Iran International",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Iran International",
-      "source": "Iran International",
-      "sourceUrl": "https://www.iranintl.com/en/202611267797"
-    },
-    {
-      "id": "news-1fv4bad",
-      "kind": "news",
-      "date": "2026-11-26",
-      "isoDate": "2026-11-26T21:52:29.000Z",
-      "description": "Middle East latest: Two Italians killed in Iranian drone attack in Kuwait - The National (The National, 2026-11-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The National",
-      "axis": "Other",
-      "tags": [
-        "The National",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The National",
-      "source": "The National",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZjlZcjNRWExvSC0zaURTVmE2YjJuTHI5Z3ZQb3dxMGtCS09EMEVwNVc3T1hzTnZ5Z3czZGhqWDRNU2tNb1RTTFZOempjZHFKNE95SG54NjBGSlBHb2VqVlRqTTlwd3h0UUcyd3lGMDZuejRyamV5cmg5cVBlNlVZeVdNTDlyXzRhRjR1Qm1pbWI?oc=5"
-    },
-    {
-      "id": "news-1ysll47",
-      "kind": "news",
-      "date": "2026-11-26",
-      "isoDate": "2026-11-26T20:24:00.000Z",
-      "description": "Iran’s ‘self-sanctions’ compound pressure from US blockade, critics say (Iran International, 2026-11-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Iran International",
-      "axis": "Other",
-      "tags": [
-        "Iran International",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Iran International",
-      "source": "Iran International",
-      "sourceUrl": "https://www.iranintl.com/en/202611267343"
     }
   ]
 }
