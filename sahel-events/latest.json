@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "sahel",
-  "collectedAt": "2026-11-29T00:51:28.293Z",
+  "collectedAt": "2026-11-29T06:26:47.196Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -12,23 +12,23 @@
     {
       "id": "aa-mali",
       "url": "https://allafrica.com/tools/headlines/rdf/mali/headlines.rdf",
-      "status": "ok",
-      "count": 6,
-      "filtered": 8
+      "status": "failed",
+      "count": 0,
+      "error": "RSS aa-mali request failed: fetch failed"
     },
     {
       "id": "aa-burkina",
       "url": "https://allafrica.com/tools/headlines/rdf/burkinafaso/headlines.rdf",
-      "status": "ok",
-      "count": 2,
-      "filtered": 3
+      "status": "failed",
+      "count": 0,
+      "error": "RSS aa-burkina request failed: fetch failed"
     },
     {
       "id": "aa-niger",
       "url": "https://allafrica.com/tools/headlines/rdf/niger/headlines.rdf",
-      "status": "ok",
-      "count": 3,
-      "filtered": 5
+      "status": "failed",
+      "count": 0,
+      "error": "RSS aa-niger request failed: fetch failed"
     },
     {
       "id": "gnews-sahel",
@@ -56,7 +56,7 @@
       "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
       "status": "ok",
       "count": 1,
-      "filtered": 31
+      "filtered": 32
     },
     {
       "id": "africanews",
@@ -101,8 +101,27 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 135,
+  "count": 137,
   "events": [
+    {
+      "id": "news-eyw4eq",
+      "kind": "news",
+      "date": "2026-11-29",
+      "isoDate": "2026-11-29T00:51:48.000Z",
+      "description": "Can the US regain influence in the Sahel? - Al Jazeera (Al Jazeera, 2026-11-29. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Al Jazeera",
+      "axis": "Other",
+      "tags": [
+        "Al Jazeera",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Al Jazeera",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQazRmUWpPOTZzcktuQ05KMlkza1EwSlFDZHZDODVKN2dka2tHQmJmaXJTdEJKREpZa3hUS2hGMnVVbzlWWkx3XzlJWmIyT2wwWU5lQW52aHpUeWNoUGlhRkY5NHNwQlhnc1BFVXF3RDJmaDlqRVRoU1k3aFRGWW1kWUxYOTRNNld6SkHSAY8BQVVfeXFMUC04NU1qSDVVa1ZYUHVObmkyTnp0VVNfVlFRNWQ5WkVweHJURDJ1N3kzc2YwYm91ZldXcm5aNU82SHlkMXFoZ285TGJoaHplRUJkYjlRWFNyQ1RxM1V0WnJYNkFma2ljWmNRdUlJclZYOXp5bXRwdXZCUFVfd01MdzhINXdnQlp0YkhMSll5VEk?oc=5"
+    },
     {
       "id": "gdelt-1335501830",
       "kind": "event",
@@ -133,6 +152,40 @@
         "quadClass": 4,
         "goldstein": -10,
         "tone": -12.55,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1335515059",
+      "kind": "event",
+      "date": "2026-11-29",
+      "isoDate": "2026-11-29T00:00:00.000Z",
+      "observedAt": "2026-11-29T03:45:00.000Z",
+      "description": "Disapproval — Niger → Bandit near Niger. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 16,
+      "lng": 8,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "Niger",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Niger",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.newindianexpress.com/world/2026/Nov/29/armed-gang-killed-14-in-new-nigerian-village-raid",
+      "gdelt": {
+        "globalEventId": "1335515059",
+        "eventCode": "112",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -12.5,
         "mentions": 10,
         "sources": 1
       }

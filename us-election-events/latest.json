@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "us-election",
-  "collectedAt": "2026-11-29T00:51:28.293Z",
+  "collectedAt": "2026-11-29T06:26:47.196Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -27,8 +27,8 @@
       "id": "gnews-election",
       "url": "https://news.google.com/rss/search?q=US%20election%20Trump%202028&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "count": 45,
-      "filtered": 5
+      "count": 42,
+      "filtered": 8
     },
     {
       "id": "gnews-policy",
@@ -41,8 +41,8 @@
       "id": "thehill",
       "url": "https://thehill.com/feed/",
       "status": "ok",
-      "count": 23,
-      "filtered": 27
+      "count": 24,
+      "filtered": 26
     },
     {
       "id": "politico-congress",
@@ -63,7 +63,7 @@
       "url": "https://rollcall.com/section/congress/rss",
       "status": "failed",
       "count": 0,
-      "error": "RSS rollcall-congress request timed out after 25000 ms"
+      "error": "RSS rollcall-congress request failed with HTTP 404"
     },
     {
       "id": "axios",
@@ -101,14 +101,14 @@
       "note": "no single-country filter for this theatre"
     }
   ],
-  "count": 162,
+  "count": 141,
   "events": [
     {
       "id": "news-xqnv3y",
       "kind": "news",
-      "date": "2026-11-28",
-      "isoDate": "2026-11-28T23:30:20.000Z",
-      "description": "Midterm Elections 2026: Congress Polls, Charts and More - NBC News (NBC News, 2026-11-28. Headline + link only.)",
+      "date": "2026-11-29",
+      "isoDate": "2026-11-29T06:00:21.000Z",
+      "description": "Midterm Elections 2026: Congress Polls, Charts and More - NBC News (NBC News, 2026-11-29. Headline + link only.)",
       "type": "other",
       "action": "News report",
       "actor": "NBC News",
@@ -121,6 +121,44 @@
       "locationStr": "NBC News",
       "source": "NBC News",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5"
+    },
+    {
+      "id": "news-1xndec",
+      "kind": "news",
+      "date": "2026-11-29",
+      "isoDate": "2026-11-29T03:38:26.000Z",
+      "description": "Georgia GOP chair blames Rick Jackson’s campaign for midterm loss (The Hill, 2026-11-29. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/homenews/state-watch/6246386-georgia-gop-election-strategy-failure/"
+    },
+    {
+      "id": "news-102e4oy",
+      "kind": "news",
+      "date": "2026-11-29",
+      "isoDate": "2026-11-29T02:43:56.000Z",
+      "description": "Trump says &#8216;act of God&#8217; flooded DC golf course, continues to pressure federal judge to authorize his renovation (The Hill, 2026-11-29. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/homenews/administration/6246374-trump-pressures-judge-dc-golf/"
     },
     {
       "id": "news-ztmit0",
@@ -1074,7 +1112,7 @@
       "kind": "news",
       "date": "2026-11-27",
       "isoDate": "2026-11-27T17:40:03.000Z",
-      "description": "The midterm election is barely behind us, but in some ways the 2028 presidential race has already begun. Debates are being scheduled, likely candidates are recruiting top aides and everyone in politics is waiting for some of the biggest names to reveal whether they are running or not. - Facebook (Facebook, 2026-11-27. Headline + link only.)",
+      "description": "The midterm election is barely behind us, but in some ways the 2028 presidential race has already begun. Debates are being scheduled, likely candidates are recruiting top aides and everyone in politics is waiting for some of the biggest names to reveal wheth - Facebook (Facebook, 2026-11-27. Headline + link only.)",
       "type": "other",
       "action": "News report",
       "actor": "Facebook",
@@ -1633,6 +1671,25 @@
       "coordsNote": "Headline gazetteer match: \"New York\" (city); verify via source article."
     },
     {
+      "id": "news-j2firo",
+      "kind": "news",
+      "date": "2026-11-27",
+      "isoDate": "2026-11-27T08:00:00.000Z",
+      "description": "2026 Governor Election Results - AP News (AP News, 2026-11-27. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "AP News",
+      "axis": "Other",
+      "tags": [
+        "AP News",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "AP News",
+      "source": "AP News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZWHJqVGFrR1hzNVFwNjI1VVNqbzhXaWE4SVI5VEFYTDlSWllnY19Ha3E2WEFkMXRqaXludDhvUXVQaTR2NC1WeWFWNWpZQ3cwcWc0RXNTM3QtOFFKTGRLaTBENUNMXzlfd1RFUg?oc=5"
+    },
+    {
       "id": "news-tjg9hp",
       "kind": "news",
       "date": "2026-11-27",
@@ -1916,25 +1973,6 @@
       "locationStr": "The Hill",
       "source": "The Hill",
       "sourceUrl": "https://thehill.com/homenews/house/6244906-tom-emmer-republicans-economy-messaging/"
-    },
-    {
-      "id": "news-1pruufa",
-      "kind": "news",
-      "date": "2026-11-26",
-      "isoDate": "2026-11-26T20:45:00.000Z",
-      "description": "US midterms 2026: live results - The Economist (The Economist, 2026-11-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Economist",
-      "axis": "Other",
-      "tags": [
-        "The Economist",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Economist",
-      "source": "The Economist",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5veVBJOU1BQW5yR0p6MVlhaEMxZkZCQnVqNjZQemw4M0VJMEpsdmZnWWdmLW9EbWtyUUhFNjJrNnlWU3R4NGZOLWR6blp6RGlfby1QRzQ3UFlfNGNXNG9raWw2Rm95UXctMkN0UGM1c2FLQnZ3bVJhNnNR?oc=5"
     },
     {
       "id": "news-1n2nehi",
@@ -2390,6 +2428,25 @@
       "sourceUrl": "https://thehill.com/homenews/administration/6244532-trump-obama-cnn-army-iowa-lead-azide-detonation/"
     },
     {
+      "id": "news-1pruufa",
+      "kind": "news",
+      "date": "2026-11-26",
+      "isoDate": "2026-11-26T12:41:00.000Z",
+      "description": "US midterms 2026: live results - The Economist (The Economist, 2026-11-26. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Economist",
+      "axis": "Other",
+      "tags": [
+        "The Economist",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Economist",
+      "source": "The Economist",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5veVBJOU1BQW5yR0p6MVlhaEMxZkZCQnVqNjZQemw4M0VJMEpsdmZnWWdmLW9EbWtyUUhFNjJrNnlWU3R4NGZOLWR6blp6RGlfby1QRzQ3UFlfNGNXNG9raWw2Rm95UXctMkN0UGM1c2FLQnZ3bVJhNnNR?oc=5"
+    },
+    {
       "id": "news-1uzf53t",
       "kind": "news",
       "date": "2026-11-26",
@@ -2772,474 +2829,6 @@
       "locationStr": "Ratopati",
       "source": "Ratopati",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOFhEcEtBR2hqcUtNMUJ3WDVoS3hZRzJ0QV80MVF2X0p3VlB6ZDNYVHJPT0c1WVFaejVBX245b0lvM1ZIX01ZbnR5akQzbXpVRUpqcFRRdWpOOVpmVFhoMk45OU9selFjQlU3bFBWYmg1WFUtamQzTUZmTXNwa09OYk1jMHo1NHRUVnpIdnhocVh5Q09fS3NZWXdVQkU1ZW5WZ3c?oc=5"
-    },
-    {
-      "id": "news-k08dv8",
-      "kind": "news",
-      "date": "2026-11-26",
-      "isoDate": "2026-11-26T05:56:02.000Z",
-      "description": "US Court Blocks Donald Trump’s Fresh Bid To Restrict Birthright Citizenship - PGurus (PGurus, 2026-11-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "PGurus",
-      "axis": "Other",
-      "tags": [
-        "PGurus",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "PGurus",
-      "source": "PGurus",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcVpKb2p4bkh5Smw1Q0FVUnFkcFFJUHdQcFlPSHZoUnI1NTVtdXNyb3FaSHEzQnFPLW1wVVk2Z3RocjFtaDBjb180RlphTngzWW12R2Z0NGJ0V01FQXZhcmRHZ1lyOGNXNnQ4OE9oRHZGN0NLbmVGWklyY2plemExN09EdUlYOUlmeXFxWlN0NEo1SGZycU1ESkNqSFJRVWc?oc=5"
-    },
-    {
-      "id": "news-m82gqj",
-      "kind": "news",
-      "date": "2026-11-26",
-      "isoDate": "2026-11-26T05:45:47.000Z",
-      "description": "Trump Suffers Second Legal Setback As US Judge Blocks Latest Birthright Citizenship Order - Arise News (Arise News, 2026-11-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Arise News",
-      "axis": "Other",
-      "tags": [
-        "Arise News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Arise News",
-      "source": "Arise News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ0FqeDRwVEpDQl83SWpYd2lzQy1yakJTQ280S05JbXRuOG9PSUROOS15a2w0WXNGaVlsNXlwclE1VXRfWGlHRVRnYzBCaVNwUGRKZnVGVUZ3ejFzSGswbUN4Nnp2WGZsckozcDdsOFBrZ0tVM0dkdVFlY2VKQkd1alVyVDBPYUlpd1oxLWZKczBBa2VEQzdUVDVzaklZQUZMTU1IYW55T2t1X1dRM2ctcA?oc=5"
-    },
-    {
-      "id": "news-3sroec",
-      "kind": "news",
-      "date": "2026-11-26",
-      "isoDate": "2026-11-26T05:31:00.000Z",
-      "description": "A federal judge permanently blocks part of Trump's International Criminal Court sanctions order, protecti - The Times of India (The Times of India, 2026-11-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Times of India",
-      "axis": "Other",
-      "tags": [
-        "The Times of India",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Times of India",
-      "source": "The Times of India",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihgNBVV95cUxNRnVYM19wX2tUaWVzTEV1UnljSnlXTGN6QXh3YkREMkhEZWdIVHp6WlRsbmVPaWdPOXpIamNBcldVdzFXLTVibTVYS2R4WEZPMHFQOWlhNFF6V01nWEVGZ1V2MnpPVFBMckxYV29qYnpKLXA2T3RJY3RzZ0dOdEFLUnhzemo0amIzQ09Ra2F4RkRnc0xHR2Q4WkhCSE9KWHc2UHFoeFlzVlhHZ1NmQVV5Q0s2NE1MdmlTcFQ3VVpPZGo1dzJibXR2X05sVHVod0J6ZTB1R0pvR3BZQWtmTlhQekdzODNNVFhMMjR5OFpzM3MxenNJYS1tOFhxVWtxU2p4UWpvaFhBaW44U0xFVHk0QlhKSEhoMUlUbWY1VWJZcTBucmZxb1BaRjhJcWlQcXRiSGVGWVRLZVpraExsWXlWUHZsOWhNREx5bWJ6cHNqMGlhNzlaNEc1NVNXQ0RmTkdIVjJSd0Y1WEZndVJOZFQ4WmxDUm4ya1ppMW03VTlETFRwQTV5dEHSAYsDQVVfeXFMTnhHdy1uejJaekR6RjNsRU5tSVFlN2RvYlVkNFdKN3dXVDYxdVN4X3d5OWN5WnpDTEw1YmZ3Q3RuUENxVUJwX1JPSzFlTE9FY0ZPUVhFRnhSZDl3NVYwaU5YQlF6cE1HV0Z3VHE4U0xoS3ZUMnRwb0g5WmV4Vk9jb005Q1ZQSEQtQkxpWkFBUGU2dXJnU2trTmtwTjhGNzk1QUNHSkx2M0k5eU1BcDVSZ2R2NXEzSzRpS2pwZllXWjFPWTNqZnNtdDh4RFRxZmlhNV9oWmRkMFNlSWpNVWVJZG9wVm5ybVg4ajVpejhjOTJDSjRpTVd4REhYTDZzWUYxWG9HWnEtTVJNQVJEMy03VHFCMVFzdGF0OWNiODctS3NnZUQ1cl9sSDlfWFRRclFLTlJld2tEdDZCOHg5TzlkS1IzMVVPZ2VISExfcURFRkdIdUZ6RmYtaV9QbGt5dzBZRlowRGE1THlKbWp5eEZfYklXNVRBZUpoNldxcER0dF84WnMwcWZvRWNrbEU?oc=5"
-    },
-    {
-      "id": "news-fw99qg",
-      "kind": "news",
-      "date": "2026-11-26",
-      "isoDate": "2026-11-26T05:23:18.000Z",
-      "description": "U.S. Judge rules FCC violated ABC's free speech rights to please Trump (NPR, 2026-11-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "NPR",
-      "axis": "Other",
-      "tags": [
-        "NPR",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "NPR",
-      "source": "NPR",
-      "sourceUrl": "https://www.npr.org/2026/11/26/nx-s1-6000576/fcc-disney-abc-first-amendment-trump-brendan-carr"
-    },
-    {
-      "id": "news-14avbes",
-      "kind": "news",
-      "date": "2026-11-26",
-      "isoDate": "2026-11-26T05:19:51.000Z",
-      "description": "Warner projected to win in Virginia Senate race - ABC7 New York (ABC7 New York, 2026-11-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "ABC7 New York",
-      "axis": "Other",
-      "tags": [
-        "ABC7 New York",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "New York",
-      "source": "ABC7 New York",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwdBVV95cUxNeTNWNHRnRWM4SVNNYjRGZFBORFNydEZ6U0tHNjlIT0JNT0h2dzFKbW9BOHJHSk1US2xSdWUwRVc4SENYRzB5UHFKQkE1SUZJTWhLV2RDTFJ3Sko4cXUtTmxiRjM1SWpsNldVbzFweHFsTXFoOElnUW9sR0FoRGNxM2RKQnFWcFVXbjAzWFBBeXh3LUJNdlFxVzlrYkpkS0pyRlhmRU1LbnFPTXdpOU9Wa3dKZmVfblJvMFZ2eVFXay1BTUt6N2hHYVA4ZnlnQTR2ZFFhcHgxZDhBa1dYbUxVNHZjNXdQY3R3bGJBb3d6ejVlV2pMcHpNLXhqb1NqS1pqOE5zTXJrekNSa2RRNmZHNkVTS2tZZjE3d0FhT3dhTkJfNHhscEhMQ0t0NVhwaTZaczNwWGZYd2s3T2xJR1BlcEltN3ZWQ040WXo1SWJQcVRaWDU2RVNVaEtCNFlpd0YtdmdWa24tTWNDVjlvTzN5LV9yUTdHZkkxVE9nb0ljT3NDUEV5V0w4c1hjdDI5SVFMRVVuYmxMQXBvdXljd0JMZWxKbjg4RE5tWHVhejZ6MFVGbWw2WU9fLVNYRXYtdUcxd0VDZk9rNG5uVFNYSmVaZk9oc0FPTlVFWkF4ekViblFjR1p3SkY2WThRQnFPcC05TjFnU3NCd0lkN1lkdmJtRXY4aGt2X0hKSzlZRkpxQzNTOFdNanRfWTBnOGVGeFpjWEFYYTZ4Mkp4N25Mdl9lX050WGVwZU5oaXcxdDRHZkdHTlNZZGQwNHpndkRKa2VScGVfN2ZjT0VBTHRfV0NmcTlJSlJhS3E0NGkwVjZtSHc5aHl1WFo2d25iZ0ZGR05CY1lQZ3hxY3pWX1U0VkhoTXh6a1BkOGpiUGh1OHdNWEM3dFNDQXRTNzVpSEFaeFRnSlZhbWFHQm03eGpQOVo4YzFqRm41NnExdWR4N2xMcDdhTXVYSk5qWDRWSlBfdkd4V0JwYjZYOFMxaFB4a1RWUjBfbldqSGJSd1MwUkVCblZwR2VKQ08zWDA5TXU4UlhRbVJvbHM5NDh4Qnp0bVJBLXFjbU9sOGZVSGh0WjMzbC1ZUHpITHQ5NkdZY2ZQbEY3THhHTklnU3R3YzdsZGh5ZTB3NUh1ZkFDeE9BcVVENUU2U3hwRXpXSFZ0aGhjbjRvMFY4V0JVbERMZlQ3SHJyTjI0Njd6aUFpb1B4MGhMX3B5b2tYaWhCN0hSQXhIY2dVMXFaTUpTSnN2VXFQXzBNUXo2ZFdGXzJPM2tJWjJKbzdDdXM?oc=5",
-      "lat": 40.71,
-      "lng": -74,
-      "coordsNote": "Headline gazetteer match: \"New York\" (city); verify via source article."
-    },
-    {
-      "id": "news-1po32db",
-      "kind": "news",
-      "date": "2026-11-26",
-      "isoDate": "2026-11-26T05:04:39.000Z",
-      "description": "Why Trump still wants his illegal ‘Liberation Day’ tariffs - The i Paper (The i Paper, 2026-11-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The i Paper",
-      "axis": "Other",
-      "tags": [
-        "The i Paper",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The i Paper",
-      "source": "The i Paper",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLW9pX2MwdEJHTHJ2cmlaaE94cjJIUndidjlFVDAwUVFNOV9ySzA5azJQVXBxSE1pV1FDMXI2NXdUeXNBOXpjZ1cxNWxGMXlHMXpaRGJBcUdqN01aLU9YSlRlQnBTd0EzQzRPNEsyNE9QSGdsRG9Jb3JHbGZjTy11QnpYamE?oc=5"
-    },
-    {
-      "id": "news-xquvr4",
-      "kind": "news",
-      "date": "2026-11-26",
-      "isoDate": "2026-11-26T04:54:22.000Z",
-      "description": "Live 2026 Election Results for Illinois and Chicago - Chicago Sun-Times (Chicago Sun-Times, 2026-11-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Chicago Sun-Times",
-      "axis": "Other",
-      "tags": [
-        "Chicago Sun-Times",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Chicago",
-      "source": "Chicago Sun-Times",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbnVseGY3SVNlUG9KVnlSWjkydWxrM0MzanBaZ0FZTWxtMHc1NkJxYjdRWVBjQTE1SmxSVWdMRXEyQnB2bXd4clJEWGljX1FJdXRLM0RiajlfZmZQdEdVUTdubFd5LVhkTzM0dlo5Szg3Y2c1Ni1wTFZSZWE5T0N0UjlMbHJJUWdiYU5nQndNeGhZaUhyUWRFekdJZ0h5ankxNDFTclRyY2F2dmpkaEFOSjlpTzNuUTI3ekRNOU1n?oc=5",
-      "lat": 41.88,
-      "lng": -87.63,
-      "coordsNote": "Headline gazetteer match: \"Chicago\" (city); verify via source article."
-    },
-    {
-      "id": "news-ma0fjr",
-      "kind": "news",
-      "date": "2026-11-26",
-      "isoDate": "2026-11-26T04:53:21.000Z",
-      "description": "Trump Admin Proposes New Tariffs on China, EU Over 'Excess Capacity': What It Means - NTD News (NTD News, 2026-11-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "NTD News",
-      "axis": "Other",
-      "tags": [
-        "NTD News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "NTD News",
-      "source": "NTD News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeTI0NlFtUDdacGQ0RWNET0NFeTVIc0ZSLWRJd1d6TVRCUnBGQ0ZHQmVsaHFVZUVZVW0zRl8ybGh4NzRQTS1VSHJwaUp5dFE4QWZNbFJib2JxZnNxZEhBMlB3UWp0UHNTUktGTkpvTjcyeE9aRm5PSXdKSFRnZk03U1JYZ1k2WmR3SE54Y0xZbVgybFh4TnR5a1pmTFVxYXdEUVN3ZEFKRXJtekFydjZDMjZkOEEyQi1GV292TA?oc=5"
-    },
-    {
-      "id": "news-3jbg8r",
-      "kind": "news",
-      "date": "2026-11-26",
-      "isoDate": "2026-11-26T03:56:33.000Z",
-      "description": "Trump unveils new tariffs against 14 major trading partners - SABC News (SABC News, 2026-11-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "SABC News",
-      "axis": "Other",
-      "tags": [
-        "SABC News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "SABC News",
-      "source": "SABC News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5WR0dUZ3UwNkxfblJfSmYzY1BBU2FRNm5WZHpQQmVtcHhOVTVaYkx5Vko5cG83Smx0QVlkOXltbGRyaUNFU3BnU2ZfQjlXTUVxdDRvb2VUMA?oc=5"
-    },
-    {
-      "id": "news-rnlbzr",
-      "kind": "news",
-      "date": "2026-11-26",
-      "isoDate": "2026-11-26T03:25:52.000Z",
-      "description": "Second District Court Rules Against Trump's New Birthright Citizenship Executive Order - Reason Magazine (Reason Magazine, 2026-11-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Reason Magazine",
-      "axis": "Other",
-      "tags": [
-        "Reason Magazine",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Reason Magazine",
-      "source": "Reason Magazine",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQc0tmZnkzT2NwNnZFVHUxUzVwaV9SMGgxcnozLTh2UmRxcGxockJPX21IcFB0NUlyaTIzSThOTEFCVm1PRlJJNGI0MHBrZWZKMTg2cklzd0dUVjRWZzBXRVJNSjBDRVpadlItVWIyMTRYTHlWdTd5c0NCT1MxaFBua3FwWVc4ZWVmVkxzRW5WWTVLazZfSlpEd0JrZmFRN0dudGpKYkxmMnJCZ1ZxQnFfYVNVdmFoRXJFSEVlRGR0RFY?oc=5"
-    },
-    {
-      "id": "news-z8s857",
-      "kind": "news",
-      "date": "2026-11-26",
-      "isoDate": "2026-11-26T03:22:09.000Z",
-      "description": "Trump says he's prepared to use 'tremendous power' if Dems control Congress - ABC7 New York (ABC7 New York, 2026-11-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "ABC7 New York",
-      "axis": "Other",
-      "tags": [
-        "ABC7 New York",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "New York",
-      "source": "ABC7 New York",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAdBVV95cUxPdVROMVFJeDZrbVVJdnlYblBuaXpKLWV6cXd1NkZpb1RTaU1WMWUxV1RPMENNMzZLbVFzVVRZaVB6QVVsX1I4N1RWLUpUYm9NUlNsUDdCUllJamE3QUpwY0ZMa05TQUVBdTFfQTZTa1ZvaVB6bDBnM0RaMTNWRC1yZXd4dDJnVEcySU9xNW55VTExaEI1NnVFQ3p1UUlQRGJLVHVvakx5cGQwZkQ1SnNxRjl2LUtRRC1RT0ZYb29Ub0R0X1dOZ2tWMWlBdEVJaFBnVGM0elhGWnMyTWgxTzNJTEFRQ3l6U1BkN0xGZzdUN3RCNjF5Zkl2STFmdVA3dzRyU0g4UjVFX2gyS2xxS3pWNmhWR0hwSUxram9PSVdmOFU4Nlk1UE1qV0s0V1BnaDVFWk5LNEo1QnBfR0ZZY2lxR2lCVk5ab1RDUzBNMzZaakRLMV9sZkdad1JwclNNVDdtbzFQaDQ5TzJTTUNDYTlMNk5FVU9SQktQM2VQcmttdXVWWDJ0UHE1cTZMZmlmSkNpY1JEN196V0E1eWdRYWpGeWdtZEdMWG10VnFqZy1xZnYyY1ppRG1aX1Q5T0NsOHFPRVAtVzd4RDZXUXpwLVZQME5MZ0hmdGc0STJycFhsaVgzNDBqNXp2ZU9jc3I1T3FhQlNqYUlHSEt3Q08wT01IV0d2UWNVelBJbVp3YldKTUVyRGYzTUdjcDlzZERhWHRjRy1IT0g2cThaNE9NRjRSMS0tUEIxLWIzbkdqeU80TEg0eklGTWFDTzdrckphYXVVYWRNZUhJSjM5a3FhMTdjWURuVUFZNmw1Z0RhNGFRTnpuQ2cyR1FiX2xmbllrckdsOWVBUTJsN2Z2NS1uNnRXb1BWeDBqQXZnenFBR3BQY0dHa29sXzhvSERybVlFMm9CQ24ydU44VXkxUTktMUc3TFhMc25TTHkxblBRVWpjdXI0UklBWDFSeWVJbkRsNDdYTElZeWRPdmxEUGxwMzRVV21vSzZVVklIbk5WVkJlR2hoRXJCcUJObjE0bUpfc2dQVTQ4MmdvRWN6U194THh2Z1dkU2hlN0lTdEVQaktCbnBYaENzWkhLZHhNaElhSUtsVVFINlNFQ0FtRy03S1BQdW4wLXlBNy10QnNlX01ENXZzTFJFOGdFbkx5WWpsU1BvUEVyS0E3UEMtRTJEbzAtN3hxVVVSMXM5bS02RzY0dGJTUnVONU1ROWN4R2h6MkNNZEdQSA?oc=5",
-      "lat": 40.71,
-      "lng": -74,
-      "coordsNote": "Headline gazetteer match: \"New York\" (city); verify via source article."
-    },
-    {
-      "id": "news-dv32vp",
-      "kind": "news",
-      "date": "2026-11-26",
-      "isoDate": "2026-11-26T03:09:54.000Z",
-      "description": "Judge sides against Democrats on taxpayer-funded pro-Trump ads (The Hill, 2026-11-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/regulation/court-battles/6244361-judge-denies-dnc-ad-challenge/"
-    },
-    {
-      "id": "news-g1rx7",
-      "kind": "news",
-      "date": "2026-11-26",
-      "isoDate": "2026-11-26T02:54:00.000Z",
-      "description": "Judge blocks Brendan Carr-led FCC from taking any further action against ABC’s licenses - The Guardian (The Guardian, 2026-11-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Guardian",
-      "axis": "Other",
-      "tags": [
-        "The Guardian",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Guardian",
-      "source": "The Guardian",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYWNfOXdZRGZ2azE4dU1PS2dsbF9SQW9fb1pIQ3RyZ0NELUxid1ZfaVl0bmJsUUl6WmFYNFdkVVgtQkhTRlRVNi1LU0RCSDNBUmtxckw2VTN3UzlPSU8xY0syS3JDdXdjU25KZDhOV2dtMjI4dUFZRUJRanZtRHhka3F4SQ?oc=5"
-    },
-    {
-      "id": "news-19jjybf",
-      "kind": "news",
-      "date": "2026-11-26",
-      "isoDate": "2026-11-26T02:53:00.000Z",
-      "description": "Judge temporarily blocks FCC from reviewing ABC's licenses after network alleged retaliation by Trump - CBS News (CBS News, 2026-11-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "CBS News",
-      "axis": "Other",
-      "tags": [
-        "CBS News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "CBS News",
-      "source": "CBS News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVkRTSTVqSkFsX1pFUzlUTU9MVWN6QzlRbV9UOGk5dFBfbklhcmtGcjg4dXRtVUdkMHRETUxlaGtIRkdNSEZ2Zm9ZRFlPRGRLd1lLM0tVOHBIVnhkSmZhSWZPVDR0VVpVYzhDQWpWNC1BeHFNZDJ1MHNNcVRZY3A0Z1NZRG9QRGYyOWUzdENkbw?oc=5"
-    },
-    {
-      "id": "news-105actw",
-      "kind": "news",
-      "date": "2026-11-26",
-      "isoDate": "2026-11-26T02:32:56.000Z",
-      "description": "Judge blocks Trump administration’s review of ABC licenses on First Amendment grounds - MS NOW (MS NOW, 2026-11-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "MS NOW",
-      "axis": "Other",
-      "tags": [
-        "MS NOW",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "MS NOW",
-      "source": "MS NOW",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQd2x2dmF6dFhXODh1V2xhLXJLRHZLemZHTWFBMXI4OHZjcU1hMUpnMENfbFkzdXA5QXJ3elVnR1lTM3U5OENqVnRPTllVa1dVOGV5N09JRW03cERYR3dIOEdWVFQ0d0IxRXlRMDdGRDFJc2RxeHZFOHZCYXdoQmZweUx3?oc=5"
-    },
-    {
-      "id": "news-7jed87",
-      "kind": "news",
-      "date": "2026-11-26",
-      "isoDate": "2026-11-26T02:01:56.000Z",
-      "description": "Judge blocks FCC from early renewal of ABC licenses (The Hill, 2026-11-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/regulation/court-battles/6244298-judge-blocks-fcc-from-early-renewal-of-abc-licenses/"
-    },
-    {
-      "id": "news-1kere7b",
-      "kind": "news",
-      "date": "2026-11-26",
-      "isoDate": "2026-11-26T02:01:00.000Z",
-      "description": "Judge blocks FCC from early renewal of ABC licenses - The Hill (The Hill, 2026-11-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaVBIZldCS0w4eGEweVhQYms2amg5cnFkVHdOcllNS2VpZW9OaTBKU2ZPRzdVM1pUbDBvRnZtZHNVZjdUdjZCM29NVEVrUU9DRzVYRm1ORzRiTUljLURYd3NoN3BKSlE2cHkxcXN3Q1VyZlVqbzNDaEpvLW1sREpobnY0MHM1YjdLTl9yYnB0aVprWkhENWtvY0FSQkdkSFBvdmlnRmxQTEPSAa4BQVVfeXFMTmczUUNnaGFGT1BGVHZQLWxKQ1pQUnhfSy1ibnZCS1FCdlJ4YUFEX1U0b3VWMUtZbkRhSVJZNTJCa0FIa3VwX0stTU5lZ1RaTnZUZGdyS1Z1TzRyS1oweldkRlJFSlVuV01ic0tvVldwbUJEeU1oendWb1o3clBObXg3bmIzMDJqLVZUVnBoT2hheUhTR0VWN1d4Rkp0UGh0aW82bVctenRjVWFUZkh3?oc=5"
-    },
-    {
-      "id": "news-2jai2j",
-      "kind": "news",
-      "date": "2026-11-26",
-      "isoDate": "2026-11-26T01:52:24.000Z",
-      "description": "Second US judge blocks Trump's new birthright citizenship orders - Anadolu Ajansı (Anadolu Ajansı, 2026-11-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Anadolu Ajansı",
-      "axis": "Other",
-      "tags": [
-        "Anadolu Ajansı",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Anadolu Ajansı",
-      "source": "Anadolu Ajansı",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPc3h3ZXA4NldGVTI2WVB0RGxwMXdtOGxfYk1haEpRVDhSamVITDVUaEVSTHc1U0lZV3VhekJfSTlkaXRuTzNKT2ZFcTBESXVYVVdGMmlrS0F5ZlhRMDNVYWl1M0R0TmFwRWV4bmFTaGdNSVYxTXBaa0VVUGEyMTlSYjI4NXF0VnRDMlVUTGlWUGNYUWZnSThoUnRKRTVoOEZUVXlQWUgtbG8?oc=5"
-    },
-    {
-      "id": "news-10h1skk",
-      "kind": "news",
-      "date": "2026-11-26",
-      "isoDate": "2026-11-26T01:48:00.000Z",
-      "description": "Federal Judge Blocks Trump FCC’s Crackdown on ABC in Major First Amendment Ruling - Yahoo (Yahoo, 2026-11-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yahoo",
-      "axis": "Other",
-      "tags": [
-        "Yahoo",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Yahoo",
-      "source": "Yahoo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQl9jODhLRmI5V2RYTWJPM0htMWlfUHF4WE9LTkdSYlhCY0RzcWxjb1FQS1FuOGxoY2JXQjZtVXIyRmVyaHk4R2RlV3BOdk94NkF5bDBDamR5ajVoSGpISktYVzRyNVZnenVWc2U4UEtaUVBDMll4VFJuZWdUQXo3RHd2empmandJZjRsMlFHRmM1Y2Rl?oc=5"
-    },
-    {
-      "id": "news-1y5skdc",
-      "kind": "news",
-      "date": "2026-11-26",
-      "isoDate": "2026-11-26T01:37:00.000Z",
-      "description": "Judge blocks Trump’s FCC from targeting ABC stations: ‘This is not a close case’ - CNN (CNN, 2026-11-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "CNN",
-      "axis": "Other",
-      "tags": [
-        "CNN",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "CNN",
-      "source": "CNN",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOVd6SmZMLUpRRjdUcmpPeWVwRGRIbV85M3lxREZ4cmtwMzFKSy12RWVHcWFHQ1Q0Y2Y5aG1fME9kbkZ6eFRMdE0yUm1QMWEwZEJ1VExhWS1kVlRPakU0Q1F4dlh6WE81MnUyQnpUd1pweGFOZ25RMDgzMkRFUC02Vkk3aVlKTV9jdXNBd3Rn?oc=5"
-    },
-    {
-      "id": "news-74e3j3",
-      "kind": "news",
-      "date": "2026-11-26",
-      "isoDate": "2026-11-26T01:07:04.000Z",
-      "description": "Judge declines to issue long-term ban on taxpayer-funded pro-Trump ads - CBS News (CBS News, 2026-11-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "CBS News",
-      "axis": "Other",
-      "tags": [
-        "CBS News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "CBS News",
-      "source": "CBS News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE55RGRMVGJqalR4eUJZSmU4M0t5N2l1RXpIQzBvSlA5TzVLZXJLWVNjLTZtSXBCVXlEbnE5VTNROEk5eHFLY2VVTzJuZkxsaEJEV2hFb2VBV29PS3FQTmNOYkFuTDRYWW16YklrMFFvckIxM3FiNXhhdVpYMzA?oc=5"
-    },
-    {
-      "id": "news-1t5d2e9",
-      "kind": "news",
-      "date": "2026-11-26",
-      "isoDate": "2026-11-26T01:05:47.000Z",
-      "description": "Judge blocks latest Trump effort to restrict birthright citizenship - ABC7 Bay Area (ABC7 Bay Area, 2026-11-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "ABC7 Bay Area",
-      "axis": "Other",
-      "tags": [
-        "ABC7 Bay Area",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "ABC7 Bay Area",
-      "source": "ABC7 Bay Area",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi9wdBVV95cUxQR1phM2NkT3hMZWxEUzg4eG42Q0ZNU0xiNmYwem1lX3NjTzBRUzVxT2tMeFBud1hzSS1IbldUOXVEMENROTNJbDRmeVRTb0xYYVd0OEV4U3F6MGxlVTFYVGk1ODJhYjY3b09nTmFVVVpSS1lDWVB6RXdUVkltcnliWEROUUhRRjR3X25QYUx1eS0tNXI4T1dGQzJESkl3WjhoQ3lZLUZncnZ1eGpuQmo4VWstMmlRZDlyTWtrYmxjUEtXSXJTNzFsZ05EbVhDWkw1dVRxV0ttOWtXTzFzVlJZU3pDbmY4UVlwdzJNN2pBRjR3OXFFMUpVbm56Y2t4R2p4Q2I0a2lKQThhSFdwNm82blFXSGNpQWo5ZzJDWFVVRUI3blBsZ0pNLTBiczJ5UUgzd1FURWJ1ZUZ3bE81ekNodUNOZWtsR2Y5RGo0U0ZwTEgyV0NGbGVIeFRuVG1ZQXMzM1J3SGRrVmNjZ2p3Y0JMMVpTbXNuQVFhMlNMNlp4V3dzWHYyWi1pWjJvd0JnM1k4RW8ydUJTOUZpRGlFYjdIRC1oMXUzQmZKc0VoSVlCRktPTkxfVmlPRkwzZ2ROUzhGbUc3UjR5N0VGYjh0Q1NIbkp3LUlMZ05jQmVpME9pS0thRDBxYU5aUElTc1hXTWhvSEVsbk41YktBM0NKVGVNaURmcktETW1uMnk4RlZseHlSdkY4SFJYU2J4a0hjR2FxNFNiYWUyMWZlZnhILUdTbTAxX0RtVDFRNVlqZi1GTjM5NG50WGt2NG9ZblItcWcxWTA0SHBHRWp6UVZrOFpCTURDVEY5Vkt3U0J3M1RMc29oMnJsYmM5bGhGZ3dRTmp2RFAza0toelFraURLSU9rajh3WFNveUFyWnc3S2lxeDlIYTl6NzhIRUJBWDk3bzB2R0dwNXpjUTRqLXJiNDRfbS13am40Mk1peEVNVldoRkFMVXo3ZlNGcjNwbFpKRGdxVTJZdjBjSlVaZ203LVp3M2tlSzM4eU1kenpzamRCM19hNE9VWlV6RVN5d1p5RzVFVzFWMndqOWVNVzBpZldXeFotajExcEVSQXJfR3lJaDB5SnY5alN0b05uSFhPdEFzbndCMjNvaUU1d1NjNlZkSllicWdvNUFFSVBNaW94dXI5LW50ZF9sUXRMWV9WRnZYWUVtNjhEWDVPYUJRck1UTnpXNXV0eFRCOTdtVnYzblEwVVkwT1dsRFh3MUM0amt5aHZINGtybFhvX2VwWUJQU2dtQTZScVJRYTdfYVNqT01CVGZmRnV4UXZ0dUZVZTB4eG5XbGU5SGhzZnZDQy1UN0xKQkJMUmVCWFBYVlhFR2tvSU5RUnQ0?oc=5"
-    },
-    {
-      "id": "news-1cev1a9",
-      "kind": "news",
-      "date": "2026-11-26",
-      "isoDate": "2026-11-26T01:02:00.000Z",
-      "description": "Judge declines to issue a long-term ban on taxpayer-funded, pro-Trump ads critics called propaganda - NBC News (NBC News, 2026-11-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "NBC News",
-      "axis": "Other",
-      "tags": [
-        "NBC News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "NBC News",
-      "source": "NBC News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMlZieGliM2V4VnlzRTE4Tk9OVGdsNjdCV0hXUjlKQzNXVUZ0NWVSODh0WlpsSmhvRlVQNkV4UjhhdXZYdUF1amNrMU9WMnJzam1YaWo4Zl9XY0RFbVFlYW55VG91ei1DN0Z2LU01SjMwUnRaSC1lQ1ZBLWhWdWJlUndGWDUxVUIxQ0JpSEpwS084STV3SWo3TjhwTXBJc1JRVENxbzZiS0NIQ0psY01LZUFZVE45ZGw2V0ZEVXpKRElSLWxlTGVoa0ZQLUZiV1Yy?oc=5"
-    },
-    {
-      "id": "news-1jew6vc",
-      "kind": "news",
-      "date": "2026-11-26",
-      "isoDate": "2026-11-26T00:55:21.000Z",
-      "description": "Judge blocks latest Trump order curtailing birthright citizenship - Honolulu Star-Advertiser (Honolulu Star-Advertiser, 2026-11-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Honolulu Star-Advertiser",
-      "axis": "Other",
-      "tags": [
-        "Honolulu Star-Advertiser",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Honolulu Star-Advertiser",
-      "source": "Honolulu Star-Advertiser",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcW13all1eGg5UE1OYm9tVUtQeFZ1aWFUa2RkR0pUenAyS0R5dmJoSXFnOERIR01YSW1tanYtbmw4azZWT2ZIZ05sOUt1cXJVOEU4N3lKNFRFbF9SVTNIa1YwS3VoTHZLTWRoSUJ3STdDMVNCYXhSelFwcDVKbXdtdlMyQjZGM002WHV5aHNNaDFkZnJJWHNLZzU3OG9OdElOeXFxN3FIV3dyMzBHcXhobGt3dWNLM1YxYWNSZGxwQQ?oc=5"
     }
   ]
 }
