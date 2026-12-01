@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "taiwan",
-  "collectedAt": "2026-12-01T06:42:43.424Z",
+  "collectedAt": "2026-12-01T07:20:37.333Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 19
+      "count": 4
     },
     {
       "id": "taipei-times",
@@ -62,7 +62,7 @@
       "id": "gnews-kinmen",
       "url": "https://news.google.com/rss/search?q=Kinmen%20Matsu%20Taiwan%20coast%20guard&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "count": 31,
+      "count": 32,
       "filtered": 0
     },
     {
@@ -80,8 +80,27 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 225,
+  "count": 227,
   "events": [
+    {
+      "id": "news-hz0c7t",
+      "kind": "news",
+      "date": "2026-12-01",
+      "isoDate": "2026-12-01T06:49:00.000Z",
+      "description": "North Korea's Kim Jong Un arrives in China (DW, 2026-12-01. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "DW",
+      "axis": "Other",
+      "tags": [
+        "DW",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "DW",
+      "source": "DW",
+      "sourceUrl": "https://www.dw.com/en/north-korea-s-kim-jong-un-arrives-in-china/a-80103010?maca=en-rss-en-asia-5133-rdf"
+    },
     {
       "id": "news-1xtx6bg",
       "kind": "news",
@@ -163,7 +182,7 @@
       "kind": "news",
       "date": "2026-12-01",
       "isoDate": "2026-12-01T02:09:16.000Z",
-      "description": "North Korea’s Kim Jong-un arrives in Beijing for first state visit (SCMP, 2026-12-01. Headline + link only.)",
+      "description": "Kim Jong-un arrives in Beijing for first state visit by North Korean leader in 44 years (SCMP, 2026-12-01. Headline + link only.)",
       "type": "other",
       "action": "News report",
       "actor": "SCMP",
@@ -624,6 +643,40 @@
         "goldstein": -7,
         "tone": -0.51,
         "mentions": 20,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1335810596",
+      "kind": "event",
+      "date": "2026-12-01",
+      "isoDate": "2026-12-01T00:00:00.000Z",
+      "observedAt": "2026-12-01T06:45:00.000Z",
+      "description": "Fight — Fiji → Unspecified near Taipei, T'ai-pei, Taiwan. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 25.0478,
+      "lng": 121.532,
+      "action": "Fight (GDELT 190)",
+      "actor": "Fiji",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Taipei, T'ai-pei, Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://islandsbusiness.com/news-break/taiwan-and-fiji-boost-climate-resilient-tomato-farming/",
+      "gdelt": {
+        "globalEventId": "1335810596",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": 2.57,
+        "mentions": 10,
         "sources": 1
       }
     },
