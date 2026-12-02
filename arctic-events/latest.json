@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "arctic",
-  "collectedAt": "2026-12-02T04:08:45.310Z",
+  "collectedAt": "2026-12-02T05:02:18.757Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 83
+      "count": 4
     },
     {
       "id": "rci-arctic",
@@ -47,15 +47,15 @@
     {
       "id": "gnews-svalbard",
       "url": "https://news.google.com/rss/search?q=Svalbard%20Norway%20Russia%20Arctic&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-svalbard request failed with HTTP 429"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "gnews-greenland",
       "url": "https://news.google.com/rss/search?q=Greenland%20Nuuk%20Arctic%20military&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "count": 45,
+      "count": 21,
       "filtered": 0
     },
     {
@@ -73,7 +73,7 @@
       "note": "no single-country filter for this theatre"
     }
   ],
-  "count": 372,
+  "count": 378,
   "events": [
     {
       "id": "gdelt-1335958106",
@@ -450,6 +450,142 @@
       }
     },
     {
+      "id": "gdelt-1335987678",
+      "kind": "event",
+      "date": "2026-12-02",
+      "isoDate": "2026-12-02T00:00:00.000Z",
+      "observedAt": "2026-12-02T04:00:00.000Z",
+      "description": "Reduced relations — Traveler → Russia near Tallinn, Harjumaa, Estonia. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 59.4339,
+      "lng": 24.7281,
+      "action": "Reduced relations (GDELT 160)",
+      "actor": "Traveler",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Reduced relations"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Tallinn, Harjumaa, Estonia",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.theyeshivaworld.com/news/general/2631075/border-closed-estonia-shuts-all-land-crossings-with-russia-after-suspected-gru-sabotage.html",
+      "gdelt": {
+        "globalEventId": "1335987678",
+        "eventCode": "160",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -4,
+        "tone": -7.06,
+        "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1335991553",
+      "kind": "event",
+      "date": "2026-12-02",
+      "isoDate": "2026-12-02T00:00:00.000Z",
+      "observedAt": "2026-12-02T04:45:00.000Z",
+      "description": "Fight — Sweden → Finland near Finland. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 64,
+      "lng": 26,
+      "action": "Fight (GDELT 192)",
+      "actor": "Sweden",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Finland",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.kyivpost.com/post/91792",
+      "gdelt": {
+        "globalEventId": "1335991553",
+        "eventCode": "192",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -9.5,
+        "tone": -6.32,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1335991554",
+      "kind": "event",
+      "date": "2026-12-02",
+      "isoDate": "2026-12-02T00:00:00.000Z",
+      "observedAt": "2026-12-02T04:45:00.000Z",
+      "description": "Fight — Sweden → Finland near Sweden. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 62,
+      "lng": 15,
+      "action": "Fight (GDELT 192)",
+      "actor": "Sweden",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Sweden",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.kyivpost.com/post/91792",
+      "gdelt": {
+        "globalEventId": "1335991554",
+        "eventCode": "192",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -9.5,
+        "tone": -6.32,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1335991555",
+      "kind": "event",
+      "date": "2026-12-02",
+      "isoDate": "2026-12-02T00:00:00.000Z",
+      "observedAt": "2026-12-02T04:45:00.000Z",
+      "description": "Fight — Sweden → Finland near Finland. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 64,
+      "lng": 26,
+      "action": "Fight (GDELT 192)",
+      "actor": "Sweden",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Finland",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.kyivpost.com/post/91792",
+      "gdelt": {
+        "globalEventId": "1335991555",
+        "eventCode": "192",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -9.5,
+        "tone": -6.32,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
       "id": "news-k7z3wp",
       "kind": "news",
       "date": "2026-12-01",
@@ -486,6 +622,29 @@
       "locationStr": "The Barents Observer",
       "source": "The Barents Observer",
       "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbUNJRGgzV3k0UGpQd3duaEdZNlNzdkc1N2tNU3FTQnBEeV9Samxqb2Q1Si1aUS1hY2x2cThVNzc0NnI2UVhpd0hqbkJvMHRhZmNpTmVmdWlKeGRoMWRGcTdrRmwzWTdCMy16RjZCWXl1Z1BoWlpJbUt4cGFOWWI5VDB1SXItZGpVNGZDZ0hqaFhzNVlDeVR0RUItSW5DR0Q4SjNaUWlIVG9jSVdkZ2VfcHlMZW16UHp1WHJ0SA?oc=5"
+    },
+    {
+      "id": "news-npa02z",
+      "kind": "news",
+      "date": "2026-12-01",
+      "isoDate": "2026-12-01T15:33:00.000Z",
+      "description": "Czech researchers discover new fungus species in centuries-old Greenland wood - Expats.cz (Expats.cz, 2026-12-01. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Expats.cz",
+      "axis": "Other",
+      "tags": [
+        "Expats.cz",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Greenland",
+      "source": "Expats.cz",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZ19YV2RDRC1CY0tLb0VpT0tuWWxUUHl6YmlOVERHNVRIZFlLcGZpT2hVMXdscTZQZDE4WGpqX183TTBNQkVDVW5qMDVPSzJaTmVWTnpxY3R5WGZRTHZMajRNaVNCUnpHWGJhMS1KaDRZYjBDMGo2VVNsa1VUVVdtMktGRzZ5aXdMSTRyaVM5Zk5pQndQeFFUMndXV0Fwb2Y3SkFTa0sycUJNV0NCNXhoMTVRX2FUQmRTaFE?oc=5",
+      "lat": 72,
+      "lng": -40,
+      "coordsNote": "Headline gazetteer match: \"Greenland\" (region); verify via source article."
     },
     {
       "id": "news-z0ht73",
@@ -585,6 +744,25 @@
       "locationStr": "US Muslims",
       "source": "US Muslims",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWW1scjlGSGhZTnRucTFmTTRPSldGeHRrbS1EMWU3SVQ0U1JmTFF1ajhSTUg5eFZJbDZCVERkSmdBTHpBNlZaaVVjenpFZWl6SlcwYURaaHlDQmhMYzBjVHltZHhGSmJRaTMtaWpFbkx2MHlwMVRhOVZHUDY5WTNHTHJEbFVlQ3lCaDRFSnJ5MkJCallXckd4TXFpMXROVE1WZGdzVHVmLVcxX3lIN0h2SF93TkQ1eV9FTkNRNEJ2WGw3MjDSAcMBQVVfeXFMTlltbHI5RkhoWU50bnExZk00T0pXRnh0a20tRDFlN0lUNFNSZkxRdWo4Uk1IOXhWSWw2QlREZEpnQUx6QTZWWmlVY3p6RWVpekpXMGFEWmh5Q0JoTGMwY1R5bWR4RkpiUWkzLWlqRW5MdjB5cDFUYTlWR1A2OVkzR0xyRGxVZUN5Qmg0RUpyeTJCQmpZV3JHeE1xaTF0TlRNVmRnc1R1Zi1XMV95SDdIdkhfd05ENXlfRU5DUTRCdlhsNzIw?oc=5"
+    },
+    {
+      "id": "news-urlqdg",
+      "kind": "news",
+      "date": "2026-12-01",
+      "isoDate": "2026-12-01T09:40:59.000Z",
+      "description": "South Korea pursues new Arctic shipping route as a hedge against Suez risks - Reuters (Reuters, 2026-12-01. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Reuters",
+      "axis": "Other",
+      "tags": [
+        "Reuters",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Reuters",
+      "source": "Reuters",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVFBocVVxeDQtNUMwNDMxaG5MelU0cmRWWHdZRktpOW5NaGlQUWxwUGRfMlRTU1hHRWRseThjQ2JvZnk2amtFVEpmem1ibG9DZ3ZrNzFxczRVWUxSUjVlY25LcE52UmtGNVc2c0tqdmRlTEpZcGR3ampqY0hlRWF2bnp5LVI5eWl3TDBYUklyZzdTLUNJaVdRbEJ1RDdBdlhydkNzbnBmaEN0NlhSZEluZk9sQmZ4QWZSM0VldTRTWVB2MlViVXZrQmJQMUlMVUNUVHc?oc=5"
     },
     {
       "id": "news-zslfk6",
