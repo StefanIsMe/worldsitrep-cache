@@ -1,26 +1,26 @@
 {
   "schemaVersion": 1,
   "theatre": "iran",
-  "collectedAt": "2026-12-03T04:10:38.235Z",
+  "collectedAt": "2026-12-03T05:40:15.539Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 282
+      "count": 9
     },
     {
       "id": "gnews-iran",
       "url": "https://news.google.com/rss/search?q=Iran%20Hormuz%20nuclear&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-iran request failed with HTTP 429"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "gnews-unrest",
       "url": "https://news.google.com/rss/search?q=Iran%20protests%20Khamenei&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "count": 48,
+      "count": 50,
       "filtered": 0
     },
     {
@@ -48,8 +48,8 @@
       "id": "irna-en",
       "url": "https://en.irna.ir/rss",
       "status": "ok",
-      "count": 22,
-      "filtered": 8
+      "count": 23,
+      "filtered": 7
     },
     {
       "id": "mehr-en",
@@ -80,8 +80,65 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 1024,
+  "count": 1034,
   "events": [
+    {
+      "id": "news-1hqzbz2",
+      "kind": "news",
+      "date": "2026-12-03",
+      "isoDate": "2026-12-03T05:36:42.000Z",
+      "description": "Iran says has right to act in defense of national security, interests (IRNA English, 2026-12-03. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "IRNA English",
+      "axis": "Other",
+      "tags": [
+        "IRNA English",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "IRNA English",
+      "source": "IRNA English",
+      "sourceUrl": "https://en.irna.ir/news/86339268/Iran-says-has-right-to-act-in-defense-of-national-security-interests"
+    },
+    {
+      "id": "news-13z5i3o",
+      "kind": "news",
+      "date": "2026-12-03",
+      "isoDate": "2026-12-03T05:29:11.000Z",
+      "description": "Tehran to UN chief: US-Israeli aggression against Iran must be condemned (IRNA English, 2026-12-03. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "IRNA English",
+      "axis": "Other",
+      "tags": [
+        "IRNA English",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "IRNA English",
+      "source": "IRNA English",
+      "sourceUrl": "https://en.irna.ir/news/86339246/Tehran-to-UN-chief-US-Israeli-aggression-against-Iran-must-be"
+    },
+    {
+      "id": "news-1omn6jl",
+      "kind": "news",
+      "date": "2026-12-03",
+      "isoDate": "2026-12-03T04:11:53.000Z",
+      "description": "Middle East latest: Four injured after debris from intercepted Houthi missile hits Riyadh tower - The National (The National, 2026-12-03. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The National",
+      "axis": "Other",
+      "tags": [
+        "The National",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The National",
+      "source": "The National",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWXpOX0dBaUVGaElzekxyMTcxZUVpd0ItUTMtVmZzbFhoMm1rRXZGN0YtVkpQczBWNDVUNTg4aE1FNWNpN3lybzJBZW0yRVBaR0lDV1IxT3JBczJCTFFlUGc4RDY0aU5UXy1JRGNfdGQ4ckVfczRxNlZ0TDRtTEQ2bERWc0IyTmpvRDEyaUl6WVM?oc=5"
+    },
     {
       "id": "gdelt-1336146518",
       "kind": "event",
@@ -3211,6 +3268,278 @@
       }
     },
     {
+      "id": "gdelt-1336176860",
+      "kind": "event",
+      "date": "2026-12-03",
+      "isoDate": "2026-12-03T00:00:00.000Z",
+      "observedAt": "2026-12-03T04:15:00.000Z",
+      "description": "Threat — Goldman Sachs → Unspecified near Tehran, Tehran, Iran. Machine-coded by GDELT 2.1 (6 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 35.75,
+      "lng": 51.5148,
+      "action": "Threat (GDELT 130)",
+      "actor": "Goldman Sachs",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Tehran, Tehran, Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://economictimes.indiatimes.com/markets/commodities/news/oil-price-today-december-3-brent-crude-rises-above-95-us-iran-conflict-intensifies-again-what-are-experts-saying/articleshow/136397643.cms",
+      "gdelt": {
+        "globalEventId": "1336176860",
+        "eventCode": "130",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -2.74,
+        "mentions": 6,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1336177458",
+      "kind": "event",
+      "date": "2026-12-03",
+      "isoDate": "2026-12-03T00:00:00.000Z",
+      "observedAt": "2026-12-03T04:30:00.000Z",
+      "description": "Threat — Unspecified → Militant near Kurdistan, Khuzestan, Iran. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 30.6693,
+      "lng": 50.2055,
+      "action": "Threat (GDELT 130)",
+      "actor": "Unspecified",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Kurdistan, Khuzestan, Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.hindustantimes.com/world-news/iraq-khor-mor-gas-field-to-partly-restart-after-drone-attack-halted-output-for-three-weeks-101796264853646.html",
+      "gdelt": {
+        "globalEventId": "1336177458",
+        "eventCode": "130",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -3.39,
+        "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1336177797",
+      "kind": "event",
+      "date": "2026-12-03",
+      "isoDate": "2026-12-03T00:00:00.000Z",
+      "observedAt": "2026-12-03T04:30:00.000Z",
+      "description": "Threat — Chief Of Staff → Iran near Iran. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 32,
+      "lng": 53,
+      "action": "Threat (GDELT 138)",
+      "actor": "Chief Of Staff",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://peakoil.com/consumption/oil-rises-for-a-third-day-as-gulf-shipping-attacks-increase-supply-worries",
+      "gdelt": {
+        "globalEventId": "1336177797",
+        "eventCode": "138",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -7,
+        "tone": -3.78,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1336177885",
+      "kind": "event",
+      "date": "2026-12-03",
+      "isoDate": "2026-12-03T00:00:00.000Z",
+      "observedAt": "2026-12-03T04:30:00.000Z",
+      "description": "Fight — Iran → Riyadh near Iran. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 32,
+      "lng": 53,
+      "action": "Fight (GDELT 190)",
+      "actor": "Iran",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.thedailystar.net/news/world/news/saudi-coalition-says-intercepted-houthi-missile-fired-towards-riyadh-4339156",
+      "gdelt": {
+        "globalEventId": "1336177885",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -5.11,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1336177886",
+      "kind": "event",
+      "date": "2026-12-03",
+      "isoDate": "2026-12-03T00:00:00.000Z",
+      "observedAt": "2026-12-03T04:30:00.000Z",
+      "description": "Threat — Iran → Iran near Iran. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 32,
+      "lng": 53,
+      "action": "Threat (GDELT 138)",
+      "actor": "Iran",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://peakoil.com/consumption/oil-rises-for-a-third-day-as-gulf-shipping-attacks-increase-supply-worries",
+      "gdelt": {
+        "globalEventId": "1336177886",
+        "eventCode": "138",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -7,
+        "tone": -3.78,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1336180443",
+      "kind": "event",
+      "date": "2026-12-03",
+      "isoDate": "2026-12-03T00:00:00.000Z",
+      "observedAt": "2026-12-03T05:00:00.000Z",
+      "description": "Rejection — London → United Kingdom near Tehran, Tehran, Iran. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 35.75,
+      "lng": 51.5148,
+      "action": "Rejection (GDELT 1243)",
+      "actor": "London",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Rejection"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Tehran, Tehran, Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.israelnationalnews.com/news/437723",
+      "gdelt": {
+        "globalEventId": "1336180443",
+        "eventCode": "1243",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4,
+        "tone": -7.58,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1336180596",
+      "kind": "event",
+      "date": "2026-12-03",
+      "isoDate": "2026-12-03T00:00:00.000Z",
+      "observedAt": "2026-12-03T05:00:00.000Z",
+      "description": "Fight — Iran → Military near Iran. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 32,
+      "lng": 53,
+      "action": "Fight (GDELT 193)",
+      "actor": "Iran",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.moneycontrol.com/world/iran-steps-up-attacks-in-strait-of-hormuz-targets-commercial-ships-and-us-drones-report-article-14094523.html",
+      "gdelt": {
+        "globalEventId": "1336180596",
+        "eventCode": "193",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -8.12,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1336181013",
+      "kind": "event",
+      "date": "2026-12-03",
+      "isoDate": "2026-12-03T00:00:00.000Z",
+      "observedAt": "2026-12-03T05:00:00.000Z",
+      "description": "Disapproval — Obama → Iran near Iran. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 32,
+      "lng": 53,
+      "action": "Disapproval (GDELT 110)",
+      "actor": "Obama",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "http://www.thejewishstar.com/stories/schumer-kos-van-hollen,27262",
+      "gdelt": {
+        "globalEventId": "1336181013",
+        "eventCode": "110",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -0.34,
+        "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
       "id": "news-jr0dol",
       "kind": "news",
       "date": "2026-12-02",
@@ -3951,6 +4280,25 @@
       "locationStr": "IRNA English",
       "source": "IRNA English",
       "sourceUrl": "https://en.irna.ir/news/86338658/Leader-s-adviser-warns-against-using-neighbors-territory-to"
+    },
+    {
+      "id": "news-1e0xxy8",
+      "kind": "news",
+      "date": "2026-12-02",
+      "isoDate": "2026-12-02T09:36:15.000Z",
+      "description": "Iran war live: Analyst says Trump is ‘running out of time’ to end the conflict - Arabian Business (Arabian Business, 2026-12-02. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Arabian Business",
+      "axis": "Other",
+      "tags": [
+        "Arabian Business",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Arabian Business",
+      "source": "Arabian Business",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeGVzSjhrbUhOTTctX0ViTkJTRnFEZnkwNTJQR3gySTJRQlk3aXNwenJ2Qk1DejVYcF84dmF4WDFPd2xKRzEwazEtOEdOb05OOFhJaXZQVTd3R2lDRHdGbTgtM1JSSEMxeFN5OTlLc0tLNE55MHlHRDZNU3lOVFBDaTJwQQ?oc=5"
     },
     {
       "id": "news-1gii2mg",
@@ -15989,6 +16337,25 @@
       "locationStr": "Iran International",
       "source": "Iran International",
       "sourceUrl": "https://www.iranintl.com/en/202611301024"
+    },
+    {
+      "id": "news-1e0gyhx",
+      "kind": "news",
+      "date": "2026-12-01",
+      "isoDate": "2026-12-01T02:36:31.000Z",
+      "description": "Netanyahu pushes for renewed strikes on Iran despite Trump’s opposition: Report - Anadolu Ajansı (Anadolu Ajansı, 2026-12-01. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Anadolu Ajansı",
+      "axis": "Other",
+      "tags": [
+        "Anadolu Ajansı",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Anadolu Ajansı",
+      "source": "Anadolu Ajansı",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMEg0RVJ0TWRXTWJUZU9ZNGU0UUJ3TFpTamp4RndTTU1rTlQ4WXFZaHlMX3AwX3VBUUlsamJMR1hHblZNUUpraGJneFp0XzRZcWZSRm5DSGdpUl8wU1RwMnowYVdaUTQ1M01scXNweGdFS3kwODNaal9mUm1jUWdUYWJxVUliSTdINnB3Z3NkTkZKRkd4ckZZVHBfY0FScTdaRDlLZ1AtajFXaG4ycFZFR2xmSU5VNk9OV2xSNmYydUY?oc=5"
     },
     {
       "id": "gdelt-1335768643",
@@ -31375,6 +31742,25 @@
       "sourceUrl": "https://en.mehrnews.com/news/249805/Leader-urges-greater-role-for-women-in-building-strong-Iran"
     },
     {
+      "id": "news-7so2go",
+      "kind": "news",
+      "date": "2026-11-30",
+      "isoDate": "2026-11-30T12:42:00.000Z",
+      "description": "Trump says he doesn’t support an Israeli strike on Iran until new government in place - The Times of Israel (The Times of Israel, 2026-11-30. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Times of Israel",
+      "axis": "Other",
+      "tags": [
+        "The Times of Israel",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Times of Israel",
+      "source": "The Times of Israel",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX3hwQm9CXzRsOGwtSlJFUHNjTEUwa1FTbW1zNlhpU043TTRUYnVfektoVUlZUklSbXdKM0REc0ZJVDFOZDJ2WDB6T3NLMkNkQmhfZVJvVjRrb1BnZl93UEcwR04xdWhtMHFQcFZOYUt3dWtTQnBydndtdzBaOEV4SmVJRkpKRXhZZnBQYVdMdVNiS0hmWC1BTl8xTV82RzNYOFZSQ0JLbllldDFnS1Z2WlZTSnJid9IBuwFBVV95cUxNS29SQmlPSXRYOGMtTWI5X3lLTG5lLTlwbnpIV3c0VXpQQW00VUI5UmdRU0FHMVd4V3lZZDRvQWplUDJsbHlILTN2T3lVekJmX2RxUzhOSGZRcmM5Y2NWVk1EdkRmZkx1R0ltRnRHWGFrYVM4SDNCZ29kSnJUbU9jOGxGa29EaF83TnNxRk8zMVdDUkJ0TVp2YlNTSXNFSk4yc0lMc3VTNWVKc1FpajVpUGJSODlBY1FVbjRJ?oc=5"
+    },
+    {
       "id": "news-xbokn4",
       "kind": "news",
       "date": "2026-11-30",
@@ -31898,86 +32284,6 @@
       "lat": 26.57,
       "lng": 56.25,
       "coordsNote": "Headline gazetteer match: \"Strait of Hormuz\" (region); verify via source article."
-    },
-    {
-      "id": "news-qtlcfu",
-      "kind": "news",
-      "date": "2026-11-30",
-      "isoDate": "2026-11-30T05:22:11.000Z",
-      "description": "In photos: 41st ECO Day celebrated in Iran (IRNA English, 2026-11-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "IRNA English",
-      "axis": "Other",
-      "tags": [
-        "IRNA English",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "IRNA English",
-      "source": "IRNA English",
-      "sourceUrl": "https://en.irna.ir/photo/86336252/In-photos-41st-ECO-Day-celebrated-in-Iran"
-    },
-    {
-      "id": "news-b6d9m5",
-      "kind": "news",
-      "date": "2026-11-30",
-      "isoDate": "2026-11-30T04:26:27.000Z",
-      "description": "Yemen downs ninth Saudi ScanEagle drone (Mehr News English, 2026-11-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Mehr News English",
-      "axis": "Other",
-      "tags": [
-        "Mehr News English",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Mehr News English",
-      "source": "Mehr News English",
-      "sourceUrl": "https://en.mehrnews.com/news/249791/Yemen-downs-ninth-Saudi-ScanEagle-drone"
-    },
-    {
-      "id": "news-1r603ds",
-      "kind": "news",
-      "date": "2026-11-30",
-      "isoDate": "2026-11-30T04:23:04.000Z",
-      "description": "Araghchi says no progress made in Iran-US talks (Mehr News English, 2026-11-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Mehr News English",
-      "axis": "Other",
-      "tags": [
-        "Mehr News English",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Iran-US",
-      "source": "Mehr News English",
-      "sourceUrl": "https://en.mehrnews.com/news/249790/Araghchi-says-no-progress-made-in-Iran-US-talks",
-      "lat": 35.68772,
-      "lng": 51.43964,
-      "coordsNote": "OSM geocode: matched \"Iran-US\" → Iran, ناحیه ۶, District 12; © OpenStreetMap contributors."
-    },
-    {
-      "id": "news-7c67i8",
-      "kind": "news",
-      "date": "2026-11-30",
-      "isoDate": "2026-11-30T04:13:52.000Z",
-      "description": "Iran offers condolences over deadly Afghanistan school blast (Mehr News English, 2026-11-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Mehr News English",
-      "axis": "Other",
-      "tags": [
-        "Mehr News English",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Mehr News English",
-      "source": "Mehr News English",
-      "sourceUrl": "https://en.mehrnews.com/news/249789/Iran-offers-condolences-over-Afghanistan-school-blast"
     }
   ]
 }
