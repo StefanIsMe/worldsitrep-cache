@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "arctic",
-  "collectedAt": "2026-12-04T14:04:50.500Z",
+  "collectedAt": "2026-12-04T15:25:15.701Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 54
+      "count": 11
     },
     {
       "id": "rci-arctic",
@@ -55,15 +55,15 @@
       "id": "gnews-greenland",
       "url": "https://news.google.com/rss/search?q=Greenland%20Nuuk%20Arctic%20military&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "count": 46,
+      "count": 20,
       "filtered": 0
     },
     {
       "id": "gnews-nsr",
       "url": "https://news.google.com/rss/search?q=Northern%20Sea%20Route%20Russia%20Arctic&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-nsr request failed with HTTP 429"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "reliefweb",
@@ -73,8 +73,46 @@
       "note": "no single-country filter for this theatre"
     }
   ],
-  "count": 317,
+  "count": 331,
   "events": [
+    {
+      "id": "news-7mo3e6",
+      "kind": "news",
+      "date": "2026-12-04",
+      "isoDate": "2026-12-04T15:00:03.000Z",
+      "description": "Oceanwide Expeditions launches Arctic 2028 season - Seatrade Cruise News (Seatrade Cruise News, 2026-12-04. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Seatrade Cruise News",
+      "axis": "Other",
+      "tags": [
+        "Seatrade Cruise News",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Seatrade Cruise News",
+      "source": "Seatrade Cruise News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVEZmVHpJeTZDZW5Jbk95WHc0OF9iX1BsM3B1d3BDSVRWakFkVVkwMUtmZDhXYjRuVmdDOFVsdUowVFd3dGx5TlVTVkRONHR0cjBPZ093X0ZEYTdHLUx4OHZCSWRTbmNyaU01MEtPc0lkMkt3cGJ5TU1LQ3hVVDc3XzFmOUZvcklYVENhY1hadjZMLTdQc0ltOTNjb1drVkxXb0dwaDZpeEZGUQ?oc=5"
+    },
+    {
+      "id": "news-tpmf6d",
+      "kind": "news",
+      "date": "2026-12-04",
+      "isoDate": "2026-12-04T14:16:00.000Z",
+      "description": "Putin Orders Russia’s Arctic Regions To Prepare for Wartime - Newsweek (Newsweek, 2026-12-04. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Newsweek",
+      "axis": "Other",
+      "tags": [
+        "Newsweek",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Newsweek",
+      "source": "Newsweek",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZGp3eWlCU0ktSTNXd3BleG1Wai1BdUJzcUlkOHZHNTBKTll5d1lHcS1zMjBVakJ6ZTI1WW90RzY2Rmp6TUFxWGJ3czBmOFhUcTRWMExHNHc0UnVDbnJJemh3ZFdmSk9oYTBfN0U1aHlaaGpUVUtTZUlsMEZxOG5LZ1NRc2tOdEExMGNOM2pYaENRTlZD?oc=5"
+    },
     {
       "id": "news-d7u3pz",
       "kind": "news",
@@ -112,6 +150,82 @@
       "locationStr": "Anchorage Daily News",
       "source": "Anchorage Daily News",
       "sourceUrl": "https://www.adn.com/nation-world/2026/12/04/blast-inside-russias-main-nuclear-research-center-kills-at-least-5/"
+    },
+    {
+      "id": "news-bqih2z",
+      "kind": "news",
+      "date": "2026-12-04",
+      "isoDate": "2026-12-04T12:00:00.000Z",
+      "description": "Russia Ramps Up Arctic LNG Shipments to Asia Ahead of EU Ban - Crude Oil Prices Today | OilPrice.com (Crude Oil Prices Today | OilPrice.com, 2026-12-04. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Crude Oil Prices Today | OilPrice.com",
+      "axis": "Other",
+      "tags": [
+        "Crude Oil Prices Today | OilPrice.com",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Crude Oil Prices Today | OilPrice.com",
+      "source": "Crude Oil Prices Today | OilPrice.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYTVjTVhDZjNzRXM4WVpfb3RHdHFKc0pVWU1iNUJtejJGZnF2WTJnZjg5ZVgtMDlKLWR0ZlBzeE8wbUJtN3VTYVFiNzZZTFlXZDFMQW44UHRXV0x3UTRyMTFmbDZDd1dCMUpsaUJGYng5MVd6TXUzb3Zad0hZcGh2WW1OSk9TZkJ0UmpWQjNfVFN4TG5IX3diRG1OSVNrbVU0bk82OE5waE03WWRWT0xMQjVNeGtKaGvSAbwBQVVfeXFMT0hVc0RLWHlNSk5ZRHdPQk5iZE9iUnJRRzd2MUVrLWpDN0pzckNJZWZHRHhoYlFXVUpJd0lkcmhBTjVvRjFHaWxyYzd0RzI0Y1ZaOHFUNVpBeEZtcHZqUDR4YmRQbXdfbGFINVN2QTdZbFlGQ3huRFlIQVhmWm83RVN5WVp4dHBkczV5Rzl5cXhIdEpLMWlaZE9nRTlTZkk4dkswYi1nV05pYkN3WUdTaVZGWFR0WVpZSVI2YmU?oc=5"
+    },
+    {
+      "id": "news-1c0e9u8",
+      "kind": "news",
+      "date": "2026-12-04",
+      "isoDate": "2026-12-04T10:59:44.000Z",
+      "description": "Russia Updates Its Arctic Strategy for Regional Development and National Security - Arctic Portal (Arctic Portal, 2026-12-04. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Arctic Portal",
+      "axis": "Other",
+      "tags": [
+        "Arctic Portal",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Arctic Portal",
+      "source": "Arctic Portal",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNnp1X0xpWnU5SjF6REJ4ZjdQUFBLRFBaajctV1I4UEhMVXE4Uzh3RTdEcVlCbElWMkxMZ3FuMllHXzNPTUNXRzZTbDBndXp5VXhBOElCc01Kd0lqRlQ3WUZ6UXdPTTdGWmJYb2dKRFpBQ2J5R0s1Q1Jha1dCWVBtdWZkb1pNY1NEZ2FHZDVYR3JIQlBFQXJJX1V6c0lhd2xZd3N3OHJCdGVFMjRQOFJSQVBQaGQta1BWclZjeldPZ1gzZHNjblc4?oc=5"
+    },
+    {
+      "id": "news-iope4",
+      "kind": "news",
+      "date": "2026-12-04",
+      "isoDate": "2026-12-04T10:29:43.000Z",
+      "description": "Future insurability a question mark for Arctic sea trade in 2027 - Baird Maritime (Baird Maritime, 2026-12-04. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Baird Maritime",
+      "axis": "Other",
+      "tags": [
+        "Baird Maritime",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Baird Maritime",
+      "source": "Baird Maritime",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNX2ZycHNnNmZpVm9kM1lKZmxreEo1S01aVkJmVjJMRVJTTy1UbGh2M3lMQ2ktMDNZR1lHV3hKS0gxcHhMV0lUY0N1V0NHV3pqcXh5d1gwbndOUEswbE9YcWNvRFBiQm1ORURQQllUTU1QX3F1Z3gwaXJuUkpiMVVJazllaXM1T1RWSS1xOXZEeHJ4YzBRLVRPUEh0dWxEQWI3cGY1NGpB0gGzAUFVX3lxTE1YNVpXOE1ialZjVmkwVzlqSXBRdnNvRF9ydmsyWF9Qbm5vRENXRDhZM3VWeDdKYVd2Tm9CdWlIelBnZzFRRTgyZzdDT1RWZnVXNHRDb2lmUjhJOEpnVEptNkxXRElaUE11WHpDSlItZWRzQXA5U2FhUlhLbElWdWpoeTBPVjFlUWY0MVhTdU52cEFHOFE5dzY2ZnZIY084V0ppaWp5RDd6RVRYanVEeXRnXy1N?oc=5"
+    },
+    {
+      "id": "news-1rr3jeb",
+      "kind": "news",
+      "date": "2026-12-04",
+      "isoDate": "2026-12-04T07:42:24.000Z",
+      "description": "Arctic Becomes Front Line in Great-Power Struggle for Hegemony - 매일경제 (매일경제, 2026-12-04. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "매일경제",
+      "axis": "Other",
+      "tags": [
+        "매일경제",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "매일경제",
+      "source": "매일경제",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA0LTJTa0F4VU5tTUo0VGg2R0JSbWVhSUJ3ZWhfaFBrU0tOWFhhcU1qRk1OVGVvem5kYVhuWXhYRENuTnBRX1I3MmxRU3E3b2k5Nmc?oc=5"
     },
     {
       "id": "news-1298goa",
@@ -3336,6 +3450,380 @@
         "quadClass": 3,
         "goldstein": -2,
         "tone": -8.43,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1336438064",
+      "kind": "event",
+      "date": "2026-12-04",
+      "isoDate": "2026-12-04T00:00:00.000Z",
+      "observedAt": "2026-12-04T14:15:00.000Z",
+      "description": "Disapproval — United Kingdom → Unspecified near Whalsay, Shetland Islands, United Kingdom. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 60.3333,
+      "lng": -0.98333,
+      "action": "Disapproval (GDELT 110)",
+      "actor": "United Kingdom",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Whalsay, Shetland Islands, United Kingdom",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.shetnews.co.uk/2026/12/04/specialist-advice-sought-sic-looks/",
+      "gdelt": {
+        "globalEventId": "1336438064",
+        "eventCode": "110",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": 1.57,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1336438392",
+      "kind": "event",
+      "date": "2026-12-04",
+      "isoDate": "2026-12-04T00:00:00.000Z",
+      "observedAt": "2026-12-04T14:15:00.000Z",
+      "description": "Threat — Russia → Estonia near Estonia. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 59,
+      "lng": 26,
+      "action": "Threat (GDELT 138)",
+      "actor": "Russia",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Estonia",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.azernews.az/region/268682.html",
+      "gdelt": {
+        "globalEventId": "1336438392",
+        "eventCode": "138",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -7,
+        "tone": -7.56,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1336439844",
+      "kind": "event",
+      "date": "2026-12-04",
+      "isoDate": "2026-12-04T00:00:00.000Z",
+      "observedAt": "2026-12-04T14:30:00.000Z",
+      "description": "Disapproval — Unspecified → Russia near Leningrad, Sankt-Peterburg, Russia. Machine-coded by GDELT 2.1 (3 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 59.8944,
+      "lng": 30.2642,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "Unspecified",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Leningrad, Sankt-Peterburg, Russia",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.channelafrica.co.za/channelafrica/news/russia-expands-military-sites-near-finland-as-tensions-with-europe-mount/",
+      "gdelt": {
+        "globalEventId": "1336439844",
+        "eventCode": "112",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -5.11,
+        "mentions": 3,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1336439870",
+      "kind": "event",
+      "date": "2026-12-04",
+      "isoDate": "2026-12-04T00:00:00.000Z",
+      "observedAt": "2026-12-04T14:30:00.000Z",
+      "description": "Disapproval — Africa → Norway near Oslo, Oslo, Norway. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 59.9167,
+      "lng": 10.75,
+      "action": "Disapproval (GDELT 111)",
+      "actor": "Africa",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Oslo, Oslo, Norway",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://organiser.org/2026/12/04/430677/international/norway-ruling-labour-party-ousts-nobel-peace-prize-committee-chief-trump-seizes-chance-to-attack-credibility-of-award/",
+      "gdelt": {
+        "globalEventId": "1336439870",
+        "eventCode": "111",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": 3.4,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1336440194",
+      "kind": "event",
+      "date": "2026-12-04",
+      "isoDate": "2026-12-04T00:00:00.000Z",
+      "observedAt": "2026-12-04T14:30:00.000Z",
+      "description": "Disapproval — European → Russia near Finland. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 64,
+      "lng": 26,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "European",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Finland",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.channelafrica.co.za/channelafrica/news/russia-expands-military-sites-near-finland-as-tensions-with-europe-mount/",
+      "gdelt": {
+        "globalEventId": "1336440194",
+        "eventCode": "112",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -5.11,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1336440195",
+      "kind": "event",
+      "date": "2026-12-04",
+      "isoDate": "2026-12-04T00:00:00.000Z",
+      "observedAt": "2026-12-04T14:30:00.000Z",
+      "description": "Disapproval — European → Russia near Finland. Machine-coded by GDELT 2.1 (3 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 64,
+      "lng": 26,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "European",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Finland",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.channelafrica.co.za/channelafrica/news/russia-expands-military-sites-near-finland-as-tensions-with-europe-mount/",
+      "gdelt": {
+        "globalEventId": "1336440195",
+        "eventCode": "112",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -5.11,
+        "mentions": 3,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1336440196",
+      "kind": "event",
+      "date": "2026-12-04",
+      "isoDate": "2026-12-04T00:00:00.000Z",
+      "observedAt": "2026-12-04T14:30:00.000Z",
+      "description": "Disapproval — European → Russia near Finland. Machine-coded by GDELT 2.1 (3 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 64,
+      "lng": 26,
+      "action": "Disapproval (GDELT 1123)",
+      "actor": "European",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Finland",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.channelafrica.co.za/channelafrica/news/russia-expands-military-sites-near-finland-as-tensions-with-europe-mount/",
+      "gdelt": {
+        "globalEventId": "1336440196",
+        "eventCode": "1123",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -5.11,
+        "mentions": 3,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1336440760",
+      "kind": "event",
+      "date": "2026-12-04",
+      "isoDate": "2026-12-04T00:00:00.000Z",
+      "observedAt": "2026-12-04T14:30:00.000Z",
+      "description": "Threat — Norwegian → Politician near Oslo, Oslo, Norway. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 59.9167,
+      "lng": 10.75,
+      "action": "Threat (GDELT 130)",
+      "actor": "Norwegian",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Oslo, Oslo, Norway",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://organiser.org/2026/12/04/430677/international/norway-ruling-labour-party-ousts-nobel-peace-prize-committee-chief-trump-seizes-chance-to-attack-credibility-of-award/",
+      "gdelt": {
+        "globalEventId": "1336440760",
+        "eventCode": "130",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": 3.4,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1336440763",
+      "kind": "event",
+      "date": "2026-12-04",
+      "isoDate": "2026-12-04T00:00:00.000Z",
+      "observedAt": "2026-12-04T14:30:00.000Z",
+      "description": "Disapproval — Norway → Venezuelan near Oslo, Oslo, Norway. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 59.9167,
+      "lng": 10.75,
+      "action": "Disapproval (GDELT 111)",
+      "actor": "Norway",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Oslo, Oslo, Norway",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://organiser.org/2026/12/04/430677/international/norway-ruling-labour-party-ousts-nobel-peace-prize-committee-chief-trump-seizes-chance-to-attack-credibility-of-award/",
+      "gdelt": {
+        "globalEventId": "1336440763",
+        "eventCode": "111",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": 3.4,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1336441086",
+      "kind": "event",
+      "date": "2026-12-04",
+      "isoDate": "2026-12-04T00:00:00.000Z",
+      "observedAt": "2026-12-04T14:30:00.000Z",
+      "description": "Disapproval — South African → Norway near Oslo, Oslo, Norway. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 59.9167,
+      "lng": 10.75,
+      "action": "Disapproval (GDELT 111)",
+      "actor": "South African",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Oslo, Oslo, Norway",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://organiser.org/2026/12/04/430677/international/norway-ruling-labour-party-ousts-nobel-peace-prize-committee-chief-trump-seizes-chance-to-attack-credibility-of-award/",
+      "gdelt": {
+        "globalEventId": "1336441086",
+        "eventCode": "111",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": 3.4,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1336446381",
+      "kind": "event",
+      "date": "2026-12-04",
+      "isoDate": "2026-12-04T00:00:00.000Z",
+      "observedAt": "2026-12-04T15:15:00.000Z",
+      "description": "Disapproval — Swiss → Switzerland near Sweden. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 62,
+      "lng": 15,
+      "action": "Disapproval (GDELT 110)",
+      "actor": "Swiss",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Sweden",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://aa.com.tr/en/europe/a-victory-of-the-arms-industry-what-switzerlands-weapons-export-shift-means-for-neutrality/4147903",
+      "gdelt": {
+        "globalEventId": "1336446381",
+        "eventCode": "110",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -2.91,
         "mentions": 1,
         "sources": 1
       }
@@ -10196,67 +10684,6 @@
       "locationStr": "Greenland",
       "source": "Expats.cz",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZ19YV2RDRC1CY0tLb0VpT0tuWWxUUHl6YmlOVERHNVRIZFlLcGZpT2hVMXdscTZQZDE4WGpqX183TTBNQkVDVW5qMDVPSzJaTmVWTnpxY3R5WGZRTHZMajRNaVNCUnpHWGJhMS1KaDRZYjBDMGo2VVNsa1VUVVdtMktGRzZ5aXdMSTRyaVM5Zk5pQndQeFFUMndXV0Fwb2Y3SkFTa0sycUJNV0NCNXhoMTVRX2FUQmRTaFE?oc=5",
-      "lat": 72,
-      "lng": -40,
-      "coordsNote": "Headline gazetteer match: \"Greenland\" (region); verify via source article."
-    },
-    {
-      "id": "news-z0ht73",
-      "kind": "news",
-      "date": "2026-12-01",
-      "isoDate": "2026-12-01T15:15:09.000Z",
-      "description": "Russian Cargo Ship Feared Sunk Near Egypt After Crew Rescued - gCaptain (gCaptain, 2026-12-01. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "gCaptain",
-      "axis": "Other",
-      "tags": [
-        "gCaptain",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "gCaptain",
-      "source": "gCaptain",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbGNsbDZlVURBbDJQUFA1QjRMRVNQMUlHNkR3MFpfQU9HMzBvWHlYazlsM2J2LWNfZGV5UEJ3VzU1XzU3ZHNJSWpUaVcybERab1dEN2Z3MVNrRVRkbTBvRXhjX0p0ZUdfc3JzRGdOR2VGT09NaGdyZW9BcVNXS1NUM0IyUHEtckU1Y3c?oc=5"
-    },
-    {
-      "id": "news-1bde2gi",
-      "kind": "news",
-      "date": "2026-12-01",
-      "isoDate": "2026-12-01T14:44:31.000Z",
-      "description": "Lavrov says India, some ASEAN members interested in developing Northern Sea Route - Yeni Şafak English (Yeni Şafak English, 2026-12-01. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yeni Şafak English",
-      "axis": "Other",
-      "tags": [
-        "Yeni Şafak English",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Yeni Şafak English",
-      "source": "Yeni Şafak English",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQakNRNFFzQ0JQYlBXNGtiaGZnczNfUVh1T3hxZGphMHlKNzRDb2cyOW9SeXlJempnM3U5Y3lLM2hxWHFvV2ZJVm9qdV9oTGs3NVZhVGxLeHhhX01lbWdCY0JFOExmSUJibnZOUW1qTHpMWXFqMXhpQ0ZGMzVSVUV2VUI4akc1QWhveExjdFNTMWRFbXlVM2ppWEZxSnlsQ3g1Vlcwblh1TXZaNGhsM3JZaTI1OUI0MkRMVGFv?oc=5"
-    },
-    {
-      "id": "news-nc263u",
-      "kind": "news",
-      "date": "2026-12-01",
-      "isoDate": "2026-12-01T14:15:11.000Z",
-      "description": "Greenland ministry floated loss guarantee to bring back Icelandair’s winter flights to Kulusuk - Arctic Today (Arctic Today, 2026-12-01. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Arctic Today",
-      "axis": "Other",
-      "tags": [
-        "Arctic Today",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Greenland",
-      "source": "Arctic Today",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdjNKY0hGUFBCc3NTZmpEZHU1WmM1UEU0UDFOQ0JvbXpsT1puTUQ5MXJSVFVUYXpqMDNNMDNKY21OWXlLRFpRNlFIX3BJa0xGbnpxTnNoU1FnSVBPS0tuRWVZNUVnbV9TSURSekppejMzXzhJV3hPVmwyV0RobEVPR2xhZFhqazVLMlg5VjYxQnpCMksxa215ZENNN3prV3ZPNGc4RlB0Z0NoUE1TQi1sWkVjY1V2M01yRkZIU3ZoUQ?oc=5",
       "lat": 72,
       "lng": -40,
       "coordsNote": "Headline gazetteer match: \"Greenland\" (region); verify via source article."
