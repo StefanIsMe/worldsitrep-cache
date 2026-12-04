@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "taiwan",
-  "collectedAt": "2026-12-04T22:07:57.038Z",
+  "collectedAt": "2026-12-04T22:46:21.154Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 21
+      "count": 1
     },
     {
       "id": "taipei-times",
@@ -20,7 +20,7 @@
       "id": "gnews-strait",
       "url": "https://news.google.com/rss/search?q=Taiwan%20Strait%20China%20PLA&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "count": 50,
+      "count": 0,
       "filtered": 0
     },
     {
@@ -80,7 +80,7 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 251,
+  "count": 250,
   "events": [
     {
       "id": "news-16jbqmp",
@@ -332,6 +332,25 @@
       "locationStr": "Taipei Times",
       "source": "Taipei Times",
       "sourceUrl": "https://www.taipeitimes.com/News/editorials/archives/2026/12/05/2003868900"
+    },
+    {
+      "id": "news-ifidi0",
+      "kind": "news",
+      "date": "2026-12-04",
+      "isoDate": "2026-12-04T22:14:40.000Z",
+      "description": "ICE releases Chinese Princeton PhD student Eva Yi Xie after judge’s ruling (SCMP, 2026-12-04. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "SCMP",
+      "axis": "Other",
+      "tags": [
+        "SCMP",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "SCMP",
+      "source": "SCMP",
+      "sourceUrl": "https://www.scmp.com/news/us/article/3376942/chinese-princeton-phd-student-released-ice-custody-after-judges-ruling"
     },
     {
       "id": "news-1q7z7ia",
@@ -2713,6 +2732,40 @@
         "goldstein": -2,
         "tone": -7.54,
         "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1336503748",
+      "kind": "event",
+      "date": "2026-12-04",
+      "isoDate": "2026-12-04T00:00:00.000Z",
+      "observedAt": "2026-12-04T22:30:00.000Z",
+      "description": "Demand — Unspecified → Investor near Taiwan. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 24,
+      "lng": 121,
+      "action": "Demand (GDELT 100)",
+      "actor": "Unspecified",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Demand"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.fool.com/investing/2026/12/04/nvidia-just-admitted-its-financial-controls-failed-and-delayed-its-10-q-here-s-what-investors-should-do/?source=iedfolrf0000001",
+      "gdelt": {
+        "globalEventId": "1336503748",
+        "eventCode": "100",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -5,
+        "tone": -2.36,
+        "mentions": 10,
         "sources": 1
       }
     },
@@ -6584,63 +6637,6 @@
       "locationStr": "Straits Times",
       "source": "Straits Times",
       "sourceUrl": "https://www.straitstimes.com/asia/east-asia/us-says-taiwan-must-be-able-to-exercise-its-democracy-free-from-chinese-intimidation"
-    },
-    {
-      "id": "news-9ru715",
-      "kind": "news",
-      "date": "2026-12-01",
-      "isoDate": "2026-12-01T22:44:38.000Z",
-      "description": "Argentina shrugs off US$5 billion China swap, says it has no plans to use it (SCMP, 2026-12-01. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "SCMP",
-      "axis": "Other",
-      "tags": [
-        "SCMP",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "SCMP",
-      "source": "SCMP",
-      "sourceUrl": "https://www.scmp.com/news/china/article/3376494/argentina-shrugs-us5-billion-china-swap-says-it-has-no-plans-use-it"
-    },
-    {
-      "id": "news-19odje5",
-      "kind": "news",
-      "date": "2026-12-01",
-      "isoDate": "2026-12-01T22:42:51.000Z",
-      "description": "Kim tells China’s Xi North Korea’s primary strategic task is boosting their ties, KCNA says (Straits Times, 2026-12-01. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Straits Times",
-      "axis": "Other",
-      "tags": [
-        "Straits Times",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Straits Times",
-      "source": "Straits Times",
-      "sourceUrl": "https://www.straitstimes.com/asia/east-asia/kim-tells-chinas-xi-north-koreas-primary-strategic-task-is-boosting-their-ties-kcna-says"
-    },
-    {
-      "id": "news-ouar0x",
-      "kind": "news",
-      "date": "2026-12-01",
-      "isoDate": "2026-12-01T22:22:05.000Z",
-      "description": "How AI weather forecasting is helping China’s data centres cut electricity costs (SCMP, 2026-12-01. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "SCMP",
-      "axis": "Other",
-      "tags": [
-        "SCMP",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "SCMP",
-      "source": "SCMP",
-      "sourceUrl": "https://www.scmp.com/news/china/science/article/3376493/how-ai-weather-forecasting-helping-chinas-data-centres-cut-electricity-costs"
     }
   ]
 }
