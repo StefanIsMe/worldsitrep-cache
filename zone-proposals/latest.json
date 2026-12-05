@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "theatreId": "ukraine",
-  "collectedAt": "2026-12-05T01:18:12.595Z",
+  "collectedAt": "2026-12-05T03:45:39.907Z",
   "windowDays": 7,
   "minEvents": 3,
   "source": "ukraine-events live wire (placed records only)",
-  "coarseGdeltDropped": 245,
-  "outsideTheatreDropped": 4,
+  "coarseGdeltDropped": 243,
+  "outsideTheatreDropped": 3,
   "proposals": [
     {
       "zoneId": "lib-kyiv",
@@ -15,16 +15,16 @@
         "lat": 50.6,
         "lng": 30.2
       },
-      "eventCount": 584,
+      "eventCount": 574,
       "kinds": {
-        "other": 370,
-        "combat": 174,
-        "strike": 40
+        "other": 363,
+        "combat": 173,
+        "strike": 38
       },
       "tierCounts": {
-        "approximate": 584
+        "approximate": 574
       },
-      "combatCount": 214,
+      "combatCount": 211,
       "newestIsoDate": "2026-12-05T00:00:00.000Z",
       "samples": [
         {
@@ -44,10 +44,10 @@
         }
       ],
       "centroid": {
-        "lat": 50.3729,
-        "lng": 30.2272
+        "lat": 50.3718,
+        "lng": 30.2222
       },
-      "radiusKm": 44.9
+      "radiusKm": 45.6
     },
     {
       "zoneId": "occ-kharkiv",
@@ -97,39 +97,80 @@
         "lat": 46.6354,
         "lng": 32.6169
       },
-      "eventCount": 40,
+      "eventCount": 42,
       "kinds": {
-        "other": 15,
-        "combat": 23,
+        "combat": 24,
+        "other": 16,
         "strike": 2
       },
       "tierCounts": {
-        "approximate": 40
+        "approximate": 42
       },
-      "combatCount": 25,
-      "newestIsoDate": "2026-12-04T08:17:00.000Z",
+      "combatCount": 26,
+      "newestIsoDate": "2026-12-05T00:00:00.000Z",
       "samples": [
         {
-          "id": "news-xr99in",
-          "isoDate": "2026-12-04T08:17:00.000Z",
-          "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/04/8066026/"
+          "id": "gdelt-1336530865",
+          "isoDate": "2026-12-05T00:00:00.000Z",
+          "sourceUrl": "https://dunyanews.tv/en/World/986571-russian-missile-attack-kills-two-injures-at-least-11-in-kyiv-officia"
         },
         {
-          "id": "news-1cxu9fd",
-          "isoDate": "2026-12-04T07:37:00.000Z",
-          "sourceUrl": "https://www.ukrinform.net/rubric-ato/4191592-russian-forces-attack-kropyvnytskyi-damage-civilian-facilities-businesses.html"
+          "id": "gdelt-1336530876",
+          "isoDate": "2026-12-05T00:00:00.000Z",
+          "sourceUrl": "https://dunyanews.tv/en/World/986571-russian-missile-attack-kills-two-injures-at-least-11-in-kyiv-officia"
         },
         {
-          "id": "news-xr98pb",
-          "isoDate": "2026-12-04T07:24:00.000Z",
-          "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/04/8066017/"
+          "id": "gdelt-1336534408",
+          "isoDate": "2026-12-05T00:00:00.000Z",
+          "sourceUrl": "https://www.eurasiareview.com/05122026-russia-intensifies-winter-missile-and-drone-barrage-to-exhaust-ukraines-air-defenses-oped/"
         }
       ],
       "centroid": {
-        "lat": 46.6978,
-        "lng": 32.4424
+        "lat": 46.6845,
+        "lng": 32.4287
       },
-      "radiusKm": 35.2
+      "radiusKm": 34.2
+    },
+    {
+      "zoneId": "occ-crimea",
+      "region": "Crimea",
+      "center": {
+        "lat": 45.3453,
+        "lng": 34.4997
+      },
+      "eventCount": 30,
+      "kinds": {
+        "other": 15,
+        "combat": 14,
+        "strike": 1
+      },
+      "tierCounts": {
+        "approximate": 30
+      },
+      "combatCount": 15,
+      "newestIsoDate": "2026-12-05T00:00:00.000Z",
+      "samples": [
+        {
+          "id": "gdelt-1336515036",
+          "isoDate": "2026-12-05T00:00:00.000Z",
+          "sourceUrl": "https://foreignpolicy.com/2026/12/04/burnham-macron-fake-phone-call-ukraine-russia-peace-talks/"
+        },
+        {
+          "id": "gdelt-1336515475",
+          "isoDate": "2026-12-05T00:00:00.000Z",
+          "sourceUrl": "https://foreignpolicy.com/2026/12/04/burnham-macron-fake-phone-call-ukraine-russia-peace-talks/"
+        },
+        {
+          "id": "gdelt-1336530479",
+          "isoDate": "2026-12-05T00:00:00.000Z",
+          "sourceUrl": "https://www.dailymail.com/news/article-16346761/Defence-Secretary-Wes-Streeting-Nato-shoot-Russian-missiles-drones-five-killed-blast-nuclear-weapons-research-base.html"
+        }
+      ],
+      "centroid": {
+        "lat": 45.0897,
+        "lng": 34.3531
+      },
+      "radiusKm": 42.9
     },
     {
       "zoneId": "occ-zaporizhzhia",
@@ -170,47 +211,6 @@
         "lng": 35.2724
       },
       "radiusKm": 53
-    },
-    {
-      "zoneId": "occ-crimea",
-      "region": "Crimea",
-      "center": {
-        "lat": 45.3453,
-        "lng": 34.4997
-      },
-      "eventCount": 28,
-      "kinds": {
-        "other": 15,
-        "combat": 12,
-        "strike": 1
-      },
-      "tierCounts": {
-        "approximate": 28
-      },
-      "combatCount": 13,
-      "newestIsoDate": "2026-12-05T00:00:00.000Z",
-      "samples": [
-        {
-          "id": "gdelt-1336515036",
-          "isoDate": "2026-12-05T00:00:00.000Z",
-          "sourceUrl": "https://foreignpolicy.com/2026/12/04/burnham-macron-fake-phone-call-ukraine-russia-peace-talks/"
-        },
-        {
-          "id": "gdelt-1336515475",
-          "isoDate": "2026-12-05T00:00:00.000Z",
-          "sourceUrl": "https://foreignpolicy.com/2026/12/04/burnham-macron-fake-phone-call-ukraine-russia-peace-talks/"
-        },
-        {
-          "id": "news-jm85t5",
-          "isoDate": "2026-12-04T16:30:14.000Z",
-          "sourceUrl": "https://www.ukrinform.net/rubric-ato/4191816-ukraines-military-intelligence-reports-damage-to-russian-patrol-boat-other-targets-in-temryuk-port.html"
-        }
-      ],
-      "centroid": {
-        "lat": 45.0961,
-        "lng": 34.3783
-      },
-      "radiusKm": 44.8
     },
     {
       "zoneId": "lib-snake",
