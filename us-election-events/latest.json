@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "us-election",
-  "collectedAt": "2026-12-06T10:59:09.243Z",
+  "collectedAt": "2026-12-06T19:31:36.736Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -13,8 +13,8 @@
       "id": "npr-politics",
       "url": "https://feeds.npr.org/1014/rss.xml",
       "status": "ok",
-      "count": 6,
-      "filtered": 4
+      "count": 8,
+      "filtered": 2
     },
     {
       "id": "eac",
@@ -27,22 +27,22 @@
       "id": "gnews-election",
       "url": "https://news.google.com/rss/search?q=US%20election%20Trump%202028&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "count": 39,
-      "filtered": 11
+      "count": 41,
+      "filtered": 9
     },
     {
       "id": "gnews-policy",
       "url": "https://news.google.com/rss/search?q=Trump%20tariffs%20executive%20order&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-policy request failed with HTTP 429"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "thehill",
       "url": "https://thehill.com/feed/",
       "status": "ok",
-      "count": 31,
-      "filtered": 19
+      "count": 27,
+      "filtered": 23
     },
     {
       "id": "politico-congress",
@@ -55,8 +55,8 @@
       "id": "pbs-politics",
       "url": "https://www.pbs.org/newshour/feeds/rss/politics",
       "status": "ok",
-      "count": 16,
-      "filtered": 4
+      "count": 18,
+      "filtered": 2
     },
     {
       "id": "rollcall-congress",
@@ -69,8 +69,8 @@
       "id": "axios",
       "url": "https://api.axios.com/feed/",
       "status": "ok",
-      "count": 28,
-      "filtered": 22
+      "count": 26,
+      "filtered": 24
     },
     {
       "id": "gnews-protest",
@@ -101,13 +101,51 @@
       "note": "no single-country filter for this theatre"
     }
   ],
-  "count": 222,
+  "count": 219,
   "events": [
+    {
+      "id": "news-4r2hqt",
+      "kind": "news",
+      "date": "2026-12-06",
+      "isoDate": "2026-12-06T19:13:40.000Z",
+      "description": "Israel's Eisenkot announces he's formed a government, vote expected this week (Axios, 2026-12-06. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Axios",
+      "axis": "Other",
+      "tags": [
+        "Axios",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Axios",
+      "source": "Axios",
+      "sourceUrl": "https://www.axios.com/2026/12/06/israel-eisenkot-new-government-netanyahu"
+    },
+    {
+      "id": "news-1u7ava9",
+      "kind": "news",
+      "date": "2026-12-06",
+      "isoDate": "2026-12-06T18:20:36.000Z",
+      "description": "Pair of bipartisan veteran lawmakers expresses concern over Trump defense spending ask (The Hill, 2026-12-06. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/policy/defense/6262124-ernst-crow-defense-spending/"
+    },
     {
       "id": "news-wx5die",
       "kind": "news",
       "date": "2026-12-06",
-      "isoDate": "2026-12-06T10:52:05.000Z",
+      "isoDate": "2026-12-06T18:08:12.000Z",
       "description": "Chuck Schumer won't seek reelection in 2028 (Axios, 2026-12-06. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -121,6 +159,485 @@
       "locationStr": "Axios",
       "source": "Axios",
       "sourceUrl": "https://www.axios.com/2026/12/06/chuck-schumer-retire-2028"
+    },
+    {
+      "id": "news-43kapp",
+      "kind": "news",
+      "date": "2026-12-06",
+      "isoDate": "2026-12-06T17:52:24.000Z",
+      "description": "CIA chief says Russia won't end Ukraine war this winter, touts Trump's 'strategic patience' on Iran (PBS NewsHour, 2026-12-06. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "PBS NewsHour",
+      "axis": "Other",
+      "tags": [
+        "PBS NewsHour",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "PBS NewsHour",
+      "source": "PBS NewsHour",
+      "sourceUrl": "https://www.pbs.org/newshour/world/cia-chief-says-russia-wont-end-ukraine-war-this-winter-touts-trumps-strategic-patience-on-iran"
+    },
+    {
+      "id": "news-1jnwzd6",
+      "kind": "news",
+      "date": "2026-12-06",
+      "isoDate": "2026-12-06T17:32:15.000Z",
+      "description": "Schumer says leadership challenge did not influence retirement decision (The Hill, 2026-12-06. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/homenews/senate/6262091-schumer-senate-leader-retirement/"
+    },
+    {
+      "id": "news-o2fytv",
+      "kind": "news",
+      "date": "2026-12-06",
+      "isoDate": "2026-12-06T17:24:47.000Z",
+      "description": "Sen. Chuck Schumer won't stand for reelection in 2028 - ABC7 New York (ABC7 New York, 2026-12-06. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "ABC7 New York",
+      "axis": "Other",
+      "tags": [
+        "ABC7 New York",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "New York",
+      "source": "ABC7 New York",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTEFIaXpvRTRsQUJsVGFLcVdvc2s3RHFJTWRPbXVDQ3QtbXp2eDc0dXRlQ3Vtb285b3R6QjZydlh1WHZoTVhqb2JJS0F5MnJfU1lUT09ZZDZFN2RPX3RkaXJqcTF3MF9DREp3UlBvQTE0QVFsdU5lVVcyZTRXM2d1SkVKNjZRZVFpemJ4ZTVB0gGTAUFVX3lxTFA3c0MwWnNfQlFhLWRTV0xiWENQaXdXZ0M5Z3Z5cjV0UnhKdF9oMUc1WmIyaWdEcElXWlpySVd1SUJJWmdhTU1CZG05Vm8zb0FIc1BIamx2azlVOWI1WEpHcHhXTy1wYkc0MXNPdFdEa1h5N1pWaVN1UHY2WGs1M284dXNkXzRUVXRvMi00ZlJGMkc0MA?oc=5",
+      "lat": 40.71,
+      "lng": -74,
+      "coordsNote": "Headline gazetteer match: \"New York\" (city); verify via source article."
+    },
+    {
+      "id": "news-y9791l",
+      "kind": "news",
+      "date": "2026-12-06",
+      "isoDate": "2026-12-06T17:20:41.000Z",
+      "description": "Van Hollen: Schumer&#8217;s retirement is &#8216;right decision&#8217; (The Hill, 2026-12-06. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/homenews/senate/6262083-van-hollen-praises-schumer-retirement/"
+    },
+    {
+      "id": "news-1k0jlqb",
+      "kind": "news",
+      "date": "2026-12-06",
+      "isoDate": "2026-12-06T17:08:54.000Z",
+      "description": "Mike Waltz vows to be a fighter for Trump as the next press secretary (PBS NewsHour, 2026-12-06. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "PBS NewsHour",
+      "axis": "Other",
+      "tags": [
+        "PBS NewsHour",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "PBS NewsHour",
+      "source": "PBS NewsHour",
+      "sourceUrl": "https://www.pbs.org/newshour/politics/mike-waltz-vows-to-be-a-fighter-for-trump-as-the-next-press-secretary"
+    },
+    {
+      "id": "news-1wqqtul",
+      "kind": "news",
+      "date": "2026-12-06",
+      "isoDate": "2026-12-06T17:00:00.000Z",
+      "description": "ICC’s trial of Trump ally reverberates in US war on suspected narco-boats (The Hill, 2026-12-06. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/policy/international/6259445-trump-duterte-icc-trial-impact/"
+    },
+    {
+      "id": "news-wxy9p8",
+      "kind": "news",
+      "date": "2026-12-06",
+      "isoDate": "2026-12-06T17:00:00.000Z",
+      "description": "How to renew the partnership between Congress and higher education (The Hill, 2026-12-06. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/opinion/education/6259735-congress-renew-higher-education/"
+    },
+    {
+      "id": "news-1bpcmxx",
+      "kind": "news",
+      "date": "2026-12-06",
+      "isoDate": "2026-12-06T16:54:03.000Z",
+      "description": "Live updates: Schumer won&#8217;t seek 2028 reelection; Government funding deadline looms (The Hill, 2026-12-06. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/homenews/administration/6261777-live-updates-schumer-wont-seek-2028-reelection-government-funding-deadline-looms/"
+    },
+    {
+      "id": "news-1hvifb3",
+      "kind": "news",
+      "date": "2026-12-06",
+      "isoDate": "2026-12-06T16:52:30.000Z",
+      "description": "US Senator Chuck Schumer announces his retirement in 2029 - Al Jazeera (Al Jazeera, 2026-12-06. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Al Jazeera",
+      "axis": "Other",
+      "tags": [
+        "Al Jazeera",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Al Jazeera",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZE9wclN6eTIxTW9rVWx3blpEenlRY2xJekVmczhZTHlYcFZDclVHaWVRWWd5SHdQRjBCRmtudjkwakJtYkoyTzQ1cUU2TlloZGNDb1k4TlN6NDdTZ2JwMXlDZjV0UXhVcGZmdUt4dTUzU1dpSndLakoxUVRVNU1ZSUlDeWk1TnpNU0NPbEp3R2VFUmtpaVhZZlR4Mk9BTVHSAaQBQVVfeXFMTmJ6Ulg3WGhnZkQzZFo3TEdDQldQSW1wcENQdUYwN2x4LU45WUx6d2F6RWxnWlBDdzJlVlZPWkRmZkNVWjE2QlU3Y3ViWmVCT1U5aTkxVlZrR1RNUXBnZHZJU3BKNTlBWXQyOUlINTJ4UWVEUjFQUHVBUnZfdm80LVcxRktjVGQwRVNVMWpQeFcxXzRjaUVtaWVaNWlWdkM3cUdtMVQ?oc=5"
+    },
+    {
+      "id": "news-1pulvla",
+      "kind": "news",
+      "date": "2026-12-06",
+      "isoDate": "2026-12-06T16:44:45.000Z",
+      "description": "Waltz: Idea that Trump hasn&#8217;t been tough on Russia &#8216;kind of ridiculous&#8217; (The Hill, 2026-12-06. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/policy/international/6262044-waltz-trump-russia-ukraine-war/"
+    },
+    {
+      "id": "news-3ko9j9",
+      "kind": "news",
+      "date": "2026-12-06",
+      "isoDate": "2026-12-06T16:42:53.000Z",
+      "description": "Schumer to Retire in 2028 After Prevailing in Leadership Bid - Bloomberg (Bloomberg, 2026-12-06. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Bloomberg",
+      "axis": "Other",
+      "tags": [
+        "Bloomberg",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Bloomberg",
+      "source": "Bloomberg",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPS0ZTYmtZUGRFX0RSY3o0LUxoY3dtbUJMeXkzNEdlVld3NXQ4Rnh2ZUJpMGw5eUF3bGtrc2xxQlFlWEp6UXJQWjAzak80VHV6OEdaVDdkckNpTjhpRUdkdkc1Tl82WVVSZFpIekZiMFhtanRWNDlzOER2eVhUX3VoVkIyRUoxVks4M1NfdlVSQ2JDNkE0eW1mRVBWLUtpQWwxOTFzcl9hZnpMRlREVXhxb0hB?oc=5"
+    },
+    {
+      "id": "news-1r80ll8",
+      "kind": "news",
+      "date": "2026-12-06",
+      "isoDate": "2026-12-06T15:16:11.000Z",
+      "description": "WATCH: Senate Democratic leader Chuck Schumer says he won't seek reelection in 2028 (PBS NewsHour, 2026-12-06. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "PBS NewsHour",
+      "axis": "Other",
+      "tags": [
+        "PBS NewsHour",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "PBS NewsHour",
+      "source": "PBS NewsHour",
+      "sourceUrl": "https://www.pbs.org/newshour/politics/senate-democratic-leader-chuck-schumer-wont-seek-reelection-in-2028"
+    },
+    {
+      "id": "news-1ui7ls",
+      "kind": "news",
+      "date": "2026-12-06",
+      "isoDate": "2026-12-06T15:04:36.000Z",
+      "description": "El-Sayed ‘looking forward’ to helping Schumer go ‘out with a bang’ (The Hill, 2026-12-06. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/homenews/senate/6261971-el-sayed-schumer-legacy/"
+    },
+    {
+      "id": "news-1tdtna4",
+      "kind": "news",
+      "date": "2026-12-06",
+      "isoDate": "2026-12-06T14:42:11.000Z",
+      "description": "Scoop: White House warns Venezuela's Machado not to interfere with oil deals (Axios, 2026-12-06. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Axios",
+      "axis": "Other",
+      "tags": [
+        "Axios",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Axios",
+      "source": "Axios",
+      "sourceUrl": "https://www.axios.com/2026/12/06/white-house-venezuela-machado-oil"
+    },
+    {
+      "id": "news-7xbn2",
+      "kind": "news",
+      "date": "2026-12-06",
+      "isoDate": "2026-12-06T14:02:17.000Z",
+      "description": "How Vance will play his cards in the run-up to 2028 (Axios, 2026-12-06. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Axios",
+      "axis": "Other",
+      "tags": [
+        "Axios",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Axios",
+      "source": "Axios",
+      "sourceUrl": "https://www.axios.com/2026/12/06/vance-strategy-2028-trump"
+    },
+    {
+      "id": "news-19jg54c",
+      "kind": "news",
+      "date": "2026-12-06",
+      "isoDate": "2026-12-06T14:00:00.000Z",
+      "description": "America&#8217;s public lands can&#8217;t afford another congressional reset (The Hill, 2026-12-06. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/opinion/energy-environment/6261068-congress-public-lands-reform/"
+    },
+    {
+      "id": "news-12olopt",
+      "kind": "news",
+      "date": "2026-12-06",
+      "isoDate": "2026-12-06T13:30:21.000Z",
+      "description": "Tracking the 2026 Early Vote: Midterm Election Results - NBC News (NBC News, 2026-12-06. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "NBC News",
+      "axis": "Other",
+      "tags": [
+        "NBC News",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "NBC News",
+      "source": "NBC News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CNDhGdFFLbHU0dnFMZGZ5T2Z4LVNzYk5Mb0lHNXZhQW56U09sX1RmWmRLZmlvRnQtOHNHUlZlS3NZckF2WHF0LXVZOHROTTBCMnQzbkM2X1JCYkY5RGpwamRubEc4M3lPaFE?oc=5"
+    },
+    {
+      "id": "news-13fjb88",
+      "kind": "news",
+      "date": "2026-12-06",
+      "isoDate": "2026-12-06T13:13:00.000Z",
+      "description": "Republican midterm losses mean new openings and risks for potential 2028 presidential candidates - AP News (AP News, 2026-12-06. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "AP News",
+      "axis": "Other",
+      "tags": [
+        "AP News",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "AP News",
+      "source": "AP News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMTBUdmIzd1lYMllLOFpGU1V1YUZaOEZNSDJIbjhSajlna2JBbHlZSGdITHYtc19IemFPc2Y0TW9KMUNsWkxjWmNsMHVjYTJHaERPUnh0VFpLaUx5WDU0WVpYbkhGMjFTY3E3VG1icEFQSWdtNUlhcEM1ODV6SG05TGtwZXBEZU44QzVSa29LbWhOOF9RQ0ctWUF1cVVxMTZXTUFDSUJlRjcwcW9MSGFmVE5vR3lxUQ?oc=5"
+    },
+    {
+      "id": "news-1bxre2b",
+      "kind": "news",
+      "date": "2026-12-06",
+      "isoDate": "2026-12-06T13:12:31.000Z",
+      "description": "Politics chat: Huang hearing, G20 summit, Schumer's last term (NPR, 2026-12-06. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "NPR",
+      "axis": "Other",
+      "tags": [
+        "NPR",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "NPR",
+      "source": "NPR",
+      "sourceUrl": "https://www.npr.org/2026/12/06/nx-s1-6065234/politics-chat-huang-hearing-g20-summit-schumers-last-term"
+    },
+    {
+      "id": "news-fbbmj4",
+      "kind": "news",
+      "date": "2026-12-06",
+      "isoDate": "2026-12-06T12:37:18.000Z",
+      "description": "Chuck Schumer to Retire from US Senate After 2028, Says It Is Time to ‘Pass the Torch’ - Open Magazine (Open Magazine, 2026-12-06. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Open Magazine",
+      "axis": "Other",
+      "tags": [
+        "Open Magazine",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Open Magazine",
+      "source": "Open Magazine",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSVd5Tm5JRFhvWThyMy1RUjhjRFQ5cVl4Vmx0NG5KN1dJMVlDNjhhejVFMkNDZ2RjVS14bDQtZkxFVExISW9sSHlpVnotR0VjNmNVTjhPaW43NllZQXp0N2tGN0J1R3lvZ1UtV1llNG1aZkZlN1VGT1pyNDhhNG9jeS1CdGtsbEVqTlR4bDFkcl93dmlYc20tanlyYi1xd3N2QVUyMi02OEk5cDlIQm5uZ1dRVVoySU0w?oc=5"
+    },
+    {
+      "id": "news-11wzyqx",
+      "kind": "news",
+      "date": "2026-12-06",
+      "isoDate": "2026-12-06T12:29:59.000Z",
+      "description": "Harvard/Harris Releases First Post-Midterm Poll — and It’s Bad for Republicans - Center for Immigration Studies (Center for Immigration Studies, 2026-12-06. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Center for Immigration Studies",
+      "axis": "Other",
+      "tags": [
+        "Center for Immigration Studies",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Center for Immigration Studies",
+      "source": "Center for Immigration Studies",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVDZILXR5Vks2UmNwR0doTkpFV0xPb01Ucm9ZTGpxQThzV0pkREhNU193ZVI3X2tUTURGQmpHUWphVENCaUxublBOVjg5Qi1vcklILXoyVWNKbXBjMUdFdlFBd3pHbzZNcDlNU3RJaDhyS19tdGxSUDJSTVhYakk1OGp4MmJSb0VRaGRkQmg0YWpHSll6Slhj?oc=5"
+    },
+    {
+      "id": "news-husl96",
+      "kind": "news",
+      "date": "2026-12-06",
+      "isoDate": "2026-12-06T12:25:35.000Z",
+      "description": "​Democratic leader Chuck Schumer to retire at the end of 2028 (NPR, 2026-12-06. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "NPR",
+      "axis": "Other",
+      "tags": [
+        "NPR",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "NPR",
+      "source": "NPR",
+      "sourceUrl": "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028"
+    },
+    {
+      "id": "news-19z20zl",
+      "kind": "news",
+      "date": "2026-12-06",
+      "isoDate": "2026-12-06T12:25:27.000Z",
+      "description": "Schumer to retire in 2028: &#8216;It’s time to pass the torch&#8217; (The Hill, 2026-12-06. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/homenews/senate/6261878-chuck-schumer-announces-retirement/"
+    },
+    {
+      "id": "news-iobb8u",
+      "kind": "news",
+      "date": "2026-12-06",
+      "isoDate": "2026-12-06T12:00:00.000Z",
+      "description": "Hill Republicans are furious Trump wants to thwart a hemp ban. They could shut down the government over it. (Politico, 2026-12-06. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Politico",
+      "axis": "Other",
+      "tags": [
+        "Politico",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Politico",
+      "source": "Politico",
+      "sourceUrl": "https://www.politico.com/news/2026/12/06/hemp-products-ban-shutdown-01194783"
+    },
+    {
+      "id": "news-82fwga",
+      "kind": "news",
+      "date": "2026-12-06",
+      "isoDate": "2026-12-06T11:00:00.000Z",
+      "description": "RFK Jr. to face Democratic probes on measles, donors, vaccine policy (The Hill, 2026-12-06. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/policy/healthcare/6260596-democrats-probe-rfk-hhs/"
     },
     {
       "id": "news-e4je6m",
@@ -180,23 +697,42 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOLXBOc0ZYbC0wdFJnQlV6b2UwWTVxTmVsWkxnM3JIbU4xZ2JjSk4wZURqNHdUTE9sdUZkdjNZdUVIUmpLSFczUm5vU3c2SnRaUnNESms5WlIxSUFhQkxPOWx2bzlDVWZVZUJuRmVUUjBTSkdJdC1YSlFVMHlqTFV2V0dXOA?oc=5"
     },
     {
-      "id": "news-12olopt",
+      "id": "news-1v0z1s8",
       "kind": "news",
       "date": "2026-12-06",
-      "isoDate": "2026-12-06T05:30:21.000Z",
-      "description": "Tracking the 2026 Early Vote: Midterm Election Results - NBC News (NBC News, 2026-12-06. Headline + link only.)",
+      "isoDate": "2026-12-06T10:00:00.000Z",
+      "description": "Beyond Vance and Rubio—A look at the possible 2028 GOP dark horses - Newsweek (Newsweek, 2026-12-06. Headline + link only.)",
       "type": "other",
       "action": "News report",
-      "actor": "NBC News",
+      "actor": "Newsweek",
       "axis": "Other",
       "tags": [
-        "NBC News",
+        "Newsweek",
         "headline"
       ],
       "coordsTier": "unplaced",
-      "locationStr": "NBC News",
-      "source": "NBC News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CNDhGdFFLbHU0dnFMZGZ5T2Z4LVNzYk5Mb0lHNXZhQW56U09sX1RmWmRLZmlvRnQtOHNHUlZlS3NZckF2WHF0LXVZOHROTTBCMnQzbkM2X1JCYkY5RGpwamRubEc4M3lPaFE?oc=5"
+      "locationStr": "Newsweek",
+      "source": "Newsweek",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdFRzVFY0UktVOF9oQXRqV2ZoT3ZPeHctbFpIcjMzdzQ3SGh4RHl4SGRYaGVvaVVHTkRoV3V2bFdPUkNxd3B6ZWZDbWw5dW5jZXItWGN6Mlo4MWd4UnFKNmFJQ01naExzVk0yQkx5LUVGTDBVMnBCZEZ2TnhjRHpLOGowNHEyV3NLcXdOR0lpSmRRRHdNWXhYYmZKaEVEa0xQMHFESTMzZ2I?oc=5"
+    },
+    {
+      "id": "news-1pruufa",
+      "kind": "news",
+      "date": "2026-12-06",
+      "isoDate": "2026-12-06T04:13:00.000Z",
+      "description": "US midterms 2026: live results - The Economist (The Economist, 2026-12-06. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Economist",
+      "axis": "Other",
+      "tags": [
+        "The Economist",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Economist",
+      "source": "The Economist",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5veVBJOU1BQW5yR0p6MVlhaEMxZkZCQnVqNjZQemw4M0VJMEpsdmZnWWdmLW9EbWtyUUhFNjJrNnlWU3R4NGZOLWR6blp6RGlfby1QRzQ3UFlfNGNXNG9raWw2Rm95UXctMkN0UGM1c2FLQnZ3bVJhNnNR?oc=5"
     },
     {
       "id": "news-17kw0rg",
@@ -372,25 +908,6 @@
       "locationStr": "The Hill",
       "source": "The Hill",
       "sourceUrl": "https://thehill.com/homenews/administration/6261530-newsom-trump-death-row-clash/"
-    },
-    {
-      "id": "news-11wzyqx",
-      "kind": "news",
-      "date": "2026-12-05",
-      "isoDate": "2026-12-05T20:15:50.000Z",
-      "description": "Harvard/Harris Releases First Post-Midterm Poll — and It’s Bad for Republicans - Center for Immigration Studies (Center for Immigration Studies, 2026-12-05. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Center for Immigration Studies",
-      "axis": "Other",
-      "tags": [
-        "Center for Immigration Studies",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Center for Immigration Studies",
-      "source": "Center for Immigration Studies",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVDZILXR5Vks2UmNwR0doTkpFV0xPb01Ucm9ZTGpxQThzV0pkREhNU193ZVI3X2tUTURGQmpHUWphVENCaUxublBOVjg5Qi1vcklILXoyVWNKbXBjMUdFdlFBd3pHbzZNcDlNU3RJaDhyS19tdGxSUDJSTVhYakk1OGp4MmJSb0VRaGRkQmg0YWpHSll6Slhj?oc=5"
     },
     {
       "id": "news-wwosdy",
@@ -621,6 +1138,25 @@
       "sourceUrl": "https://thehill.com/opinion/judiciary/6259147-congressional-investigations-legal-risk/"
     },
     {
+      "id": "news-7whiqb",
+      "kind": "news",
+      "date": "2026-12-05",
+      "isoDate": "2026-12-05T15:30:47.000Z",
+      "description": "Trump slaps 100% tariff on some pharmaceutical drugs via executive order - ABC News - Breaking News, Latest News and Videos (ABC News - Breaking News, Latest News and Videos, 2026-12-05. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "ABC News - Breaking News, Latest News and Videos",
+      "axis": "Other",
+      "tags": [
+        "ABC News - Breaking News, Latest News and Videos",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "ABC News - Breaking News, Latest News and Videos",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVHNjYmZWRzV1Rno1QnBJdlAxR1Jjd1dGLTdTRHlUQnRUQmpCOUFJSDc0cFdCSy1heGE1SUc5R1k3WWJkZGFKZ01vYUQyaTM0bzgxSWJ5R2RVYjdQNjU2NjhVZ2lUZGtUM1Ffa0RQRjFPb2tvOFFCVXN1M1pPUnN1UTYwZVlWdXZWSkppX014QkJPQ0U4VDAzMzJGYnlKRURCemFWMVd6SVZTVGfSAbABQVVfeXFMT3pWWlhKeVJ4NHJNZ3Y4TWNzT0RTYi1UajFQcnJlVDUxLWpOY0N4bTFNWVlRaDVnRjYxaS1tMVVMNkZUYlhmTFJlT1BvSmpEMWVvelhIRXhIeUQtS0d2V2NlZ3ZLTXFpYXlDT0VPQkRLRjA5eXNKZnlzSGRrajJUeEtUUWRYNnhlRHVXYldaU3NBdG1VTVBqcXRtY3ViMHQ1MjJzVlhIRzNFNHhUeVI3dWI?oc=5"
+    },
+    {
       "id": "news-c2m65k",
       "kind": "news",
       "date": "2026-12-05",
@@ -657,25 +1193,6 @@
       "locationStr": "The Hill",
       "source": "The Hill",
       "sourceUrl": "https://thehill.com/homenews/administration/6261238-katie-zacharia-mike-waltz-press-secretary/"
-    },
-    {
-      "id": "news-1pruufa",
-      "kind": "news",
-      "date": "2026-12-05",
-      "isoDate": "2026-12-05T15:07:00.000Z",
-      "description": "US midterms 2026: live results - The Economist (The Economist, 2026-12-05. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Economist",
-      "axis": "Other",
-      "tags": [
-        "The Economist",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Economist",
-      "source": "The Economist",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5veVBJOU1BQW5yR0p6MVlhaEMxZkZCQnVqNjZQemw4M0VJMEpsdmZnWWdmLW9EbWtyUUhFNjJrNnlWU3R4NGZOLWR6blp6RGlfby1QRzQ3UFlfNGNXNG9raWw2Rm95UXctMkN0UGM1c2FLQnZ3bVJhNnNR?oc=5"
     },
     {
       "id": "news-1cpkf6v",
@@ -885,6 +1402,25 @@
       "locationStr": "Newsweek",
       "source": "Newsweek",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTHZHNWZzOW5LU2ZDdEFpbWFEZFNWVk9TSHJncmtJWFlSci13d2pmdHVlS1FwZVJHczM0MEFFbmV2aXJOc0FtOGh4em9scXlvWURPS1dWQXpvNnhya1hycnhNcWFRTHctSEtGMXVlTm5ZaEtQTDBPRmVhbTRVVG5COVlyY0RDNEZ3?oc=5"
+    },
+    {
+      "id": "news-1f8qgum",
+      "kind": "news",
+      "date": "2026-12-05",
+      "isoDate": "2026-12-05T08:00:00.000Z",
+      "description": "2026 Texas Midterm Election Results - AP News (AP News, 2026-12-05. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "AP News",
+      "axis": "Other",
+      "tags": [
+        "AP News",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "AP News",
+      "source": "AP News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01ekZMQkpEN0tQTUl1N0o5UXBMWXVSWHV4aG1ZYnNuT2lCRllyUlhTV3JmeHdaMnY1d3lQZ0xsR1Q0LXhmNlNKTUdxeVhrMWgtZXlwRTQtQXZQbExjUUZENXFId3Z0dy1O?oc=5"
     },
     {
       "id": "news-7828ro",
@@ -1902,6 +2438,25 @@
       "sourceUrl": "https://thehill.com/regulation/court-battles/6259760-judge-reverses-kennedy-center-closure/"
     },
     {
+      "id": "news-7gvaa3",
+      "kind": "news",
+      "date": "2026-12-04",
+      "isoDate": "2026-12-04T17:45:00.000Z",
+      "description": "Federal judge rules Kennedy Center can close for renovations, lifting block - The Hill (The Hill, 2026-12-04. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVzVUSERzb2NGRV9uYXJjVXQ4cXpuT0RfQS1HdDI0Rmc0a011akJSWGY2RTlkVkx6TVkyUk9Xb05raEVZUzZWU3ZkcVh6QnJGQ0x3VXFocF9IZl93U1FzTUxjRXliWFFjUlRVRFBIaW93SlZ6dlR5WGpHQXRrcHpuNjRiSWNDaHNlS2RvcFZLZVJJbzBkb3fSAZsBQVVfeXFMUENnNUl6cGpYUzdXeG1kTENKVUswWllwaWc1MkhmUWI5Uzd0dktTM3Y0b3BiU2Q2aWcydnJTUi1JdHFEa0hnZ0M3OGstQXhSQ1loQWk3X3pCbExmMm5KZ3oyMF9ZYTBmMU5KekwxMDg1S0FPdTRWRTk3N0hDWTFrVWpET3N2M3FCZXJMNVhSNTNuUUlKUWZqdVBPeDA?oc=5"
+    },
+    {
       "id": "news-1j0ojy",
       "kind": "news",
       "date": "2026-12-04",
@@ -2438,6 +2993,25 @@
       "sourceUrl": "https://thehill.com/homenews/administration/6259198-donald-trump-jensen-huang-support-senate-nvidia-hearing/"
     },
     {
+      "id": "news-1xeh4io",
+      "kind": "news",
+      "date": "2026-12-04",
+      "isoDate": "2026-12-04T14:31:00.000Z",
+      "description": "The Midterms Aren't Quite Over. Here's What's Still Undecided - U.S. News & World Report (U.S. News &amp; World Report, 2026-12-04. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "U.S. News &amp; World Report",
+      "axis": "Other",
+      "tags": [
+        "U.S. News &amp; World Report",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "U.S. News &amp; World Report",
+      "source": "U.S. News &amp; World Report",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPLW5BR0ZRSmpRNGk5eUdWeGpXNllKcUlidGtGUEdlNzRxemV6WHFCRWpqVUFMMWZDMWpLU2FhVG4tQmozc3YtZnhHSEJuMDhtUVo3eWhxbl9VZUdOLVllYVpteWhfYlVRUlgzMS1UdTZFS1VVNFhreThtSTJyOWtpWjBLZDlnTjBBVjZpLW1DRUpKMkMxTEktVGZ3VVJ3MVNYclhRSFJR?oc=5"
+    },
+    {
       "id": "news-63ovt5",
       "kind": "news",
       "date": "2026-12-04",
@@ -2788,6 +3362,25 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLUJfdlZUN3NXaDdqNk4xQlliZDU3YU5JNy1YTHNLWUpSelpXeGhLU0ZQc3Rub1F4OWxsZWVGaUJJcTJjWWxFWG9oY3c0NkRGTEE4YmN5M3VnT2h6VHgtQVhvZ1N4RUp6QWczMkNfU3RaWnJtV3NSeGhaLUpXSHh3SGNtRWJoWlVIWUMyai1DYVZWZGtlMlZUaW9MSm5EUQ?oc=5"
     },
     {
+      "id": "news-ujnmqo",
+      "kind": "news",
+      "date": "2026-12-04",
+      "isoDate": "2026-12-04T10:19:00.000Z",
+      "description": "Second federal judge blocks Trump's proposed memorial arch, adding another barrier to the project - WCVB (WCVB, 2026-12-04. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "WCVB",
+      "axis": "Other",
+      "tags": [
+        "WCVB",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "WCVB",
+      "source": "WCVB",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPU0NIM2hmcTFYY3FkTDFDeWF5ejBpbW1ZUldENlNobzg4Z0VzSy1Dd3BsU2swVmZNSXdTYW95UGFzTmRIYTZWODVobVAtN084ZmZyd3ctV2x0VmVuRVFsMDNyRzV2b1gxMDZnTlVrSWZKX0tzSmdNdEdkU056OEZDc0NDcl91QVJITEE?oc=5"
+    },
+    {
       "id": "news-1wgsnfb",
       "kind": "news",
       "date": "2026-12-04",
@@ -2942,25 +3535,6 @@
       "locationStr": "AP News",
       "source": "AP News",
       "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBXZmpsZ3hhUzB4QUo1cVdmaGFCWTZTR2lhN3NRNzFFZDNaSXI2RGJxYzBwTy1SYVNFZ3VKUFZnMS1RSE9rTG01dkZFY1R4dHNHU2VLUTVCeHJYM1J4d2FBS1g3VGxySklybkZv?oc=5"
-    },
-    {
-      "id": "news-1f8qgum",
-      "kind": "news",
-      "date": "2026-12-04",
-      "isoDate": "2026-12-04T08:00:00.000Z",
-      "description": "2026 Texas Midterm Election Results - AP News (AP News, 2026-12-04. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "AP News",
-      "axis": "Other",
-      "tags": [
-        "AP News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "AP News",
-      "source": "AP News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01ekZMQkpEN0tQTUl1N0o5UXBMWXVSWHV4aG1ZYnNuT2lCRllyUlhTV3JmeHdaMnY1d3lQZ0xsR1Q0LXhmNlNKTUdxeVhrMWgtZXlwRTQtQXZQbExjUUZENXFId3Z0dy1O?oc=5"
     },
     {
       "id": "news-ept8yy",
@@ -3729,637 +4303,6 @@
       "locationStr": "Politico",
       "source": "Politico",
       "sourceUrl": "https://www.politico.com/live-updates/2026/12/03/congress/senate-dem-leadership-elections-01192030"
-    },
-    {
-      "id": "news-1sh0sgd",
-      "kind": "news",
-      "date": "2026-12-03",
-      "isoDate": "2026-12-03T19:27:16.000Z",
-      "description": "📈 How much the polls undershot Democrats in 2026 - Decision Desk HQ | Substack (Decision Desk HQ | Substack, 2026-12-03. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Decision Desk HQ | Substack",
-      "axis": "Other",
-      "tags": [
-        "Decision Desk HQ | Substack",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Decision Desk HQ | Substack",
-      "source": "Decision Desk HQ | Substack",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNVFTZlBCNjV3eE1Ub3lqQmJGY2R4OTlsTkRLTDlRZXBxeDBCZW9yckNMdEM3cUotWVBkbUpFQ3pJbHhiTzhiWkx0YzRRV2I5RERzMlQtRW93WGh6OFBkdEZlMUtrb0VERFZVMnlMZkdhZ3NhcGtPRnZuNUI3d0FTU1B5ZU5fVDVTWFpkMFM1WFBRNjZIWDM2VTlSV192M1oxdHJtMXlKZjlRQW80VXlvVTlfSHFnbEhFMktHOUxSbGx6ZlRhYXVKRlpmVjJ3Nnd6YWdibDN6MV9NQ21wMjhJ?oc=5"
-    },
-    {
-      "id": "news-ldklcq",
-      "kind": "news",
-      "date": "2026-12-03",
-      "isoDate": "2026-12-03T19:17:02.000Z",
-      "description": "What we learned from Nvidia CEO Jensen Huang's Senate testimony (NPR, 2026-12-03. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "NPR",
-      "axis": "Other",
-      "tags": [
-        "NPR",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "NPR",
-      "source": "NPR",
-      "sourceUrl": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony"
-    },
-    {
-      "id": "news-5lcn2r",
-      "kind": "news",
-      "date": "2026-12-03",
-      "isoDate": "2026-12-03T19:10:06.000Z",
-      "description": "Thune: Funding deal needs to be finalized this weekend (Politico, 2026-12-03. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Politico",
-      "axis": "Other",
-      "tags": [
-        "Politico",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Politico",
-      "source": "Politico",
-      "sourceUrl": "https://www.politico.com/live-updates/2026/12/03/congress/thune-funding-deal-weekend-01191977"
-    },
-    {
-      "id": "news-qcqvzf",
-      "kind": "news",
-      "date": "2026-12-03",
-      "isoDate": "2026-12-03T19:00:37.000Z",
-      "description": "Trump’s DOJ tells Supreme Court voting is not a ‘constitutionally protected right’ in dangerous new argument - Democracy Docket (Democracy Docket, 2026-12-03. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Democracy Docket",
-      "axis": "Other",
-      "tags": [
-        "Democracy Docket",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Democracy Docket",
-      "source": "Democracy Docket",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOTlItSFZ2Q003b0E2ZXpmZkRUTTJZRGc1eFFQaWZ4em00ZkxVTnlhRzkxbFpQUE44bWltTFBQX3VyMjlhbXl4LVJQeUNXVnk2bU1DdURkNXdNOXZBOG1Da2pPQjVBdlA3OG1icG1mY1VSZENkS3Y4QlU3TnMtUnc1TFNWWmJTeGFodzRQQl8xc2xLVEwxdWxWaEZFZi1wYkZGb3libmFKbEV6c2k4OGpCRHlmSGpMMlU0dF9yQzEtdjFCQ1NGb29IMXFpd1VyUlJCLUU1TWRjLWM0VFhNdTNiN3hhVjE?oc=5"
-    },
-    {
-      "id": "news-5j174e",
-      "kind": "news",
-      "date": "2026-12-03",
-      "isoDate": "2026-12-03T18:41:14.000Z",
-      "description": "GOP senator: Nvidia CEO will need to testify again (Politico, 2026-12-03. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Politico",
-      "axis": "Other",
-      "tags": [
-        "Politico",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Politico",
-      "source": "Politico",
-      "sourceUrl": "https://www.politico.com/live-updates/2026/12/03/congress/round-2-for-jensen-huang-01191886"
-    },
-    {
-      "id": "news-uvq8i",
-      "kind": "news",
-      "date": "2026-12-03",
-      "isoDate": "2026-12-03T18:38:45.000Z",
-      "description": "Wyden lays out his healthcare priorities for the next Congress (The Hill, 2026-12-03. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/homenews/senate/6257357-wyden-healthcare-priorities-senate/"
-    },
-    {
-      "id": "news-2kxvfg",
-      "kind": "news",
-      "date": "2026-12-03",
-      "isoDate": "2026-12-03T18:36:58.000Z",
-      "description": "Senate panel authorizes Lutnick subpoena if he skips hearing (Axios, 2026-12-03. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Axios",
-      "axis": "Other",
-      "tags": [
-        "Axios",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Axios",
-      "source": "Axios",
-      "sourceUrl": "https://www.axios.com/2026/12/03/lutnick-subpoena-nvidia-jensen-huang"
-    },
-    {
-      "id": "news-tp3iu4",
-      "kind": "news",
-      "date": "2026-12-03",
-      "isoDate": "2026-12-03T18:30:00.000Z",
-      "description": "Congress can save gold and silver markets from systemic failure (The Hill, 2026-12-03. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/opinion/finance/6255895-silver-act-bipartisan-bill/"
-    },
-    {
-      "id": "news-od78qd",
-      "kind": "news",
-      "date": "2026-12-03",
-      "isoDate": "2026-12-03T18:29:40.000Z",
-      "description": "Senate Banking panel moves to subpoena Lutnick if he doesn&#8217;t appear for hearing (The Hill, 2026-12-03. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/homenews/senate/6257476-senate-banking-subpoena-howard-lutnick/"
-    },
-    {
-      "id": "news-13u0w8x",
-      "kind": "news",
-      "date": "2026-12-03",
-      "isoDate": "2026-12-03T18:28:39.000Z",
-      "description": "Senate panel votes to authorize subpoena for Howard Lutnick (Politico, 2026-12-03. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Politico",
-      "axis": "Other",
-      "tags": [
-        "Politico",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Politico",
-      "source": "Politico",
-      "sourceUrl": "https://www.politico.com/live-updates/2026/12/03/congress/senate-banking-subpoena-howard-lutnick-01191910"
-    },
-    {
-      "id": "news-17ea141",
-      "kind": "news",
-      "date": "2026-12-03",
-      "isoDate": "2026-12-03T18:25:17.000Z",
-      "description": "Ted Cruz: Vance is not Trump heir apparent; GOP preparing for &#8216;new chapter&#8217; (The Hill, 2026-12-03. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/homenews/senate/6257472-cruz-challenges-vance-2028/"
-    },
-    {
-      "id": "news-1fbmmlo",
-      "kind": "news",
-      "date": "2026-12-03",
-      "isoDate": "2026-12-03T18:20:22.000Z",
-      "description": "Watch: Trump to sign sweeping bipartisan energy permitting bill (The Hill, 2026-12-03. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/homenews/administration/6257071-watch-live-donald-trump-interior-department-bipartisan-permitting-reform-bill/"
-    },
-    {
-      "id": "news-1vdk0ry",
-      "kind": "news",
-      "date": "2026-12-03",
-      "isoDate": "2026-12-03T18:19:00.000Z",
-      "description": "Ron DeSantis missing from top tier in 2028 GOP presidential poll - Tallahassee Democrat (Tallahassee Democrat, 2026-12-03. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Tallahassee Democrat",
-      "axis": "Other",
-      "tags": [
-        "Tallahassee Democrat",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Tallahassee Democrat",
-      "source": "Tallahassee Democrat",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQTUzcV9xdWZ1SlpKS05iYWNJbURNY1V6Yk1BT1FvWl90OE1jczJ2dlhINmYyemNPalhXNE4wM1FxdnlPdm0xYnVYTXZROUVUSEdJbEwyTTR5NWd2YVNHRFRPLURhTEtCeHdxeDlfdjNEYXVEeGxubFNqWmx1bmpQdEw1SzdwYWtEMTBEQjdBaU84bkpjVloyck9UcGNCekdCVDFOUFNWRnZ2VTNOWUdtQ0dsMlhIWHZRMFFTQXlRcWtvZw?oc=5"
-    },
-    {
-      "id": "news-16synf1",
-      "kind": "news",
-      "date": "2026-12-03",
-      "isoDate": "2026-12-03T18:11:46.000Z",
-      "description": "Shameful: Dems will pack Supreme Court if AR-15 ban fails (The Hill, 2026-12-03. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/opinion/robbys-radar/6257433-blumenthal-threatens-court-packing/"
-    },
-    {
-      "id": "news-adn0lm",
-      "kind": "news",
-      "date": "2026-12-03",
-      "isoDate": "2026-12-03T18:05:09.000Z",
-      "description": "Slotkin spokesperson rebuts Stevens on Van Hollen vote: &#8216;This is false&#8217; (The Hill, 2026-12-03. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/homenews/senate/6257359-slotkin-stevens-senate-leadership-vote/"
-    },
-    {
-      "id": "news-4d9ysu",
-      "kind": "news",
-      "date": "2026-12-03",
-      "isoDate": "2026-12-03T18:00:00.000Z",
-      "description": "What Republicans can learn from the midterms on energy policy (The Hill, 2026-12-03. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/opinion/energy-environment/6255864-all-of-the-above-energy-future/"
-    },
-    {
-      "id": "news-nxelz8",
-      "kind": "news",
-      "date": "2026-12-03",
-      "isoDate": "2026-12-03T17:48:52.000Z",
-      "description": "Donald Trump and Hakeem Jeffries speak for the first time since Election Day (Politico, 2026-12-03. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Politico",
-      "axis": "Other",
-      "tags": [
-        "Politico",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Politico",
-      "source": "Politico",
-      "sourceUrl": "https://www.politico.com/live-updates/2026/12/03/congress/trump-jeffries-talk-01191731"
-    },
-    {
-      "id": "news-1h5x08f",
-      "kind": "news",
-      "date": "2026-12-03",
-      "isoDate": "2026-12-03T17:45:00.000Z",
-      "description": "Federal judge halts construction on proposed ICE detention center in eastern Colorado - CBS News (CBS News, 2026-12-03. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "CBS News",
-      "axis": "Other",
-      "tags": [
-        "CBS News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "CBS News",
-      "source": "CBS News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaGxaVURXY0JGVXZUZ3lub0x4YW1maHFzX1h5UUVRdU91QkV5MFN6MUd3MXY0TGN3S21mc0VVQThkcUFCbWNfaHZ0U180SkNUcFUxQmQtNlN4VVFLVUQ1dHRyb2hlY3J6SVRjZXZyYk5qZFFOWGV1enFMSWhwTllDWWpKQ1llQUlOTkNRRWVhc05UOW82WWN4VUdLVXdybTlMdW16VDJlRUlzZ2hpc01jNTZkNFBmZGU3N2c?oc=5"
-    },
-    {
-      "id": "news-1b2ihov",
-      "kind": "news",
-      "date": "2026-12-03",
-      "isoDate": "2026-12-03T17:44:28.000Z",
-      "description": "Senators look to subpoena Nvidia board (Politico, 2026-12-03. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Politico",
-      "axis": "Other",
-      "tags": [
-        "Politico",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Politico",
-      "source": "Politico",
-      "sourceUrl": "https://www.politico.com/live-updates/2026/12/03/congress/senate-looks-to-subpoena-nvidia-board-01191679"
-    },
-    {
-      "id": "news-rdo2yd",
-      "kind": "news",
-      "date": "2026-12-03",
-      "isoDate": "2026-12-03T17:40:00.000Z",
-      "description": "Congress has one more chance to make healthcare more affordable (The Hill, 2026-12-03. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/opinion/healthcare/6255693-patients-deserve-price-tags-act/"
-    },
-    {
-      "id": "news-3z3fhp",
-      "kind": "news",
-      "date": "2026-12-03",
-      "isoDate": "2026-12-03T17:35:22.000Z",
-      "description": "Trump again argues he should have won Nobel Prize in remarks on committee chief&#8217;s departure (The Hill, 2026-12-03. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/homenews/administration/6257110-trump-nobel-peace-prize-politics/"
-    },
-    {
-      "id": "news-kiknl8",
-      "kind": "news",
-      "date": "2026-12-03",
-      "isoDate": "2026-12-03T16:55:15.000Z",
-      "description": "Trump urges fast congressional investigation on Nvidia (Politico, 2026-12-03. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Politico",
-      "axis": "Other",
-      "tags": [
-        "Politico",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Politico",
-      "source": "Politico",
-      "sourceUrl": "https://www.politico.com/live-updates/2026/12/03/congress/trump-has-eyes-on-huang-01191467"
-    },
-    {
-      "id": "news-kxdl7m",
-      "kind": "news",
-      "date": "2026-12-03",
-      "isoDate": "2026-12-03T16:53:15.000Z",
-      "description": "House Republicans say Save Our Bacon push could tank farm bill talks (Politico, 2026-12-03. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Politico",
-      "axis": "Other",
-      "tags": [
-        "Politico",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Politico",
-      "source": "Politico",
-      "sourceUrl": "https://www.politico.com/live-updates/2026/12/03/congress/republicans-bacon-farm-bill-01191325"
-    },
-    {
-      "id": "news-x69u51",
-      "kind": "news",
-      "date": "2026-12-03",
-      "isoDate": "2026-12-03T16:32:44.000Z",
-      "description": "Huang details Vance’s role as a go-between on his return to Nvidia (Politico, 2026-12-03. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Politico",
-      "axis": "Other",
-      "tags": [
-        "Politico",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Politico",
-      "source": "Politico",
-      "sourceUrl": "https://www.politico.com/live-updates/2026/12/03/congress/vance-huang-nvidia-return-01191330"
-    },
-    {
-      "id": "news-9ud4lb",
-      "kind": "news",
-      "date": "2026-12-03",
-      "isoDate": "2026-12-03T16:30:18.000Z",
-      "description": "House Democratic leaders on AI huddle with Jeffries (Politico, 2026-12-03. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Politico",
-      "axis": "Other",
-      "tags": [
-        "Politico",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Politico",
-      "source": "Politico",
-      "sourceUrl": "https://www.politico.com/live-updates/2026/12/03/congress/dem-ai-leaders-huddle-with-jeffries-01191386"
-    },
-    {
-      "id": "news-1z0abaa",
-      "kind": "news",
-      "date": "2026-12-03",
-      "isoDate": "2026-12-03T15:45:26.000Z",
-      "description": "Scott endorses chip measures for year-end defense bill (Politico, 2026-12-03. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Politico",
-      "axis": "Other",
-      "tags": [
-        "Politico",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Politico",
-      "source": "Politico",
-      "sourceUrl": "https://www.politico.com/live-updates/2026/12/03/congress/scott-endorses-chip-measures-for-year-end-defense-bill-01191224"
-    },
-    {
-      "id": "news-1e44985",
-      "kind": "news",
-      "date": "2026-12-03",
-      "isoDate": "2026-12-03T15:11:50.000Z",
-      "description": "Cotton pledges to push Nvidia probe even if it implicates Trump administration (Politico, 2026-12-03. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Politico",
-      "axis": "Other",
-      "tags": [
-        "Politico",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Politico",
-      "source": "Politico",
-      "sourceUrl": "https://www.politico.com/live-updates/2026/12/03/congress/cotton-pledges-to-push-nvidia-probe-even-if-it-implicates-trump-administration-01191050"
-    },
-    {
-      "id": "news-5kf5jn",
-      "kind": "news",
-      "date": "2026-12-03",
-      "isoDate": "2026-12-03T14:29:04.000Z",
-      "description": "Did Prediction Markets Call the 2026 Midterms? 501 Races Checked - USA Today (USA Today, 2026-12-03. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "USA Today",
-      "axis": "Other",
-      "tags": [
-        "USA Today",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "USA Today",
-      "source": "USA Today",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeXE1NmZDVC00UzBlUzhMOU9wS1dlcmprYTl6WHc1SkVHNGhBZkN6R0dhRndyNmN1aDZjcUJ4UHBFVld6R2lwbzhKUUpoM2tlWEhIWnNGbVAwODdDVnVyQTdCUXREY0JJMXJoOGNpY0o0VFdsVlNwNFk4ajZTZXBPT2lGU0Z2XzNJTWlCVDk1Z1I5QXhYOVZjejEtd2wtSU41R3FpMDhLUHJfVlNrSVJ0QkY0WjRIZw?oc=5"
-    },
-    {
-      "id": "news-lwf409",
-      "kind": "news",
-      "date": "2026-12-03",
-      "isoDate": "2026-12-03T13:30:00.000Z",
-      "description": "5 questions Kamala Harris must ask herself on the road to 2028 - The Hill (The Hill, 2026-12-03. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU2dQODRrY0g5aVROYm5nT1VoaDU0elM3NERFNDY5U1kwRUI3VUxpMXR3QTJsVThxYldmVHFlZXUwZ2c5cHYycS1hZGQwamMyMTV3RjVxWWE3SGs0VDg5NjVFY1FzUE9LaUFEdG5PblBWMDI0cGhsTzVJcW93eC1yR241Nl9UVGVxYWh4Tk9mUjAwTWtCanc3OE1xWmtpUUxKOF9IQzJVMzdPRlXSAbABQVVfeXFMTXVwZ2NhcXdXSjFvOHNLNEk2R285NFNOQnB1bTl1QTh2cDhGNFlqc05UOFdlaHYwdUNuS20ya2xIVVh5THpleG9MT3Z2Mm9IRGp2dXFqV3JUakoxdE5NbzNTUTVJQUc0ZkF4ZGl6SjdmVUNBUm5NS0pxMV9iWW1CcmJ4UHN4ZF9BUFZjS24zRHY1UzA4M0ZmUmpoSk9Rc01fRVMtYm40Q1k0TmItMXZ6aEQ?oc=5"
-    },
-    {
-      "id": "news-1g8rgzb",
-      "kind": "news",
-      "date": "2026-12-03",
-      "isoDate": "2026-12-03T13:05:00.000Z",
-      "description": "Jensen Huang takes his Senate hot seat (Politico, 2026-12-03. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Politico",
-      "axis": "Other",
-      "tags": [
-        "Politico",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Politico",
-      "source": "Politico",
-      "sourceUrl": "https://www.politico.com/live-updates/2026/12/03/congress/huang-faces-the-music-01190850"
-    },
-    {
-      "id": "news-9m2pon",
-      "kind": "news",
-      "date": "2026-12-03",
-      "isoDate": "2026-12-03T12:24:02.000Z",
-      "description": "SCOTUS skeptical in gun case. And, Nolan Wells' parents discuss fight for answers (NPR, 2026-12-03. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "NPR",
-      "axis": "Other",
-      "tags": [
-        "NPR",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "NPR",
-      "source": "NPR",
-      "sourceUrl": "https://www.npr.org/2026/12/03/g-s1-156758/up-first-newsletter-ar-15-scotus-faa-duffy-jensen-huang-nolan-wells"
-    },
-    {
-      "id": "news-1aa78ao",
-      "kind": "news",
-      "date": "2026-12-03",
-      "isoDate": "2026-12-03T11:13:00.000Z",
-      "description": "Potential 2028 presidential front-runners lead in new primary poll - USA Today (USA Today, 2026-12-03. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "USA Today",
-      "axis": "Other",
-      "tags": [
-        "USA Today",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "USA Today",
-      "source": "USA Today",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTHo0ZU8yZHp5N2d0UTAwb3FZOUctdG9PZ1o0WU01VlBvNWxxaXFWdUlLS0FvTVJ1ajMtUXRITUNJY1E4Q05PWTIxcGdOczNIeVQ2dXFmWWxGeDhGUHhPeHEwR0o4ZkkteENRcmZrMkZDX09rOUpXdE9GQUhjZEliRFlKaklXQmZkTWhxWGdYSE1Ua1hqV3BqSWY1eEhnZTlFSXNtS3FYV05qbXVMSmtfRGxPT19UY2h5REZoYkFzZG40OFBYZHc?oc=5"
-    },
-    {
-      "id": "news-2wege4",
-      "kind": "news",
-      "date": "2026-12-03",
-      "isoDate": "2026-12-03T11:00:00.000Z",
-      "description": "Republican Sen. Tom Cotton leaves door open for 2028 presidential run — as he talks up ‘fantastic’ potential rival - New York Post (New York Post, 2026-12-03. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "New York Post",
-      "axis": "Other",
-      "tags": [
-        "New York Post",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "New York",
-      "source": "New York Post",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPalZ4RXlyOGtBRWF1a3pCMXE0YzlDdUZJNzZrUTBWNnZVN09tU1YzTUJzUkNkMmxxUWdzRm1HdXhCdFY1d1BGdXhEM1NNQ085WjVyOC16Q2VuTkRRX2pmaHRjckxfMDJBSW5iRkJkSlN5QTRPeWdtZVJFWUlDUDhZdHlJT0VCRGhsazBKNTk1R0ZEZGZ1Qi1Hc3ozaHBFVnM2bVRENjFfOVZCY2NyLTZQZmlDOHJqcjdNdDFSaTBhaHBIcXU3ZGd1WURjYkZaVEdRQ2o4ajFOa05CeTNVZjBud0Vn?oc=5",
-      "lat": 40.71,
-      "lng": -74,
-      "coordsNote": "Headline gazetteer match: \"New York\" (city); verify via source article."
     }
   ]
 }
