@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "myanmar",
-  "collectedAt": "2026-12-07T10:34:54.038Z",
+  "collectedAt": "2026-12-08T00:05:26.923Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 0
+      "count": 17
     },
     {
       "id": "irrawaddy",
@@ -54,9 +54,9 @@
     {
       "id": "gnews-rakhine",
       "url": "https://news.google.com/rss/search?q=Rakhine%20Arakan%20Army&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-rakhine request failed with HTTP 429"
     },
     {
       "id": "reliefweb",
@@ -66,8 +66,624 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 141,
+  "count": 147,
   "events": [
+    {
+      "id": "news-baegbu",
+      "kind": "news",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T23:40:00.000Z",
+      "description": "Why rights groups are condemning Malaysia's Myanmar deportations | DW News - Modern Ghana (Modern Ghana, 2026-12-07. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Modern Ghana",
+      "axis": "Other",
+      "tags": [
+        "Modern Ghana",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Modern Ghana",
+      "source": "Modern Ghana",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jTU1BYkF4SWdHRTd3WDY0amkzWl9TLVBxanpTeng1LTNYM0NzOEU0VE9ibHR2SVhtaTV5WlZhYkJrdXZqbVRCOWs1RHdMSjZsOVpLZzBVS2ZiZU8xOEHSAVxBVV95cUxPM0w1Y19udjdNV3Jid0JYNW9Dclk3aGlpTUlZbzl5ZUt3TUVzYVNkNFhaYS1QSzZwMVNXRkRwZ1B4QmthVXVxVlBXc3pTaWFHVFhQSWdhTzBDaS1RZw?oc=5"
+    },
+    {
+      "id": "news-hjy0yz",
+      "kind": "news",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T23:39:43.000Z",
+      "description": "UN Human Rights Council adopts call for Myanmar to comply with ICJ genocide ruling (DVB English, 2026-12-07. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "DVB English",
+      "axis": "Other",
+      "tags": [
+        "DVB English",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "DVB English",
+      "source": "DVB English",
+      "sourceUrl": "https://english.dvb.no/un-human-rights-council-adopts-call-for-myanmar-to-comply-with-icj-genocide-ruling/"
+    },
+    {
+      "id": "news-bablww",
+      "kind": "news",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T23:37:00.000Z",
+      "description": "Thailand sends ‘protest’ letter to Myanmar after teen injured; Malaysia returns another 1,400 refugees (DVB English, 2026-12-07. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "DVB English",
+      "axis": "Other",
+      "tags": [
+        "DVB English",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "DVB English",
+      "source": "DVB English",
+      "sourceUrl": "https://english.dvb.no/thailand-sends-protest-letter-to-myanmar-after-teen-injured-malaysia-returns-another-1400-refugees/"
+    },
+    {
+      "id": "news-wptvo4",
+      "kind": "news",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T23:25:00.000Z",
+      "description": "Myanmar keeps its voice at UN but will diaspora be heard in US? (DVB English, 2026-12-07. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "DVB English",
+      "axis": "Other",
+      "tags": [
+        "DVB English",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "DVB English",
+      "source": "DVB English",
+      "sourceUrl": "https://english.dvb.no/myanmar-keeps-its-voice-at-un-but-will-diaspora-be-heard-in-us/"
+    },
+    {
+      "id": "news-1nkrlsv",
+      "kind": "news",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T23:00:00.000Z",
+      "description": "ASEAN members break ranks on Myanmar - East Asia Forum (East Asia Forum, 2026-12-07. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "East Asia Forum",
+      "axis": "Other",
+      "tags": [
+        "East Asia Forum",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "East Asia Forum",
+      "source": "East Asia Forum",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5mSU01eGZLOWZjUFB6cnk4Z1JsV1FvWWVzaHB4ZjRIaEZSRzh6Z1YzMDZBcGZ0RUlNMWk0QkpLUVhUWk05QmpIbGhFSUlReVlSdE05TjJ2M1cyd0dXaEhsclpHcXNPSGpPSkN0aEY3UlpWVUlvU2FjcFNJUzVCUG8?oc=5"
+    },
+    {
+      "id": "news-1q03lqh",
+      "kind": "news",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T22:53:25.000Z",
+      "description": "Today's top news: Afghanistan, Myanmar, Libya, Mediation - DPPA (DPPA, 2026-12-07. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "DPPA",
+      "axis": "Other",
+      "tags": [
+        "DPPA",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "DPPA",
+      "source": "DPPA",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbDZweWg2MndGeU04eC15Q1otMmZxLVhMRHZuZS1JQUNMNGd6c2FycTd0anZQVGdtNWItY2NjQzIwM1lJRmNVaW51NUFoNFZ3WUd0ZXc4Z29PS0ZVNktGZ1FGVXNhSnUzTWFwZmNUc0VvSV91Tm9LVVY3d0RqeG1MWmtpcUMtZw?oc=5"
+    },
+    {
+      "id": "news-q8qbj0",
+      "kind": "news",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T22:09:58.000Z",
+      "description": "Malaysia Transfers 1,450 Myanmar Detainees Home in Second Repatriation Op. - اسلام تايمز (اسلام تايمز, 2026-12-07. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "اسلام تايمز",
+      "axis": "Other",
+      "tags": [
+        "اسلام تايمز",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "اسلام تايمز",
+      "source": "اسلام تايمز",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORmtVZE4yaTYyaW5CeUdmeXpNcjg1dm9KZHpZVWxIRV9BSnlrX0RXMnA0YnNNTWQxMXZaTHJjekptTTZlQ2t4cVEySzVJaktfZTZ5M0o1VmhRU3FJMUJuTGdlNTM3Z19CaUpCS05MWEl4dm9QMzFxTFBhTnFOdlJtNl9ob2JfcmhseHZMa1RrWTFoRnlwY25WZ3hYczlMeUJiRE1PdFR4T0FBV09waEpTWjFrVXJvVG8?oc=5"
+    },
+    {
+      "id": "news-1rf8oml",
+      "kind": "news",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T20:45:10.000Z",
+      "description": "DW News. . Malaysian authorities brought over 1,400 Myanmar nationals to a naval port where they boarded Myanmar naval vessels to be repatriated. It's the second of several efforts that will return over 6,000 undocumented migrants to Myanmar, officials said. #dwnews - Facebook (Facebook, 2026-12-07. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Facebook",
+      "axis": "Other",
+      "tags": [
+        "Facebook",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Facebook",
+      "source": "Facebook",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUzU5d2x5OHB6YndtUnJhOFBINExPYU4xQU1aTFdwREE4SEloTzMzc2xGNjN2VE5HR0lPVzNwT0JpeDN0cjRsdUstUEp2UnlGSkpQMUtQaEZZZU9VdkYwc0hRcHlPSW9qLXdNbHlqakQ4c1Q4a1V2TTdEUm9tejZnbzdDN2s5aEVMNVZZTk9fNTZhQmUweEw0MnM3ejJ3dEpPNmIyWnVWRUtVU1diUUFiSzlHLVFRUElNYVpGRmJrTWlvRkVkRjZwOUduUG5hSlBvQmFmb3E4ZEE2Mk84aGlWSQ?oc=5"
+    },
+    {
+      "id": "news-1s06nwy",
+      "kind": "news",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T20:18:40.000Z",
+      "description": "Malaysia starts second round of refugee returns to Myanmar - DW.com (DW.com, 2026-12-07. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "DW.com",
+      "axis": "Other",
+      "tags": [
+        "DW.com",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "DW.com",
+      "source": "DW.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSnpUdnp4eDhLZEhWWnktRFpFTXRWR3IxcXNqWkx1Mzh6MmxvNXhhbTcyeTctbVM0aW5Bb1NRdjZKTl91TTh0OC1FOERVRTVsTTBDNVYySHZsYWtTZmxkYUFVeWhMT1hUcnpaVFlyWmV5RC16OFVNVTFJTm9xQXl2Z3hQNWpDWlc3VDFSSlNyc3BDY3JQc0VXU29Eaw?oc=5"
+    },
+    {
+      "id": "news-rx5hzm",
+      "kind": "news",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T18:58:30.000Z",
+      "description": "U.N. Human Rights Council adopts call for Myanmar to comply with ICJ genocide ruling - Los Angeles Times (Los Angeles Times, 2026-12-07. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Los Angeles Times",
+      "axis": "Other",
+      "tags": [
+        "Los Angeles Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Los Angeles Times",
+      "source": "Los Angeles Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPeVZyMTBNVWhIMUlfcmVwbzFiWXFPeVFWYk9qVklEQnlLZ0xxY3hjQk15NWVOemdHUG9Ea0Vnd0hpbVh2SWlXOGZLNk1mcFRTWndHUTlTYnIxcmk5VTNnRTVnUlZNbHRmZURhWVA5RjdxUE5pTjduMW5XRFZucnBidGZKRTBmTEtMRzVFamFYSHpiNDZrNThqMWtFR2hCdUI3aGhRbWJxZzJCTWZTWG4tbHRFX04wejYxSVZjUFFkcUV5eTBtTEcxc0M0c3ZQcENhUTNB?oc=5"
+    },
+    {
+      "id": "news-1fkax0t",
+      "kind": "news",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T18:58:10.000Z",
+      "description": "Malaysia starts second round of repatriations to Myanmar - Daily Tribune (Daily Tribune, 2026-12-07. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Daily Tribune",
+      "axis": "Other",
+      "tags": [
+        "Daily Tribune",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Daily Tribune",
+      "source": "Daily Tribune",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX1o3d1RMZTdnNXdmY3JIdFhMdDlreGh6dy1mRnVMWVgxR0FPdS1NMzQ0Q1ZyVkItd2JUX0RoMEprbC1mTWFjWF9hOExxR20zS2FxMF9lVFktekk2TEV3TDdhZTJtdk12RHAwZnpBNDlxY2xuMkdoX3RFaFdJc3BjTW1HM3RneWJ6MWtxSTVnYTR6cktO?oc=5"
+    },
+    {
+      "id": "news-shheho",
+      "kind": "news",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T18:54:20.000Z",
+      "description": "China and Russia defend Myanmar’s military as UN debates genocide ruling - Myanmar Now (Myanmar Now, 2026-12-07. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Myanmar Now",
+      "axis": "Other",
+      "tags": [
+        "Myanmar Now",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Myanmar Now",
+      "source": "Myanmar Now",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOakpjZV9TSUlnQ2pBeGZLY0U1QVNPYlNNYlp3eGJON0Y3VlRmSFphekFLaEttTmRTcjdzRlpoc3ByWnY1bFp2UHNnQk8tRVhvN3BWZ3BMNEtjbjRPYVNDMURxUFVJUGZiQzcxZnIwcEJKaDF5OHlEU2VnMWJsbnVab2tWLTV6OEtzZnFyNzl3a09hZW4xZ0N5X0lYTTEtaE5ETThIVlRoaw?oc=5"
+    },
+    {
+      "id": "news-aaepek",
+      "kind": "news",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T18:38:53.000Z",
+      "description": "Human Rights Council Calls on Myanmar to Fully Comply with the International Court of Justice’s Judgement on Justice and Accountability for Rohingya Muslims and Other Minorities in Myanmar - ohchr (ohchr, 2026-12-07. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "ohchr",
+      "axis": "Other",
+      "tags": [
+        "ohchr",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Myanmar",
+      "source": "ohchr",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQT3ZoT0FheU9felUtaGhXQzAyQVlUZGRGUWVNWnMta0Zlbkh4RTZFNzhzWGhBajl1UHFWQ0R0cUxNeHNyNktHZHZQcVVlZFJ4UHRPVEIwM3JCd2JHU1RfV0FZNndBSzB5U29oSlFHMXhNLTh1MzJZcEc2U0VKblRpYmthMmpxNFpoOXFvcXY4VXJkYkFndzFwWHpfQkhDZFZVMFFiQy1zOXZyM09DMlN0d0FiSmFuXzFTWHc?oc=5",
+      "lat": 17.17505,
+      "lng": 95.99997,
+      "coordsNote": "OSM geocode: matched \"Myanmar\" → Myanmar; © OpenStreetMap contributors."
+    },
+    {
+      "id": "news-160l17h",
+      "kind": "news",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T18:00:42.000Z",
+      "description": "UN Human Rights Council adopts call for Myanmar to comply with ICJ genocide ruling - WAVY.com (WAVY.com, 2026-12-07. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "WAVY.com",
+      "axis": "Other",
+      "tags": [
+        "WAVY.com",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "WAVY.com",
+      "source": "WAVY.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVVRabTN5cGhNcUNidmYyUWdxRDRMa1hGNFY3WVhzLWlUVWtjTXZENWYyaGtxYUN6Z0NtVWlSLTA3Q0o4Zm1TOFRPR0oyTzZld3NiRjYyWGVDVl9RcDlCSnM2ZG1KQWRaU2lDb0dRYm5ycnBzeV9BUTVqQzRiM2pHeTRMcjBUeXhhZ0R3VjhjZ2tHTmlEOEJXZU03bTNhTnJyZkZXYnFCcW1sVUU2VzA2dk9YVFhMTDQzSkxHNzVBSnFTMk45N0NvUDFZQml4d0hL0gHWAUFVX3lxTE12Xzd6UUVtZkdHWHd3V2RGOW1RSElkaTRtT0JzUEpSQ3VlNUJsVnN4S3M5VS1Wbkd4VHdiTXlYOThXTVNLUDlBRTUyOGxLeWVjMncwUmk3SUhlVTlmY2xmeGFSaGxyZzVHb2Yza3FGSWtULVk2VmVZLVI4ZjVOSEpJemJaN204bi03aEg3cHNYUXVHRks1MnRBRllPaThBR3pzTHVwbVR3VzgyYzdZQXFpZG9nWnRfd3ZEbkh0Yjg5YjBIalczSnRwRW95WTVkX3o1dWpsVVE?oc=5"
+    },
+    {
+      "id": "news-s75s84",
+      "kind": "news",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T18:00:42.000Z",
+      "description": "UN Human Rights Council adopts call for Myanmar to comply with ICJ genocide ruling - Traverse City Record-Eagle (Traverse City Record-Eagle, 2026-12-07. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Traverse City Record-Eagle",
+      "axis": "Other",
+      "tags": [
+        "Traverse City Record-Eagle",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Traverse City Record-Eagle",
+      "source": "Traverse City Record-Eagle",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOckJRaFJBaXBfeUdBVVVncTdYR1hpLU9ET29qTGU0OXhWZm5Sb19WUXViS3Y5NVV4czRGZ21XaEdReHdlMTN0RjN1V3pMY1ZUZlhTeFNXcUF0ajlrU1d3dktXdE1lZGpLai15Vk80dExVbmlTcnktRXRRT3gwRG5mY3VUYzJySFJ2SzBmYTh5TW5id292WFJ3SHp5M2s0MWMzcmZyeU1CNUxqTks5TUVEa0xEcnUwQVp0czNCcVlMcWRiQ041aUJidENBT3lqSG0zRkJLV0pZT0FYNVVNOTRxNl8tejNsVTZiWHI4Nldlbkp5V1puR2Jrd1BORS1VQ3EzMFNaY0xuUDFHZw?oc=5"
+    },
+    {
+      "id": "news-1wssyi6",
+      "kind": "news",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T17:57:50.000Z",
+      "description": "China and Russia defend Myanmar’s military as UN debates genocide ruling (Myanmar Now, 2026-12-07. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Myanmar Now",
+      "axis": "Other",
+      "tags": [
+        "Myanmar Now",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Myanmar Now",
+      "source": "Myanmar Now",
+      "sourceUrl": "https://myanmar-now.org/en/news/china-and-russia-defend-myanmars-military-as-un-debates-genocide-ruling/"
+    },
+    {
+      "id": "news-1ri853o",
+      "kind": "news",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T17:46:24.000Z",
+      "description": "UN Human Rights Myanmar - Idaho State Journal (Idaho State Journal, 2026-12-07. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Idaho State Journal",
+      "axis": "Other",
+      "tags": [
+        "Idaho State Journal",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Idaho State Journal",
+      "source": "Idaho State Journal",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUUJlZFR2SkRnNm1UWm9Cdm4wZFNoUi1BWllyUTZabW1JVHE1czBBeThrSzl3ZlRBT1AxdVU0U3YwcnlLOVRmMEFiSEpDSlM3bFF0WHlUMnpGMWFlc0dRVjdNYmFtZ253dlBVVFZNMXEzcklUbEZITlNCZk52U3VXdHVIN0did0pOek12NmY0LU5xV18yNDRTV2c2WnI1aGRvMldzSmRpYVRvVjNxakU0?oc=5"
+    },
+    {
+      "id": "news-1qrag5a",
+      "kind": "news",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T17:39:19.000Z",
+      "description": "Security Council Live: Myanmar crisis in the spotlight - Global Issues.org (Global Issues.org, 2026-12-07. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Global Issues.org",
+      "axis": "Other",
+      "tags": [
+        "Global Issues.org",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Global Issues.org",
+      "source": "Global Issues.org",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9VQU9aenhJeXBJQUFFbzc0aVZBcWR1MDAwZm9SeHlwRnhjREZaYTgtNWtZWFdyOWtZeTNqWTVveG1NRmxrY0tvS0FsTWxjX2FidnQ1NHN5NFMzRWZTNUtV0gFkQVVfeXFMT1pJS3VyMjZYbHlqTFpCZnhjSEQxRDRFbFhTNEl5TW5vSnpDTGhXWUlwaFpzbE1WTHM5MENnOVFoT0dJQUYyVTJZZUlteklQanNzZFM0VG1aS2NXUC1UTHUtOG1kWQ?oc=5"
+    },
+    {
+      "id": "news-wc8am7",
+      "kind": "news",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T16:55:16.000Z",
+      "description": "Myanmar must break ‘cycle of impunity’ after genocide ruling: UN rights chief - Arab News (Arab News, 2026-12-07. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Arab News",
+      "axis": "Other",
+      "tags": [
+        "Arab News",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Arab News",
+      "source": "Arab News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbGpZWHc2QXV6TG1DQnp5eGpIcEtuTjdEOGMyWnQ0UVE2SEpra2FDUkFUbGYwYnQ4bkNYTGlYU0VmcGFud05adTNVa1gyVDJlbVZMQVc3WnJ3d1hubXhIUWdlLW04eDhuSThDWGc4U29NY2FxRVRxRVRieXJiWV9GRWQ4alRnZTBFZVQ3cHBPb0QtUE13TzhjdmRpNXI3aF9WaU9iZzhvcFhvNHFZVi1yNHdQYw?oc=5"
+    },
+    {
+      "id": "news-1av8dbc",
+      "kind": "news",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T16:43:09.000Z",
+      "description": "Security Council, 10283rd Meeting (AM) Myanmar - UN Meetings Coverage and Press Releases (UN Meetings Coverage and Press Releases, 2026-12-07. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "UN Meetings Coverage and Press Releases",
+      "axis": "Other",
+      "tags": [
+        "UN Meetings Coverage and Press Releases",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "UN Meetings Coverage and Press Releases",
+      "source": "UN Meetings Coverage and Press Releases",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBzMUpEUTlwN0diZnRnTW5paVlRaEUzbkVFamJJOHUtRGg1OGVGSnNqNEdZUW01UkpwNHpCNHcxeEg3SGNTaFk4VlBoaHo?oc=5"
+    },
+    {
+      "id": "news-8b58zo",
+      "kind": "news",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T16:33:41.000Z",
+      "description": "UN rights chief: Attacks continue in Myanmar despite genocide ruling - Yahoo (Yahoo, 2026-12-07. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Yahoo",
+      "axis": "Other",
+      "tags": [
+        "Yahoo",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Myanmar",
+      "source": "Yahoo",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWF90ZmlkY0k2NzRESF9ZWk5rUzFZMW1QZmxuQU9vVDMtaUlhNVdITmNZNXZaNllGMExCWDRMb0xudUxNaE1nbVNvNnZfaW1RNjREWmRhZGs4TGtXaDA2Q1NXN1F2YzhJMEluTkh2eEdyenpqdTl3Rkt1aXZ6WUYtWDNtc3RCNk9OaURUbkdrdlpKOUk?oc=5",
+      "lat": 17.17505,
+      "lng": 95.99997,
+      "coordsNote": "OSM geocode: matched \"Myanmar\" → Myanmar; © OpenStreetMap contributors."
+    },
+    {
+      "id": "news-114iela",
+      "kind": "news",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T16:20:57.000Z",
+      "description": "Myanmar: Human Rights Council Member States must support the full implementation of the judgment in The Gambia v. Myanmar - The International Commission of Jurists - ICJ (The International Commission of Jurists - ICJ, 2026-12-07. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The International Commission of Jurists - ICJ",
+      "axis": "Other",
+      "tags": [
+        "The International Commission of Jurists - ICJ",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The International Commission of Jurists - ICJ",
+      "source": "The International Commission of Jurists - ICJ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQazdYcFE4TkNhUVpRZFQ3QzFtSW83YlJiakR0MTFRZzN3OE9LZllpVExyenhYa083QURxVXdVa2JyQ0FxYllzR0NmNENFMXBjMWpkX3JVRzdIUmVoLUZBUU1KZVczcmREbTR1UHZ6NlN4S25vOUpDbnBsRjU0ODJTSGwxTlp5UXlQenRuaTdJX1NPN1VqR2g3Tk8tV3B4N1FMalNuQUVqcVp5MjRLMHJXamFUejF5T2p2NlRPUzIzMmlpdVo2akI0UFIzamEzdlZ4SjNEQlBxMA?oc=5"
+    },
+    {
+      "id": "news-31vd0g",
+      "kind": "news",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T15:39:08.000Z",
+      "description": "UN rights chief urges ICC referral for Myanmar after ICJ genocide ruling - TRT World (TRT World, 2026-12-07. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "TRT World",
+      "axis": "Other",
+      "tags": [
+        "TRT World",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "TRT World",
+      "source": "TRT World",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE85VGh3UlNPWnFIYVk3MWFudVNlc0hPbnpobDl0SFMtSjMxTjVBSDVCMHFIOUxBT09JVlRJMFlsSWR2aVJHTmJGWV9BWC1hYXVadWdUZTBYc1U?oc=5"
+    },
+    {
+      "id": "news-2zaeg6",
+      "kind": "news",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T14:46:16.000Z",
+      "description": "Live: Myanmar crisis in the spotlight - UN News (UN News, 2026-12-07. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "UN News",
+      "axis": "Other",
+      "tags": [
+        "UN News",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "UN News",
+      "source": "UN News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4bl9WeFN5Q2dEaDJvNFY5RlJQWC1ja19BX19JVzNla2JiWHJuNjdTOWdCRVA5dTAySi03NWduUnUwLTEwZVBBN1J4dHRzRHBkYkRSUGZKSQ?oc=5"
+    },
+    {
+      "id": "news-l8qbqb",
+      "kind": "news",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T14:09:19.000Z",
+      "description": "Selectively Criminal? The ICJ’s Approach to Establishing Genocide in The Gambia v Myanmar - EJIL: Talk! (EJIL: Talk!, 2026-12-07. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "EJIL: Talk!",
+      "axis": "Other",
+      "tags": [
+        "EJIL: Talk!",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "EJIL: Talk!",
+      "source": "EJIL: Talk!",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOc1Nuc0VvV2VLZUdabDdqYmI1QU5kZ2lqVExod25JY2lqd1FENE56TWtQdy1PX0tZWGk2VE5NZFBXbUxfcTlrQmYtb1Y0Z0x6OUpjQlllSUl3UEMxaG9xZE1Kak12SzVaRGVkM0VoMTFONENvWnVhcEdiU01UUlFzLVp5T2RtWWlRV2RPZi1POFhPam42algxa0s0N2hTdGZrQUc1T2NtdjJfRXllZnpTa3Jkbw?oc=5"
+    },
+    {
+      "id": "news-1ahm7t2",
+      "kind": "news",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T14:07:36.000Z",
+      "description": "Anti-Myanmar insurgent commander’s detention in Bangkok poses diplomatic dilemma - South China Morning Post (South China Morning Post, 2026-12-07. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "South China Morning Post",
+      "axis": "Other",
+      "tags": [
+        "South China Morning Post",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "South China Morning Post",
+      "source": "South China Morning Post",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUjhhdVhjWU4xcE93ZGxPQW9RUzRPbmlCN3ptbklmWS05WEk1My1oZHdjQzVKendCTTJob0d1ZS1zXzlvVHlHYjhkVmh0UXBmYzVHTUFuNmVvSW1hcVk3bktKQ1lkUmQwRzdIQ1M0SDk5WGNiakJTeVo2MzVsTnNENExRSld1cjc1OWhCbFdPZWVPS2xMa1oxTVFEM2pPMW5QcWZSbTJubUhyWWJtQlJ0dFBtdG1CT2xzNzBlTlpWQTZoUVQ1RDFhbkpzMFRLd9IBzgFBVV95cUxNc3cxV3ZCVXRPUi1yb0lDdjJ0UUo1bmIxYjUzTENIVmUwYkQxRnlHenJ2WDJzbERrb21nNFUzcHRuRFRtcjlYWU1wWDNuRVRxOUREdWluRnBkUFdSQ1YyQmlFNXcwa0tlUTB0ZXJXRDNKa2llYU9XX05XSjJEN0l3MGV1VlA0N2lGMjV4dEpHMGhWRERvNndDUG8weFc4b1BiYXY1cnlzOGJSc1Y2czJDU1J3MllsbXhWTl81NTcxX01TeTJJREpKbV81M2lWUQ?oc=5"
+    },
+    {
+      "id": "news-1uixn07",
+      "kind": "news",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T14:06:10.000Z",
+      "description": "Genocide after Myanmar - Just Security (Just Security, 2026-12-07. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Just Security",
+      "axis": "Other",
+      "tags": [
+        "Just Security",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Just Security",
+      "source": "Just Security",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5FemdMZURFNUZRcVRPR2lRcVZ5SkYwc2tBb092elFmUmpRM2FqS3lScVZnTldpb3M0NFEwVEUySm1qd1pPdFNrUzEta0JLYTF5MnEyTEtfUFVZVUNWUzJsdHJZbU1NT1JySEZPa1AxYXc?oc=5"
+    },
+    {
+      "id": "news-140bo66",
+      "kind": "news",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T14:01:12.000Z",
+      "description": "UN rights chief urges Security Council to refer Myanmar situation to ICC after genocide ruling - Anadolu Ajansı (Anadolu Ajansı, 2026-12-07. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Anadolu Ajansı",
+      "axis": "Other",
+      "tags": [
+        "Anadolu Ajansı",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Anadolu Ajansı",
+      "source": "Anadolu Ajansı",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUnloZExLNFB3d1dzQUpiTHpvVTJ2OE9Bbk1EYjZQT3pBT2JHT1habjlCVV9FWkV0V2Q2TUlxN3FGSUo0cVJMTWdFeHpUOXRQVEE1OFNtZXhfNFNRZ0U2ZzZxbVZEVFNQWkNOTzMzN3pqZWttSkkyc2F4MVBYYjM3dDlFNm5EamtzcUw0ZVdiZG5LTTNiYUJ0QkZUekFkRHM4MTAzOXpYM2ptOWp1WjlaTXZmSExJQkFUc1h3Vm93NkIwVWFjVEN4b29JN3BkZUE?oc=5"
+    },
+    {
+      "id": "news-y8dqrw",
+      "kind": "news",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T13:17:14.000Z",
+      "description": "Malaysia: Authorities must stop fresh round of callous Myanmar deportations - Amnesty International (Amnesty International, 2026-12-07. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Amnesty International",
+      "axis": "Other",
+      "tags": [
+        "Amnesty International",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Amnesty International",
+      "source": "Amnesty International",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQLWZfQWFORnBnN1M4WDhUd3gzc1ZxbU1ZR0pYOW5CajFFemZuOGpXYmhoMVA3bVJGUk94MTUybmd2XzQ0SG5lU0ZDVF9kOF83V1NXVmpqRFZZTnVoMldRT09maFhFRHJ2S0U2bGpuaFAteXVJb2s1RUZ0Yzc1V3ZCX0FLeFhOMDhuZk9KVEJfT3dlM1N6SU9PQ1d6QVZnQW5BZGdHS0hNQWxhRV9IMjZoMEJiMmttM3RJREFTU0xBdw?oc=5"
+    },
+    {
+      "id": "news-yv29y0",
+      "kind": "news",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T13:00:18.000Z",
+      "description": "Video. Malaysia begins repatriating Myanmar migrants aboard naval vessels - Euronews.com (Euronews.com, 2026-12-07. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Euronews.com",
+      "axis": "Other",
+      "tags": [
+        "Euronews.com",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Euronews.com",
+      "source": "Euronews.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUWhCZmFMUzd6OUVWRjMybldzR1lBY29Ha1Y0Tk5GX1ZUVXNhbWRsYXFETU40R2czbUF6b1NIcVBLVW5UREdxUFRkOUhHVXQtdkxMUFVWLUlnLVNtOVFpRlhHSUFpMWNpWjk5MHR2aXM1TmZPLUpjZllfWlpDZXFiWTRtaWVVR05jZmhSRlhPaW5BYmdhOEFBR3dUbEtKQkUySHNXc1RDMExGaGEy?oc=5"
+    },
+    {
+      "id": "news-kus61d",
+      "kind": "news",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T12:47:57.000Z",
+      "description": "Malaysia sends detainees back to Myanmar as rights group warn of dangers in the war-torn country - DW.com (DW.com, 2026-12-07. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "DW.com",
+      "axis": "Other",
+      "tags": [
+        "DW.com",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "DW.com",
+      "source": "DW.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWlVCaHFReUZTbk9XdlhrZUhqREVzWHI0LUw5QlBQUTY0NGZmXzRtMHZadEdsU3NFdTJmZjJNNEZtRFNmN3Z3dGlUSHpVX0QwMHNsaXJqeWxSS2ZqVWlWY0NFZVBjNlgzYUY4ckN0UVhYcGtDTjdGa3BpcjhONlJkV3VVUnZHYW1N0gGIAUFVX3lxTFBVS0gxX3JuRDJIM3NaZWFwNXoyNDZpNDI1TEFzV0ZNLVJBblFuUk5ULTVXaWxHZks3ZlRYTlpzV2F0RXc2dERyT2xjSkdjVnBWME13aUJqUzlXemNmUk16U3hEdl9tSlgyRHdtdUZidi1FcFFmcDZaUkZwVV8yWnQzMFNvcFN3M00?oc=5"
+    },
+    {
+      "id": "news-1a2gkiy",
+      "kind": "news",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T12:16:41.000Z",
+      "description": "Senior Myanmar rebel commander detained in Thailand - Thai PBS World (Thai PBS World, 2026-12-07. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Thai PBS World",
+      "axis": "Other",
+      "tags": [
+        "Thai PBS World",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Thai PBS World",
+      "source": "Thai PBS World",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5zblYycEsxWWJtS2pJdU1zbkxPVThlSHFxOUxHOWlnZlZfRGhlWXF2WnlSWmE2R1Jxb0FnRVpRYjVSS2FDYnRLY0NGQVNnZmx6QXZz?oc=5"
+    },
     {
       "id": "news-16z89ax",
       "kind": "news",
@@ -86,6 +702,25 @@
       "locationStr": "سانا",
       "source": "سانا",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE53TEZlZVdETHIwVno0ek5PM1dQWDF3TGE2Zm1ldmxIeWZkbHJtcGlUVkkxaFVpMWpwMUNjNDZMNThBUU9YcWdUb0dTQ2laRld3bEpJ?oc=5"
+    },
+    {
+      "id": "news-1a2vrfo",
+      "kind": "news",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T09:13:14.000Z",
+      "description": "Myanmar: ICJ documents the effective criminalization of the right to organise and the case of Daw Myo Myo Aye - The International Commission of Jurists - ICJ (The International Commission of Jurists - ICJ, 2026-12-07. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The International Commission of Jurists - ICJ",
+      "axis": "Other",
+      "tags": [
+        "The International Commission of Jurists - ICJ",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The International Commission of Jurists - ICJ",
+      "source": "The International Commission of Jurists - ICJ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRHB3WlQyWS1OU3JlUm9YMWl5RDgxaWFvR1JkM3h1blFDMC1hYXFleEFWeUNxX1FKeWJNZ3FJNzZOb3hUTXRrQ0pucDlBeHNKTDB4M3psd3RqVWw3SW5wX2trRDV0M254bFNuVW1nWEpjb094cWsyY2c0Tl9PM3ByQWFLQlNiRV9lMng1ZWM2NXdSSTJjcnNOdHFFSWdJTXFXMlRhWXFQNlRsdnlibkZ5Umk4WDZ2NG8xMnNjLXV4SmNZT3plbWlMSQ?oc=5"
     },
     {
       "id": "news-1iizsh1",
@@ -301,6 +936,25 @@
       "sourceUrl": "https://myanmar-now.org/en/news/malaysia-starts-second-round-of-repatriations-to-myanmar/"
     },
     {
+      "id": "news-14y4qqm",
+      "kind": "news",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T07:03:29.000Z",
+      "description": "Malaysia Starts Second Round of Repatriations to Myanmar (The Irrawaddy, 2026-12-07. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Irrawaddy",
+      "axis": "Other",
+      "tags": [
+        "The Irrawaddy",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Irrawaddy",
+      "source": "The Irrawaddy",
+      "sourceUrl": "https://www.irrawaddy.com/news/burma/malaysia-starts-second-round-of-repatriations-to-myanmar.html"
+    },
+    {
       "id": "news-sd950j",
       "kind": "news",
       "date": "2026-12-07",
@@ -375,6 +1029,25 @@
       "locationStr": "Myanmar Now",
       "source": "Myanmar Now",
       "sourceUrl": "https://myanmar-now.org/en/news/thailand-denies-negotiations-to-exchange-aa-leader-for-800-thai-nationals/"
+    },
+    {
+      "id": "news-yq44sh",
+      "kind": "news",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T04:44:11.000Z",
+      "description": "UN Human Rights Commissioner on Gambia v. Myanmar - Genocide Watch (Genocide Watch, 2026-12-07. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Genocide Watch",
+      "axis": "Other",
+      "tags": [
+        "Genocide Watch",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Genocide Watch",
+      "source": "Genocide Watch",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRGtGNDFxQzRIUmVHcFA3Nkd4M2lIeXF3WDNjMVE1UFFaeXgyRG9JendpQ0I1dXlNa0lxMTJnajRrLTJzM2FJRTU1YUs2dmtaeGkxNDNPd19xN3FvaENBblhKNTRrYjV6N3hfWnJoY1ZkTS1fTGt2SnFmdzRjaVZlcF90NC1aSnVyWldsUzBHZ1hvWEVBTUE?oc=5"
     },
     {
       "id": "news-150muty",
@@ -759,6 +1432,584 @@
       "lat": 17.17505,
       "lng": 95.99997,
       "coordsNote": "OSM geocode: matched \"Myanmar\" → Myanmar; © OpenStreetMap contributors."
+    },
+    {
+      "id": "gdelt-1336812596",
+      "kind": "event",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T00:00:00.000Z",
+      "observedAt": "2026-12-07T12:15:00.000Z",
+      "description": "Reduced relations — Burma → Burmese near Aung Hlaing, Ayeyarwady, Myanmar. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.7667,
+      "lng": 94.9833,
+      "action": "Reduced relations (GDELT 160)",
+      "actor": "Burma",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Reduced relations"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Aung Hlaing, Ayeyarwady, Myanmar",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://dailytimes.com.pk/1592534/malaysia-begins-deporting-nearly-1500-myanmar-nationals-despite-human-rights-warnings/",
+      "gdelt": {
+        "globalEventId": "1336812596",
+        "eventCode": "160",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -4,
+        "tone": -10.53,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1336812608",
+      "kind": "event",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T00:00:00.000Z",
+      "observedAt": "2026-12-07T12:15:00.000Z",
+      "description": "Coercion — Malaysia → Myanmar near Aung Hlaing, Ayeyarwady, Myanmar. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.7667,
+      "lng": 94.9833,
+      "action": "Coercion (GDELT 174)",
+      "actor": "Malaysia",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Aung Hlaing, Ayeyarwady, Myanmar",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://dailytimes.com.pk/1592534/malaysia-begins-deporting-nearly-1500-myanmar-nationals-despite-human-rights-warnings/",
+      "gdelt": {
+        "globalEventId": "1336812608",
+        "eventCode": "174",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -10.53,
+        "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1336812609",
+      "kind": "event",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T00:00:00.000Z",
+      "observedAt": "2026-12-07T12:15:00.000Z",
+      "description": "Coercion — Malaysia → Myanmar near Aung Hlaing, Ayeyarwady, Myanmar. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.7667,
+      "lng": 94.9833,
+      "action": "Coercion (GDELT 174)",
+      "actor": "Malaysia",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Aung Hlaing, Ayeyarwady, Myanmar",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://dailytimes.com.pk/1592534/malaysia-begins-deporting-nearly-1500-myanmar-nationals-despite-human-rights-warnings/",
+      "gdelt": {
+        "globalEventId": "1336812609",
+        "eventCode": "174",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -10.53,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1336812611",
+      "kind": "event",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T00:00:00.000Z",
+      "observedAt": "2026-12-07T12:15:00.000Z",
+      "description": "Coercion — Malaysia → Myanmar near Aung Hlaing, Ayeyarwady, Myanmar. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.7667,
+      "lng": 94.9833,
+      "action": "Coercion (GDELT 174)",
+      "actor": "Malaysia",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Aung Hlaing, Ayeyarwady, Myanmar",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://dailytimes.com.pk/1592534/malaysia-begins-deporting-nearly-1500-myanmar-nationals-despite-human-rights-warnings/",
+      "gdelt": {
+        "globalEventId": "1336812611",
+        "eventCode": "174",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -10.53,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1336812634",
+      "kind": "event",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T00:00:00.000Z",
+      "observedAt": "2026-12-07T12:15:00.000Z",
+      "description": "Threat — Doctors Without Borders → Myanmar near Aung Hlaing, Ayeyarwady, Myanmar. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.7667,
+      "lng": 94.9833,
+      "action": "Threat (GDELT 130)",
+      "actor": "Doctors Without Borders",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Aung Hlaing, Ayeyarwady, Myanmar",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://dailytimes.com.pk/1592534/malaysia-begins-deporting-nearly-1500-myanmar-nationals-despite-human-rights-warnings/",
+      "gdelt": {
+        "globalEventId": "1336812634",
+        "eventCode": "130",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -10.53,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1336838546",
+      "kind": "event",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T00:00:00.000Z",
+      "observedAt": "2026-12-07T15:00:00.000Z",
+      "description": "Rejection — Delhi → Unspecified near Rangoon, Yangon, Myanmar. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 16.8053,
+      "lng": 96.1561,
+      "action": "Rejection (GDELT 125)",
+      "actor": "Delhi",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Rejection"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Rangoon, Yangon, Myanmar",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.laphamsquarterly.org/roundtable/handful-pebbles",
+      "gdelt": {
+        "globalEventId": "1336838546",
+        "eventCode": "125",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -5,
+        "tone": -0.6,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1336838698",
+      "kind": "event",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T00:00:00.000Z",
+      "observedAt": "2026-12-07T15:00:00.000Z",
+      "description": "Assault — Burma → Military near Rangoon, Yangon, Myanmar. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "strike",
+      "lat": 16.8053,
+      "lng": 96.1561,
+      "action": "Assault (GDELT 180)",
+      "actor": "Burma",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Assault"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Rangoon, Yangon, Myanmar",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.laphamsquarterly.org/roundtable/handful-pebbles",
+      "gdelt": {
+        "globalEventId": "1336838698",
+        "eventCode": "180",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -9,
+        "tone": -0.6,
+        "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1336846661",
+      "kind": "event",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T00:00:00.000Z",
+      "observedAt": "2026-12-07T16:00:00.000Z",
+      "description": "Disapproval — Unspecified → Yangon near Yangon, Yangon, Myanmar. Machine-coded by GDELT 2.1 (7 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 16.8053,
+      "lng": 96.1561,
+      "action": "Disapproval (GDELT 111)",
+      "actor": "Unspecified",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Yangon, Yangon, Myanmar",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://aa.com.tr/en/asia-pacific/un-rights-chief-urges-security-council-to-refer-myanmar-situation-to-icc-after-genocide-ruling/4150608",
+      "gdelt": {
+        "globalEventId": "1336846661",
+        "eventCode": "111",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -3.34,
+        "mentions": 7,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1336846662",
+      "kind": "event",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T00:00:00.000Z",
+      "observedAt": "2026-12-07T16:00:00.000Z",
+      "description": "Threat — Unspecified → Yangon near Yangon, Yangon, Myanmar. Machine-coded by GDELT 2.1 (3 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 16.8053,
+      "lng": 96.1561,
+      "action": "Threat (GDELT 130)",
+      "actor": "Unspecified",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Yangon, Yangon, Myanmar",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://aa.com.tr/en/asia-pacific/un-rights-chief-urges-security-council-to-refer-myanmar-situation-to-icc-after-genocide-ruling/4150608",
+      "gdelt": {
+        "globalEventId": "1336846662",
+        "eventCode": "130",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -3.34,
+        "mentions": 3,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1336847964",
+      "kind": "event",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T00:00:00.000Z",
+      "observedAt": "2026-12-07T16:00:00.000Z",
+      "description": "Disapproval — Turk → Military near Rakhine State, Rakhine State, Myanmar. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 19,
+      "lng": 94.25,
+      "action": "Disapproval (GDELT 111)",
+      "actor": "Turk",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 5); verify via source article.",
+      "locationStr": "Rakhine State, Rakhine State, Myanmar",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://aa.com.tr/en/asia-pacific/un-rights-chief-urges-security-council-to-refer-myanmar-situation-to-icc-after-genocide-ruling/4150608",
+      "gdelt": {
+        "globalEventId": "1336847964",
+        "eventCode": "111",
+        "geoType": 5,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -3.34,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1336847965",
+      "kind": "event",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T00:00:00.000Z",
+      "observedAt": "2026-12-07T16:00:00.000Z",
+      "description": "Fight — Turk → Military near Rakhine State, Rakhine State, Myanmar. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 19,
+      "lng": 94.25,
+      "action": "Fight (GDELT 190)",
+      "actor": "Turk",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 5); verify via source article.",
+      "locationStr": "Rakhine State, Rakhine State, Myanmar",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://aa.com.tr/en/asia-pacific/un-rights-chief-urges-security-council-to-refer-myanmar-situation-to-icc-after-genocide-ruling/4150608",
+      "gdelt": {
+        "globalEventId": "1336847965",
+        "eventCode": "190",
+        "geoType": 5,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -3.34,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1336868747",
+      "kind": "event",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T00:00:00.000Z",
+      "observedAt": "2026-12-07T18:15:00.000Z",
+      "description": "Rejection — Myanmar → Unspecified near Rakhine State, Rakhine State, Myanmar. Machine-coded by GDELT 2.1 (18 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 19,
+      "lng": 94.25,
+      "action": "Rejection (GDELT 120)",
+      "actor": "Myanmar",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Rejection"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 5); verify via source article.",
+      "locationStr": "Rakhine State, Rakhine State, Myanmar",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.justsecurity.org/165365/genocide-after-myanmar-icj/",
+      "gdelt": {
+        "globalEventId": "1336868747",
+        "eventCode": "120",
+        "geoType": 5,
+        "quadClass": 3,
+        "goldstein": -4,
+        "tone": -4.84,
+        "mentions": 18,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1336868749",
+      "kind": "event",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T00:00:00.000Z",
+      "observedAt": "2026-12-07T18:15:00.000Z",
+      "description": "Assault — Myanmar → Unspecified near Rakhine State, Rakhine State, Myanmar. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "strike",
+      "lat": 19,
+      "lng": 94.25,
+      "action": "Assault (GDELT 180)",
+      "actor": "Myanmar",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Assault"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 5); verify via source article.",
+      "locationStr": "Rakhine State, Rakhine State, Myanmar",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.justsecurity.org/165365/genocide-after-myanmar-icj/",
+      "gdelt": {
+        "globalEventId": "1336868749",
+        "eventCode": "180",
+        "geoType": 5,
+        "quadClass": 4,
+        "goldstein": -9,
+        "tone": -4.84,
+        "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1336871038",
+      "kind": "event",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T00:00:00.000Z",
+      "observedAt": "2026-12-07T18:30:00.000Z",
+      "description": "Disapproval — Myanmar → Unspecified near Aung Hlaing, Ayeyarwady, Myanmar. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.7667,
+      "lng": 94.9833,
+      "action": "Disapproval (GDELT 114)",
+      "actor": "Myanmar",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Aung Hlaing, Ayeyarwady, Myanmar",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://bdnews24.com/world/c5jamb8z8i",
+      "gdelt": {
+        "globalEventId": "1336871038",
+        "eventCode": "114",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -4.34,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1336871111",
+      "kind": "event",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T00:00:00.000Z",
+      "observedAt": "2026-12-07T18:30:00.000Z",
+      "description": "Demand — Activist → Community near Aung Hlaing, Ayeyarwady, Myanmar. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.7667,
+      "lng": 94.9833,
+      "action": "Demand (GDELT 100)",
+      "actor": "Activist",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Demand"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Aung Hlaing, Ayeyarwady, Myanmar",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://bdnews24.com/world/c5jamb8z8i",
+      "gdelt": {
+        "globalEventId": "1336871111",
+        "eventCode": "100",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -5,
+        "tone": -4.34,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1336871220",
+      "kind": "event",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T00:00:00.000Z",
+      "observedAt": "2026-12-07T18:30:00.000Z",
+      "description": "Protest — Armed Group → Myanmar near Yangon, Yangon, Myanmar. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 16.8053,
+      "lng": 96.1561,
+      "action": "Protest (GDELT 141)",
+      "actor": "Armed Group",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Protest"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Yangon, Yangon, Myanmar",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://bdnews24.com/world/c5jamb8z8i",
+      "gdelt": {
+        "globalEventId": "1336871220",
+        "eventCode": "141",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -6.5,
+        "tone": -4.34,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1336889840",
+      "kind": "event",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T00:00:00.000Z",
+      "observedAt": "2026-12-07T21:00:00.000Z",
+      "description": "Disapproval — Buddhist Monk → Myanmar near Yangon, Yangon, Myanmar. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 16.8053,
+      "lng": 96.1561,
+      "action": "Disapproval (GDELT 111)",
+      "actor": "Buddhist Monk",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Yangon, Yangon, Myanmar",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.scoop.co.nz/stories/WO2612/S00062/un-high-commissioner-for-human-rights-volker-turk-remarks-to-human-rights-council-special-session-on-myanmar.htm",
+      "gdelt": {
+        "globalEventId": "1336889840",
+        "eventCode": "111",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -5.67,
+        "mentions": 4,
+        "sources": 1
+      }
     },
     {
       "id": "news-1cy3ulg",
@@ -1878,6 +3129,25 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONGZfT2NvY2k2MEVNZldOY3M5YzVYRDl0V05lUTd1aUhQYWxkcFRXNWlZNXhDYUhtTGpDMXdfWTU0RHpaU25SbUtpUUhFMXZxc3RwTzI0RmZ3ZUtPUGJxdDdfd05Fb0haSU9MZlJ2cldZdm9nQlp5bnBYdmEybDVEbEJlOXAwa0p3VGY2UF83eHJLdS0wT0ZCRg?oc=5"
     },
     {
+      "id": "news-ta157k",
+      "kind": "news",
+      "date": "2026-12-05",
+      "isoDate": "2026-12-05T05:01:39.000Z",
+      "description": "Myanmar TPS: Her biggest fear was a genocidal army. Now it’s ICE, too - CNN (CNN, 2026-12-05. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "CNN",
+      "axis": "Other",
+      "tags": [
+        "CNN",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "CNN",
+      "source": "CNN",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcl92YmViU3JYWF9ETjZzRzE3dm1JdXNQdzBKdWF6UnI5dEhVM0hPdS1lRkoyRjA2TUVKWlhLcURoeFA1b0NKTUNoeWN1TFBrXzdabnUxc0ZTM0xkcE9wOENBVlp5aVN4VWlaLS1pV1ozYUhucFJQRExTdllSZnNjZnRB?oc=5"
+    },
+    {
       "id": "news-mew80u",
       "kind": "news",
       "date": "2026-12-05",
@@ -1895,25 +3165,6 @@
       "locationStr": "CNN",
       "source": "CNN",
       "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUmVLN3loMDY4aHBLTXBDODhBYVhWaTdnYVhHR0xLRVV4bnd5RDFYcFFaMVVhV09mcXdFNkVzMUktX3pZck5fNHJVcjJPcjAzOEJXZmJaQTNvVExTV1JfVWhiMEVaSjVsSUxOZFlCUzYxUHBYWDdNTWM2bEJ3U3I3Y2E5MWxJaXM?oc=5"
-    },
-    {
-      "id": "news-ta157k",
-      "kind": "news",
-      "date": "2026-12-05",
-      "isoDate": "2026-12-05T05:01:15.000Z",
-      "description": "Myanmar TPS: Her biggest fear was a genocidal army. Now it’s ICE, too - CNN (CNN, 2026-12-05. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "CNN",
-      "axis": "Other",
-      "tags": [
-        "CNN",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "CNN",
-      "source": "CNN",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcl92YmViU3JYWF9ETjZzRzE3dm1JdXNQdzBKdWF6UnI5dEhVM0hPdS1lRkoyRjA2TUVKWlhLcURoeFA1b0NKTUNoeWN1TFBrXzdabnUxc0ZTM0xkcE9wOENBVlp5aVN4VWlaLS1pV1ozYUhucFJQRExTdllSZnNjZnRB?oc=5"
     },
     {
       "id": "news-1v0y0ai",
@@ -1971,1174 +3222,6 @@
       "locationStr": "Shan Herald Agency for News",
       "source": "Shan Herald Agency for News",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tbWJ5VG50V1VMVEZsbi1teUN4R1hOSE1iZ2xPYjU3VVpNcEY4ZDNOSmZuRFBEN2M2Z284VkcxSW9TZTdNQ195Vlg0dE1fTk9fLTJEWmtR?oc=5"
-    },
-    {
-      "id": "gdelt-1336517589",
-      "kind": "event",
-      "date": "2026-12-05",
-      "isoDate": "2026-12-05T00:00:00.000Z",
-      "observedAt": "2026-12-05T00:30:00.000Z",
-      "description": "Fight — College → Burmese near Myanmar. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
-      "type": "combat",
-      "lat": 22,
-      "lng": 98,
-      "action": "Fight (GDELT 192)",
-      "actor": "College",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Fight"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
-      "locationStr": "Myanmar",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://dailydot.com/woman-shares-how-her-brothers-phone-prank-put-her-mom-in-an-awkward-position-during-a-college-move-in-trip-and-viewers-are-still-laughing",
-      "gdelt": {
-        "globalEventId": "1336517589",
-        "eventCode": "192",
-        "geoType": 1,
-        "quadClass": 4,
-        "goldstein": -9.5,
-        "tone": -2.23,
-        "mentions": 5,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1336522657",
-      "kind": "event",
-      "date": "2026-12-05",
-      "isoDate": "2026-12-05T00:00:00.000Z",
-      "observedAt": "2026-12-05T01:15:00.000Z",
-      "description": "Demand — Unspecified → Myanmar near Rakhine State, Rakhine State, Myanmar. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
-      "type": "other",
-      "lat": 19,
-      "lng": 94.25,
-      "action": "Demand (GDELT 100)",
-      "actor": "Unspecified",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Demand"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 5); verify via source article.",
-      "locationStr": "Rakhine State, Rakhine State, Myanmar",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://www.asianews.it/en/south-asia/bangladesh/cox-s-bazar-rohingya-christians-at-risk-of-deportation-to-refugee-camps",
-      "gdelt": {
-        "globalEventId": "1336522657",
-        "eventCode": "100",
-        "geoType": 5,
-        "quadClass": 3,
-        "goldstein": -5,
-        "tone": -6.19,
-        "mentions": 2,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1336523189",
-      "kind": "event",
-      "date": "2026-12-05",
-      "isoDate": "2026-12-05T00:00:00.000Z",
-      "observedAt": "2026-12-05T01:15:00.000Z",
-      "description": "Disapproval — Myanmar → Unspecified near Rakhine State, Rakhine State, Myanmar. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
-      "type": "other",
-      "lat": 19,
-      "lng": 94.25,
-      "action": "Disapproval (GDELT 110)",
-      "actor": "Myanmar",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Disapproval"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 5); verify via source article.",
-      "locationStr": "Rakhine State, Rakhine State, Myanmar",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://www.asianews.it/en/south-asia/bangladesh/cox-s-bazar-rohingya-christians-at-risk-of-deportation-to-refugee-camps",
-      "gdelt": {
-        "globalEventId": "1336523189",
-        "eventCode": "110",
-        "geoType": 5,
-        "quadClass": 3,
-        "goldstein": -2,
-        "tone": -6.19,
-        "mentions": 4,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1336524196",
-      "kind": "event",
-      "date": "2026-12-05",
-      "isoDate": "2026-12-05T00:00:00.000Z",
-      "observedAt": "2026-12-05T01:30:00.000Z",
-      "description": "Fight — Unspecified → Civilian near Rakhine State, Rakhine State, Myanmar. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
-      "type": "combat",
-      "lat": 19,
-      "lng": 94.25,
-      "action": "Fight (GDELT 190)",
-      "actor": "Unspecified",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Fight"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 5); verify via source article.",
-      "locationStr": "Rakhine State, Rakhine State, Myanmar",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://worldtribune.com/icj-issues-first-ever-genocide-verdict-against-a-state-myanmar/",
-      "gdelt": {
-        "globalEventId": "1336524196",
-        "eventCode": "190",
-        "geoType": 5,
-        "quadClass": 4,
-        "goldstein": -10,
-        "tone": -5.89,
-        "mentions": 4,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1336524925",
-      "kind": "event",
-      "date": "2026-12-05",
-      "isoDate": "2026-12-05T00:00:00.000Z",
-      "observedAt": "2026-12-05T01:30:00.000Z",
-      "description": "Unconventional mass violence — Myanmar → Myanmar near Rakhine State, Rakhine State, Myanmar. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
-      "type": "strike",
-      "lat": 19,
-      "lng": 94.25,
-      "action": "Unconventional mass violence (GDELT 203)",
-      "actor": "Myanmar",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Unconventional mass violence"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 5); verify via source article.",
-      "locationStr": "Rakhine State, Rakhine State, Myanmar",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://worldtribune.com/icj-issues-first-ever-genocide-verdict-against-a-state-myanmar/",
-      "gdelt": {
-        "globalEventId": "1336524925",
-        "eventCode": "203",
-        "geoType": 5,
-        "quadClass": 4,
-        "goldstein": -10,
-        "tone": -5.89,
-        "mentions": 2,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1336524926",
-      "kind": "event",
-      "date": "2026-12-05",
-      "isoDate": "2026-12-05T00:00:00.000Z",
-      "observedAt": "2026-12-05T01:30:00.000Z",
-      "description": "Unconventional mass violence — Myanmar → Muslim near Rakhine State, Rakhine State, Myanmar. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
-      "type": "strike",
-      "lat": 19,
-      "lng": 94.25,
-      "action": "Unconventional mass violence (GDELT 203)",
-      "actor": "Myanmar",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Unconventional mass violence"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 5); verify via source article.",
-      "locationStr": "Rakhine State, Rakhine State, Myanmar",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://worldtribune.com/icj-issues-first-ever-genocide-verdict-against-a-state-myanmar/",
-      "gdelt": {
-        "globalEventId": "1336524926",
-        "eventCode": "203",
-        "geoType": 5,
-        "quadClass": 4,
-        "goldstein": -10,
-        "tone": -5.89,
-        "mentions": 8,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1336548278",
-      "kind": "event",
-      "date": "2026-12-05",
-      "isoDate": "2026-12-05T00:00:00.000Z",
-      "observedAt": "2026-12-05T06:30:00.000Z",
-      "description": "Disapproval — Professor → Myanmar near Myanmar. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
-      "type": "other",
-      "lat": 22,
-      "lng": 98,
-      "action": "Disapproval (GDELT 110)",
-      "actor": "Professor",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Disapproval"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
-      "locationStr": "Myanmar",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/7-most-iconic-michael-caine-movie-quotes-fans-will-always-remember-from-the-dark-knight-to-the-italian-job/articleshow/136457873.cms",
-      "gdelt": {
-        "globalEventId": "1336548278",
-        "eventCode": "110",
-        "geoType": 1,
-        "quadClass": 3,
-        "goldstein": -2,
-        "tone": 0.37,
-        "mentions": 4,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1336594137",
-      "kind": "event",
-      "date": "2026-12-05",
-      "isoDate": "2026-12-05T00:00:00.000Z",
-      "observedAt": "2026-12-05T15:00:00.000Z",
-      "description": "Coercion — Cambodian → Thailand near Myanmar. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
-      "type": "other",
-      "lat": 22,
-      "lng": 98,
-      "action": "Coercion (GDELT 173)",
-      "actor": "Cambodian",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Coercion"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
-      "locationStr": "Myanmar",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://adonis49.wordpress.com/2026/12/05/human-trafficking-of-all-kinds/",
-      "gdelt": {
-        "globalEventId": "1336594137",
-        "eventCode": "173",
-        "geoType": 1,
-        "quadClass": 4,
-        "goldstein": -5,
-        "tone": -4.38,
-        "mentions": 1,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1336594139",
-      "kind": "event",
-      "date": "2026-12-05",
-      "isoDate": "2026-12-05T00:00:00.000Z",
-      "observedAt": "2026-12-05T15:00:00.000Z",
-      "description": "Coercion — Cambodian → Thai near Myanmar. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
-      "type": "other",
-      "lat": 22,
-      "lng": 98,
-      "action": "Coercion (GDELT 173)",
-      "actor": "Cambodian",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Coercion"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
-      "locationStr": "Myanmar",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://adonis49.wordpress.com/2026/12/05/human-trafficking-of-all-kinds/",
-      "gdelt": {
-        "globalEventId": "1336594139",
-        "eventCode": "173",
-        "geoType": 1,
-        "quadClass": 4,
-        "goldstein": -5,
-        "tone": -4.38,
-        "mentions": 4,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1336594189",
-      "kind": "event",
-      "date": "2026-12-05",
-      "isoDate": "2026-12-05T00:00:00.000Z",
-      "observedAt": "2026-12-05T15:00:00.000Z",
-      "description": "Coercion — Burmese → Thai near Myanmar. Machine-coded by GDELT 2.1 (3 mentions, 1 source); open the source article for details.",
-      "type": "other",
-      "lat": 22,
-      "lng": 98,
-      "action": "Coercion (GDELT 173)",
-      "actor": "Burmese",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Coercion"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
-      "locationStr": "Myanmar",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://adonis49.wordpress.com/2026/12/05/human-trafficking-of-all-kinds/",
-      "gdelt": {
-        "globalEventId": "1336594189",
-        "eventCode": "173",
-        "geoType": 1,
-        "quadClass": 4,
-        "goldstein": -5,
-        "tone": -4.38,
-        "mentions": 3,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1336596087",
-      "kind": "event",
-      "date": "2026-12-05",
-      "isoDate": "2026-12-05T00:00:00.000Z",
-      "observedAt": "2026-12-05T15:30:00.000Z",
-      "description": "Disapproval — Unspecified → Myanmar near Mandalay, Mandalay, Myanmar. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
-      "type": "other",
-      "lat": 22,
-      "lng": 96.0833,
-      "action": "Disapproval (GDELT 1124)",
-      "actor": "Unspecified",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Disapproval"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
-      "locationStr": "Mandalay, Mandalay, Myanmar",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/05/thousands-protest-in-myanmar-against-rohingya-genocide-ruling",
-      "gdelt": {
-        "globalEventId": "1336596087",
-        "eventCode": "1124",
-        "geoType": 4,
-        "quadClass": 3,
-        "goldstein": -2,
-        "tone": -7.49,
-        "mentions": 10,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1336596088",
-      "kind": "event",
-      "date": "2026-12-05",
-      "isoDate": "2026-12-05T00:00:00.000Z",
-      "observedAt": "2026-12-05T15:30:00.000Z",
-      "description": "Protest — Unspecified → Myanmar near Aung Hlaing, Ayeyarwady, Myanmar. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
-      "type": "other",
-      "lat": 15.7667,
-      "lng": 94.9833,
-      "action": "Protest (GDELT 141)",
-      "actor": "Unspecified",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Protest"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
-      "locationStr": "Aung Hlaing, Ayeyarwady, Myanmar",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/05/thousands-protest-in-myanmar-against-rohingya-genocide-ruling",
-      "gdelt": {
-        "globalEventId": "1336596088",
-        "eventCode": "141",
-        "geoType": 4,
-        "quadClass": 3,
-        "goldstein": -6.5,
-        "tone": -7.49,
-        "mentions": 2,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1336596496",
-      "kind": "event",
-      "date": "2026-12-05",
-      "isoDate": "2026-12-05T00:00:00.000Z",
-      "observedAt": "2026-12-05T15:30:00.000Z",
-      "description": "Coercion — Myanmar → Unspecified near Aung Hlaing, Ayeyarwady, Myanmar. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
-      "type": "other",
-      "lat": 15.7667,
-      "lng": 94.9833,
-      "action": "Coercion (GDELT 173)",
-      "actor": "Myanmar",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Coercion"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
-      "locationStr": "Aung Hlaing, Ayeyarwady, Myanmar",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/05/thousands-protest-in-myanmar-against-rohingya-genocide-ruling",
-      "gdelt": {
-        "globalEventId": "1336596496",
-        "eventCode": "173",
-        "geoType": 4,
-        "quadClass": 4,
-        "goldstein": -5,
-        "tone": -7.49,
-        "mentions": 4,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1336596497",
-      "kind": "event",
-      "date": "2026-12-05",
-      "isoDate": "2026-12-05T00:00:00.000Z",
-      "observedAt": "2026-12-05T15:30:00.000Z",
-      "description": "Coercion — Myanmar → Unspecified near Yangon, Yangon, Myanmar. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
-      "type": "other",
-      "lat": 16.8053,
-      "lng": 96.1561,
-      "action": "Coercion (GDELT 173)",
-      "actor": "Myanmar",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Coercion"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
-      "locationStr": "Yangon, Yangon, Myanmar",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/05/thousands-protest-in-myanmar-against-rohingya-genocide-ruling",
-      "gdelt": {
-        "globalEventId": "1336596497",
-        "eventCode": "173",
-        "geoType": 4,
-        "quadClass": 4,
-        "goldstein": -5,
-        "tone": -7.49,
-        "mentions": 1,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1336596498",
-      "kind": "event",
-      "date": "2026-12-05",
-      "isoDate": "2026-12-05T00:00:00.000Z",
-      "observedAt": "2026-12-05T15:30:00.000Z",
-      "description": "Protest — Mandalay → Local Media near Mandalay, Mandalay, Myanmar. Machine-coded by GDELT 2.1 (3 mentions, 1 source); open the source article for details.",
-      "type": "other",
-      "lat": 22,
-      "lng": 96.0833,
-      "action": "Protest (GDELT 141)",
-      "actor": "Mandalay",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Protest"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
-      "locationStr": "Mandalay, Mandalay, Myanmar",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/05/thousands-protest-in-myanmar-against-rohingya-genocide-ruling",
-      "gdelt": {
-        "globalEventId": "1336596498",
-        "eventCode": "141",
-        "geoType": 4,
-        "quadClass": 3,
-        "goldstein": -6.5,
-        "tone": -7.49,
-        "mentions": 3,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1336596501",
-      "kind": "event",
-      "date": "2026-12-05",
-      "isoDate": "2026-12-05T00:00:00.000Z",
-      "observedAt": "2026-12-05T15:30:00.000Z",
-      "description": "Protest — Myanmar → Muslim near Aung Hlaing, Ayeyarwady, Myanmar. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
-      "type": "other",
-      "lat": 15.7667,
-      "lng": 94.9833,
-      "action": "Protest (GDELT 141)",
-      "actor": "Myanmar",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Protest"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
-      "locationStr": "Aung Hlaing, Ayeyarwady, Myanmar",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/05/thousands-protest-in-myanmar-against-rohingya-genocide-ruling",
-      "gdelt": {
-        "globalEventId": "1336596501",
-        "eventCode": "141",
-        "geoType": 4,
-        "quadClass": 3,
-        "goldstein": -6.5,
-        "tone": -7.49,
-        "mentions": 8,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1336610930",
-      "kind": "event",
-      "date": "2026-12-05",
-      "isoDate": "2026-12-05T00:00:00.000Z",
-      "observedAt": "2026-12-05T18:30:00.000Z",
-      "description": "Disapproval — Administration → Village near Arakan, Yangon, Myanmar. Machine-coded by GDELT 2.1 (3 mentions, 1 source); open the source article for details.",
-      "type": "other",
-      "lat": 16.7769,
-      "lng": 96.1911,
-      "action": "Disapproval (GDELT 111)",
-      "actor": "Administration",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Disapproval"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
-      "locationStr": "Arakan, Yangon, Myanmar",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://economictimes.indiatimes.com/industry/auto/auto-news/tata-pickups-tvs-three-wheelers-head-from-mizoram-to-myanmar-raising-alarm/articleshow/136486914.cms",
-      "gdelt": {
-        "globalEventId": "1336610930",
-        "eventCode": "111",
-        "geoType": 4,
-        "quadClass": 3,
-        "goldstein": -2,
-        "tone": -0.47,
-        "mentions": 3,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1336610935",
-      "kind": "event",
-      "date": "2026-12-05",
-      "isoDate": "2026-12-05T00:00:00.000Z",
-      "observedAt": "2026-12-05T18:30:00.000Z",
-      "description": "Disapproval — Administration → Civil Society near Arakan, Yangon, Myanmar. Machine-coded by GDELT 2.1 (3 mentions, 1 source); open the source article for details.",
-      "type": "other",
-      "lat": 16.7769,
-      "lng": 96.1911,
-      "action": "Disapproval (GDELT 111)",
-      "actor": "Administration",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Disapproval"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
-      "locationStr": "Arakan, Yangon, Myanmar",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://economictimes.indiatimes.com/industry/auto/auto-news/tata-pickups-tvs-three-wheelers-head-from-mizoram-to-myanmar-raising-alarm/articleshow/136486914.cms",
-      "gdelt": {
-        "globalEventId": "1336610935",
-        "eventCode": "111",
-        "geoType": 4,
-        "quadClass": 3,
-        "goldstein": -2,
-        "tone": -0.47,
-        "mentions": 3,
-        "sources": 1
-      }
-    },
-    {
-      "id": "news-qzv6qj",
-      "kind": "news",
-      "date": "2026-12-04",
-      "isoDate": "2026-12-04T23:49:00.000Z",
-      "description": "A Q&#038;A with Crisis Group’s Richard Horsey on Myanmar&#8217;s &#8216;symbolic&#8217; summits (DVB English, 2026-12-04. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "DVB English",
-      "axis": "Other",
-      "tags": [
-        "DVB English",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "DVB English",
-      "source": "DVB English",
-      "sourceUrl": "https://english.dvb.no/a-qa-with-crisis-groups-richard-horsey-on-myanmars-symbolic-summits/"
-    },
-    {
-      "id": "news-1looncj",
-      "kind": "news",
-      "date": "2026-12-04",
-      "isoDate": "2026-12-04T22:08:00.000Z",
-      "description": "New 'phantom plant' found in Myanmar temple forest lives underground until it flowers - The Cool Down (The Cool Down, 2026-12-04. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Cool Down",
-      "axis": "Other",
-      "tags": [
-        "The Cool Down",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Myanmar",
-      "source": "The Cool Down",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdFdMUEQxeWFhU3hvc1RxNHhCRGd5N0lhaS1EX1VGM2JHVTJlTXZ0aWJwLTBfYkxiR3RSNzhiVngwWkhYM1BlSm9tQXI3X1J2Q05Kd2lfQlZ0VjAwREM2SmM4Nl9mX281XzRxWUFZaTdIS1oxdWphZjNlNWR6azVVdmsxQ2VCRU94cXJvNVdn?oc=5",
-      "lat": 17.17505,
-      "lng": 95.99997,
-      "coordsNote": "OSM geocode: matched \"Myanmar\" → Myanmar; © OpenStreetMap contributors."
-    },
-    {
-      "id": "news-c6a2uk",
-      "kind": "news",
-      "date": "2026-12-04",
-      "isoDate": "2026-12-04T22:08:00.000Z",
-      "description": "New 'phantom plant' found in Myanmar temple forest lives underground until it flowers - Yahoo (Yahoo, 2026-12-04. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yahoo",
-      "axis": "Other",
-      "tags": [
-        "Yahoo",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Myanmar",
-      "source": "Yahoo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOM0NtY2dKMjc0Q3BpakRsM2Y1OV9BRUZROWs2YzhWa19mVnNwbkVFOWtFZjMxYXNCQ29xampyUXpMRm9fQ0F4ZXkzV0tsd1prU1ZIVmEyS1kzeHFoUWFUd1ptMFJtb19hbFgzcS1Pc1pUYmlqZnJ5cGwwcXNscktQT1QxYjd6T01Xdy1RU29xal9FRklzbmt3SQ?oc=5",
-      "lat": 17.17505,
-      "lng": 95.99997,
-      "coordsNote": "OSM geocode: matched \"Myanmar\" → Myanmar; © OpenStreetMap contributors."
-    },
-    {
-      "id": "news-cmlgoi",
-      "kind": "news",
-      "date": "2026-12-04",
-      "isoDate": "2026-12-04T21:58:30.000Z",
-      "description": "Malaysia must stop sending people back to danger in Myanmar - Doctors Without Borders (Doctors Without Borders, 2026-12-04. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Doctors Without Borders",
-      "axis": "Other",
-      "tags": [
-        "Doctors Without Borders",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Myanmar",
-      "source": "Doctors Without Borders",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTjVKZWRnby1FS0ZVdTlFMUdTdmY5Y1JWZS1KSUhmZk90d1JtZmxldlBNZkZ0LU4waklHN3I0dDR5ODZlci1hZ1g5WGE4VXpiUXNlLXB6VTdpZXRZWUVfYU03TVpCRHIzaTFucHdONTVrS3pZM2pBNGI1eE5nQmNQR0F5U0Z1Q3RMcFZsV1MxbXhxczhyaEZBSzRJSHc0eDA?oc=5",
-      "lat": 17.17505,
-      "lng": 95.99997,
-      "coordsNote": "OSM geocode: matched \"Myanmar\" → Myanmar; © OpenStreetMap contributors."
-    },
-    {
-      "id": "news-6zbgp5",
-      "kind": "news",
-      "date": "2026-12-04",
-      "isoDate": "2026-12-04T21:56:42.000Z",
-      "description": "UN Human Rights Council to hold special session on Rohingya following Hague court’s genocide ruling against Myanmar - Anadolu Ajansı (Anadolu Ajansı, 2026-12-04. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Anadolu Ajansı",
-      "axis": "Other",
-      "tags": [
-        "Anadolu Ajansı",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Anadolu Ajansı",
-      "source": "Anadolu Ajansı",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQV2xLM1pLNW05Q2F3QjFqSi15NVFrS3NHTVkzMnJ5WlZmYm1LbFRYWXJTUmpLa1lVZFFyNGljVHg5bFhaUVB3aUVlOUFFZXc2NUJxc0hBdWhwVEF3ZzhGNVZNaVBrUjJReHhVemZCVE9MUHBDMUotbW02M1JCekFHOTJnbzNyeFZYcVZEeDVsdXJVLTlsS2YtSmJSVlVpY0VjSEI3a2RDLThhcGxMRXUxRTl5WWV2NVpzbVcwTm9kcWlrNlRaNGphU1hhbEltQTNjdUJjRzJZdm9JU2RqTllidWk3c0Q2aG8yX3lseFhB?oc=5"
-    },
-    {
-      "id": "news-1tsptwm",
-      "kind": "news",
-      "date": "2026-12-04",
-      "isoDate": "2026-12-04T21:05:00.000Z",
-      "description": "Russia delivers new T-90S main battle tanks to Myanmar’s armed forces - Zona Militar (Zona Militar, 2026-12-04. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Zona Militar",
-      "axis": "Other",
-      "tags": [
-        "Zona Militar",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Zona Militar",
-      "source": "Zona Militar",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUkJmN2pjUmtfWk94T05RN3lnQ202XzZYOTNZYm03bnBzWUFBTHdkTlBURVdVbXhrMl9ET1NmT0FHbkJLanlMNkFZa0xtcnBVMFZENHBoaXlob1VXOXhXaTFfc0NMZGsyck5TYWFtNG9NX3hZMndyRHpUZmpreC1tRDEyTVowZUc3anBfSGJmV2gzdHpOMmx6MnB6ekxTLThlMlgyX04zOXpYMmxBQnh2YjFR?oc=5"
-    },
-    {
-      "id": "news-1q17r66",
-      "kind": "news",
-      "date": "2026-12-04",
-      "isoDate": "2026-12-04T19:32:15.000Z",
-      "description": "China PR, Myanmar shine - The AFC (The AFC, 2026-12-04. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The AFC",
-      "axis": "Other",
-      "tags": [
-        "The AFC",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The AFC",
-      "source": "The AFC",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSXZoMjFjaVBZY0FuWW8tVWsybnZEWGNpbTFZQ09OTnVTcDBpYUdtbEM1eklEZDdwaDhZeGRLcnZEYmlrNUgydHhrLVl1OGVSbk1ZNGczRGVPZUlaRmg2RllHM2lHSG9XbnltcXJHeVhId2dNQXV3VlFnVEZKRkdNcHJGOW90SzJacjNhNW83RllNM0FtRXp6T3RlRS1qWHc5aHdNMnp2WXc?oc=5"
-    },
-    {
-      "id": "news-16ymweh",
-      "kind": "news",
-      "date": "2026-12-04",
-      "isoDate": "2026-12-04T18:31:13.000Z",
-      "description": "Myanmar 3-0 Hong Kong (Dec 4, 2026) Final Score - ESPN (ESPN, 2026-12-04. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "ESPN",
-      "axis": "Other",
-      "tags": [
-        "ESPN",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "ESPN",
-      "source": "ESPN",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE56U2wycG51YWt1dmdMU2c4akJHTks0MW1wY1EzS0Y2TTkxcnlBMG5Ca2VHM1ZkeS0yUFlfSWtNdnB0Q1Q5NUQwUjZGbW1SampYcXVfLW1xaUJFN1dpalVPeUkwdDVmam5CdXktV1VhMWw1cl8tZHdsQlRR?oc=5"
-    },
-    {
-      "id": "news-19pbyju",
-      "kind": "news",
-      "date": "2026-12-04",
-      "isoDate": "2026-12-04T18:20:45.000Z",
-      "description": "UN rights council to meet on Rohingya genocide - Yahoo (Yahoo, 2026-12-04. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yahoo",
-      "axis": "Other",
-      "tags": [
-        "Yahoo",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Yahoo",
-      "source": "Yahoo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdVppajl6bkN3ZGJmeVc1aVl0WnZFVlJCOFpMWi1NX1JLaElSbmV3SlZEcVFETHRfZ1didWNwR0tEUWNzNE1jT2p2NFF1YzlEODNybUhiTjhYclhNWV9UbldYMmZ0NHoyaUNqR0VkcGpSNkg0aFl1TFZtVWVBbkJ2OHNjeHNNbFp6RFdyakpXek5xdw?oc=5"
-    },
-    {
-      "id": "news-1uu6gm1",
-      "kind": "news",
-      "date": "2026-12-04",
-      "isoDate": "2026-12-04T18:02:06.000Z",
-      "description": "Human Rights Council to Hold Special Session on the Rights of Rohingya Muslims in Myanmar on 7 December 2026 - ohchr (ohchr, 2026-12-04. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "ohchr",
-      "axis": "Other",
-      "tags": [
-        "ohchr",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Myanmar",
-      "source": "ohchr",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZG9uRlVoVEhGWl9xM29lODlPbWVxam5ZWmszZ0R4dkRQR3RZX0xQQV81V2tfWUpOS2kxcW55VzJlQ1FLZkdCODBmdWN2azBKblVqQ2dtREwtNzYweEdTTkg1Yks1MXRwR0JxZzE3X00ydWZIVUhkY09QWllFd201S0Z4TE8zR0ZsNU5JRnFPMkotXzU0NElUTDZmRjNIZGRob28yYkNfYlRvY0trMjlJU0FDbjJaeXI0a2d5Y1FHbE0?oc=5",
-      "lat": 17.17505,
-      "lng": 95.99997,
-      "coordsNote": "OSM geocode: matched \"Myanmar\" → Myanmar; © OpenStreetMap contributors."
-    },
-    {
-      "id": "news-1437uv7",
-      "kind": "news",
-      "date": "2026-12-04",
-      "isoDate": "2026-12-04T17:56:49.000Z",
-      "description": "ASEAN: Cut All Ties with Myanmar’s Genocidal Military Junta and Immediately Recognise Legitimate Actors - ASEAN Parliamentarians for Human Rights (ASEAN Parliamentarians for Human Rights, 2026-12-04. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "ASEAN Parliamentarians for Human Rights",
-      "axis": "Other",
-      "tags": [
-        "ASEAN Parliamentarians for Human Rights",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "ASEAN Parliamentarians for Human Rights",
-      "source": "ASEAN Parliamentarians for Human Rights",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNS2g5Vmd1XzdFX1B4bFFXSmZnMkhwS01ZU3pkS2lXNEdzeFJ3RTkwZkFJY0M2M3d0Vzdja2hPYkhmRkYyOUU1TjdHbXh1TmEwNFItMnotTDAwUmJpS2p1ZGJaNWgxNnMtOXZ5Q0xwZnk2NTVwZkVvYnhNQTg1U1RqSWxNdkwxak93eGpiSTdxODBFV0JLN1FRZUFUSDZPTFNJeDhfcm9oSkEyUF9vVnNXUURrQWRDTFlwVEtPeE9yb1NXSUZXTVQwWXJYUkJDTlpRZWhhX2xfcw?oc=5"
-    },
-    {
-      "id": "news-b16p5g",
-      "kind": "news",
-      "date": "2026-12-04",
-      "isoDate": "2026-12-04T17:03:55.000Z",
-      "description": "Parsing the ICJ’s Judgment in The Gambia v. Myanmar - Lawfare (Lawfare, 2026-12-04. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Lawfare",
-      "axis": "Other",
-      "tags": [
-        "Lawfare",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Lawfare",
-      "source": "Lawfare",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMFRpb0hZNHJLUzE0LTAxb1NRb2M2bERaUlhVNFRlamNmSk0weEJ5ZHViY0luMmVlOUZSQmJHdVl0YXZTdURJajRIenVEZ1QxSmVtWXJxcGhNRXFiN1JoeGs5RU1TUEI1SWs3WUtyUldyUFdhYTh4eGJ5azJHQmVXTmFrak5xRnp4OXZJOWdaRGoyUQ?oc=5"
-    },
-    {
-      "id": "news-l7r6ox",
-      "kind": "news",
-      "date": "2026-12-04",
-      "isoDate": "2026-12-04T15:53:47.000Z",
-      "description": "Genocide by Preventing Births: A Legal First in the ICJ’s Myanmar Judgment - Just Security (Just Security, 2026-12-04. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Just Security",
-      "axis": "Other",
-      "tags": [
-        "Just Security",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Just Security",
-      "source": "Just Security",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQN0gzdHhUTkZqdi1Ncnc0dFExQW5JV1V1R28tS3dCTzhxMG1qcEpzOVpfR0pNeXNwVW4xWmxmODBKYTFwZ2hXRHVrUGtNQlJBakw5b2RHdjM3dXYxYkVUckt1dm9LZEZNdWxRSGZCS0VSWk8yazgtZ1pHaGt5a1hyYw?oc=5"
-    },
-    {
-      "id": "news-zjucga",
-      "kind": "news",
-      "date": "2026-12-04",
-      "isoDate": "2026-12-04T15:31:36.000Z",
-      "description": "India Questions Credibility of American National VanDyke’s Claims, Reiterates Myanmar Policy - INDIA New England News (INDIA New England News, 2026-12-04. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "INDIA New England News",
-      "axis": "Other",
-      "tags": [
-        "INDIA New England News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "INDIA New England News",
-      "source": "INDIA New England News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORjM2SUFOcldnN1BvOFl5eENNOHpxM21kbUx2a0UyekJZcmg2eFhhbmdlN2t1OUQyUFRibWk5ZkpXN3NCd0RtRHlLSWJRLUhVTXFiREVpbXF6ckZ0THJ5YWtKd0pBTHRhNlh3R0dhTnpqcnVTbXdoRWhSbTdaNVJlLWVMQ0daWVlrMGFVLUozV19VNC13WVpkbnFkeWsyalg5RkVfZXFYd1Z2b21fQ042RW5ORGIzSWpQb3ZF?oc=5"
-    },
-    {
-      "id": "news-1qkmkok",
-      "kind": "news",
-      "date": "2026-12-04",
-      "isoDate": "2026-12-04T15:16:36.000Z",
-      "description": "Myanmar nationalists protest against ICJ’s Rohingya genocide ruling - Al Jazeera (Al Jazeera, 2026-12-04. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Al Jazeera",
-      "axis": "Other",
-      "tags": [
-        "Al Jazeera",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Al Jazeera",
-      "source": "Al Jazeera",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNS0hzV290dFVqUzBpbU53a2ZhcmhvdmU2dWtFc3hfaW82dDJ3YmFtOU9SSDkwaGxlUTlCcy11WjU4ME9EODFOY0UtWTFYMjgzZG1JNmRNVHVkNHpXa3ltdU5IOFFESnBKeDk1dVZBOUJPUU03U1Q1U2lYQVpYRjc1N3lIUDBRazhTSERSaDBWWU5YS1Y2WVJpcS1pVXR3VW5ORVY2czVkbTRHVFJtX2t3X2NxNErSAboBQVVfeXFMTUxFdDQzYVpiVkVKWXJsZ3pTcklRNXgxcVppQW4xNWJIT0hUazlyanRhcTVtcTRvRF9rdTlac09GUWNncEF4SVlSRmhMQlFuX1ZDZEVFQnVmTDRIQXlGM1M2TWhEYnZhOTg1T0NKU29faXhsZGl4RU9JcTBxX3JyZHpRS1NQdVo4ZUFFNW5CdzJvQWVRZ1laRTZmWVYxMl9OOVJOQng2NExYVnR2cUZQSmZjY01KLVk4a3p3?oc=5"
-    },
-    {
-      "id": "news-1dy2289",
-      "kind": "news",
-      "date": "2026-12-04",
-      "isoDate": "2026-12-04T14:23:57.000Z",
-      "description": "Collection: The Gambia v. Myanmar at the International Court of Justice - Just Security (Just Security, 2026-12-04. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Just Security",
-      "axis": "Other",
-      "tags": [
-        "Just Security",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Just Security",
-      "source": "Just Security",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE03OWVwYTlaa1c3TFNFVHFpamJjOFNTM0hSeGdJY1VpY0RoRUZGdEx5OUF0UkhaSjEzTElGUkxDM0oxU3gyU1dWaGZ2Rjc1WWw3Z0hLOXgtQS0xRGF4WFl2VEY1Tnd4TnNmbmhzZlBWQmdjNDJB?oc=5"
-    },
-    {
-      "id": "news-1gplsnc",
-      "kind": "news",
-      "date": "2026-12-04",
-      "isoDate": "2026-12-04T12:54:55.000Z",
-      "description": "Thousands protest in Myanmar against Rohingya genocide ruling - Yahoo (Yahoo, 2026-12-04. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yahoo",
-      "axis": "Other",
-      "tags": [
-        "Yahoo",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Myanmar",
-      "source": "Yahoo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVVF0TGgxTVQ1N1VSQWxtR09OT3ctYjZDZkxaSGFxWTJOaE0zWGRoVmJZSEFMYVMwbVNYOFhoRkRMZ3ItYUt3YnJmWmkxcS1SUVNBSVFEcEpBTzVreXZLc1FKU1c1aVFNMEpZenRYc3FhZFRDSE1fcWlrVHVvM1E5amhBZUtuZk82d3owT3FqbXQyLV9XNkNBMEFuaTFybk9m?oc=5",
-      "lat": 17.17505,
-      "lng": 95.99997,
-      "coordsNote": "OSM geocode: matched \"Myanmar\" → Myanmar; © OpenStreetMap contributors."
-    },
-    {
-      "id": "news-1hkohj5",
-      "kind": "news",
-      "date": "2026-12-04",
-      "isoDate": "2026-12-04T12:54:03.000Z",
-      "description": "Red Cross: Myanmar in conflict and disaster 'polycrisis' | NHK WORLD-JAPAN News - NHKニュース (NHKニュース, 2026-12-04. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "NHKニュース",
-      "axis": "Other",
-      "tags": [
-        "NHKニュース",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "NHKニュース",
-      "source": "NHKニュース",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBSdDdwcEZqQTJlSDVKc3FmSnd5M2gxeFZaeW1KUDdyN0RKR0tlMWprVkNoMHZnZDBPSzZ0aVVDd2tYbmVLRkZlTzJUNHpJbUI5dmQ1RVNLTjB1N0p1U0UxYmo3RQ?oc=5"
-    },
-    {
-      "id": "news-6bq7e6",
-      "kind": "news",
-      "date": "2026-12-04",
-      "isoDate": "2026-12-04T12:49:00.000Z",
-      "description": "India supports Myanmar-led efforts for peace, stability, national reconciliation: MEA - The Indian EYE (The Indian EYE, 2026-12-04. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Indian EYE",
-      "axis": "Other",
-      "tags": [
-        "The Indian EYE",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Indian EYE",
-      "source": "The Indian EYE",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSFRZYnBNR0J2djBaVEw5bHNoWk90RjI1Uld2ZGVUd2JsX01FMllmdE1LNlhwVHluVU1tdkRnMVN6d0dZOUFidEUzd21KWHp5OXViVFlVTTM2Zl9NOHpZNjZfNmVlX19DUGJkOEsyTHUyOENjcGotTGFjbUhacWMwMXpYOWRCZndKV1lzbTFLY2RpNlhVWkR3TXJNZ1IwbWZBblEwVTJWc0w2b0xoQlFDRkx2c2RZZlF0LWRJ?oc=5"
-    },
-    {
-      "id": "news-1hh4gru",
-      "kind": "news",
-      "date": "2026-12-04",
-      "isoDate": "2026-12-04T12:13:34.000Z",
-      "description": "Why a landmark genocide ruling might not change life for Myanmar’s persecuted Rohingya - TRT World (TRT World, 2026-12-04. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "TRT World",
-      "axis": "Other",
-      "tags": [
-        "TRT World",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "TRT World",
-      "source": "TRT World",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE15RmJFazJ5UG13ZlBDVDRRb3BzNGJ5UmlCREtoY3lBTzJGMlI2Qm9hbmY5Q2ZzU2tOOGp0M2hwQk0wOFh0T0lVeVgwZW9PYXZ4NWMwWk5mZng?oc=5"
-    },
-    {
-      "id": "news-1ievm57",
-      "kind": "news",
-      "date": "2026-12-04",
-      "isoDate": "2026-12-04T11:57:23.000Z",
-      "description": "Myanmar Regime Airstrikes Kill 32 Children Since Genocide Verdict - The Irrawaddy (The Irrawaddy, 2026-12-04. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Irrawaddy",
-      "axis": "Other",
-      "tags": [
-        "The Irrawaddy",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Irrawaddy",
-      "source": "The Irrawaddy",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMWRyemhHbmJHZWdiQjdMaDRuRGNIclhvQktfQ05weUNmY0U0TjBsSi1kSzZRQUg4TXlyME5BMGk1S3QzZjd6MUtNLUxMLWpzVlFNSlhpekxvaHRuTWFENk9MQW4wVk5oVHNaT0dMcG1yMWtpV0JXR29xelh1akQwMy1CQTlzYWFoZ3h4YTJfZzdQenppa0pET0RXaEpxMFVTY3g1clJlSWNPaHM?oc=5"
-    },
-    {
-      "id": "news-1kca3vx",
-      "kind": "news",
-      "date": "2026-12-04",
-      "isoDate": "2026-12-04T11:55:35.000Z",
-      "description": "Myanmar Regime Airstrikes Kill 32 Children Since Genocide Verdict (The Irrawaddy, 2026-12-04. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Irrawaddy",
-      "axis": "Other",
-      "tags": [
-        "The Irrawaddy",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Irrawaddy",
-      "source": "The Irrawaddy",
-      "sourceUrl": "https://www.irrawaddy.com/news/burma/myanmar-regime-airstrikes-kill-32-children-since-genocide-verdict.html"
-    },
-    {
-      "id": "news-1hid8xx",
-      "kind": "news",
-      "date": "2026-12-04",
-      "isoDate": "2026-12-04T11:33:23.000Z",
-      "description": "Myanmar Regime Firebombs Chin Town After Week of Aerial Massacres - The Irrawaddy (The Irrawaddy, 2026-12-04. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Irrawaddy",
-      "axis": "Other",
-      "tags": [
-        "The Irrawaddy",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Irrawaddy",
-      "source": "The Irrawaddy",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdERad3FvclZuaURFQVBxcHNaYXgtUHdJd0xuWDNPcTlLVERWalpTLTVWa2ttX2xPSDBIbDZBZlJoNTkxYnEyTEdaZTNXWF9QTE9rQ1RGMDJITU55RThWbVFwY004Nm9qY2NCRl9KcXV0N0I5MTRVdFZMS0xYZGxnaE5ON0FsVmdZNmJUT1FEY2hIalQxWnE4WmJRSWo2NVZsYUR2UnN1c29YSVE?oc=5"
-    },
-    {
-      "id": "news-1qe69hp",
-      "kind": "news",
-      "date": "2026-12-04",
-      "isoDate": "2026-12-04T11:33:06.000Z",
-      "description": "Myanmar Military Chief Defends Despised Conscription Law in DSA Address (The Irrawaddy, 2026-12-04. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Irrawaddy",
-      "axis": "Other",
-      "tags": [
-        "The Irrawaddy",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Irrawaddy",
-      "source": "The Irrawaddy",
-      "sourceUrl": "https://www.irrawaddy.com/news/burma/myanmar-military-chief-defends-despised-conscription-law-in-dsa-address.html"
-    },
-    {
-      "id": "news-j7n7tw",
-      "kind": "news",
-      "date": "2026-12-04",
-      "isoDate": "2026-12-04T11:22:00.000Z",
-      "description": "Myanmar Regime Firebombs Chin Town After Week of Aerial Massacres (The Irrawaddy, 2026-12-04. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Irrawaddy",
-      "axis": "Other",
-      "tags": [
-        "The Irrawaddy",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Irrawaddy",
-      "source": "The Irrawaddy",
-      "sourceUrl": "https://www.irrawaddy.com/news/burma/myanmar-regime-firebombs-chin-town-after-week-of-aerial-massacres.html"
-    },
-    {
-      "id": "news-1pjdadi",
-      "kind": "news",
-      "date": "2026-12-04",
-      "isoDate": "2026-12-04T11:15:07.000Z",
-      "description": "Thousands in Myanmar protest against Rohingya genocide ruling - South China Morning Post (South China Morning Post, 2026-12-04. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "South China Morning Post",
-      "axis": "Other",
-      "tags": [
-        "South China Morning Post",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Myanmar",
-      "source": "South China Morning Post",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcmVkZ0ZJR3d5R3ZTZFN0ajA1eGFwN0NtWnBJY2JrLTBLTFpuQzNwdXpKdWNoRlV5Si1kVVRMZTN1N2JDelUzczdLVzhHc0ZRRzI0eHJKYjY3akwwVFVSNmFtQWNfbGh2ODI3X3Q1WGFWSGxVeFJCbmhMb0RSVzhpYmthVzN4dVJvTXpTcnB3TFlOZmNkaWYyUG1MZExQa3NDamJSWnZ5X0JVdXdCVVdCa2E2Qi1yMlkyMDB5WdIBvAFBVV95cUxPQkItUWhxaVNRTnF1R2pxUUdFU09OQkpqaWU4R21Ed3JnNkp5NDV6cGd3S0lZN0N1YzFsUmNoM21YeW1wMHdJN0pyQ2xKR21qYjl5TjZPUFgwVUg1c3hkbUNQOU1kaU93cUw4Tzc2QWJGckJ2d3U5bnBMcmxVc09OSTdQOXdNd0x2aEtqTUpzemx5QzF0alc3S2Z4N1dmTHN1TEs5RHZYYUpuMTZqekZ2bDRUWFdVcDcyMG5BMg?oc=5",
-      "lat": 17.17505,
-      "lng": 95.99997,
-      "coordsNote": "OSM geocode: matched \"Myanmar\" → Myanmar; © OpenStreetMap contributors."
-    },
-    {
-      "id": "news-rqch4t",
-      "kind": "news",
-      "date": "2026-12-04",
-      "isoDate": "2026-12-04T11:04:36.000Z",
-      "description": "The ICJ Myanmar Genocide Ruling: Significance and Implications - Next Century Foundation (Next Century Foundation, 2026-12-04. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Next Century Foundation",
-      "axis": "Other",
-      "tags": [
-        "Next Century Foundation",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Next Century Foundation",
-      "source": "Next Century Foundation",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQmk2dmR5eGlzeDJKV2xCLXFXeklmajlldEE4TWwzVVNzUWtUV25KaHBSVmJkQVh2T2FkZEVhemM2RlVDcWpQbmpGU1NqRWpBSFJQaV80NDV6QTA2NDJ1eVJaTE1rQU5MUEpZaDFqR1NWQnhvVXFyaHg5U1Fldjl6OU5PRjdCX0ZlZjNmYk9iYnZvdXFuR2RBY01hLUVKelVpeGc?oc=5"
-    },
-    {
-      "id": "news-1c50zlk",
-      "kind": "news",
-      "date": "2026-12-04",
-      "isoDate": "2026-12-04T10:41:57.000Z",
-      "description": "Chasing Chinese Investment, 70 Years of ‘Pauk-Phaw’ Friendship, and More (The Irrawaddy, 2026-12-04. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Irrawaddy",
-      "axis": "Other",
-      "tags": [
-        "The Irrawaddy",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Irrawaddy",
-      "source": "The Irrawaddy",
-      "sourceUrl": "https://www.irrawaddy.com/news/china-briefing/chasing-chinese-investment-70-years-of-pauk-phaw-friendship-and-more.html"
     }
   ]
 }
