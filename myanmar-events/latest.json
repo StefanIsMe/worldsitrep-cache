@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "myanmar",
-  "collectedAt": "2026-12-08T00:05:26.923Z",
+  "collectedAt": "2026-12-08T11:21:50.020Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 17
+      "count": 8
     },
     {
       "id": "irrawaddy",
@@ -54,9 +54,9 @@
     {
       "id": "gnews-rakhine",
       "url": "https://news.google.com/rss/search?q=Rakhine%20Arakan%20Army&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-rakhine request failed with HTTP 429"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "reliefweb",
@@ -66,8 +66,991 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 147,
+  "count": 175,
   "events": [
+    {
+      "id": "news-13cccc1",
+      "kind": "news",
+      "date": "2026-12-08",
+      "isoDate": "2026-12-08T11:21:19.000Z",
+      "description": "Myanmar junta upgrades its armoured corps with new Russian tanks (Myanmar Now, 2026-12-08. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Myanmar Now",
+      "axis": "Other",
+      "tags": [
+        "Myanmar Now",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Myanmar Now",
+      "source": "Myanmar Now",
+      "sourceUrl": "https://myanmar-now.org/en/news/myanmar-junta-upgrades-its-armoured-corps-with-new-russian-tanks/"
+    },
+    {
+      "id": "news-75un4q",
+      "kind": "news",
+      "date": "2026-12-08",
+      "isoDate": "2026-12-08T11:03:45.000Z",
+      "description": "World Bank downgrades forecast as war and inflation drag on Myanmar's fragile economy - Seattle Post-Intelligencer (Seattle Post-Intelligencer, 2026-12-08. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Seattle Post-Intelligencer",
+      "axis": "Other",
+      "tags": [
+        "Seattle Post-Intelligencer",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Seattle Post-Intelligencer",
+      "source": "Seattle Post-Intelligencer",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbXVBemxaZmJlYmo5M1ItakMtWDdqNUJJdGlhUVVINm43SG16b3JvTV9NM3kyZUhCeDVRWG9hSVBnRXdocWpaMXhGTXJmYmRGT0tneW5nQTMyb0IyYVR2QndpNjBLUEJmNm55aEJIc2I4ZXUyUHNHX0xXWDhKWnVIa2wtXzlUUzg4bnh3RWJGY09iUQ?oc=5"
+    },
+    {
+      "id": "news-1h6ew3f",
+      "kind": "news",
+      "date": "2026-12-08",
+      "isoDate": "2026-12-08T10:54:44.000Z",
+      "description": "World Bank downgrades forecast as war and inflation drag on Myanmar's fragile economy - The Killeen Daily Herald (The Killeen Daily Herald, 2026-12-08. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Killeen Daily Herald",
+      "axis": "Other",
+      "tags": [
+        "The Killeen Daily Herald",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Killeen Daily Herald",
+      "source": "The Killeen Daily Herald",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQY2xGUEl2dUJBZEd6Wmw2akFUcjlzOWUtSzVZTWxMSHliVEZRcmNCRVhrNlJLMTRSc3VrbXgxQmtDd2dSUVpsT2M1c0g5SGRKN1d1WEpfTHdleWdrQ3dySnBVRmJuNjE2T2ZxZWpmdS14VmpIUFF6aGoxNjNJVGcybjRqc1ByRmo2OXJIdTNUX0lNMmNVc1ZSd0x3RjBtNlNCTE9IdHhwMUhzTDVldS1QUmprU21IalJRSkxUcGxzTm83eHQ4VXJybGQ1MGl1Rk1UeHRxOXZhZlg0S1ctRTQtV254N05tRWJKdXdremw2aEhRSDlxUDBzag?oc=5"
+    },
+    {
+      "id": "news-biaei5",
+      "kind": "news",
+      "date": "2026-12-08",
+      "isoDate": "2026-12-08T10:54:44.000Z",
+      "description": "World Bank downgrades forecast as war and inflation drag on Myanmar's fragile economy - Temple Daily Telegram (Temple Daily Telegram, 2026-12-08. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Temple Daily Telegram",
+      "axis": "Other",
+      "tags": [
+        "Temple Daily Telegram",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Temple Daily Telegram",
+      "source": "Temple Daily Telegram",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUUd2SFZyMzhBUnlLNVdMbEU1Rjkxdm9PUTBtTnl5WmtVNFhSaXozdTlfRVJscXhBYlRFOEdlLU5tM3hsYjI1MmFhN1gwbTAzUmNvOFBPR1hUTmUxNmdyVXZLQnFSSkpBR3FoNTVrTmhPV3lqdWZ3SzRJeXJ2aWdvOHRJNEdUNHNhTndNVGtlMmF3MW84bGc?oc=5"
+    },
+    {
+      "id": "news-h6ruer",
+      "kind": "news",
+      "date": "2026-12-08",
+      "isoDate": "2026-12-08T10:54:44.000Z",
+      "description": "World Bank downgrades forecast as war and inflation drag on Myanmar's fragile economy - Rocky Mount Telegram (Rocky Mount Telegram, 2026-12-08. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Rocky Mount Telegram",
+      "axis": "Other",
+      "tags": [
+        "Rocky Mount Telegram",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Rocky Mount Telegram",
+      "source": "Rocky Mount Telegram",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOUnBGbE84amlMb1l4cUpBajBRN0JOblRpMXp3TEg1djd5NTIxTDhfS0xmM0NXMERhUDVwNDI5Q2VnM2t3WF96QmhVLTNJTmU2SkRwQXRsZHZSRnAxeFk0R1gwVGNKeEFFX0dMUnVSakFuUERtSGU1bjFibktiamYtNk5sMDlQU1N1aEE2NkpKSWRJaW1Ba1FMSHViZFduM2h1cDZLVXRvYmhxcWc2dmgwNDlHb2ZRakRBdUp0eU9lVVdMR2lBMUxWcHV6bkloTVdQeUFCT2JJZkJmd2xaTGhTWnpqUmZoNGVqN1pCUzAyTzg1dEE4WnBTVG1PYUNIc1VpQVBkZ3JtWWQ2UUU?oc=5"
+    },
+    {
+      "id": "news-oglzx0",
+      "kind": "news",
+      "date": "2026-12-08",
+      "isoDate": "2026-12-08T10:54:44.000Z",
+      "description": "World Bank downgrades forecast as war and inflation drag on Myanmar's fragile economy - Ottumwa Courier (Ottumwa Courier, 2026-12-08. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Ottumwa Courier",
+      "axis": "Other",
+      "tags": [
+        "Ottumwa Courier",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Ottumwa Courier",
+      "source": "Ottumwa Courier",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQemctVzhiaTdrMlNSZFZSdk9RNU90ckdBUWFyRHVzRUt4REJieDJ3c3JFeF9qengzWUxubUVPS1ZuTHQwU1hMVnY5ejl1dEgxT25UM0NZRXJsalZrSjM4NmZQdWdUSktRS21ROE9IdnJtaC1TQkZ0RVhjbHFqQ3dRQ2wwQWxUQ3NfVnB4a2Zfem51ZmdUdjJSWTFrUjIwUDNseVJ1dWlBQUtGdW04X1JUanJILWVHMWZ4REk0U1BmMjNBNFhFUEh4ZTdFZ3U0LTl4eXN6bklXMnNGNnl6X09fX2I4SDNGbU5qQ3Z2WXlNYXhWbVBFR3lGMjhZeVZOV0QtSW5nbU1ZZ0Q4Vjk4MXpnTnln?oc=5"
+    },
+    {
+      "id": "news-2agd8i",
+      "kind": "news",
+      "date": "2026-12-08",
+      "isoDate": "2026-12-08T10:54:00.000Z",
+      "description": "World Bank downgrades forecast as war and inflation drag on Myanmar’s fragile economy - AP News (AP News, 2026-12-08. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "AP News",
+      "axis": "Other",
+      "tags": [
+        "AP News",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "AP News",
+      "source": "AP News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMHlCdVpPaDYtaDVzdHNnR3hYMXlHSG5pLVdJNkxUZzJlN1hZWXdSQXdDZWlpTFZVTUVnU3NOQmgwVWNZZ192OU13UWM2SUpXcThhdTFXd3V4SXZ0ZllCczFqRFVMcVl0T3VwVF9tMXZSejNaWFgyTkJZZ25YMjV4VVc3aTNQUjhtaExZVnFIR1lkX3o4eUE?oc=5"
+    },
+    {
+      "id": "news-1ylo31a",
+      "kind": "news",
+      "date": "2026-12-08",
+      "isoDate": "2026-12-08T10:37:29.000Z",
+      "description": "UN rights chief calls for Myanmar to be referred to International Criminal Court - Myanmar Now (Myanmar Now, 2026-12-08. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Myanmar Now",
+      "axis": "Other",
+      "tags": [
+        "Myanmar Now",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Myanmar Now",
+      "source": "Myanmar Now",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObXJPZ2pSMlMtWV9JcTd5bmIyWUtRVEw5OFdjTC11MUpFZ3dkTGJCXzVMcDUxSmJKUVFKMTd6dGZ4NmRpOGl2M19EaHNHYVJEVTBNX1pGTC1seHVodnMyel9EUXpTS1JLYTJTOHNNcGJXSFFUUV90dkxsUGpiWVMtb3FvMlVrbk91WVIxT18teTNtMnJfNXR6b3NhWUtYUlMxVXlmbW1HMkxwRkl1d2kwWEduWQ?oc=5"
+    },
+    {
+      "id": "news-yk7o36",
+      "kind": "news",
+      "date": "2026-12-08",
+      "isoDate": "2026-12-08T10:05:29.000Z",
+      "description": "UN rights chief calls for Myanmar to be referred to International Criminal Court (Myanmar Now, 2026-12-08. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Myanmar Now",
+      "axis": "Other",
+      "tags": [
+        "Myanmar Now",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Myanmar Now",
+      "source": "Myanmar Now",
+      "sourceUrl": "https://myanmar-now.org/en/news/un-rights-chief-calls-for-myanmar-to-be-referred-to-international-criminal-court/"
+    },
+    {
+      "id": "news-sth1r4",
+      "kind": "news",
+      "date": "2026-12-08",
+      "isoDate": "2026-12-08T09:10:54.000Z",
+      "description": "World Bank cuts Myanmar growth outlook on Iran war, El Nino (Myanmar Now, 2026-12-08. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Myanmar Now",
+      "axis": "Other",
+      "tags": [
+        "Myanmar Now",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Myanmar Now",
+      "source": "Myanmar Now",
+      "sourceUrl": "https://myanmar-now.org/en/news/world-bank-cuts-myanmar-growth-outlook-on-iran-war-el-nino/"
+    },
+    {
+      "id": "news-1is2e2n",
+      "kind": "news",
+      "date": "2026-12-08",
+      "isoDate": "2026-12-08T09:01:53.000Z",
+      "description": "Reflecting on the ICJ Judgment in The Gambia v. Myanmar: Introduction to the Symposium - Opinio Juris (Opinio Juris, 2026-12-08. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Opinio Juris",
+      "axis": "Other",
+      "tags": [
+        "Opinio Juris",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Opinio Juris",
+      "source": "Opinio Juris",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOb3lGbnNpYm5iX3FiY3VTYlJlblc2RnlrSlBEV1M0dkFGZWtVS0lIcWl0YXlUV0F6MWU2ZTZ5TF81RmtUaEpScE4tWDlQaTVYUUQxZ0NwQXFEQWRRMTE2LWlkYVdlZ0x5UlN0Qm5MLV9WbjFmbVVhVUVMNFpUem9nOGotSms2X3ZtU2doRF84eGNsZTQtdW1UaG9URkRWQUhkZ2R2TlBGOVI5MW0yQnktX0xHZ1h4T3dzLWxXMA?oc=5"
+    },
+    {
+      "id": "news-ag6qt7",
+      "kind": "news",
+      "date": "2026-12-08",
+      "isoDate": "2026-12-08T08:56:59.000Z",
+      "description": "UN rights chief urges ICC referral of Myanmar after genocide ruling - Yeni Safak English (Yeni Safak English, 2026-12-08. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Yeni Safak English",
+      "axis": "Other",
+      "tags": [
+        "Yeni Safak English",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Yeni Safak English",
+      "source": "Yeni Safak English",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNXzlVT1VrMlB5WS14TUJaNkszSzdGUXVRc2V3TV9zSndDNkx3ejVieVFtVjVuc0p0M0tqZFJTajZHT3BzS0F4T0NMVndaaUhEb3g1Tlh2aHFSWWpYS3gzYlRQVWRscFJaTDBJY2U4OEtmS3pWVlNNbnFCU3NEQVJIWXl2cEJ5cnhqb3dCS3FvZEFwTEhYLUhTamJMQUFySnlVZmVpbzR2b2tnQQ?oc=5"
+    },
+    {
+      "id": "news-mvnvi1",
+      "kind": "news",
+      "date": "2026-12-08",
+      "isoDate": "2026-12-08T08:07:51.000Z",
+      "description": "The Gambia v. Myanmar: The ‘Genocide or War’ Debate - EJIL: Talk! (EJIL: Talk!, 2026-12-08. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "EJIL: Talk!",
+      "axis": "Other",
+      "tags": [
+        "EJIL: Talk!",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "EJIL: Talk!",
+      "source": "EJIL: Talk!",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5HTnA4NVAxRkJkQWp0QzBUTDJqMFZUc0hubXdMMUl4ZlpNLXpIeVRYQ0dNaFJuaXdWOFBuQ2xiX1AxeGg0MTg3aWFyY3JHUHY2VUNQdVRINlM2aDlKVmNUdXA4LUtGV3NDc3ZlTVVZb0ZzbDJkd2xTVzlQTzZSQQ?oc=5"
+    },
+    {
+      "id": "news-1qmt7ld",
+      "kind": "news",
+      "date": "2026-12-08",
+      "isoDate": "2026-12-08T07:42:50.000Z",
+      "description": "UN rights council urges Myanmar to comply with Rohingya genocide ruling - Free Press Kashmir (Free Press Kashmir, 2026-12-08. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Free Press Kashmir",
+      "axis": "Other",
+      "tags": [
+        "Free Press Kashmir",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Free Press Kashmir",
+      "source": "Free Press Kashmir",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNelIzWFdteEJSb1ZuVExQcWFSbWo3RlZPNWt5NHBVNnVtdm4xVTEwbFRYcnVZT1ROTUZSUXVIS2dJVnBIeFBqdXU1b01PU0VYbUVuRUlTeUdpdldIVHdYeUczb1pPNS1TVTJUSzJRRVE3VGpEb3NjOWppS1RVZ0NxQkdoaEk1ckJ5WEVWSzdRVlVNekthMUxlMTc5RktoRVZGLVZHa2RzV1FqQ29XXzVIUHFRONIBuAFBVV95cUxNc0R3dVZrSGZpYnY0c09zaWJ2MnNFcU9LQXBJSFJTeWQxVkJMbXBObVItTjlObjdzWUwtcWp6czBtOHJZRnk4Z3JmcGNtaXpXM3dOMTJlNlVFU2xQVFJQZmpCa2szXzhEdXpfY1ZZanQ0Ti1qcGxnc20xalMxcXB0QTJaZDNtMHRwbUdOYm5Jc2c4TWhSTk1INV9mVERjU3g5X0VWQlgyZ1Njbm1feHNVRUhqTTVBWEpz?oc=5"
+    },
+    {
+      "id": "news-t6j2o2",
+      "kind": "news",
+      "date": "2026-12-08",
+      "isoDate": "2026-12-08T07:37:26.000Z",
+      "description": "Thailand urged to protect Arakan Army general and block extradition to Myanmar (DVB English, 2026-12-08. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "DVB English",
+      "axis": "Other",
+      "tags": [
+        "DVB English",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "DVB English",
+      "source": "DVB English",
+      "sourceUrl": "https://english.dvb.no/thailand-urged-to-protect-arakan-army-general-and-block-extradition-to-myanmar/"
+    },
+    {
+      "id": "news-19h38dq",
+      "kind": "news",
+      "date": "2026-12-08",
+      "isoDate": "2026-12-08T07:32:45.000Z",
+      "description": "Thailand deports 101 Myanmar nationals to Kawthaung, bringing 2026 total to 1,607 (DVB English, 2026-12-08. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "DVB English",
+      "axis": "Other",
+      "tags": [
+        "DVB English",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "DVB English",
+      "source": "DVB English",
+      "sourceUrl": "https://english.dvb.no/thailand-deports-101-myanmar-nationals-to-kawthaung-bringing-2026-total-to-1607/"
+    },
+    {
+      "id": "news-1g0soc0",
+      "kind": "news",
+      "date": "2026-12-08",
+      "isoDate": "2026-12-08T07:14:56.000Z",
+      "description": "China urges international community to strengthen engagement with Myanmar - chinadailyhk (chinadailyhk, 2026-12-08. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "chinadailyhk",
+      "axis": "Other",
+      "tags": [
+        "chinadailyhk",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "chinadailyhk",
+      "source": "chinadailyhk",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ZSG1MYmtiaGlQUlFNbXZzcWVweXd0Q2otOU11NjU4MW5vbnVHSWF0TjFXcjY1b3duVXdnWTA3ODhVb284YUVwQ2xlZ2NmVDE5a2JNLUNnRXA?oc=5"
+    },
+    {
+      "id": "news-1bisbx4",
+      "kind": "news",
+      "date": "2026-12-08",
+      "isoDate": "2026-12-08T06:46:11.000Z",
+      "description": "Myanmar Junta steps up airstrikes as fighting intensifies in southern Myawaddy - Karen News (Karen News, 2026-12-08. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Karen News",
+      "axis": "Other",
+      "tags": [
+        "Karen News",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Myawaddy",
+      "source": "Karen News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPckFKR1FHV0hCdXZkeEVUaXl6b1BzcV9naDlRSnV4RlEyS2FWd2piT2VNLS1handSY0RYNzQ2VW12WW1FbVBvSnFKNWRtT04xWUIwNjNuc3JXbjBRbHU0Y2lyUXVMRHhOMmVNUDZPa21kRU5jRWVpLU9XS1VFUkdyT05wbEs4NWszNnhuUjNCT3p5TWZ2QmFwaG00N04xLWZOLUY0eTVpSjhGMHhacFE?oc=5",
+      "lat": 16.69,
+      "lng": 98.51,
+      "coordsNote": "Headline gazetteer match: \"Myawaddy\" (city); verify via source article."
+    },
+    {
+      "id": "news-4jfy8q",
+      "kind": "news",
+      "date": "2026-12-08",
+      "isoDate": "2026-12-08T06:35:00.000Z",
+      "description": "Myanmar’s economy may expand just 1% as civil war, costs bite - The Business Times (The Business Times, 2026-12-08. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Business Times",
+      "axis": "Other",
+      "tags": [
+        "The Business Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Business Times",
+      "source": "The Business Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUHduQXVJVmZZdjBHYXdISV9WeG93aGxXYTU4NHNKeVp0cmpaeWFuY1YxVEtNT1BXSFNLaHF4Q2FaQk93WXFhMkFZM1R4TWwwcHBtOV9JMUVyaG5fdUdHbGZ1d3N4bzN2RkV3OVVjb0E4N0tkMGwtb0lmbmxxaFRzdWUwNkRRb0JWVTE1V29rR0lBaVRkbkFvSVlWUDR2NDRVQ1FZaUswTmR1QzMx?oc=5"
+    },
+    {
+      "id": "news-1abttz4",
+      "kind": "news",
+      "date": "2026-12-08",
+      "isoDate": "2026-12-08T06:26:00.000Z",
+      "description": "Myanmar’s economy may expand just 1% as civil war, costs bite - The Straits Times (The Straits Times, 2026-12-08. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Straits Times",
+      "axis": "Other",
+      "tags": [
+        "The Straits Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Straits Times",
+      "source": "The Straits Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNUlfSzBPYk9WMFo2MmljNl83c0d0Y0Nmd1lvWTVmNzJXaVFNOUhWRTlaY0xuM0ltNE9UX1lacEZGSlJQUllSRDNkVW1HQmZ1SGdubUdnRjIwWXNRTzNnSWRPZVMzVC0wamxFa0NRajNQVko5UkxqZks4bmRVVWVaZnk0OWxmUjlkMHFPbWFWX0VEQm5zZDc1NGl6aFk2YUJLaWc?oc=5"
+    },
+    {
+      "id": "news-18a1dxs",
+      "kind": "news",
+      "date": "2026-12-08",
+      "isoDate": "2026-12-08T06:02:32.000Z",
+      "description": "US and Russia abstain from UN resolution condemning attacks on medical facilities (DVB English, 2026-12-08. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "DVB English",
+      "axis": "Other",
+      "tags": [
+        "DVB English",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "DVB English",
+      "source": "DVB English",
+      "sourceUrl": "https://english.dvb.no/us-and-russia-abstain-from-un-security-council-resolution-condemning-attacks-on-medical-facilities/"
+    },
+    {
+      "id": "news-16bkbpx",
+      "kind": "news",
+      "date": "2026-12-08",
+      "isoDate": "2026-12-08T05:58:24.000Z",
+      "description": "Fuel costs and conflict weigh on Myanmar as World Bank cuts growth forecast (DVB English, 2026-12-08. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "DVB English",
+      "axis": "Other",
+      "tags": [
+        "DVB English",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "DVB English",
+      "source": "DVB English",
+      "sourceUrl": "https://english.dvb.no/fuel-costs-and-conflict-weigh-on-myanmar-as-world-bank-cuts-growth-forecast/"
+    },
+    {
+      "id": "news-17esjxr",
+      "kind": "news",
+      "date": "2026-12-08",
+      "isoDate": "2026-12-08T05:44:33.000Z",
+      "description": "Fighting on strategic island near Rakhine State capital after military claims villages recaptured (DVB English, 2026-12-08. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "DVB English",
+      "axis": "Other",
+      "tags": [
+        "DVB English",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Rakhine State",
+      "source": "DVB English",
+      "sourceUrl": "https://english.dvb.no/fighting-on-strategic-ngapyi-island-near-rakhine-state-capital-after-military-claims-villages-recaptured/",
+      "lat": 20.5,
+      "lng": 93,
+      "coordsNote": "Headline gazetteer match: \"Rakhine State\" (region); verify via source article."
+    },
+    {
+      "id": "news-a2gltr",
+      "kind": "news",
+      "date": "2026-12-08",
+      "isoDate": "2026-12-08T05:39:00.000Z",
+      "description": "UN envoy urges UNSC follow-up action on Myanmar genocide ruling - New Age BD (New Age BD, 2026-12-08. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "New Age BD",
+      "axis": "Other",
+      "tags": [
+        "New Age BD",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "New Age BD",
+      "source": "New Age BD",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaUxJc0RIZjVBRkptemRGRkFyM0hDXzNNV1B1dXpkblRwcmRJZFJPcXI5bi10U2hUWTY5Rm1UZ0dDaVpMSXR5Q0JzYUtucXRVODk0ekRpR1Y2ajQ3NEE0dWczQUFNSmRnaHVqSG94VjYtQ0ItWTNTa0FHSEVGOHc3ZGZkNWI0M2lfdms3Vmkyb1l4LW1yQjZCVGV0Y1Bra1V2VDYzVTRidnM?oc=5"
+    },
+    {
+      "id": "news-hxvcyi",
+      "kind": "news",
+      "date": "2026-12-08",
+      "isoDate": "2026-12-08T05:22:26.000Z",
+      "description": "Senior Arakan Army Commander Detained in Thailand - The Irrawaddy (The Irrawaddy, 2026-12-08. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Irrawaddy",
+      "axis": "Other",
+      "tags": [
+        "The Irrawaddy",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Irrawaddy",
+      "source": "The Irrawaddy",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNzNabW1sZjdvZTRrMEdZZnhWdUFkWlRrbUx2OFowQi1OS1BuakcxbXZMQVZfWm5lYmxCLWJiMWo1NjBib05IM2dJelQ1TzFDaVoxTGtoa2hIMFc3Qnpmc3RqdS1IbmJJY3AzVTBiOWdvTHFpM2dhU2pmR2J4bjJjWWQtOGV6aFNsYW1mbllfdGttQjZWb2lFWmNRVGVQODNDQkFTXzJBcWN2RlVKQ1ZLZQ?oc=5"
+    },
+    {
+      "id": "news-i9jv0r",
+      "kind": "news",
+      "date": "2026-12-08",
+      "isoDate": "2026-12-08T04:54:12.000Z",
+      "description": "Malaysia Carries Out Second Round of Refugee Deportations to Myanmar - The Diplomat – Asia-Pacific Current Affairs Magazine (The Diplomat – Asia-Pacific Current Affairs Magazine, 2026-12-08. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Diplomat – Asia-Pacific Current Affairs Magazine",
+      "axis": "Other",
+      "tags": [
+        "The Diplomat – Asia-Pacific Current Affairs Magazine",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Diplomat – Asia-Pacific Current Affairs Magazine",
+      "source": "The Diplomat – Asia-Pacific Current Affairs Magazine",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUUpRRHlxVXU3LVRyazhfUUk1VWl1ZE1ZSFZaR1RqcWpRMFpvZUFTdEpEZmZOd1B6NmhzTDlpUDktYWUzb09PNGM0aVJHMk91WWh3clZaZ01KaGpqRzdMRmJpSG1KN2lYcUhlTF9ZdGQybUVMOFR3Uk53Y2Q2XzJCd3ZyVWozemlSRW1lTW5MbGhSbUZZLVVDWWpVQXpaT1R3NE1n?oc=5"
+    },
+    {
+      "id": "news-rn261g",
+      "kind": "news",
+      "date": "2026-12-08",
+      "isoDate": "2026-12-08T04:29:12.000Z",
+      "description": "Senior Officer of Major Myanmar Armed Group Arrested in Thailand - The Diplomat – Asia-Pacific Current Affairs Magazine (The Diplomat – Asia-Pacific Current Affairs Magazine, 2026-12-08. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Diplomat – Asia-Pacific Current Affairs Magazine",
+      "axis": "Other",
+      "tags": [
+        "The Diplomat – Asia-Pacific Current Affairs Magazine",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Diplomat – Asia-Pacific Current Affairs Magazine",
+      "source": "The Diplomat – Asia-Pacific Current Affairs Magazine",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNGpxbVlVbXZ4ZDdnS3JlZExLME1CcEk0V3o5Si1MczlVWjdUdFk5YmpHT3JHNjZ3TzhnQ0wzWVBkTVZVcERtWnVLS2E3emlUdnBqUUpqUVhmVlFKdnhyZlZYdms0cFkyeWpVYXhJMlYxOFFZN2RqZzZNa3ByZXZrSGJaTGhfNWZnbGNMOV9JOTEwTlVxLWc2djBoZW9NZw?oc=5"
+    },
+    {
+      "id": "news-jcqlzq",
+      "kind": "news",
+      "date": "2026-12-08",
+      "isoDate": "2026-12-08T04:12:41.000Z",
+      "description": "Myanmar crisis in the spotlight at the UN Human Rights and Security Councils (DVB English, 2026-12-08. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "DVB English",
+      "axis": "Other",
+      "tags": [
+        "DVB English",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "DVB English",
+      "source": "DVB English",
+      "sourceUrl": "https://english.dvb.no/myanmar-crisis-in-the-spotlight-at-the-un-security-council-and-human-rights-council/"
+    },
+    {
+      "id": "news-1wm2ohj",
+      "kind": "news",
+      "date": "2026-12-08",
+      "isoDate": "2026-12-08T03:34:49.000Z",
+      "description": "Fuel costs and conflict weigh on Myanmar as World Bank cuts growth forecast - The Lufkin Daily News (The Lufkin Daily News, 2026-12-08. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Lufkin Daily News",
+      "axis": "Other",
+      "tags": [
+        "The Lufkin Daily News",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Lufkin Daily News",
+      "source": "The Lufkin Daily News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOdWpiM3cyT0MxbkRWcUh3TTR0OWN5OWY1UHM3WlRoX3BIaUFpdGNVdUxZWVNYV0lYN1l6cVpyUW1QZkhWbjhUdE9NbjFBRXB3MW5ZeFVzbl9pZXZhS3Y2dTNrX1dCUWZ2OW9WSEZWbnl3T2NIOEZNSW1aRGRfUVhLb3ZTU2lCX3NxbTZvMDlDZTRONWtZR21BdURYTndDTEtwZTFURktfX3U2WHBhVlZnMW1waWEwS2ZuVVdlOXpMTVF3ck9JYmZ5ZENDRTdQWHBsd201aEtkcE9wRDdQeHNvUTRreTZDckkxM3RrUENVUG1veUQzT0tZYUQyV1I1WmdicFYwU0lR?oc=5"
+    },
+    {
+      "id": "news-2st71d",
+      "kind": "news",
+      "date": "2026-12-08",
+      "isoDate": "2026-12-08T03:28:38.000Z",
+      "description": "Myanmar must break cycle of impunity after genocide ruling, says UN rights chief - HeraldLIVE (HeraldLIVE, 2026-12-08. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "HeraldLIVE",
+      "axis": "Other",
+      "tags": [
+        "HeraldLIVE",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "HeraldLIVE",
+      "source": "HeraldLIVE",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaVROQ0NwMVRDY2FlTi1wNjR1VEZKN0FhbW9WWVVJS1p0U2VDRmFZbktuck43RkIzUE0wdk1nSFBnQlM3RU1OWHF0eVhHQ1RkTUFmNWhsQ0JQSFF3QW50b3M5OGk3dEtZc0l4T3BxaWRsZTA2b1NkNjB0aWprdm5aOXRWMzNJLTkwSVJMdXM4N0ZVNmY4MFZ6Wl9FMWFtUGJDMTBuVUhiUkhKZDB5bGljNk41aHlZN3JNNkVPOTVkRm44RFpC?oc=5"
+    },
+    {
+      "id": "news-nt33rx",
+      "kind": "news",
+      "date": "2026-12-08",
+      "isoDate": "2026-12-08T02:53:07.000Z",
+      "description": "UN officials urge Security Council action and ICC referral after Myanmar genocide ruling (DVB English, 2026-12-08. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "DVB English",
+      "axis": "Other",
+      "tags": [
+        "DVB English",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "DVB English",
+      "source": "DVB English",
+      "sourceUrl": "https://english.dvb.no/un-officials-urge-security-council-action-and-icc-referral-after-myanmar-genocide-ruling/"
+    },
+    {
+      "id": "news-12hw78c",
+      "kind": "news",
+      "date": "2026-12-08",
+      "isoDate": "2026-12-08T01:54:36.000Z",
+      "description": "Airstrikes on Six AA-Controlled Townships Kill 36 Civilians and Injure 61 Over 10 Days - Narinjara News (Narinjara News, 2026-12-08. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Narinjara News",
+      "axis": "Other",
+      "tags": [
+        "Narinjara News",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Narinjara News",
+      "source": "Narinjara News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1IdFBaT0F4RzlicnRJMDNzU0tVeVBMTXNTMWdjTXZQVlptQjBNVl8tYkpTNC1DbFdzSGp1aXVBTllVV05IQVBmUXFocUJ4RjRSN2tYWDFnUUZRbmtGU3ZBZUh1RXhVd1FOQTZmYU1oRQ?oc=5"
+    },
+    {
+      "id": "news-8kduq2",
+      "kind": "news",
+      "date": "2026-12-08",
+      "isoDate": "2026-12-08T01:44:28.000Z",
+      "description": "China urges international community to respect Myanmar's sovereignty - CGTN (CGTN, 2026-12-08. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "CGTN",
+      "axis": "Other",
+      "tags": [
+        "CGTN",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "CGTN",
+      "source": "CGTN",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcVkyVktkZVRZVkFpNDJjTlZOYkF0QTZ2dDg5eV9lcmQyV2VTdWdWMTlTd201ZTc2bWc4Ti1UWW14b1JsSGFLWlF5MTJTTkhhc1BVSHFQZUhpb3hMXzBSc3lVZEZmNGhBVlp6R2x2Ym53ZFBIZmhHUVlXX250SW5WUldBYm5nV0wwZ0RHYjU5dzk3T1A4YmFSbzBySWdpVXVqZ1d1dUVLT05EZExxVlJTWnh1LUp2MkY5aWl5T1dWSFNRNjg?oc=5"
+    },
+    {
+      "id": "news-1f6889e",
+      "kind": "news",
+      "date": "2026-12-08",
+      "isoDate": "2026-12-08T01:32:22.000Z",
+      "description": "Myanmar’s War Reaches The Dinner Table As Onion Prices Surge Sixfold - Eurasia Review (Eurasia Review, 2026-12-08. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Eurasia Review",
+      "axis": "Other",
+      "tags": [
+        "Eurasia Review",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Eurasia Review",
+      "source": "Eurasia Review",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNWJ6R1U5X04tUFdxNlNMVGVUMlFPZGVObVZqS2poWU1pQXN5M0hhS1hPN2MwOXE4WHh0aThqYkJDV0JlaHViVERfV3hUcDR0QXZldzF4bjV5LWxqeTh2X25ZS2VjckR6VTBZT3Q2V3Qxb1ZJZkFFa2dneFlITjh6TW5XRzlKYmpNLW5pQVJqbHFhR0RLaGxkWWhicF9MZHl0dk8wdzk3Q3dydVk?oc=5"
+    },
+    {
+      "id": "news-ke8anf",
+      "kind": "news",
+      "date": "2026-12-08",
+      "isoDate": "2026-12-08T00:41:00.000Z",
+      "description": "Malaysia starts new round of Myanmar migrant returns despite concerns - The Japan Times (The Japan Times, 2026-12-08. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Japan Times",
+      "axis": "Other",
+      "tags": [
+        "The Japan Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Japan Times",
+      "source": "The Japan Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMjh6aUZpSkZUMWNFV2d4ZVBFUG1JMF9lWnZvUlZVVmpibnRUMXdlNXNxNFhReEszY252bG04MzVRNEhySENFVThhTVF5UjlJUFNHSjhacDRXRWdhSkMzbVNHMUlhZTVrSHhIUFFXenM1eHdpbW1iRG40UHlseWhfbkVNMUhFU210bnM4cE5la0NCUk0wQkJJ?oc=5"
+    },
+    {
+      "id": "news-1e9bagk",
+      "kind": "news",
+      "date": "2026-12-08",
+      "isoDate": "2026-12-08T00:37:32.000Z",
+      "description": "UN Human Rights Council adopts call for Myanmar to comply with court's Rohingya genocide ruling - Oskaloosa Herald (Oskaloosa Herald, 2026-12-08. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Oskaloosa Herald",
+      "axis": "Other",
+      "tags": [
+        "Oskaloosa Herald",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Oskaloosa Herald",
+      "source": "Oskaloosa Herald",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPT3VZd1NaNGwtNk1aMFdEdjJhcTBXOU9lWXZlYVgzeDdZWWdaTmNnQUE1bzFWbFIyZlMybUdwUlRDSXgwa2RqSHRDT3pBVm5FUW1lMUVqWndCdW5DLUFaUmNFMERLSWNSekVEUDFURVVmUHF0bDFiTm5CaXUwTHN5YktNREwxQ1pTVExwaTFLNDFNbXFEMFpENExRck1jem43NVllNFRuVkRwQXRlcGRpMEFvUnN1VUFnU0VYOUJJbzhkMEt3T2FkbGFzbVlFN2lZYWhYZzNWYVJLN1h2VXFQV2dkbFBrZUE2VHdHcXYxSDBIemtCT2c0V0FzRnBuMGd5clYzZDFDd255MFFPNmFXeF9VOUJ2Y0tK?oc=5"
+    },
+    {
+      "id": "gdelt-1336950626",
+      "kind": "event",
+      "date": "2026-12-08",
+      "isoDate": "2026-12-08T00:00:00.000Z",
+      "observedAt": "2026-12-08T06:30:00.000Z",
+      "description": "Demand — Bangladesh → Rakhine State near Rakhine State, Rakhine State, Myanmar. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 19,
+      "lng": 94.25,
+      "action": "Demand (GDELT 100)",
+      "actor": "Bangladesh",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Demand"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 5); verify via source article.",
+      "locationStr": "Rakhine State, Rakhine State, Myanmar",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://english.news.cn/20261208/1f2be219c3d14012a28eb35401ebecdb/c.html",
+      "gdelt": {
+        "globalEventId": "1336950626",
+        "eventCode": "100",
+        "geoType": 5,
+        "quadClass": 3,
+        "goldstein": -5,
+        "tone": 2.49,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1336950627",
+      "kind": "event",
+      "date": "2026-12-08",
+      "isoDate": "2026-12-08T00:00:00.000Z",
+      "observedAt": "2026-12-08T06:30:00.000Z",
+      "description": "Demand — Bangladesh → Rakhine State near Rakhine State, Rakhine State, Myanmar. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 19,
+      "lng": 94.25,
+      "action": "Demand (GDELT 100)",
+      "actor": "Bangladesh",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Demand"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 5); verify via source article.",
+      "locationStr": "Rakhine State, Rakhine State, Myanmar",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://english.news.cn/20261208/1f2be219c3d14012a28eb35401ebecdb/c.html",
+      "gdelt": {
+        "globalEventId": "1336950627",
+        "eventCode": "100",
+        "geoType": 5,
+        "quadClass": 3,
+        "goldstein": -5,
+        "tone": 2.49,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1336950665",
+      "kind": "event",
+      "date": "2026-12-08",
+      "isoDate": "2026-12-08T00:00:00.000Z",
+      "observedAt": "2026-12-08T06:30:00.000Z",
+      "description": "Demand — China → Community near Rakhine State, Rakhine State, Myanmar. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 19,
+      "lng": 94.25,
+      "action": "Demand (GDELT 100)",
+      "actor": "China",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Demand"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 5); verify via source article.",
+      "locationStr": "Rakhine State, Rakhine State, Myanmar",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://english.news.cn/20261208/1f2be219c3d14012a28eb35401ebecdb/c.html",
+      "gdelt": {
+        "globalEventId": "1336950665",
+        "eventCode": "100",
+        "geoType": 5,
+        "quadClass": 3,
+        "goldstein": -5,
+        "tone": 2.49,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1336951160",
+      "kind": "event",
+      "date": "2026-12-08",
+      "isoDate": "2026-12-08T00:00:00.000Z",
+      "observedAt": "2026-12-08T06:30:00.000Z",
+      "description": "Demand — Myanmar → The Security Council near Rakhine State, Rakhine State, Myanmar. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 19,
+      "lng": 94.25,
+      "action": "Demand (GDELT 100)",
+      "actor": "Myanmar",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Demand"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 5); verify via source article.",
+      "locationStr": "Rakhine State, Rakhine State, Myanmar",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://english.news.cn/20261208/1f2be219c3d14012a28eb35401ebecdb/c.html",
+      "gdelt": {
+        "globalEventId": "1336951160",
+        "eventCode": "100",
+        "geoType": 5,
+        "quadClass": 3,
+        "goldstein": -5,
+        "tone": 2.49,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1336966837",
+      "kind": "event",
+      "date": "2026-12-08",
+      "isoDate": "2026-12-08T00:00:00.000Z",
+      "observedAt": "2026-12-08T08:45:00.000Z",
+      "description": "Disapproval — Buddhist Monk → Yangon near Yangon, Yangon, Myanmar. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 16.8053,
+      "lng": 96.1561,
+      "action": "Disapproval (GDELT 111)",
+      "actor": "Buddhist Monk",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Yangon, Yangon, Myanmar",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://bdnews24.com/bangladesh/7w8i6fylmy",
+      "gdelt": {
+        "globalEventId": "1336966837",
+        "eventCode": "111",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -3.54,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1336967136",
+      "kind": "event",
+      "date": "2026-12-08",
+      "isoDate": "2026-12-08T00:00:00.000Z",
+      "observedAt": "2026-12-08T08:45:00.000Z",
+      "description": "Threat — The Un → Military near Rakhine State, Rakhine State, Myanmar. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 19,
+      "lng": 94.25,
+      "action": "Threat (GDELT 138)",
+      "actor": "The Un",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 5); verify via source article.",
+      "locationStr": "Rakhine State, Rakhine State, Myanmar",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://bdnews24.com/bangladesh/7w8i6fylmy",
+      "gdelt": {
+        "globalEventId": "1336967136",
+        "eventCode": "138",
+        "geoType": 5,
+        "quadClass": 3,
+        "goldstein": -7,
+        "tone": -3.54,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1336967388",
+      "kind": "event",
+      "date": "2026-12-08",
+      "isoDate": "2026-12-08T00:00:00.000Z",
+      "observedAt": "2026-12-08T08:45:00.000Z",
+      "description": "Fight — Turkey → Myanmar near Arakan, Yangon, Myanmar. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 16.7769,
+      "lng": 96.1911,
+      "action": "Fight (GDELT 190)",
+      "actor": "Turkey",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Arakan, Yangon, Myanmar",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://bdnews24.com/bangladesh/7w8i6fylmy",
+      "gdelt": {
+        "globalEventId": "1336967388",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -3.54,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1336967390",
+      "kind": "event",
+      "date": "2026-12-08",
+      "isoDate": "2026-12-08T00:00:00.000Z",
+      "observedAt": "2026-12-08T08:45:00.000Z",
+      "description": "Fight — Turkey → Myanmar near Arakan, Yangon, Myanmar. Machine-coded by GDELT 2.1 (3 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 16.7769,
+      "lng": 96.1911,
+      "action": "Fight (GDELT 190)",
+      "actor": "Turkey",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Arakan, Yangon, Myanmar",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://bdnews24.com/bangladesh/7w8i6fylmy",
+      "gdelt": {
+        "globalEventId": "1336967390",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -3.54,
+        "mentions": 3,
+        "sources": 1
+      }
+    },
+    {
+      "id": "news-1fggcwm",
+      "kind": "news",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T23:47:56.000Z",
+      "description": "More than 100 states sign declaration to uphold rules of war amid rising global violations (DVB English, 2026-12-07. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "DVB English",
+      "axis": "Other",
+      "tags": [
+        "DVB English",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "DVB English",
+      "source": "DVB English",
+      "sourceUrl": "https://english.dvb.no/more-than-100-states-sign-declaration-to-uphold-rules-of-war-amid-rising-global-violations/"
+    },
     {
       "id": "news-baegbu",
       "kind": "news",
@@ -221,6 +1204,25 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUzU5d2x5OHB6YndtUnJhOFBINExPYU4xQU1aTFdwREE4SEloTzMzc2xGNjN2VE5HR0lPVzNwT0JpeDN0cjRsdUstUEp2UnlGSkpQMUtQaEZZZU9VdkYwc0hRcHlPSW9qLXdNbHlqakQ4c1Q4a1V2TTdEUm9tejZnbzdDN2s5aEVMNVZZTk9fNTZhQmUweEw0MnM3ejJ3dEpPNmIyWnVWRUtVU1diUUFiSzlHLVFRUElNYVpGRmJrTWlvRkVkRjZwOUduUG5hSlBvQmFmb3E4ZEE2Mk84aGlWSQ?oc=5"
     },
     {
+      "id": "news-yq44sh",
+      "kind": "news",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T20:44:11.000Z",
+      "description": "UN Human Rights Commissioner on Gambia v. Myanmar - Genocide Watch (Genocide Watch, 2026-12-07. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Genocide Watch",
+      "axis": "Other",
+      "tags": [
+        "Genocide Watch",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Genocide Watch",
+      "source": "Genocide Watch",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRGtGNDFxQzRIUmVHcFA3Nkd4M2lIeXF3WDNjMVE1UFFaeXgyRG9JendpQ0I1dXlNa0lxMTJnajRrLTJzM2FJRTU1YUs2dmtaeGkxNDNPd19xN3FvaENBblhKNTRrYjV6N3hfWnJoY1ZkTS1fTGt2SnFmdzRjaVZlcF90NC1aSnVyWldsUzBHZ1hvWEVBTUE?oc=5"
+    },
+    {
       "id": "news-1s06nwy",
       "kind": "news",
       "date": "2026-12-07",
@@ -295,6 +1297,25 @@
       "locationStr": "Myanmar Now",
       "source": "Myanmar Now",
       "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOakpjZV9TSUlnQ2pBeGZLY0U1QVNPYlNNYlp3eGJON0Y3VlRmSFphekFLaEttTmRTcjdzRlpoc3ByWnY1bFp2UHNnQk8tRVhvN3BWZ3BMNEtjbjRPYVNDMURxUFVJUGZiQzcxZnIwcEJKaDF5OHlEU2VnMWJsbnVab2tWLTV6OEtzZnFyNzl3a09hZW4xZ0N5X0lYTTEtaE5ETThIVlRoaw?oc=5"
+    },
+    {
+      "id": "news-1yztx7q",
+      "kind": "news",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T18:53:01.000Z",
+      "description": "UN rights council calls on Myanmar to comply with UN court - Reuters (Reuters, 2026-12-07. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Reuters",
+      "axis": "Other",
+      "tags": [
+        "Reuters",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Reuters",
+      "source": "Reuters",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQWVmdVhFc1lqX05ON20xR19jNFdsZFA1ckgteGstYUVybHFoZUFxeEd4VlJIeGRNaGdoclRpQktNbTljU2ZHeUFtbHJ2a1BHaEgwUDZEbldOU0xrbWZVU05oZHNFU2EwdGhuRzgtYUExSHg3YWp6NHFFeG5DUkw5bUZWX05iQmgwX2NDSFpGVUhzYUJ1R1dpZ2RoQjVMcUo0ZE9xZmpnQmJaQlU?oc=5"
     },
     {
       "id": "news-aaepek",
@@ -434,23 +1455,23 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbGpZWHc2QXV6TG1DQnp5eGpIcEtuTjdEOGMyWnQ0UVE2SEpra2FDUkFUbGYwYnQ4bkNYTGlYU0VmcGFud05adTNVa1gyVDJlbVZMQVc3WnJ3d1hubXhIUWdlLW04eDhuSThDWGc4U29NY2FxRVRxRVRieXJiWV9GRWQ4alRnZTBFZVQ3cHBPb0QtUE13TzhjdmRpNXI3aF9WaU9iZzhvcFhvNHFZVi1yNHdQYw?oc=5"
     },
     {
-      "id": "news-1av8dbc",
+      "id": "news-1f0y7j3",
       "kind": "news",
       "date": "2026-12-07",
-      "isoDate": "2026-12-07T16:43:09.000Z",
-      "description": "Security Council, 10283rd Meeting (AM) Myanmar - UN Meetings Coverage and Press Releases (UN Meetings Coverage and Press Releases, 2026-12-07. Headline + link only.)",
+      "isoDate": "2026-12-07T16:37:59.000Z",
+      "description": "Remarks by Special Envoy on Myanmar to the Security Council [as delivered] - DPPA (DPPA, 2026-12-07. Headline + link only.)",
       "type": "other",
       "action": "News report",
-      "actor": "UN Meetings Coverage and Press Releases",
+      "actor": "DPPA",
       "axis": "Other",
       "tags": [
-        "UN Meetings Coverage and Press Releases",
+        "DPPA",
         "headline"
       ],
       "coordsTier": "unplaced",
-      "locationStr": "UN Meetings Coverage and Press Releases",
-      "source": "UN Meetings Coverage and Press Releases",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBzMUpEUTlwN0diZnRnTW5paVlRaEUzbkVFamJJOHUtRGg1OGVGSnNqNEdZUW01UkpwNHpCNHcxeEg3SGNTaFk4VlBoaHo?oc=5"
+      "locationStr": "DPPA",
+      "source": "DPPA",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQN3ZnQ2xpWkpfbmYxSnVtVmlyNkdKdXE1TWRxOWRTTE1xRDVzakkyNUdUcTVVUXJBbThGYXpuRXN6dTVlbzdCVXdRanlpRkt2SGFGaVIzWXRhWVVTSkFneVJKWUQtVDVGYWhkaU4ybDdnTHJIRGF5STcxTldzZmpRTnNseWd6MXpPYjdMZmtTUU40a2ltbU9FaktZdmVYRXR4VE9NaUhvZmRSU19rYmpDdTUtUTg5VEtOR1Zj?oc=5"
     },
     {
       "id": "news-8b58zo",
@@ -512,6 +1533,25 @@
       "locationStr": "TRT World",
       "source": "TRT World",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE85VGh3UlNPWnFIYVk3MWFudVNlc0hPbnpobDl0SFMtSjMxTjVBSDVCMHFIOUxBT09JVlRJMFlsSWR2aVJHTmJGWV9BWC1hYXVadWdUZTBYc1U?oc=5"
+    },
+    {
+      "id": "news-1ifu9i3",
+      "kind": "news",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T15:30:00.000Z",
+      "description": "Myanmar: States Should Ensure Compliance with ICJ Judgment - Human Rights Watch (Human Rights Watch, 2026-12-07. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Human Rights Watch",
+      "axis": "Other",
+      "tags": [
+        "Human Rights Watch",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Human Rights Watch",
+      "source": "Human Rights Watch",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTlpFUkxYUWs0c1dvYTI0TDgyanNBekFMZUNqWkRvR0hrWERmWlNPVGRfQU9Yak5FVHpDVG80ZXUtcUtwZWpBN3hLZDZRMVFPa0RNZnZ5d0JkdkEyc3Y0TDJlcW9qTVBjOXJpa1JybUNoSjBIdkdlV1pkT0V5dU5hcDFrUVpmUHhObUVQaHZ0NzlLdDZuYmtDeQ?oc=5"
     },
     {
       "id": "news-2zaeg6",
@@ -609,6 +1649,25 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUnloZExLNFB3d1dzQUpiTHpvVTJ2OE9Bbk1EYjZQT3pBT2JHT1habjlCVV9FWkV0V2Q2TUlxN3FGSUo0cVJMTWdFeHpUOXRQVEE1OFNtZXhfNFNRZ0U2ZzZxbVZEVFNQWkNOTzMzN3pqZWttSkkyc2F4MVBYYjM3dDlFNm5EamtzcUw0ZVdiZG5LTTNiYUJ0QkZUekFkRHM4MTAzOXpYM2ptOWp1WjlaTXZmSExJQkFUc1h3Vm93NkIwVWFjVEN4b29JN3BkZUE?oc=5"
     },
     {
+      "id": "news-yfryx2",
+      "kind": "news",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T13:51:42.000Z",
+      "description": "Malaysia deports 1,450 Myanmar nationals, including children, despite safety fears - NPR (NPR, 2026-12-07. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "NPR",
+      "axis": "Other",
+      "tags": [
+        "NPR",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "NPR",
+      "source": "NPR",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQTE2b0hESVZ2UC1PV2pKMGxWSnIzVmt2T3VMSkd2bjc4UjNIOG5sYUFuNF9xTnVvVENERGJKMXBSMWEwc0NkeTZpRFJVNmZoT3FJTFhfZUk4MzZOVXVzTk44cWRVZ0pTUXZveGhNOXhsdTRVZkx6Z096Y2ZQYmREaWxGYW9WVk9RWXpQcjdfQ1JubUdJRDd1SUhoYlVObnBteXp5ZllDNDdTTHM3VGRKV2VwbnNHdm5EdlZPZ1h1UFM?oc=5"
+    },
+    {
       "id": "news-y8dqrw",
       "kind": "news",
       "date": "2026-12-07",
@@ -683,6 +1742,25 @@
       "locationStr": "Thai PBS World",
       "source": "Thai PBS World",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5zblYycEsxWWJtS2pJdU1zbkxPVThlSHFxOUxHOWlnZlZfRGhlWXF2WnlSWmE2R1Jxb0FnRVpRYjVSS2FDYnRLY0NGQVNnZmx6QXZz?oc=5"
+    },
+    {
+      "id": "news-1av8dbc",
+      "kind": "news",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T12:00:00.000Z",
+      "description": "Security Council, 10283rd Meeting (AM) Myanmar - UN Meetings Coverage and Press Releases (UN Meetings Coverage and Press Releases, 2026-12-07. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "UN Meetings Coverage and Press Releases",
+      "axis": "Other",
+      "tags": [
+        "UN Meetings Coverage and Press Releases",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "UN Meetings Coverage and Press Releases",
+      "source": "UN Meetings Coverage and Press Releases",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBzMUpEUTlwN0diZnRnTW5paVlRaEUzbkVFamJJOHUtRGg1OGVGSnNqNEdZUW01UkpwNHpCNHcxeEg3SGNTaFk4VlBoaHo?oc=5"
     },
     {
       "id": "news-16z89ax",
@@ -841,6 +1919,25 @@
       "sourceUrl": "https://myanmar-now.org/en/news/unesco-honours-myanmars-thanakha-tradition-as-war-uproots-the-families-who-sustain-it/"
     },
     {
+      "id": "news-agfcfh",
+      "kind": "news",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T08:09:04.000Z",
+      "description": "NHRC urges Thailand to halt return of Myanmar’s United League of Arakan - Khaosod English (Khaosod English, 2026-12-07. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Khaosod English",
+      "axis": "Other",
+      "tags": [
+        "Khaosod English",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Khaosod English",
+      "source": "Khaosod English",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOUt3c2FCNUxZS2JGdWgtamJ2Z0hfZFEzeFZvX1hFRTAzUEgtR2lxTVZZNEZ0OHFHZmZ5TGhvTFFvZ0ZQQTVFNGZpbVVJR0dKbDBCMHpLN1JBcG00QzA1MDlmQ29WLXVWLXE2MWREMWhtVFZ6QW1HRmZFZ1hhdUpiRExVUy1IUjhLNEQ5MDd4LVJDOHZMbVNxYzJwRXNGb2xiZC15MV9XSUhfRDlDM1RKU3ZNSGxYOEV2ejhFVDBQb9IBxAFBVV95cUxOSVhyVzQ0dFhybXVTaE93TkxqRllvR3dRelNYYmQySUJrSm1aZjhhVFZCcGdRQ1p5Wk5jdVN6cWxfWWtOTWp2VmM5eU4xclpDY3lfQ0pWQWZMcURMUXZMZ3Z1dUNGaEMxY2hwMkgzOUduX3JJX1lyblJDLUhTeTZXeXMzZGotSDE4ZlBSa2tNM0pGWWNPOFZYYzJrLXhvMUpDX2xvTTN5TUoxZGNYXzhKcnhTd2xCRGJSZXlTZDd0N2x0OXZD?oc=5"
+    },
+    {
       "id": "news-xl2h78",
       "kind": "news",
       "date": "2026-12-07",
@@ -915,6 +2012,29 @@
       "locationStr": "NBC News",
       "source": "NBC News",
       "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMm9oODZQUDR6emVuWWZsZmY1UkxrZmJHRFFwbm12UlF5Z1hYc3F0a2RZdllmN1lVNXFGc1BRWHFSeG04Nlg2X2hSZVhlekc0SUNHbm5OWUw5QS1RYk5kazg5RnpETDdLVlh3Z1BSSWFkSDZBdm1qamtEd04xV1UyLS1ZSHE1YzNWWWpMTVJncmwxNDVMVk1mcF9RWW1YNy1rSEpibWZnaTIzbWFRQnJJVG51N1NQdw?oc=5"
+    },
+    {
+      "id": "news-i8ldqt",
+      "kind": "news",
+      "date": "2026-12-07",
+      "isoDate": "2026-12-07T07:08:00.000Z",
+      "description": "Arakan leader's arrest not tied to release of Thais held in Myanmar - Bangkok Post (Bangkok Post, 2026-12-07. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Bangkok Post",
+      "axis": "Other",
+      "tags": [
+        "Bangkok Post",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Myanmar",
+      "source": "Bangkok Post",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTzhXRlFINWlLR0hKTHhheDZ1U1ZqMmowOXktbHVoczRXOWFhRVFhU0JQUnA2QnRjME5UN1dzaG9wQW5hMGhyb0xFTmZncERKWWRJSHVNM25BN3lzYkRfRWNObUdZQThNSS03TE5tMEtMRENxMnNDR3BUN2MzWVRETzJ0UXI3RjZQRFg4OWVod1F0bDNJUDdxcW1CLUJoOGxQLURjMm44VHRKRDFLV25IOUpFa01BbXd3NFdz?oc=5",
+      "lat": 17.17505,
+      "lng": 95.99997,
+      "coordsNote": "OSM geocode: matched \"Myanmar\" → Myanmar; © OpenStreetMap contributors."
     },
     {
       "id": "news-i49v63",
@@ -1029,25 +2149,6 @@
       "locationStr": "Myanmar Now",
       "source": "Myanmar Now",
       "sourceUrl": "https://myanmar-now.org/en/news/thailand-denies-negotiations-to-exchange-aa-leader-for-800-thai-nationals/"
-    },
-    {
-      "id": "news-yq44sh",
-      "kind": "news",
-      "date": "2026-12-07",
-      "isoDate": "2026-12-07T04:44:11.000Z",
-      "description": "UN Human Rights Commissioner on Gambia v. Myanmar - Genocide Watch (Genocide Watch, 2026-12-07. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Genocide Watch",
-      "axis": "Other",
-      "tags": [
-        "Genocide Watch",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Genocide Watch",
-      "source": "Genocide Watch",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRGtGNDFxQzRIUmVHcFA3Nkd4M2lIeXF3WDNjMVE1UFFaeXgyRG9JendpQ0I1dXlNa0lxMTJnajRrLTJzM2FJRTU1YUs2dmtaeGkxNDNPd19xN3FvaENBblhKNTRrYjV6N3hfWnJoY1ZkTS1fTGt2SnFmdzRjaVZlcF90NC1aSnVyWldsUzBHZ1hvWEVBTUE?oc=5"
     },
     {
       "id": "news-150muty",
@@ -2785,443 +3886,6 @@
       "locationStr": "Daily Sun",
       "source": "Daily Sun",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxbVh1cGhVMHVnU00wdEZfcHVrTlVQMmt1U0xlcU1BSlIwMzhQLWR6WWQ3Vkk1dXZfVk1GUzdCeFJ4REZlWFVyaDBuWG1pbWtRdjgxaQ?oc=5"
-    },
-    {
-      "id": "news-13v2gf6",
-      "kind": "news",
-      "date": "2026-12-05",
-      "isoDate": "2026-12-05T10:31:24.000Z",
-      "description": "Myanmar ICJ Protest - The Batesville Daily Guard (The Batesville Daily Guard, 2026-12-05. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Batesville Daily Guard",
-      "axis": "Other",
-      "tags": [
-        "The Batesville Daily Guard",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Batesville Daily Guard",
-      "source": "The Batesville Daily Guard",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVzkwemFJdjhkR0dTUVR3ZG9mVUU5QmZSNzRGbzhzMjRqd3o2cFRFdklGemxoazBkMkx2U01WZUhaS05wV2ZQZ185YmE5LTFXU211RzYzdGxwY2EtcFhKTk5XNzU0bnZDLU9kV2ZTbWpaR2w3OTVOUTJ6MHh4UHVraHBONGlTaFdTR3lnd1RuUVI5bzA4ZDVtUDJaVEJjWndBcHpic3Y1OFpIZw?oc=5"
-    },
-    {
-      "id": "news-147hdrg",
-      "kind": "news",
-      "date": "2026-12-05",
-      "isoDate": "2026-12-05T10:30:07.000Z",
-      "description": "Myanmar ICJ Protest - Daily News-Record (Daily News-Record, 2026-12-05. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Daily News-Record",
-      "axis": "Other",
-      "tags": [
-        "Daily News-Record",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Daily News-Record",
-      "source": "Daily News-Record",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObEdJYzhTWGdqWlJrcGlWYjNZbUNFMlRVYlQ2ZXJud0dyVEFYRTJJMG83TWFOUTVuaG9oUEJGemZockxwUTB5OHo4M0ZPZTlGQ1ZFNUkxem13V2o0UWhJOVY1aTRKS3o4Tm44VzV0LV95RHpGU2VTYUZ2NmN5d3h5RkhsUUZhd3hvWFMzMmlsekxsMnVhU1ExeWhtUkF0LXdHRzhyYVNQOHhZSDNGUERwTHNNTUZOd3FMV0k4aEtMVXJXUQ?oc=5"
-    },
-    {
-      "id": "news-1i69tu7",
-      "kind": "news",
-      "date": "2026-12-05",
-      "isoDate": "2026-12-05T10:29:46.000Z",
-      "description": "Myanmar ICJ Protest - GazetteXtra (GazetteXtra, 2026-12-05. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "GazetteXtra",
-      "axis": "Other",
-      "tags": [
-        "GazetteXtra",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "GazetteXtra",
-      "source": "GazetteXtra",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdWdNcWpCYWtUaWlOakpHamlBSUNIMWJRay1RamNiUDdBOFFSemdyY0tWZTNZTXpRUEhZQVFrTGpVdFgtYzFkQTY1OVd6UU5CVktfNzRVOExhMG5vTWxkQlJTMXFlT1VsdkhQYVRMSGFSbHVGa3FPMEJ5VG1EV3FrWDZOUUZIRzZCX3NRX0c2emVEU0RraUZsdHEtSUUzWXJxX285YjkxYlh4YnNBTWhfT19oUQ?oc=5"
-    },
-    {
-      "id": "news-1p1v35e",
-      "kind": "news",
-      "date": "2026-12-05",
-      "isoDate": "2026-12-05T10:29:02.000Z",
-      "description": "Myanmar ICJ Protest - GazetteXtra (GazetteXtra, 2026-12-05. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "GazetteXtra",
-      "axis": "Other",
-      "tags": [
-        "GazetteXtra",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "GazetteXtra",
-      "source": "GazetteXtra",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcjFWcERUNnRuMW1VQWFFWENfa3FvUXh4YmFNRXQzdm9nZ2hiVjB6eDk1ZjRfLXhJQnNBMzNGdzU1N3ZWTHJ3Y1I2dzVHZEhWTkFBUXJ5OE42V1dBOTFuakhucUFmTlVQYWk1ZW5vdU5LUjkzOXZjVlRzUzBtakdUVERIb3BRV1o5cTF6NWdvcDd4ZUd2dzdON0VBSWt0LVhxT0xqSW9UNEZ5Sm0xSWpSbE9BUQ?oc=5"
-    },
-    {
-      "id": "news-1x336ia",
-      "kind": "news",
-      "date": "2026-12-05",
-      "isoDate": "2026-12-05T10:29:02.000Z",
-      "description": "Myanmar ICJ Protest - WV News (WV News, 2026-12-05. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "WV News",
-      "axis": "Other",
-      "tags": [
-        "WV News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "WV News",
-      "source": "WV News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZlpFR2YweTJuNHNieWhid2RwVXNRSTFSUFVRLVlSSVRFN1VkX2ZxMENjc29QY3FPSkRGSlhlX2dtdUFoaEx0RjJsaEh2UzdkeGg2UW5XWnJZYXg5d1hmRTE5U084TDREdlZualBHSmZHZTNOTXRETW9iV3Z5RUg5bXRqUk13QjdSS0xwUVpSX3pkc3hoV3ZmSnl1Qmo4emhBMTJJVlBQeUE?oc=5"
-    },
-    {
-      "id": "news-oozhab",
-      "kind": "news",
-      "date": "2026-12-05",
-      "isoDate": "2026-12-05T10:29:02.000Z",
-      "description": "Myanmar ICJ Protest - The Batesville Daily Guard (The Batesville Daily Guard, 2026-12-05. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Batesville Daily Guard",
-      "axis": "Other",
-      "tags": [
-        "The Batesville Daily Guard",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Batesville Daily Guard",
-      "source": "The Batesville Daily Guard",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQb3RHU0ZuS2I1U0h6YVdDRVIxSGpyVGFBN3l1RjVGNU9WM0Z5Zk1LNDZJNHVMNTl6NUxuR0ptNTZocFZHc2g5RUxmQWtfVEp0c2tTajZWSF9Tc0E1ZE5KRUVCT3ZBMWo0cEFjekF2VUx6VkItWFFhZGlvTmh3a09Sd21GZEpxcXdwSkppbzF2Y2xkeURtQ044YzdsVDktcTkydGNRYnN6RzZaZw?oc=5"
-    },
-    {
-      "id": "news-eiospa",
-      "kind": "news",
-      "date": "2026-12-05",
-      "isoDate": "2026-12-05T10:28:14.000Z",
-      "description": "Myanmar ICJ Protest - GazetteXtra (GazetteXtra, 2026-12-05. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "GazetteXtra",
-      "axis": "Other",
-      "tags": [
-        "GazetteXtra",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "GazetteXtra",
-      "source": "GazetteXtra",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQkY3UF9KZjNjMWJER01BN3MxV19UTXk0dFNCWEhjZ0p5SVdkVWV3ZnVESWVuTFNva0M0ZHZSSVhSNGk1UHBnaWxLMDYtaHlTc3RFLUlzcm1kbGpiejlUYm9kNDBBTDFONGo3dDNDRld3aW9waTZwS0tPWE9MUjZMSjRCbXN3QUc0VHRGYmQ1N0ZTX0xBaV91dVItZWVuRXlFNVZ1MzVKQTd3RUxVbTZzUlNXaw?oc=5"
-    },
-    {
-      "id": "news-jlwlg9",
-      "kind": "news",
-      "date": "2026-12-05",
-      "isoDate": "2026-12-05T10:28:14.000Z",
-      "description": "Myanmar ICJ Protest - WV News (WV News, 2026-12-05. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "WV News",
-      "axis": "Other",
-      "tags": [
-        "WV News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "WV News",
-      "source": "WV News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVmJQdEN3OS15N1BrdElTMndTdTR4NGhwUXZUUzVPSU8wcXRYSll5X1dsMEt0VGdvMW5tVGlIdjhOblFpckJyZld2eThRclFDckNwd1B5c0QwQ0ctOEFmcHh2ekVMMzJNOERsLWZCS1drZkdqeHNCMnVRYlEtbFZZRkRkOXltQTc4RXhXU0hXOVRkR29UWm4xam9jVXlCcGhOSDBrRFNHWC0?oc=5"
-    },
-    {
-      "id": "news-qzt3xf",
-      "kind": "news",
-      "date": "2026-12-05",
-      "isoDate": "2026-12-05T10:28:14.000Z",
-      "description": "Myanmar ICJ Protest - chronicleonline.com (chronicleonline.com, 2026-12-05. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "chronicleonline.com",
-      "axis": "Other",
-      "tags": [
-        "chronicleonline.com",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "chronicleonline.com",
-      "source": "chronicleonline.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOTM5ZXdwR0VMb2xHTTZ6OWNGMW52T3Q5ZmUtbFBqT25WZW9EeHZwdTdOUFpfZ0ZnV01yaDFQcWE3a2laTElFUUJKTzk0eWtDR2R0V092dllIZUEzQUFTY0JzLW52a2FDWk5tb3hLdmZLLUN4ZnNRVE1ZS3Vvam1GT215Ump3Vk5GRjJraFNBTVhZdjNLeXVlR25BOWJkbHZXV0R2TGprZzFDQml5OFRF?oc=5"
-    },
-    {
-      "id": "news-vmgxl3",
-      "kind": "news",
-      "date": "2026-12-05",
-      "isoDate": "2026-12-05T10:28:14.000Z",
-      "description": "Myanmar ICJ Protest - Goshen News (Goshen News, 2026-12-05. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Goshen News",
-      "axis": "Other",
-      "tags": [
-        "Goshen News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Goshen News",
-      "source": "Goshen News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ25DN29Rci1IdkFHdzlWZHNpcUo1Ui0wa2N4U3ctUFBfNUFGTERkZTFyaVVOMTI5Zm5QaXJFRi0zbm9WRXRiWUFCaWYxbFhLaDJwZ2JsVXlOUW1VZGRULUFFWmpkNDlWNlJxRmVMX2xHSWYwREZkX284MUh5Mno4RExoeUptcTlWQ0xUWFhsN2NxazlqMW10SXpPZ0Q0N3AwX2QxVFdhcEFKM1ZmNDd6Y1BOSQ?oc=5"
-    },
-    {
-      "id": "news-w88cxb",
-      "kind": "news",
-      "date": "2026-12-05",
-      "isoDate": "2026-12-05T10:28:14.000Z",
-      "description": "Myanmar ICJ Protest - The Batesville Daily Guard (The Batesville Daily Guard, 2026-12-05. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Batesville Daily Guard",
-      "axis": "Other",
-      "tags": [
-        "The Batesville Daily Guard",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Batesville Daily Guard",
-      "source": "The Batesville Daily Guard",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObnQ5RS1DempET3RpWDNnMUdMajViQXdCcFN4c3dlZjdHdmMtNjdYTm9nZkVmS1Y5MGpGQ3U0RkZIeGE1R0ZMZVVvajdwSXZXdDFVNEE1aFhJUWQ3dVVxOE13NjlRTU5ucnVKOGVjVzlIbkQ0YUpzaHV4aUpianViOS1oZXlMTTFYNmZnMEJtQXRxRGdlbHpIVEFDYVYyQmJuTmdzQTVHQ3ZoZw?oc=5"
-    },
-    {
-      "id": "news-1lb66kt",
-      "kind": "news",
-      "date": "2026-12-05",
-      "isoDate": "2026-12-05T10:23:25.000Z",
-      "description": "Myanmar ICJ Protest - Daily News-Record (Daily News-Record, 2026-12-05. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Daily News-Record",
-      "axis": "Other",
-      "tags": [
-        "Daily News-Record",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Daily News-Record",
-      "source": "Daily News-Record",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRm1PWWQ1dm96Vk83d0t6WU9rN3VHZXpYZC00c2RsX0haWjNyWlFKWkJtdHdNZ1oxX2tjTkZxalN0VlhOY1dULW1mUWlPdlQzSTczSnRKZ25rdkFsOFVpODV5eXdraTNIVjhXVWlySmFrRGpBQ0FYV1h0cVczZzRzdVZITFNMc0JjTmMzbXU5dlhTZnU0NTUteDBYUFdzNTVYbFRveGNfSkRUTngxWldNTU1zanhOcXZNWmpudzdSczk5Zw?oc=5"
-    },
-    {
-      "id": "news-gchdjq",
-      "kind": "news",
-      "date": "2026-12-05",
-      "isoDate": "2026-12-05T10:19:53.000Z",
-      "description": "Myanmar ICJ Protest - The Batesville Daily Guard (The Batesville Daily Guard, 2026-12-05. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Batesville Daily Guard",
-      "axis": "Other",
-      "tags": [
-        "The Batesville Daily Guard",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Batesville Daily Guard",
-      "source": "The Batesville Daily Guard",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcHlRZHFkSl93VmV2cE16SkJDRjROZzhQMTc3T2dTUXRhbjZPaVBpa1NWR2ozODJTTnFQTi0xamVXcGN3eGhNSGRyQmVNQks1Ulk4cUNkX0hTZ1dqcnZtRnF2R2ZaYUU3MkhlQTltME9ZUWNJakY2LTNsY0dMZV95a2xGV1hTMVJNRGJLU2xfN3lEOE9DUkVLY3lfV2ZpdTVqX2cyWmctZjlqQQ?oc=5"
-    },
-    {
-      "id": "news-1v5zuy9",
-      "kind": "news",
-      "date": "2026-12-05",
-      "isoDate": "2026-12-05T10:19:28.000Z",
-      "description": "Myanmar ICJ Protest - The Batesville Daily Guard (The Batesville Daily Guard, 2026-12-05. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Batesville Daily Guard",
-      "axis": "Other",
-      "tags": [
-        "The Batesville Daily Guard",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Batesville Daily Guard",
-      "source": "The Batesville Daily Guard",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLW55SE5ybU5wa09zZ2lUZnJzd205X2JqTXV1S2RIOU5pZFhsazhHVEliNlFwVUVlbjVqUDZ1Qzl4VWdadUttUzcwQW5ZektnUlpleGdISVRpeGZCam90bmlyZkV3SURCVHQ1UFJnZlc5eTdRTHpKNE5EZGNwck00UUNfaURnUkhGdC1kSXhrZnY2LS1UaDZTVjNGOXpEdW41LWttXzRlVXMwdw?oc=5"
-    },
-    {
-      "id": "news-1tha2al",
-      "kind": "news",
-      "date": "2026-12-05",
-      "isoDate": "2026-12-05T10:18:01.000Z",
-      "description": "Myanmar ICJ Protest - chronicleonline.com (chronicleonline.com, 2026-12-05. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "chronicleonline.com",
-      "axis": "Other",
-      "tags": [
-        "chronicleonline.com",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "chronicleonline.com",
-      "source": "chronicleonline.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOT2lrbG1fMDVXdlRVWHV1cFN2YlllSmpIX3dLc184Vnl0cWUwYWo5TS15TnVGUW0tZ2xkOHQzSTJ0OFFuN2hXUkk5S01yMXQ0UUY5cTRYRFlaQjQ5ZF9HLVA4dHdTNzNPY1ZMVnFReWFNRDBUTk5iUDFUc3p5ZVRFSkVOMUotZDY3S1pPVVh2aTJMdmhHSnQ2amg2ejhDazhqVjk2cnd0OGppM2xSb3Br?oc=5"
-    },
-    {
-      "id": "news-1flhv74",
-      "kind": "news",
-      "date": "2026-12-05",
-      "isoDate": "2026-12-05T07:03:33.000Z",
-      "description": "Video: Airstrikes every day': life inside Eastern Myanmar - livetube.tv (livetube.tv, 2026-12-05. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "livetube.tv",
-      "axis": "Other",
-      "tags": [
-        "livetube.tv",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "livetube.tv",
-      "source": "livetube.tv",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUHVpcDY2b0Nyb09QRm4weFJnbmJmQkRJZG4tb2M5OWE0bENKR09VWHdFU1R6bjRDbWJaamtSM0JTbXJKczlhM2dzaEhaV1dybU1JQ3YtcXU0LTRldXJNaGxGek9FMGF1cDFBNnY4Zlp5ZTkyX2NRaHVWQ0pVUzVQbGlYSWJyMGhKZG44?oc=5"
-    },
-    {
-      "id": "news-14b7134",
-      "kind": "news",
-      "date": "2026-12-05",
-      "isoDate": "2026-12-05T07:03:21.000Z",
-      "description": "Video: Inside Myanmar's air war - livetube.tv (livetube.tv, 2026-12-05. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "livetube.tv",
-      "axis": "Other",
-      "tags": [
-        "livetube.tv",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "livetube.tv",
-      "source": "livetube.tv",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jamV3TGVsb0FKdl9fZ2RtajNLRGRnb3dLdDBYN05jVng0VVpKSUwzRWs3T3dhZmp0anRNYW9jbTlmVTVrZ1pNRklSN0VleFFFZTRZRFdtVW4waUhVMHdKUjRqdUFFZ3JDZVE?oc=5"
-    },
-    {
-      "id": "news-18g4ef7",
-      "kind": "news",
-      "date": "2026-12-05",
-      "isoDate": "2026-12-05T06:00:00.000Z",
-      "description": "'Airstrikes every day': life inside Eastern Myanmar - Reuters (Reuters, 2026-12-05. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Reuters",
-      "axis": "Other",
-      "tags": [
-        "Reuters",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Reuters",
-      "source": "Reuters",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONGZfT2NvY2k2MEVNZldOY3M5YzVYRDl0V05lUTd1aUhQYWxkcFRXNWlZNXhDYUhtTGpDMXdfWTU0RHpaU25SbUtpUUhFMXZxc3RwTzI0RmZ3ZUtPUGJxdDdfd05Fb0haSU9MZlJ2cldZdm9nQlp5bnBYdmEybDVEbEJlOXAwa0p3VGY2UF83eHJLdS0wT0ZCRg?oc=5"
-    },
-    {
-      "id": "news-ta157k",
-      "kind": "news",
-      "date": "2026-12-05",
-      "isoDate": "2026-12-05T05:01:39.000Z",
-      "description": "Myanmar TPS: Her biggest fear was a genocidal army. Now it’s ICE, too - CNN (CNN, 2026-12-05. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "CNN",
-      "axis": "Other",
-      "tags": [
-        "CNN",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "CNN",
-      "source": "CNN",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcl92YmViU3JYWF9ETjZzRzE3dm1JdXNQdzBKdWF6UnI5dEhVM0hPdS1lRkoyRjA2TUVKWlhLcURoeFA1b0NKTUNoeWN1TFBrXzdabnUxc0ZTM0xkcE9wOENBVlp5aVN4VWlaLS1pV1ozYUhucFJQRExTdllSZnNjZnRB?oc=5"
-    },
-    {
-      "id": "news-mew80u",
-      "kind": "news",
-      "date": "2026-12-05",
-      "isoDate": "2026-12-05T05:01:15.000Z",
-      "description": "Myanmar TPS: Her biggest fear was a genocidal army. Now it’s ICE, too - CNN (CNN, 2026-12-05. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "CNN",
-      "axis": "Other",
-      "tags": [
-        "CNN",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "CNN",
-      "source": "CNN",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUmVLN3loMDY4aHBLTXBDODhBYVhWaTdnYVhHR0xLRVV4bnd5RDFYcFFaMVVhV09mcXdFNkVzMUktX3pZck5fNHJVcjJPcjAzOEJXZmJaQTNvVExTV1JfVWhiMEVaSjVsSUxOZFlCUzYxUHBYWDdNTWM2bEJ3U3I3Y2E5MWxJaXM?oc=5"
-    },
-    {
-      "id": "news-1v0y0ai",
-      "kind": "news",
-      "date": "2026-12-05",
-      "isoDate": "2026-12-05T04:00:09.000Z",
-      "description": "Opinion | Myanmar’s generals woo foreign capitals, but legitimacy eludes them - South China Morning Post (South China Morning Post, 2026-12-05. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "South China Morning Post",
-      "axis": "Other",
-      "tags": [
-        "South China Morning Post",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "South China Morning Post",
-      "source": "South China Morning Post",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSkZGX2V5UDN5WnlLS0w1QW9IcGYxSkQ2WklUaTVyTWdlUGh6MkttVkRSYkxJQW9ReHdDTUM5VS1HZ1NLeC0xMUdmY0RLTkFfMHJNQm55bmQzSkx4ZDBMX3B5VWdqNVVvVE54WVY0ZkwxWUttOU1PcEk0OW1wb3ZHbDQ3QjBMc1dQQWdGVDlkRE8yQ3BoVHcyTktDRklOWTBFQjU2QS1QZm1hcldkUld3RnVkc0RQbDTSAbcBQVVfeXFMTUpka2x3Q0RCcGFMbnYxakpEM0M1cDRiVjhNVE91T0FfOVV0Z1ZFYmxrQW94UzZ4ejdNWlZQSVZFUUdGR2J3ZVVYS1JJczRZSXI1eVZ2WVdnZUpSZXVqa0VJWjlQYjBjRVhQdVBiMThvelJQYUkxclNRVVUwanRyWHFxUlA1S1RHbEhqQ2hveHY4VGk3Q280dWZDNVZ2Y3BVZGlMWG80Zlc0MEV0WG1VdmFFZWJoOTM4?oc=5"
-    },
-    {
-      "id": "news-1vaz0zp",
-      "kind": "news",
-      "date": "2026-12-05",
-      "isoDate": "2026-12-05T03:37:21.000Z",
-      "description": "Philippine vice president testifies in her impeachment trial on charge of having unexplained wealth (DVB English, 2026-12-05. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "DVB English",
-      "axis": "Other",
-      "tags": [
-        "DVB English",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "DVB English",
-      "source": "DVB English",
-      "sourceUrl": "https://english.dvb.no/philippine-vice-president-testifies-in-her-impeachment-trial-on-charge-of-having-unexplained-wealth/"
-    },
-    {
-      "id": "news-154d5ad",
-      "kind": "news",
-      "date": "2026-12-05",
-      "isoDate": "2026-12-05T03:08:54.000Z",
-      "description": "THE DECEPTION OF LEGITIMACY: Why Recognition Cannot Save Myanmar’s Democracy - Shan Herald Agency for News (Shan Herald Agency for News, 2026-12-05. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Shan Herald Agency for News",
-      "axis": "Other",
-      "tags": [
-        "Shan Herald Agency for News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Shan Herald Agency for News",
-      "source": "Shan Herald Agency for News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tbWJ5VG50V1VMVEZsbi1teUN4R1hOSE1iZ2xPYjU3VVpNcEY4ZDNOSmZuRFBEN2M2Z284VkcxSW9TZTdNQ195Vlg0dE1fTk9fLTJEWmtR?oc=5"
     }
   ]
 }
