@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "sahel",
-  "collectedAt": "2026-12-09T07:14:06.909Z",
+  "collectedAt": "2026-12-09T22:46:58.655Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 6
+      "count": 2
     },
     {
       "id": "aa-mali",
@@ -20,7 +20,7 @@
       "id": "aa-burkina",
       "url": "https://allafrica.com/tools/headlines/rdf/burkinafaso/headlines.rdf",
       "status": "ok",
-      "count": 2,
+      "count": 3,
       "filtered": 4
     },
     {
@@ -56,21 +56,21 @@
       "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
       "status": "ok",
       "count": 1,
-      "filtered": 32
+      "filtered": 38
     },
     {
       "id": "africanews",
       "url": "https://www.africanews.com/feed/",
       "status": "ok",
-      "count": 3,
-      "filtered": 47
+      "count": 2,
+      "filtered": 48
     },
     {
       "id": "dw-africa",
       "url": "https://rss.dw.com/xml/rss-en-africa",
       "status": "ok",
       "count": 0,
-      "filtered": 7
+      "filtered": 5
     },
     {
       "id": "gnews-jnim",
@@ -101,8 +101,46 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 106,
+  "count": 109,
   "events": [
+    {
+      "id": "news-1tfw9nk",
+      "kind": "news",
+      "date": "2026-12-09",
+      "isoDate": "2026-12-09T11:13:22.000Z",
+      "description": "Burkina Faso's Pioneering Climate Security Strategy Could Boost Sahel Stability (AllAfrica Burkina Faso, 2026-12-09. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "AllAfrica Burkina Faso",
+      "axis": "Other",
+      "tags": [
+        "AllAfrica Burkina Faso",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "AllAfrica Burkina Faso",
+      "source": "AllAfrica Burkina Faso",
+      "sourceUrl": "https://allafrica.com/stories/202612090310.html"
+    },
+    {
+      "id": "news-1bpal2e",
+      "kind": "news",
+      "date": "2026-12-09",
+      "isoDate": "2026-12-09T08:48:28.000Z",
+      "description": "EU vows to engage with Sahel bloc that has strengthened ties with Russia (Africanews, 2026-12-09. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Africanews",
+      "axis": "Other",
+      "tags": [
+        "Africanews",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Africanews",
+      "source": "Africanews",
+      "sourceUrl": "http://www.africanews.com/2026/12/08/eu-vows-to-engage-with-sahel-bloc-strengthening-ties-with-russia/"
+    },
     {
       "id": "gdelt-1337130557",
       "kind": "event",
@@ -172,23 +210,72 @@
       }
     },
     {
-      "id": "news-1bpal2e",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T20:29:25.000Z",
-      "description": "EU vows to engage with Sahel bloc strengthening ties with Russia (Africanews, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Africanews",
+      "id": "gdelt-1337167724",
+      "kind": "event",
+      "date": "2026-12-09",
+      "isoDate": "2026-12-09T00:00:00.000Z",
+      "observedAt": "2026-12-09T11:15:00.000Z",
+      "description": "Fight — Niger → Terrorist Leader near Niger. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 16,
+      "lng": 8,
+      "action": "Fight (GDELT 190)",
+      "actor": "Niger",
       "axis": "Other",
       "tags": [
-        "Africanews",
-        "headline"
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
       ],
-      "coordsTier": "unplaced",
-      "locationStr": "Africanews",
-      "source": "Africanews",
-      "sourceUrl": "http://www.africanews.com/2026/12/08/eu-vows-to-engage-with-sahel-bloc-strengthening-ties-with-russia/"
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Niger",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://allafrica.com/stories/202612090240.html",
+      "gdelt": {
+        "globalEventId": "1337167724",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -8.57,
+        "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1337238362",
+      "kind": "event",
+      "date": "2026-12-09",
+      "isoDate": "2026-12-09T00:00:00.000Z",
+      "observedAt": "2026-12-09T19:00:00.000Z",
+      "description": "Demand — Authorities → Unspecified near Niger. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 16,
+      "lng": 8,
+      "action": "Demand (GDELT 1041)",
+      "actor": "Authorities",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Demand"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Niger",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.africanews.com/2026/12/09/nigerian-election-agency-conducts-major-dry-run-ballot/",
+      "gdelt": {
+        "globalEventId": "1337238362",
+        "eventCode": "1041",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -5,
+        "tone": -5.79,
+        "mentions": 4,
+        "sources": 1
+      }
     },
     {
       "id": "news-n053vo",
