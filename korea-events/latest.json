@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "korea",
-  "collectedAt": "2026-12-11T04:00:00.656Z",
+  "collectedAt": "2026-12-11T21:30:28.571Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 90
+      "count": 31
     },
     {
       "id": "yna-nk",
@@ -20,15 +20,15 @@
       "id": "yna-news",
       "url": "https://en.yna.co.kr/RSS/news.xml",
       "status": "ok",
-      "count": 30,
-      "filtered": 20
+      "count": 26,
+      "filtered": 24
     },
     {
       "id": "korea-times",
       "url": "https://feed.koreatimes.co.kr/k/allnews.xml",
       "status": "ok",
-      "count": 16,
-      "filtered": 26
+      "count": 2,
+      "filtered": 10
     },
     {
       "id": "gnews-korea",
@@ -55,8 +55,8 @@
       "id": "diplomat",
       "url": "https://thediplomat.com/feed/",
       "status": "ok",
-      "count": 3,
-      "filtered": 47
+      "count": 2,
+      "filtered": 48
     },
     {
       "id": "bbc-asia",
@@ -68,9 +68,9 @@
     {
       "id": "gnews-missile",
       "url": "https://news.google.com/rss/search?q=North%20Korea%20missile%20launch&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-missile request failed with HTTP 429"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "gnews-nkru",
@@ -82,9 +82,9 @@
     {
       "id": "gnews-yongbyon",
       "url": "https://news.google.com/rss/search?q=North%20Korea%20Yongbyon%20nuclear&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-yongbyon request failed with HTTP 429"
     },
     {
       "id": "reliefweb",
@@ -94,8 +94,487 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 771,
+  "count": 770,
   "events": [
+    {
+      "id": "news-1tjkz2q",
+      "kind": "news",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T21:32:03.000Z",
+      "description": "Why is it still so hard for Korean children to take their mother's surname? (Korea Times, 2026-12-11. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Korea Times",
+      "axis": "Other",
+      "tags": [
+        "Korea Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Korea Times",
+      "source": "Korea Times",
+      "sourceUrl": "https://www.koreatimes.co.kr/southkorea/20261212/why-is-it-still-so-hard-for-korean-children-to-take-their-mothers-surname?utm_source=rss"
+    },
+    {
+      "id": "news-8s6nbn",
+      "kind": "news",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T21:32:03.000Z",
+      "description": "USTR accuses Korean automakers of 'laundering' Chinese inputs in defense of targeted tariffs (Korea Times, 2026-12-11. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Korea Times",
+      "axis": "Other",
+      "tags": [
+        "Korea Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Korea Times",
+      "source": "Korea Times",
+      "sourceUrl": "https://www.koreatimes.co.kr/world/20261212/ustr-accuses-korean-automakers-of-laundering-chinese-inputs-in-defense-of-targeted-tariffs?utm_source=rss"
+    },
+    {
+      "id": "news-1ypp6m5",
+      "kind": "news",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T20:01:44.000Z",
+      "description": "Over half of Americans back defense of S. Korea in simultaneous conflicts involving Taiwan: survey (Yonhap, 2026-12-11. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Yonhap",
+      "axis": "Other",
+      "tags": [
+        "Yonhap",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Yonhap",
+      "source": "Yonhap",
+      "sourceUrl": "https://en.yna.co.kr/view/AEN20261212000300315"
+    },
+    {
+      "id": "news-1y2edjw",
+      "kind": "news",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T17:16:45.000Z",
+      "description": "USTR accuses S. Korean auto firms of 'laundering' Chinese inputs in defense of targeted tariffs (Yonhap, 2026-12-11. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Yonhap",
+      "axis": "Other",
+      "tags": [
+        "Yonhap",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Yonhap",
+      "source": "Yonhap",
+      "sourceUrl": "https://en.yna.co.kr/view/AEN20261212000200315"
+    },
+    {
+      "id": "news-1sdqfyy",
+      "kind": "news",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T09:59:04.000Z",
+      "description": "Kim Jong-un’s possible eldest son remains wildcard in North Korea’s succession plans: Report - Korea JoongAng Daily (Korea JoongAng Daily, 2026-12-11. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Korea JoongAng Daily",
+      "axis": "Other",
+      "tags": [
+        "Korea JoongAng Daily",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Korea JoongAng Daily",
+      "source": "Korea JoongAng Daily",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMi1kRnlGanJIcXBxeWZTOW1xeWF0X2hnZTQyMUtOMl9UWmRQY1JoNm1rbnZSclVIUkEyMGlNdmI0eGliNXc3VDlyMl9wcVE4MFlPbjc5ZXVRdzlCeExpZWZyV3dlclRxSG9KZl9VYnQ0ZU10amstSGpGSVBkRHowWUtraXFOVVI5SWJ0UmZ0WEYyOGxGS2FCREdETEpNNEZhcC1PNERQQzFXTElBTkFHa2UzVTVOZml6YlY0b2JJR0RnOXVwYnZjRnJxcnBEeUoyLWJuSA?oc=5"
+    },
+    {
+      "id": "news-5sgneb",
+      "kind": "news",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T09:41:15.000Z",
+      "description": "North Korean military attachés spotted at China’s biggest airshow (NK News, 2026-12-11. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "NK News",
+      "axis": "Other",
+      "tags": [
+        "NK News",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "NK News",
+      "source": "NK News",
+      "sourceUrl": "https://www.nknews.org/2026/12/north-korean-military-attaches-spotted-at-chinas-biggest-airshow/"
+    },
+    {
+      "id": "news-10wuadd",
+      "kind": "news",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T09:00:01.000Z",
+      "description": "Seoul cuts fuel price caps as oil prices ease (Yonhap, 2026-12-11. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Yonhap",
+      "axis": "Other",
+      "tags": [
+        "Yonhap",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Yonhap",
+      "source": "Yonhap",
+      "sourceUrl": "https://en.yna.co.kr/view/AEN20261211005700320"
+    },
+    {
+      "id": "news-mfe1iv",
+      "kind": "news",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T08:36:32.000Z",
+      "description": "Lee says South Korea can defend itself despite lack of US strategic asset visits (NK News, 2026-12-11. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "NK News",
+      "axis": "Other",
+      "tags": [
+        "NK News",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "NK News",
+      "source": "NK News",
+      "sourceUrl": "https://www.nknews.org/2026/12/south-korea-is-more-than-capable-of-defending-itself-lee-says/"
+    },
+    {
+      "id": "news-8ljiir",
+      "kind": "news",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T08:03:48.000Z",
+      "description": "Uniqlo's S. Korea sales top 2 tln won in fiscal 2026 (Yonhap, 2026-12-11. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Yonhap",
+      "axis": "Other",
+      "tags": [
+        "Yonhap",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Yonhap",
+      "source": "Yonhap",
+      "sourceUrl": "https://en.yna.co.kr/view/AEN20261211007700320"
+    },
+    {
+      "id": "news-6nn3b8",
+      "kind": "news",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T07:46:39.000Z",
+      "description": "Actor Kim Soo-hyun donates 300 mln won to soldiers injured in DMZ blast (Yonhap, 2026-12-11. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Yonhap",
+      "axis": "Other",
+      "tags": [
+        "Yonhap",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "DMZ",
+      "source": "Yonhap",
+      "sourceUrl": "https://en.yna.co.kr/view/AEN20261211007400315",
+      "lat": 38.32,
+      "lng": 127,
+      "coordsNote": "Headline gazetteer match: \"DMZ\" (region); verify via source article."
+    },
+    {
+      "id": "news-11npq7d",
+      "kind": "news",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T07:34:01.000Z",
+      "description": "(2nd LD) Seoul stocks crash over 5 pct on AI funding fears, Fed rates (Yonhap, 2026-12-11. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Yonhap",
+      "axis": "Other",
+      "tags": [
+        "Yonhap",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Yonhap",
+      "source": "Yonhap",
+      "sourceUrl": "https://en.yna.co.kr/view/AEN20261211005852320"
+    },
+    {
+      "id": "news-5d1h7i",
+      "kind": "news",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T07:28:35.000Z",
+      "description": "S. Korean won weakens against U.S. dollar on foreign outflows (Yonhap, 2026-12-11. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Yonhap",
+      "axis": "Other",
+      "tags": [
+        "Yonhap",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Yonhap",
+      "source": "Yonhap",
+      "sourceUrl": "https://en.yna.co.kr/view/AEN20261211007200320"
+    },
+    {
+      "id": "news-1prnslb",
+      "kind": "news",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T07:27:34.000Z",
+      "description": "North Korea is both a threat and dialogue partner for Seoul, intel nominee says (NK News, 2026-12-11. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "NK News",
+      "axis": "Other",
+      "tags": [
+        "NK News",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "NK News",
+      "source": "NK News",
+      "sourceUrl": "https://www.nknews.org/2026/12/north-korea-is-both-a-threat-and-dialogue-partner-for-seoul-intel-nominee-says/"
+    },
+    {
+      "id": "news-11noyh4",
+      "kind": "news",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T07:10:50.000Z",
+      "description": "(LEAD) Seoul stocks crash over 5 pct on AI funding fears, Fed rates (Yonhap, 2026-12-11. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Yonhap",
+      "axis": "Other",
+      "tags": [
+        "Yonhap",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Yonhap",
+      "source": "Yonhap",
+      "sourceUrl": "https://en.yna.co.kr/view/AEN20261211005851320"
+    },
+    {
+      "id": "news-4pqo59",
+      "kind": "news",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T07:10:13.000Z",
+      "description": "Doosan begins construction of 180 bln-won CCL plant in Thailand (Yonhap, 2026-12-11. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Yonhap",
+      "axis": "Other",
+      "tags": [
+        "Yonhap",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Yonhap",
+      "source": "Yonhap",
+      "sourceUrl": "https://en.yna.co.kr/view/AEN20261211007100320"
+    },
+    {
+      "id": "news-ecvw7c",
+      "kind": "news",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T07:06:36.000Z",
+      "description": "(LEAD) Spy chief nominee calls for stronger S. Korea-U.S. intelligence cooperation (Yonhap, 2026-12-11. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Yonhap",
+      "axis": "Other",
+      "tags": [
+        "Yonhap",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Yonhap",
+      "source": "Yonhap",
+      "sourceUrl": "https://en.yna.co.kr/view/AEN20261211004551315"
+    },
+    {
+      "id": "news-1kbui83",
+      "kind": "news",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T06:41:03.000Z",
+      "description": "S. Korea, Australia, Japan discuss cooperation in 3-way talks (Yonhap, 2026-12-11. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Yonhap",
+      "axis": "Other",
+      "tags": [
+        "Yonhap",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Yonhap",
+      "source": "Yonhap",
+      "sourceUrl": "https://en.yna.co.kr/view/AEN20261211006400315"
+    },
+    {
+      "id": "news-f06p9l",
+      "kind": "news",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T06:40:53.000Z",
+      "description": "(LEAD) Lee voices hope S. Korea-Czech cooperation will deepen further (Yonhap, 2026-12-11. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Yonhap",
+      "axis": "Other",
+      "tags": [
+        "Yonhap",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Yonhap",
+      "source": "Yonhap",
+      "sourceUrl": "https://en.yna.co.kr/view/AEN20261211004651315"
+    },
+    {
+      "id": "news-11k53fm",
+      "kind": "news",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T06:34:07.000Z",
+      "description": "Seoul stocks crash over 5 pct on AI funding fears, Fed rates (Yonhap, 2026-12-11. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Yonhap",
+      "axis": "Other",
+      "tags": [
+        "Yonhap",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Yonhap",
+      "source": "Yonhap",
+      "sourceUrl": "https://en.yna.co.kr/view/AEN20261211005800320"
+    },
+    {
+      "id": "news-127fwhv",
+      "kind": "news",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T06:32:51.000Z",
+      "description": "(URGENT) Seoul stocks crash over 5 pct lower on AI funding fears, Fed rates (Yonhap, 2026-12-11. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Yonhap",
+      "axis": "Other",
+      "tags": [
+        "Yonhap",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Yonhap",
+      "source": "Yonhap",
+      "sourceUrl": "https://en.yna.co.kr/view/AEN20261211005900320"
+    },
+    {
+      "id": "news-16kmt0g",
+      "kind": "news",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T05:32:20.000Z",
+      "description": "Arms committee approves plan for more production of tactical ship-to-surface missiles (Yonhap, 2026-12-11. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Yonhap",
+      "axis": "Other",
+      "tags": [
+        "Yonhap",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Yonhap",
+      "source": "Yonhap",
+      "sourceUrl": "https://en.yna.co.kr/view/AEN20261211002500315"
+    },
+    {
+      "id": "news-kkfcvy",
+      "kind": "news",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T05:00:02.000Z",
+      "description": "Today in Korean history (Yonhap, 2026-12-11. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Yonhap",
+      "axis": "Other",
+      "tags": [
+        "Yonhap",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Yonhap",
+      "source": "Yonhap",
+      "sourceUrl": "https://en.yna.co.kr/view/AEN20261211001400315"
+    },
+    {
+      "id": "news-wjt5cx",
+      "kind": "news",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T04:59:58.000Z",
+      "description": "North Korea silent on missile tests as Kim Jong Un retreats from spotlight - NK News (NK News, 2026-12-11. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "NK News",
+      "axis": "Other",
+      "tags": [
+        "NK News",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "NK News",
+      "source": "NK News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWkQyckdBTTNnM3R5V3pCRnNZbFAyWmhHak1XVnZIblBxc0tYa1Q1WG5KaFlsMW5MNnN5eWlfOWNRMElOY3Z4NURPelQzTDJIVVg0S3JKVmk3b1BqbEZ3R3dla29ZSWw5NDlCYTQ4MGRsazREN0hDVTB4Wl9WY3hWVzF3b1hGSm14ZG5VUThGc2pTSzI1NWswNzNUc0VkVm9LZTgzaw?oc=5"
+    },
+    {
+      "id": "news-g78gcl",
+      "kind": "news",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T04:30:00.000Z",
+      "description": "Yonhap News Summary (Yonhap, 2026-12-11. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Yonhap",
+      "axis": "Other",
+      "tags": [
+        "Yonhap",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Yonhap",
+      "source": "Yonhap",
+      "sourceUrl": "https://en.yna.co.kr/view/AEN20261211004800315"
+    },
+    {
+      "id": "news-1ll260e",
+      "kind": "news",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T04:20:35.000Z",
+      "description": "Kim Yo Jong blasts US-ROK nuclear talks, reaffirms North Korea’s nuclear status (NK News, 2026-12-11. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "NK News",
+      "axis": "Other",
+      "tags": [
+        "NK News",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "NK News",
+      "source": "NK News",
+      "sourceUrl": "https://www.nknews.org/2026/12/kim-yo-jong-blasts-us-rok-nuclear-talks-reaffirms-north-koreas-nuclear-status/"
+    },
     {
       "id": "news-18vb04z",
       "kind": "news",
@@ -597,6 +1076,25 @@
       "locationStr": "아시아경제",
       "source": "아시아경제",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4WGZXZUhiNXlCZHhJVXBIX1VUanY2ZUpqd3MxdFVVYWxRUnd4WVI4RjM5RkNabXR4X0JHY2xHenRqY3BEajM5RHRXak5mLUNFQlliYzg1QXhrNkdmUEgyME1sREg?oc=5"
+    },
+    {
+      "id": "news-8kvcr7",
+      "kind": "news",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T00:50:28.000Z",
+      "description": "'Denuclearization is our enemy': North Korea slams South Korea-U.S. nuclear talks - Korea JoongAng Daily (Korea JoongAng Daily, 2026-12-11. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Korea JoongAng Daily",
+      "axis": "Other",
+      "tags": [
+        "Korea JoongAng Daily",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Korea JoongAng Daily",
+      "source": "Korea JoongAng Daily",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOLTFBdFlqQ1lFM2dFR1o4ZFhsdHRsTXBmOXloYXQzZmRYTTRTeDFOSTUzS2Q4SWVCcUpZX1NvWnI1QjJxb1RZbHJhWXZZUDJYSmdDRWNMekYyd25PTFpRUmZqY0tVWVh3VmYzbUIxeDVvT29rS1BtQjBzMXVxWms1NE9Jb2JzcXB1MXpCaHZ1MWtIbjZPYXRDSmNqVzFzYW4weER6dDhvSzdPX0l5R0VUNDZVbUpxWXRHS2FXNmk2MzlOY1k?oc=5"
     },
     {
       "id": "news-15a16wq",
@@ -1865,6 +2363,924 @@
       }
     },
     {
+      "id": "gdelt-1337524924",
+      "kind": "event",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T00:00:00.000Z",
+      "observedAt": "2026-12-11T09:45:00.000Z",
+      "description": "Rejection — Professor → Congress near Pyongyang, P'yongyang-si, North Korea. Machine-coded by GDELT 2.1 (3 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 39.0194,
+      "lng": 125.755,
+      "action": "Rejection (GDELT 120)",
+      "actor": "Professor",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Rejection"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Pyongyang, P'yongyang-si, North Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.stripes.com/theaters/asia_pacific/2026-12-11/trump-north-korea-nuclear-diplomacy-23726906.html",
+      "gdelt": {
+        "globalEventId": "1337524924",
+        "eventCode": "120",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4,
+        "tone": 0,
+        "mentions": 3,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1337525136",
+      "kind": "event",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T00:00:00.000Z",
+      "observedAt": "2026-12-11T09:45:00.000Z",
+      "description": "Demand — Iran → European near Pyongyang, P'yongyang-si, North Korea. Machine-coded by GDELT 2.1 (3 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 39.0194,
+      "lng": 125.755,
+      "action": "Demand (GDELT 100)",
+      "actor": "Iran",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Demand"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Pyongyang, P'yongyang-si, North Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.stripes.com/theaters/asia_pacific/2026-12-11/trump-north-korea-nuclear-diplomacy-23726906.html",
+      "gdelt": {
+        "globalEventId": "1337525136",
+        "eventCode": "100",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -5,
+        "tone": 0,
+        "mentions": 3,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1337525171",
+      "kind": "event",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T00:00:00.000Z",
+      "observedAt": "2026-12-11T09:45:00.000Z",
+      "description": "Rejection — Japan → Congress near Pyongyang, P'yongyang-si, North Korea. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 39.0194,
+      "lng": 125.755,
+      "action": "Rejection (GDELT 120)",
+      "actor": "Japan",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Rejection"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Pyongyang, P'yongyang-si, North Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.stripes.com/theaters/asia_pacific/2026-12-11/trump-north-korea-nuclear-diplomacy-23726906.html",
+      "gdelt": {
+        "globalEventId": "1337525171",
+        "eventCode": "120",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4,
+        "tone": 0,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1337527032",
+      "kind": "event",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T00:00:00.000Z",
+      "observedAt": "2026-12-11T10:00:00.000Z",
+      "description": "Disapproval — South Korea → Ruling Party near Seoul, Soul-t'ukpyolsi, South Korea. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 37.5664,
+      "lng": 127,
+      "action": "Disapproval (GDELT 113)",
+      "actor": "South Korea",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Seoul, Soul-t'ukpyolsi, South Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://article.wn.com/view/2026/12/11/South_Korea_opposition_calls_chief_justice_impeachment_polit_m/",
+      "gdelt": {
+        "globalEventId": "1337527032",
+        "eventCode": "113",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -1.59,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1337532694",
+      "kind": "event",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T00:00:00.000Z",
+      "observedAt": "2026-12-11T10:45:00.000Z",
+      "description": "Disapproval — Constitutional Court → Unspecified near South Korea. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 37,
+      "lng": 127.5,
+      "action": "Disapproval (GDELT 110)",
+      "actor": "Constitutional Court",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "South Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.newser.com/story/401491/south-korea-impeaches-supreme-court-chief-justice.html",
+      "gdelt": {
+        "globalEventId": "1337532694",
+        "eventCode": "110",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -7.29,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1337534752",
+      "kind": "event",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T00:00:00.000Z",
+      "observedAt": "2026-12-11T11:00:00.000Z",
+      "description": "Disapproval — Government → Worker near Seoul, Soul-t'ukpyolsi, South Korea. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 37.5664,
+      "lng": 127,
+      "action": "Disapproval (GDELT 114)",
+      "actor": "Government",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Seoul, Soul-t'ukpyolsi, South Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.koreatimes.co.kr/southkorea/society/20261211/minister-nominees-overseas-study-on-parental-leave-puts-rules-under-scrutiny",
+      "gdelt": {
+        "globalEventId": "1337534752",
+        "eventCode": "114",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -2.08,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1337538680",
+      "kind": "event",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T00:00:00.000Z",
+      "observedAt": "2026-12-11T11:30:00.000Z",
+      "description": "Rejection — South Korea → Unspecified near North Korea. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 40,
+      "lng": 127,
+      "action": "Rejection (GDELT 124)",
+      "actor": "South Korea",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Rejection"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "North Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.nknews.org/2026/12/south-korea-is-more-than-capable-of-defending-itself-lee-says/",
+      "gdelt": {
+        "globalEventId": "1337538680",
+        "eventCode": "124",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -4,
+        "tone": -2.56,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1337542459",
+      "kind": "event",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T00:00:00.000Z",
+      "observedAt": "2026-12-11T12:00:00.000Z",
+      "description": "Reduced relations — Constitutional Court → Unspecified near South Korea. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 37,
+      "lng": 127.5,
+      "action": "Reduced relations (GDELT 160)",
+      "actor": "Constitutional Court",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Reduced relations"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "South Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://time.com/article/2026/12/11/south-korea-impeachment-chief-justice-jo-hee-de-martial-law/",
+      "gdelt": {
+        "globalEventId": "1337542459",
+        "eventCode": "160",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -4,
+        "tone": -7.29,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1337542591",
+      "kind": "event",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T00:00:00.000Z",
+      "observedAt": "2026-12-11T12:00:00.000Z",
+      "description": "Disapproval — Main Opposition → Unspecified near South Korea. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 37,
+      "lng": 127.5,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "Main Opposition",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "South Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://time.com/article/2026/12/11/south-korea-impeachment-chief-justice-jo-hee-de-martial-law/",
+      "gdelt": {
+        "globalEventId": "1337542591",
+        "eventCode": "112",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -7.29,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1337542604",
+      "kind": "event",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T00:00:00.000Z",
+      "observedAt": "2026-12-11T12:00:00.000Z",
+      "description": "Disapproval — The Opposition → Chief Justice near South Korea. Machine-coded by GDELT 2.1 (15 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 37,
+      "lng": 127.5,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "The Opposition",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "South Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://time.com/article/2026/12/11/south-korea-impeachment-chief-justice-jo-hee-de-martial-law/",
+      "gdelt": {
+        "globalEventId": "1337542604",
+        "eventCode": "112",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -7.29,
+        "mentions": 15,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1337544882",
+      "kind": "event",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T00:00:00.000Z",
+      "observedAt": "2026-12-11T12:15:00.000Z",
+      "description": "Disapproval — Lawmaker → Unspecified near South Korea. Machine-coded by GDELT 2.1 (6 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 37,
+      "lng": 127.5,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "Lawmaker",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "South Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.netnewsledger.com/2026/12/11/south-korean-lawmakers-impeach-supreme-court-chief-justice/",
+      "gdelt": {
+        "globalEventId": "1337544882",
+        "eventCode": "112",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -5.53,
+        "mentions": 6,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1337544913",
+      "kind": "event",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T00:00:00.000Z",
+      "observedAt": "2026-12-11T12:15:00.000Z",
+      "description": "Disapproval — Lawmaker → South Korea near South Korea. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 37,
+      "lng": 127.5,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "Lawmaker",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "South Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.netnewsledger.com/2026/12/11/south-korean-lawmakers-impeach-supreme-court-chief-justice/",
+      "gdelt": {
+        "globalEventId": "1337544913",
+        "eventCode": "112",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -5.53,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1337544914",
+      "kind": "event",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T00:00:00.000Z",
+      "observedAt": "2026-12-11T12:15:00.000Z",
+      "description": "Disapproval — Lawmaker → South Korea near South Korea. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 37,
+      "lng": 127.5,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "Lawmaker",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "South Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.netnewsledger.com/2026/12/11/south-korean-lawmakers-impeach-supreme-court-chief-justice/",
+      "gdelt": {
+        "globalEventId": "1337544914",
+        "eventCode": "112",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -5.53,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1337549263",
+      "kind": "event",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T00:00:00.000Z",
+      "observedAt": "2026-12-11T12:45:00.000Z",
+      "description": "Protest — Newspaper → North Korea near Pyongyang, P'yongyang-si, North Korea. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 39.0194,
+      "lng": 125.755,
+      "action": "Protest (GDELT 141)",
+      "actor": "Newspaper",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Protest"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Pyongyang, P'yongyang-si, North Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://indiapost.com/north-korea-fires-suspected-ballistic-missile-japan/",
+      "gdelt": {
+        "globalEventId": "1337549263",
+        "eventCode": "141",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -6.5,
+        "tone": -3.09,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1337549264",
+      "kind": "event",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T00:00:00.000Z",
+      "observedAt": "2026-12-11T12:45:00.000Z",
+      "description": "Fight — Newspaper → North Korea near Pyongyang, P'yongyang-si, North Korea. Machine-coded by GDELT 2.1 (7 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 39.0194,
+      "lng": 125.755,
+      "action": "Fight (GDELT 194)",
+      "actor": "Newspaper",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Pyongyang, P'yongyang-si, North Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://indiapost.com/north-korea-fires-suspected-ballistic-missile-japan/",
+      "gdelt": {
+        "globalEventId": "1337549264",
+        "eventCode": "194",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -3.09,
+        "mentions": 7,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1337557721",
+      "kind": "event",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T00:00:00.000Z",
+      "observedAt": "2026-12-11T13:45:00.000Z",
+      "description": "Threat — Companies → Unspecified near Seoul, Soul-t'ukpyolsi, South Korea. Machine-coded by GDELT 2.1 (3 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 37.5664,
+      "lng": 127,
+      "action": "Threat (GDELT 130)",
+      "actor": "Companies",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Seoul, Soul-t'ukpyolsi, South Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.prnewswire.com/news-releases/protecting-the-brands-behind-koreas-global-success-302963092.html",
+      "gdelt": {
+        "globalEventId": "1337557721",
+        "eventCode": "130",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": 2.38,
+        "mentions": 3,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1337557744",
+      "kind": "event",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T00:00:00.000Z",
+      "observedAt": "2026-12-11T13:45:00.000Z",
+      "description": "Threat — Companies → South Korea near Seoul, Soul-t'ukpyolsi, South Korea. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 37.5664,
+      "lng": 127,
+      "action": "Threat (GDELT 130)",
+      "actor": "Companies",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Seoul, Soul-t'ukpyolsi, South Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.prnewswire.com/news-releases/protecting-the-brands-behind-koreas-global-success-302963092.html",
+      "gdelt": {
+        "globalEventId": "1337557744",
+        "eventCode": "130",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": 2.38,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1337557746",
+      "kind": "event",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T00:00:00.000Z",
+      "observedAt": "2026-12-11T13:45:00.000Z",
+      "description": "Threat — Companies → South Korea near Seoul, Soul-t'ukpyolsi, South Korea. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 37.5664,
+      "lng": 127,
+      "action": "Threat (GDELT 130)",
+      "actor": "Companies",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Seoul, Soul-t'ukpyolsi, South Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.prnewswire.com/news-releases/protecting-the-brands-behind-koreas-global-success-302963092.html",
+      "gdelt": {
+        "globalEventId": "1337557746",
+        "eventCode": "130",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": 2.38,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1337558263",
+      "kind": "event",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T00:00:00.000Z",
+      "observedAt": "2026-12-11T13:45:00.000Z",
+      "description": "Coercion — South Korea → Azerbaijan near Seoul, Soul-t'ukpyolsi, South Korea. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 37.5664,
+      "lng": 127,
+      "action": "Coercion (GDELT 173)",
+      "actor": "South Korea",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Seoul, Soul-t'ukpyolsi, South Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.azernews.az/business/269032.html",
+      "gdelt": {
+        "globalEventId": "1337558263",
+        "eventCode": "173",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": 4.18,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1337558268",
+      "kind": "event",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T00:00:00.000Z",
+      "observedAt": "2026-12-11T13:45:00.000Z",
+      "description": "Fight — South Korea → Unspecified near Samyang, Ch'ungch'ong-bukto, South Korea. Machine-coded by GDELT 2.1 (3 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 37.114,
+      "lng": 127.896,
+      "action": "Fight (GDELT 190)",
+      "actor": "South Korea",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Samyang, Ch'ungch'ong-bukto, South Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.prnewswire.com/news-releases/protecting-the-brands-behind-koreas-global-success-302963092.html",
+      "gdelt": {
+        "globalEventId": "1337558268",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": 2.38,
+        "mentions": 3,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1337569258",
+      "kind": "event",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T00:00:00.000Z",
+      "observedAt": "2026-12-11T15:00:00.000Z",
+      "description": "Fight — Aerospace → Unspecified near Changwon, Kyongsang-namdo, South Korea. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 35.2281,
+      "lng": 128.681,
+      "action": "Fight (GDELT 190)",
+      "actor": "Aerospace",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Changwon, Kyongsang-namdo, South Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.army-technology.com/news/hanwha-aerospace-combat-vehicles/",
+      "gdelt": {
+        "globalEventId": "1337569258",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -1.07,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1337569267",
+      "kind": "event",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T00:00:00.000Z",
+      "observedAt": "2026-12-11T15:00:00.000Z",
+      "description": "Fight — Aerospace → South Korea near Changwon, Kyongsang-namdo, South Korea. Machine-coded by GDELT 2.1 (13 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 35.2281,
+      "lng": 128.681,
+      "action": "Fight (GDELT 190)",
+      "actor": "Aerospace",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Changwon, Kyongsang-namdo, South Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.army-technology.com/news/hanwha-aerospace-combat-vehicles/",
+      "gdelt": {
+        "globalEventId": "1337569267",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -1.07,
+        "mentions": 13,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1337594401",
+      "kind": "event",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T00:00:00.000Z",
+      "observedAt": "2026-12-11T17:45:00.000Z",
+      "description": "Threat — President → North Korea near North Korea. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 40,
+      "lng": 127,
+      "action": "Threat (GDELT 130)",
+      "actor": "President",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "North Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.theyeshivaworld.com/news/israel-news/2635691/nuclear-warning-grossi-says-iran-war-has-not-significantly-damaged-tehrans-nuclear-program.html",
+      "gdelt": {
+        "globalEventId": "1337594401",
+        "eventCode": "130",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -4.75,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1337594402",
+      "kind": "event",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T00:00:00.000Z",
+      "observedAt": "2026-12-11T17:45:00.000Z",
+      "description": "Threat — President → North Korea near North Korea. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 40,
+      "lng": 127,
+      "action": "Threat (GDELT 130)",
+      "actor": "President",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "North Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.theyeshivaworld.com/news/israel-news/2635691/nuclear-warning-grossi-says-iran-war-has-not-significantly-damaged-tehrans-nuclear-program.html",
+      "gdelt": {
+        "globalEventId": "1337594402",
+        "eventCode": "130",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -4.75,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1337613422",
+      "kind": "event",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T00:00:00.000Z",
+      "observedAt": "2026-12-11T20:00:00.000Z",
+      "description": "Rejection — Poland → Russian near South Korea. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 37,
+      "lng": 127.5,
+      "action": "Rejection (GDELT 120)",
+      "actor": "Poland",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Rejection"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "South Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "http://www.strategypage.com/qnd/pothot/articles/20261211104130.aspx",
+      "gdelt": {
+        "globalEventId": "1337613422",
+        "eventCode": "120",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -4,
+        "tone": -0.16,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1337618094",
+      "kind": "event",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T00:00:00.000Z",
+      "observedAt": "2026-12-11T20:45:00.000Z",
+      "description": "Disapproval — Chinese → South Korea near Seoul, Soul-t'ukpyolsi, South Korea. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 37.5664,
+      "lng": 127,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "Chinese",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Seoul, Soul-t'ukpyolsi, South Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.autospies.com/news/index.aspx?submissionid=133067",
+      "gdelt": {
+        "globalEventId": "1337618094",
+        "eventCode": "112",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -1.68,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1337618560",
+      "kind": "event",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T00:00:00.000Z",
+      "observedAt": "2026-12-11T20:45:00.000Z",
+      "description": "Disapproval — United States → Unspecified near Seoul, Soul-t'ukpyolsi, South Korea. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 37.5664,
+      "lng": 127,
+      "action": "Disapproval (GDELT 111)",
+      "actor": "United States",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Seoul, Soul-t'ukpyolsi, South Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.autospies.com/news/index.aspx?submissionid=133067",
+      "gdelt": {
+        "globalEventId": "1337618560",
+        "eventCode": "111",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -1.68,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
       "id": "news-15oqaqr",
       "kind": "news",
       "date": "2026-12-10",
@@ -1901,6 +3317,25 @@
       "locationStr": "Yonhap",
       "source": "Yonhap",
       "sourceUrl": "https://en.yna.co.kr/view/AEN20261211001100315"
+    },
+    {
+      "id": "news-107neab",
+      "kind": "news",
+      "date": "2026-12-10",
+      "isoDate": "2026-12-10T22:35:54.000Z",
+      "description": "Pyongyang warns US, South 'will pay dearly' for calls to drop nuclear program - France 24 (France 24, 2026-12-10. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "France 24",
+      "axis": "Other",
+      "tags": [
+        "France 24",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "France 24",
+      "source": "France 24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbGJBeUM5MzZMNk82b0ppenpSb2Y4bnVETV9meWV5dXg3SDRpZUNhMm1IV0VWVDhFcENHTDNvMEZ3dTZMdzR1bHdqX0ZmbzhVNElRUFJ4YW5aS0dUcFNSeFd2RVYwZnJ1eWhBUnVXSHNxako3WHFZdjlMbUZvWGZRNXN2ckxiMTMxclRfQUE1OEFyckN1Z1hOLXRJSVluV3k5WmNNYXZOMmRrYmFESjhreUt2WWc5SG1xdmloUXNR?oc=5"
     },
     {
       "id": "news-230umu",
@@ -2131,6 +3566,25 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNb09xQ25WWGFrNjVpQ0RZeDc1WEN6aWxrLThBUTNnV0JUNy0zTHk3N05MU2pZem42aVhDTEZjckxMaV9CY1YzTWVwc0xidkZPVkRqaERFZXBmX1lTRmYxV0poS09jdDJ1TXZqb1phcmZEYVB4UDFPb1AtWUlvTDd1a1h6UkdVTVNodDljY3Vmb0RfVDJaN3JtX012Nk0zSjJ6Y280Qmx0anBXdG1mWTdqWEh3eGU4VmxwRmY4S0w0OA?oc=5"
     },
     {
+      "id": "news-5f18qz",
+      "kind": "news",
+      "date": "2026-12-10",
+      "isoDate": "2026-12-10T17:17:00.000Z",
+      "description": "Looks Like a Double Whammy of Missiles Out of North Korea - Newser (Newser, 2026-12-10. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Newser",
+      "axis": "Other",
+      "tags": [
+        "Newser",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Newser",
+      "source": "Newser",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUEtKdDNXTWRfcWtiWU52bkN1YUV6ZGtoUlZ1a2JsbnQtbUNXZVFKMUYtS0MyU1hWMTROMHYtbE9wYkR4eGRxMzJ2UWpnQTVJWDBFM0I0U1FlcDdmRlk4bmZqWnJFbVBDMjgxRVV6eFhpamZRcjlkYnpYN2xvRWJUVVdlemg1SXlTSlNwUXVQQURhQnJ2UEhWdGticXhZWnc?oc=5"
+    },
+    {
       "id": "news-xuu3dk",
       "kind": "news",
       "date": "2026-12-10",
@@ -2167,6 +3621,44 @@
       "locationStr": "Los Angeles Times",
       "source": "Los Angeles Times",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQV2d1U1l0NnhyTEx4dG1qNGdFOHNWamhtbmZJNlllYlUta2hjTVJId21DcWFVVUNzVk1rWUJ0ajNjTVh3VTdiOVRNTWxtQ084bTRhdTRUYm9KQ24xcGN1aThuNk5rR2NpQjJ4T0xiUlduYXl5TDRBZk9pMEZyU0M4YzhQdUFtWHI2V2g0ZzlsalVoWWdyWWdLdy01OFpQOFhoUjM4MEdQVUFYdzdzd3F1M0p6WVRpTk9iWC1INkZrekg?oc=5"
+    },
+    {
+      "id": "news-oc0bev",
+      "kind": "news",
+      "date": "2026-12-10",
+      "isoDate": "2026-12-10T14:22:00.000Z",
+      "description": "North Korea fires ballistic missiles into sea for second straight day - Castanet (Castanet, 2026-12-10. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Castanet",
+      "axis": "Other",
+      "tags": [
+        "Castanet",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Castanet",
+      "source": "Castanet",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdVlKMTJ3NGxQN0pqRXotMWxROFdWTXBjZmNPdmJ6dkwyMmt1eko2bEw0eDlLUjJsYlctd291eGx6ZmdyZFB5SHpqWmNoR0xzendHOWpseFRfQXVsLXdqTWJ6Mnh4dXVjNlNiblJrcTBSYUh2RW9VSDdUaE9GLWIySWJ6M1pLYVd2cVJMQ0t3VlUtOHdxSWZieklqWmFXQWpnaEdiVFBpNVRhUlJFV056a2Rn?oc=5"
+    },
+    {
+      "id": "news-q3zrek",
+      "kind": "news",
+      "date": "2026-12-10",
+      "isoDate": "2026-12-10T14:13:12.000Z",
+      "description": "North Korea fires ballistic missiles for second straight day, Seoul says - The Japan Times (The Japan Times, 2026-12-10. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Japan Times",
+      "axis": "Other",
+      "tags": [
+        "The Japan Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Japan Times",
+      "source": "The Japan Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNnVaOTVNNUNjX2NNanhVc3V5VXJaNWQxQnF6ZE9PTElNZzVuR2s3SVlNbGJHdWdhSEJGb3NFc1prWVJ4d0Y4cE9idmoyZVlCRWxEY1lydEJSRkN0d0FUaWNxZHhwRnRnS0hTR1FTNzRXeWNjUXdKRUhGWlNQM19qU3RWdDgzMVhvYkhLdkFXa1VnT1gtSFhZeTJ3MUMyRVJkc2Z0Z1RR?oc=5"
     },
     {
       "id": "news-11b6wds",
@@ -2245,6 +3737,25 @@
       "sourceUrl": "https://thediplomat.com/2026/12/north-korea-fires-ballistic-missiles-a-week-after-kims-china-trip/"
     },
     {
+      "id": "news-1cw7klj",
+      "kind": "news",
+      "date": "2026-12-10",
+      "isoDate": "2026-12-10T12:57:04.000Z",
+      "description": "North Korea has launched ballistic missiles for the second consecutive day – South Korea has stepped up surveillance - Українські Національні Новини (УНН) (Українські Національні Новини (УНН), 2026-12-10. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Українські Національні Новини (УНН)",
+      "axis": "Other",
+      "tags": [
+        "Українські Національні Новини (УНН)",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Українські Національні Новини (УНН)",
+      "source": "Українські Національні Новини (УНН)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQczdpcmg2dEZNeHpPcUFHbFEzZV84Q3NGd3VlVVVwRTVJNFdQWWFJQmJtQ0xUZThqcmdCRFhxMTRfaXIxSEFzNHc1YVdYcnNxUHczR0JjM19aaUg0TjhoRDloXzFlcHRVbkhDVFl4V2w2WnY0MnBLTTF5VzBXWDgwa0xpczctV1c4VjcwNEswUGQ5dGxfWnI3cHdxNzd6T21fVVhZekluM0hRVHlYdllZeFRjbGhVa2N4emFtMm4wX1JvcWdyRFNSQlQ3MlRPazhyRFl30gHSAUFVX3lxTE8ybW1iZG1rOWhlUEZ4RFpseTg0Z0xpOU84T2dhTk5oZFlDUkVQMHNZQWpYcmNfS21SWnlQc0d4VGZmVjdFc1pfTkY1SHhuOEx4YlVrTXBySVJENWxxRmZndmNVRDRDRDV3QWZBZzg0eXlDb3FfbG1JS0VoMnp3OGZhbU5idC1oemNlWUxhQmIzaWo1TlNYQTNURXluaHdHTFlZQ0xyUm5lOWFjb1lSbzZtU2dJRlV6MEJ2a0hOeEpLaG5wZ20xekZ4TDQzTFVPSDgwUQ?oc=5"
+    },
+    {
       "id": "news-1cdpc89",
       "kind": "news",
       "date": "2026-12-10",
@@ -2262,6 +3773,25 @@
       "locationStr": "Reuters",
       "source": "Reuters",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcGZqZGxHNkNxUkZ2S3dBbUFLTkswblRKa00wdHdKLVAwLW0xdlFvUnpCSGJfU3E4TVE0clQ2djUxTlFQbTlIYW16WTNCUHp2WllEeEsxcGRxa3RaZHotX3AyeEpzcGtkSXhIbjVqcTBlTjBVYWIzMl9EZjQxV2dfeGdOY0tZSkdfUnJFN2VGUjF1eW9qc2I1SUV1TW1SVVB0dHNZdURkR3hWRk9YaW8tVlA3ZURSeUFCSHc?oc=5"
+    },
+    {
+      "id": "news-l49nfr",
+      "kind": "news",
+      "date": "2026-12-10",
+      "isoDate": "2026-12-10T12:23:10.000Z",
+      "description": "North Korea carries out back-to-back ballistic missile launches off its eastern coast - Stars and Stripes (Stars and Stripes, 2026-12-10. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Stars and Stripes",
+      "axis": "Other",
+      "tags": [
+        "Stars and Stripes",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Stars and Stripes",
+      "source": "Stars and Stripes",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSS1kazlXNmdLMGVETm5kRmhVOU1DZktmU2JsYmZyVUNiYXFLQUxrSXMzV3kwNzhlMjN5Q3ZxcDhPdEZVQlBtNldPYkdhUjRQaHNPTWVWWnJzU0hiQS1wN2MyRFA0aHJ5a3RKVkppVWx5eFl4SFRiNUVSTTRBZlZUTXhNZFZoSmVIaHdoYkR3YmJLeHVKelhteExrQ0Y1S0NxcmpkbjY0SGpkZjQ?oc=5"
     },
     {
       "id": "news-xduy70",
@@ -2838,6 +4368,25 @@
       "sourceUrl": "https://www.koreatimes.co.kr/southkorea/defense/20261210/quantum-systems-eyes-s-korean-drone-market-with-battlefield-proven-technology?utm_source=rss"
     },
     {
+      "id": "news-13020kn",
+      "kind": "news",
+      "date": "2026-12-10",
+      "isoDate": "2026-12-10T10:48:54.000Z",
+      "description": "North Korea fires multiple ballistic missiles toward sea off South Korea - Baird Maritime (Baird Maritime, 2026-12-10. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Baird Maritime",
+      "axis": "Other",
+      "tags": [
+        "Baird Maritime",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Baird Maritime",
+      "source": "Baird Maritime",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ2RCemZ0VktDMGZqR3Y5ZUJKNzUxOGtsMzVxcmVSNkxyTV90by1iUVI1OUFCM2h3ek1ZN2dVMFpfbnpoVzlRaFRmSlVZc2d1ZjIzcXl4ZHdZWE5ONUFLR0NUSjFaeVRBTmF1RlE3STEtbHFYLVlZcUZUV09NWWNWX3pPdkhCZmRNeG11azVUZmpaZEhfTDg2VC0tZEctLUFIdEdSZUduNnZqcC1DcUZhZNIBvgFBVV95cUxPUTlNTmdJMDNQZFlpQzNlT0QxSzhSYVA5aVRldFZKUDNBN2ZTNFZ6Njc0LVJielluRDBvU1I1NUdjeTVTNzB3bmFFSnA4ZkxlUjV5aGlLcXVPejloQ3VIaE0tOFhvMjlSN2RBQ0VUb1g2MHJRSUt5TUFfZnpfR0lZN3pLVmR4RUoyQXd4dVlyWE5ndExvQVlHSVowbWJrbjA5eERDY0ItMU1uMkFWbXlyeU9sOWdjbDRNN1VBRldR?oc=5"
+    },
+    {
       "id": "news-1bj0ipd",
       "kind": "news",
       "date": "2026-12-10",
@@ -2874,6 +4423,25 @@
       "locationStr": "NBC News",
       "source": "NBC News",
       "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQX3BHM3IzeWk2Y3FwXzNtc1J4ZzFWdU9KaWl2Z2dmenNGWjRleUtOOWRVRUt4dkUtczFtU0ZnT0R4QmtzTzQtN0lYWURuMWc5NHYtWTZhdEoxRU9YcWpSMzVBdDBQaEw0UHRrREdCMXNvUjZ6OGo3Q2k1TVp3cWQ5emxHdlVvMDMycDZINGd6M1YzMWFPcmJUbEN0NFltLUJfRTFMVUVZOTRocjZIUXp3dUI0Wms?oc=5"
+    },
+    {
+      "id": "news-1o4l4gc",
+      "kind": "news",
+      "date": "2026-12-10",
+      "isoDate": "2026-12-10T10:38:55.000Z",
+      "description": "Cheong Wa Dae Holds Emergency Review Over North Korea's Missile Launches - 조선일보 (조선일보, 2026-12-10. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "조선일보",
+      "axis": "Other",
+      "tags": [
+        "조선일보",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "조선일보",
+      "source": "조선일보",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeG9PZThmNE1zVmlybmFiei1NMVJFRXFhckNKbF9uNVpBN1ptd2gwVWxGRWxhUGhiWHdyUWtzMFlQSlFvUWJ0OG5tM2NzRTJfNHhhUUN6U3pseWVDamJiYkhscVoyQ0tJYWFXX2FsWkw0dG5sNEwxb0lxeHExZmFiaVdwTXA4VzM5?oc=5"
     },
     {
       "id": "news-1fl6lde",
@@ -2914,25 +4482,6 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96Z2tWcktqMjA4c3JwdllHejVfaHk1MEJyQ0RDcUxKU2RjcnJoa2tnSXhzV3ZqMkRfYy01QzcwVk4zU19GWm1jMkFFYjZGTHNWVGUtNFBjcVZFQQ?oc=5"
     },
     {
-      "id": "news-1o4l4gc",
-      "kind": "news",
-      "date": "2026-12-10",
-      "isoDate": "2026-12-10T10:20:32.000Z",
-      "description": "Cheong Wa Dae Holds Emergency Review of North Korea's Consecutive Missile Launches - 조선일보 (조선일보, 2026-12-10. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "조선일보",
-      "axis": "Other",
-      "tags": [
-        "조선일보",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "조선일보",
-      "source": "조선일보",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeG9PZThmNE1zVmlybmFiei1NMVJFRXFhckNKbF9uNVpBN1ptd2gwVWxGRWxhUGhiWHdyUWtzMFlQSlFvUWJ0OG5tM2NzRTJfNHhhUUN6U3pseWVDamJiYkhscVoyQ0tJYWFXX2FsWkw0dG5sNEwxb0lxeHExZmFiaVdwTXA4VzM5?oc=5"
-    },
-    {
       "id": "news-1fl5tn5",
       "kind": "news",
       "date": "2026-12-10",
@@ -2971,6 +4520,25 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1reHptQy0yQ2NqdWdiRnI1NHE0bkd2VnAtWk1LOGNNVTdwc2RFT19pOGtWcHJHTzljSjRaYzkxMWNnbVAtaEJELWk1QkFNY3BCQVVwMndkak80Zw?oc=5"
     },
     {
+      "id": "news-ecbpdc",
+      "kind": "news",
+      "date": "2026-12-10",
+      "isoDate": "2026-12-10T10:05:30.000Z",
+      "description": "North Korea launches missile in apparent weapons test - Rediff.com (Rediff.com, 2026-12-10. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Rediff.com",
+      "axis": "Other",
+      "tags": [
+        "Rediff.com",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Rediff.com",
+      "source": "Rediff.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWmlVVXluSDMxY3NXU2NNQ21VOXdtN1I0ZFg1TXN5ek9oV1A3TTFSQzZCSVMtVWx2SnJtVDdhTlUxMWl6cXdWSDVKSjlQWEZNdUJCdkJPS2J0VDJrdnd4UC1XdmhudTlQbFl1OFN4S0ZfOHBBT2pnZ2tRRGRQV3NEcWlFMnFEbGhIbEVNZFItVzZSanlUTlBhUFNXVDBVZEgxbHcyZXlOeEplM0NyRTBfVUxidnFpdnFJdUNORzZWZ191LW0xMU1mWV9aOXF1d3JYaXBV?oc=5"
+    },
+    {
       "id": "news-1rb00vy",
       "kind": "news",
       "date": "2026-12-10",
@@ -2988,25 +4556,6 @@
       "locationStr": "AOL.co.uk",
       "source": "AOL.co.uk",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRU9oSFp4eUZ5SmhVdHZ2Ri1HUkhmdkNnMF9seE04X1FKaEJ0eExJXzZ3OFZlNmhuSkpkUDNnOGlneUpNZy13dzN0QTIxSUl1ZmlhMVlCQXNTaTdTOWVrNGo3SmpOa2hGelkycEpfcnpLTWFwYy1BSFRrdEZ6Y2RYMHpBN1dUV29Xc1E?oc=5"
-    },
-    {
-      "id": "news-q3zrek",
-      "kind": "news",
-      "date": "2026-12-10",
-      "isoDate": "2026-12-10T10:03:00.000Z",
-      "description": "North Korea fires ballistic missiles for second straight day, Seoul says - The Japan Times (The Japan Times, 2026-12-10. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Japan Times",
-      "axis": "Other",
-      "tags": [
-        "The Japan Times",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Japan Times",
-      "source": "The Japan Times",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNnVaOTVNNUNjX2NNanhVc3V5VXJaNWQxQnF6ZE9PTElNZzVuR2s3SVlNbGJHdWdhSEJGb3NFc1prWVJ4d0Y4cE9idmoyZVlCRWxEY1lydEJSRkN0d0FUaWNxZHhwRnRnS0hTR1FTNzRXeWNjUXdKRUhGWlNQM19qU3RWdDgzMVhvYkhLdkFXa1VnT1gtSFhZeTJ3MUMyRVJkc2Z0Z1RR?oc=5"
     },
     {
       "id": "news-al0rc8",
@@ -3085,6 +4634,25 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOekJMZjdJa09MSzFrMGFLV01rTng3cXh1ZzUyTWh6TXVzbFJqc1k1akJrNkdUSzZYVjlXVDFWSE9VMjFXT3lpUk54WFMySDRjZEhrSVh3VGQ2Y0kzTW9vMnUwb2dKNVhSUlRoZjNUOEFuTjdKTjNxTEEtR01Nd1E2N1U1bi1QcWd6aWd0bnlMOTdKbFdfY3pyd1ZwdW1NVEVGanVMWkpXUUtiVFdkQl9UZ21OMzJSX0hwOFBya1pSakQ3VGxvSWhFaV85aVI2M0I2LXA3OUxyWmktYzFXWXUzNg?oc=5"
     },
     {
+      "id": "news-15ija51",
+      "kind": "news",
+      "date": "2026-12-10",
+      "isoDate": "2026-12-10T09:20:34.000Z",
+      "description": "North Korea fires ballistic missiles for second consecutive day - AeroTime (AeroTime, 2026-12-10. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "AeroTime",
+      "axis": "Other",
+      "tags": [
+        "AeroTime",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "AeroTime",
+      "source": "AeroTime",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaXhHOTFLY0N1T3dHR3dwMUwwU3YteTJWTFlDQVhYQnNweURVVkZIaG1CNFpJZmlyRDJIbEFxTUxGNVJMSW5HNDZZWWpIcTVsUVdnbFBOQnZEM3NCVGFIeUI5VDh4NHdfQkV1V0Z1Rm4xbDlUeVpGY0NKSGxMTmhuQXZqUGZBaUJBU094VWlONVbSAZYBQVVfeXFMUFhLb3gxODRIbjFEalp5MXFFMXFsVUlUcm02U1dKNndVdkVQZFljX1FFbFg0TjhuQzN3RWxMdzM2UmFiYkQ1XzVpOHM1SXV2MmtFNGFYTW9USjA1YTd4Y2I0eDdjZm04Y05zZnloZ21nekQxLVBqN3NVcW5tZEx3SEZGNjF2cTMwQUtUR3QxWVFRcFkzbjZB?oc=5"
+    },
+    {
       "id": "news-atos02",
       "kind": "news",
       "date": "2026-12-10",
@@ -3102,6 +4670,25 @@
       "locationStr": "Yahoo",
       "source": "Yahoo",
       "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRDFlOW1ld1JQbXEwX1ZVaDBibEctMXFFZWFZSDBGTl9ZZUkwQi1kV280ZWpLVVdoVTNwQjFISEFxam9LRlhnT3Z6bGpkUVY4SUl6Rjh0djR6LWV4MVNjc0YzU0hsam9mdzIzSmlPa0k4WjJGTjJ5ZUJNRV9pcUlaWkhCdlRWZVMtZEg2OVhn?oc=5"
+    },
+    {
+      "id": "news-1a0jexi",
+      "kind": "news",
+      "date": "2026-12-10",
+      "isoDate": "2026-12-10T09:16:35.000Z",
+      "description": "National Security Office Holds Emergency Meeting on North Korea's Ballistic Missile Launches - news.sbs.co.kr (news.sbs.co.kr, 2026-12-10. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "news.sbs.co.kr",
+      "axis": "Other",
+      "tags": [
+        "news.sbs.co.kr",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "news.sbs.co.kr",
+      "source": "news.sbs.co.kr",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zelI1bFN1cG5jeEotX19kQVByRmhHZG84Zi1wZWxrOWdKZzhBY0NsemxWUVZKMXZpWThwVmlGV3dEZlNfRGc1M2N5SWcwb245V052YXBuc1VCdDEyZHlrWTFqWFRad3d4UE1NQmtn?oc=5"
     },
     {
       "id": "news-lxb199",
@@ -3273,6 +4860,25 @@
       "locationStr": "NK News",
       "source": "NK News",
       "sourceUrl": "https://www.nknews.org/2026/12/seouls-new-cyber-strategy-drops-explicit-mention-of-north-korea-threat/"
+    },
+    {
+      "id": "news-1n6crar",
+      "kind": "news",
+      "date": "2026-12-10",
+      "isoDate": "2026-12-10T08:51:43.000Z",
+      "description": "North Korea launches missiles for second day - Korea JoongAng Daily (Korea JoongAng Daily, 2026-12-10. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Korea JoongAng Daily",
+      "axis": "Other",
+      "tags": [
+        "Korea JoongAng Daily",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Korea JoongAng Daily",
+      "source": "Korea JoongAng Daily",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNkVWRTJoZnlBZ2RjM3V1OXdLMm5Eamcxdl8wNUdmeENHRWNGVDI1eG1ISUtPc2JkRzRreU5iMmxfWDRVeDZHRmIzMWl5S3lVMHE1TGVKRFZpeDNjQkZRcGxXLUdxSi1zN0stUmJsWFZGV2RLb3dqZk93QTJiX25XSHlJWWdFVGtuUUhPN1N3S2dzT082LXA0Zk1R?oc=5"
     },
     {
       "id": "news-bu90e5",
@@ -3484,6 +5090,25 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWWdYTWVNaDNSdmk2dHZEQ3F4MEgwYk5fWGpUMDJYbzZVRGRhRHFtNVVyVlBEMk9Tb0JxU0J6Mmttc3JlZ1daU2cxSWYxZldzWjBka3lpNWs5M1F6dDRDRl9xMG10Yzh0Y0toaVpPRklzMFl3NW5uLTl3YlFtMXl3RlZrb0pxNW9RUFdSVkVwRjZXMnVXN09EWU91LTF3Z0N0eERldW53T21UZWVPam9jY2JnQ1BSNV95RVB3b9IBwgFBVV95cUxQZWFlTDhSMWl6bGF6dDdIVER1TXFYMEFoc0NlTlVoeDQwUWpRNVp2bEhzUmVNZlVRM3dUMkR1SFVPc1ZCd2JVODhSRy1zNm9jbUhpSTdiY0hWR0ZnaExyaFlKdDhmcXM5Rjg3SU9Pd0tZRjlGRmtQcEVmRUdiSVM1S3JBdm9SdFdsSmZJOUluWUxzaWpvVFdoeDRYLU84a3BLRkNXazZDUVJhWTBudTZfMFlvbnY0R095MzhiaUVNVk52UQ?oc=5"
     },
     {
+      "id": "news-g72k3u",
+      "kind": "news",
+      "date": "2026-12-10",
+      "isoDate": "2026-12-10T08:25:47.000Z",
+      "description": "North Korea performs ballistic missile tests for 2nd consecutive day - The Journal (The Journal, 2026-12-10. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Journal",
+      "axis": "Other",
+      "tags": [
+        "The Journal",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Journal",
+      "source": "The Journal",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLWgxU1hZbUJaa2tTOFdraHowbnVRT2FGaTMyRklvYU4zb095UElQNmp4SF9mYklYeVhpanBCYTBWYVc5U2xUaWlCaXVsdFRYRE52UnJJVkJIMjVIRG1EcDJnTDN6LWNpaFZYREJuRjlFY3NXQ2p6U2diajgwNGt0SnhDMkxsa25vbS01ak5tQ1JzenA1aER6RHlCM1czeHZYRlBfRmE0OGlPVFl1SlhnYmpwQnNCSGF5d0FnYk1sRlc?oc=5"
+    },
+    {
       "id": "news-1fl51ww",
       "kind": "news",
       "date": "2026-12-10",
@@ -3539,6 +5164,25 @@
       "locationStr": "Inquirer.net",
       "source": "Inquirer.net",
       "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONi1qd1NESDZSSWJDTmlldHVOX1RlN2lEZF96aXNHM2tIT2pSaTczT1h4b3FGYkhnbTE0VHJJRzRGSE12TmhGSGE0MFRXNE1nOGJBQmJlTm5VNG1tbENLaVZFdXBBSFhiZ0JkX2cyRTlGTG0xb290WHl4ajBNOS14YVRZd2RmTUd0eTJPczM5THZ0YWpyNkRkVmZTNlJaQW5meTd3ckQ3c9IBrAFBVV95cUxOZS1YOHNtRlFkZ2g3Y3hvX21ndjFWZ3ZfN3Y4bVFpRXlZYzA5NmF3Z1RRRGZOOVFzdU9xcmpoZEZ3a2VOUVo5bHBpMW8tQzdadEl2ajNicVhqYkJrWm9JLXE4UFgzSkdVX1pLcjBQT2ZpdHlsZE03cEx0SFJDdld6dWU2NEx2U1UxMnZneUNwMlZrYnV6aDV4eWR5bmw0MmRPeTEzbS1NVEpCMFZB?oc=5"
+    },
+    {
+      "id": "news-1d4wrxt",
+      "kind": "news",
+      "date": "2026-12-10",
+      "isoDate": "2026-12-10T08:18:46.000Z",
+      "description": "North Korea performs ballistic missile tests for 2nd consecutive day - Ottumwa Courier (Ottumwa Courier, 2026-12-10. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Ottumwa Courier",
+      "axis": "Other",
+      "tags": [
+        "Ottumwa Courier",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Ottumwa Courier",
+      "source": "Ottumwa Courier",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPMjd4UlhSMzZQTlVDX2t5SExob0VlMFJQd0pPNHpLMENqTnhCSlhleTE4YmtuQk1tajh4ZTFSazV5cVoxcnFJN3B1TVRnaHFfZGJ3a1JkT2pEVmVHTWo2Nl9xYWMwMFhMZXpPM2pqQ1ZmX2ZKbTFGRDdESlV4d0dtVXFhdDFEUUZ0SHNlc1owSmJIUGVmY2Jjb0xEcDlHNDJzRlF4eW1lTEkwQV9Id2ZuM293eGZVdjBGTEtGU2QtcjdqblpjeGNyT3A2MEdseWhibEt0YWhfNXdYUEhSNnNFQjNQU0toMmN4SHJTUlNnV2paOEZKeXBpcUs1TGtINDRCRzVB?oc=5"
     },
     {
       "id": "news-sn2i6t",
@@ -3617,6 +5261,25 @@
       "sourceUrl": "https://en.yna.co.kr/view/AEN20261210007952320"
     },
     {
+      "id": "news-5gbbkx",
+      "kind": "news",
+      "date": "2026-12-10",
+      "isoDate": "2026-12-10T07:52:30.000Z",
+      "description": "Tokyo and Seoul warn of a new North Korean missile launch toward the Sea of Japan - Demócrata (Demócrata, 2026-12-10. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Demócrata",
+      "axis": "Other",
+      "tags": [
+        "Demócrata",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Demócrata",
+      "source": "Demócrata",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNU0d0MlZoVkZYOXE1azVxMndoS0FYdDhYaks3ODExUU94MlNMM0tzWFBNSEtORGpVOGZranNzelYtbGZMR0xxYk8wT3F3VGkxdlY3OXhPNGFjRDI1TTF5REZMT1pSRloybXJjQWJOSmdGaU9vOFd1TTNPVkhMRE9xM2hWVjhldnRYUDljeW14U21oeDVwVWdOY1k0ZzA5Q3djcWlaQTRoZUhCbnc2eGViV00tWjFLbGYzTVBMNm9GekwtZ9IBxwFBVV95cUxNd1hmRGdSVi1kZktMWkh4dHdfczhrSG9FRWhhMnNwaldPOXA0aUVxWHBCYjVTREpWa3pNSmN1QkVnWTBuSlZCYmt3VHNDOHYwMlFidGwzS09iMmJGbDhLQTlKU1NKSWJ6NE5YMG9ucGd4RUdSdklUVDBINm5vWFJFVkx5ekxGbjIwLWJueHQwdVJ5V0ZORzZIbmZiWWpRcTRSSHNubUhQNy1pbjhhZXVJbGZfWnBGUHc2dENIWThOU3h2eHBFaWxV?oc=5"
+    },
+    {
       "id": "news-186z1yn",
       "kind": "news",
       "date": "2026-12-10",
@@ -3655,25 +5318,6 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVllwakVnYWNBbmxyLU56dU54bnJpcDRIN2pHaXNJN2Npb0Y5dGZmMVFlRm10Qm5meC12V3RXRlY1Z0xISFlCMUNmWDZ0MGpjcVdRWU43S09YRXh0NVdQLTFJXzJBV2dUZVAwM0N1WWFTVHJaampIV1RvMnhYUUVybVI0VzQ0bDZfUGdrX1MwXzdsb0lWRE55MVFad3VJLWc?oc=5"
     },
     {
-      "id": "news-l49nfr",
-      "kind": "news",
-      "date": "2026-12-10",
-      "isoDate": "2026-12-10T07:46:08.000Z",
-      "description": "North Korea launches possible ballistic missile, Japan’s military says - Stars and Stripes (Stars and Stripes, 2026-12-10. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Stars and Stripes",
-      "axis": "Other",
-      "tags": [
-        "Stars and Stripes",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Stars and Stripes",
-      "source": "Stars and Stripes",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSS1kazlXNmdLMGVETm5kRmhVOU1DZktmU2JsYmZyVUNiYXFLQUxrSXMzV3kwNzhlMjN5Q3ZxcDhPdEZVQlBtNldPYkdhUjRQaHNPTWVWWnJzU0hiQS1wN2MyRFA0aHJ5a3RKVkppVWx5eFl4SFRiNUVSTTRBZlZUTXhNZFZoSmVIaHdoYkR3YmJLeHVKelhteExrQ0Y1S0NxcmpkbjY0SGpkZjQ?oc=5"
-    },
-    {
       "id": "news-y3zdcl",
       "kind": "news",
       "date": "2026-12-10",
@@ -3710,25 +5354,6 @@
       "locationStr": "Goshen News",
       "source": "Goshen News",
       "sourceUrl": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOZUVHeC1pYzNLdjhrd2ZncE9IUWVyNzFSaGtZdEZhNDFjdmFILVFJc1hlYVpjSnZXemtOQUdBR1RpdkxyU3FNNFo2YnlIQ0lmYjMzQ3prN08xZkM1cVZsaS03WGVqaVYxaks1ejhobktFMi00a245c2tGZmJiYmtQTUpDR3FuRElNZmFCYTFDNXQzS3k1ak5wS0dwMEVMNHhFWHRvU282UU9DUXFVeXFzYjNTcFFYcGlWbWFpN1ByNEdSdlM1VUU3Y2QtZjlXT2U5ekRMRzNQNDNkSTBwSzhKM09JazVqazRWbmJCcHJtUTNFQU9OVzdOc0MxX0ZYQQ?oc=5"
-    },
-    {
-      "id": "news-1d4wrxt",
-      "kind": "news",
-      "date": "2026-12-10",
-      "isoDate": "2026-12-10T07:41:08.000Z",
-      "description": "North Korea launches an unidentified projectile toward the sea, Seoul says - Ottumwa Courier (Ottumwa Courier, 2026-12-10. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Ottumwa Courier",
-      "axis": "Other",
-      "tags": [
-        "Ottumwa Courier",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Ottumwa Courier",
-      "source": "Ottumwa Courier",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPMjd4UlhSMzZQTlVDX2t5SExob0VlMFJQd0pPNHpLMENqTnhCSlhleTE4YmtuQk1tajh4ZTFSazV5cVoxcnFJN3B1TVRnaHFfZGJ3a1JkT2pEVmVHTWo2Nl9xYWMwMFhMZXpPM2pqQ1ZmX2ZKbTFGRDdESlV4d0dtVXFhdDFEUUZ0SHNlc1owSmJIUGVmY2Jjb0xEcDlHNDJzRlF4eW1lTEkwQV9Id2ZuM293eGZVdjBGTEtGU2QtcjdqblpjeGNyT3A2MEdseWhibEt0YWhfNXdYUEhSNnNFQjNQU0toMmN4SHJTUlNnV2paOEZKeXBpcUs1TGtINDRCRzVB?oc=5"
     },
     {
       "id": "news-2mi65w",
@@ -3902,6 +5527,25 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPS0JRTC1ILTNsSFdDdDhGaDY3SEF3VWpSTm5tRkNBaVZtVThBR1N6VWRkZWJrQWd3NUdMcF95R2JDRHg2U1JNZ19kYUJnaUNiWFg1MUNYVGJtRG9pZnJJTEJjMkRoOTZKa3ZMUFN0aEVKYnlLNUxEQlBmcmk0RG1YNDVGU3U4cTh0UzRibHEzWnZzaDNCbGV0aWRfeEpjREh4eFBUSm9hb2FENVFnM0N3TnBZbHpVZENsb1pGS2FvbElaUVpxTDZLT1l4b3ZnTUxTTWdlbUdza0gxNHk3Ty1VdnVHWDM3c0Zjb0d2VWEzaGJjV3F1Unc?oc=5"
     },
     {
+      "id": "news-3atmku",
+      "kind": "news",
+      "date": "2026-12-10",
+      "isoDate": "2026-12-10T07:32:00.000Z",
+      "description": "Japan: N. Korea launched suspected ballistic missile - Breakingthenews.net (Breakingthenews.net, 2026-12-10. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Breakingthenews.net",
+      "axis": "Other",
+      "tags": [
+        "Breakingthenews.net",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Breakingthenews.net",
+      "source": "Breakingthenews.net",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZXpKb01JUEFVVVlYeExPQktIVm96SjZkLXdpYXFYQkJPVzhESHV5LXY2YzBONDVMSE1PWDQwSENBZl9BanlQLU5FdWpGbmU3QlZFOEdnbzQ4UmVaYzVac3JLak1iVUhnYXhpV1FBUDRUWmpiVTJma0E5UHZLcEgzamxXYUVmUl81emUwSmJDcGhNR0JyS2FXeGJDTS1MUQ?oc=5"
+    },
+    {
       "id": "news-13gvfap",
       "kind": "news",
       "date": "2026-12-10",
@@ -3982,7 +5626,7 @@
       "kind": "news",
       "date": "2026-12-10",
       "isoDate": "2026-12-10T07:26:02.000Z",
-      "description": "North Korea performs ballistic missile tests for 2nd consecutive day - The Seattle Times (The Seattle Times, 2026-12-10. Headline + link only.)",
+      "description": "North Korea fires ballistic missiles into sea for second straight day - The Seattle Times (The Seattle Times, 2026-12-10. Headline + link only.)",
       "type": "other",
       "action": "News report",
       "actor": "The Seattle Times",
@@ -4358,6 +6002,25 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRTdseFZOY0kwbVpGY0o2YVZnRG1Yb1ZLY3FBdlRISzkyY0phVUtLVkp3ZHUzcFdobXo2VXJjbS1xWmVfdTBYZHFnUXRreHhIY1dqMVVxdDU0N21PNS0tM01mMFVvcUpjRnlsMWdFakx6bFFVNlRSUUZyekNJQThJdzRBU1Z5MGR5TC0tY0N0S0FOTUU2ZWVUTXo5NlV3RC1leXVVNVRjMk5YYng3S2tZem1qSDJCdmM?oc=5"
     },
     {
+      "id": "news-1wp0m7a",
+      "kind": "news",
+      "date": "2026-12-10",
+      "isoDate": "2026-12-10T04:15:00.000Z",
+      "description": "North Korea fires multiple ballistic missiles towards sea, South Korea says - 朝日新聞 (朝日新聞, 2026-12-10. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "朝日新聞",
+      "axis": "Other",
+      "tags": [
+        "朝日新聞",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "朝日新聞",
+      "source": "朝日新聞",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0yNGlxNmdha0tnWUs2Wlp4ZHBfelJwdjF0cjc1Mm5JSk1pZ0s1T01CRjB0VFNQWVF6Y2lCNU44Tzg3SHVYVWEyU2JRZEJNckV6bmpXb3h3?oc=5"
+    },
+    {
       "id": "news-1oyto1v",
       "kind": "news",
       "date": "2026-12-10",
@@ -4489,6 +6152,25 @@
       "locationStr": "Yonhap",
       "source": "Yonhap",
       "sourceUrl": "https://en.yna.co.kr/view/AEN20261210001551315"
+    },
+    {
+      "id": "news-157u1li",
+      "kind": "news",
+      "date": "2026-12-10",
+      "isoDate": "2026-12-10T02:00:00.000Z",
+      "description": "The CRINK axis - The Critic (The Critic, 2026-12-10. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Critic",
+      "axis": "Other",
+      "tags": [
+        "The Critic",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Critic",
+      "source": "The Critic",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GOVpabHRQUVJzRGZUcll6Y05acFpzUDR1UVJHRnZDLTB6RkU2WUYzSGhSckl4dHQzMkhKV2NUQUZsOWZkamFydkZ0QmpCYUVqUWV3bVFON0dfeDFIZ013em04VG03OVFURW1KOQ?oc=5"
     },
     {
       "id": "news-f2v8h0",
@@ -11008,6 +12690,25 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9iUURXQUVxSU9ibVR4VUhJT2tNaFVNLVJKYjR3Um9aUE0xOU1ZdkUzdXJ1QU12VjNCckE3QU9oSmI2TnZ3dmYxU0hIUWtMRnotdTdLZFJhM194RV9ZdjZENGVrZ0xmbkJ2?oc=5"
     },
     {
+      "id": "news-cch1no",
+      "kind": "news",
+      "date": "2026-12-09",
+      "isoDate": "2026-12-09T13:45:22.000Z",
+      "description": "North Korea launches multiple ballistic missiles off its eastern coast - stripes.com (stripes.com, 2026-12-09. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "stripes.com",
+      "axis": "Other",
+      "tags": [
+        "stripes.com",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "stripes.com",
+      "source": "stripes.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRlRPODNaT0ZTN0xrQm1sclVjTHVha0VIMDBwTFByRGYtM2tvU0hyd2FSOUtyeUZkWFFUQ1RIU3ZwSkUwMmxJY3BhbTJfODdKOUp0UWdyM1VOLTcwTlNib0hlWll3ajZiNGk3RjBISmpoRnI0UWtVbGQ0dl8xMkg0Q0tuUUx0cElYVXhaQnlXUkx2RnhNQ0VUemRMQ0VQZw?oc=5"
+    },
+    {
       "id": "news-6kszow",
       "kind": "news",
       "date": "2026-12-09",
@@ -11025,6 +12726,25 @@
       "locationStr": "Japan Wire by Kyodo News",
       "source": "Japan Wire by Kyodo News",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BamJ1YlUtZmNhaUpoT0F2Q0paVzBtWHdGRmtKdHdsbU9oSEVWM3MyT1oxbzdWTnVvVEhmMklEU0NLbnJCRDRtN0hHeDAxQjVpZm0yZlpTaW5SZw?oc=5"
+    },
+    {
+      "id": "news-q2pa48",
+      "kind": "news",
+      "date": "2026-12-09",
+      "isoDate": "2026-12-09T13:11:15.000Z",
+      "description": "North Korea resumes missile tests, days after leader Kim’s visit to China - Ammon News (Ammon News, 2026-12-09. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Ammon News",
+      "axis": "Other",
+      "tags": [
+        "Ammon News",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Ammon News",
+      "source": "Ammon News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBucVF0ZFBheDRGWUFYWndnVy1zdXh2a2owczZ4Yk0zM3U3V1NCa2JCaHpGV2Q1bW04cFBtSVdGbzhGQmFjQjM5RFhtbk16M2c?oc=5"
     },
     {
       "id": "news-zf8iyb",
@@ -11272,6 +12992,25 @@
       "locationStr": "联合早报",
       "source": "联合早报",
       "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWwzTVlLb0ZFMk1JeEpYTFY4cTFwUFpHUVk0NjAzc2JBQUpxSW03QnVod3UzVnpfc2trblFOX2tCR3VXMlFyWUpUUnVpeU9abkFEa3NvenZnUTJZZHg3NXFmNzVwZ3I0RFluYWlGTVhGR0VoajVVVVdJUE8tSGU1elFjS2l5LW9DVlNRWnNDT09RSkZZc3g3UFJCWEg4bFFybWh1aG12TENUUUotNURoaHF5eHY?oc=5"
+    },
+    {
+      "id": "news-4le4ez",
+      "kind": "news",
+      "date": "2026-12-09",
+      "isoDate": "2026-12-09T11:07:06.000Z",
+      "description": "Presidential office holds emergency meeting to assess N. Korea's missile launch - The Korea Times (The Korea Times, 2026-12-09. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Korea Times",
+      "axis": "Other",
+      "tags": [
+        "The Korea Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Korea Times",
+      "source": "The Korea Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcHFMZWdaSXNZSi1XY3VUQ056UkNZWkRralhRclVBR2Y5bVg4QWNYV0dTcUg2Y1pGLVBjUUlrdFpOU3NNUUR4ZEdjckVFSkpTN1N1Q0p0ZUtjanB0SHZXaHJZdnZZXzlYRWwyUXlOUDRMSnNib29GaG1uSkhueTJsTE5rUno3bHhiTDdhRlJ6MHNFUkZSdWNpU2o1cWd0Qmc2OXk1SWNnQ3R4UXVCd3VYemM0cXRGLXRTZ0trQmlSZ2RWZWhMN3I5VTk4OXpUTVFrTHNEM2lpb1fSAd4BQVVfeXFMT3NJZHJ4WWNDSXBPVW5vOWdNaksxX215QXVRNksxamItQmFEUjJxRENPQ3pUR21fNUZJUjM0WW1KUXFoSG8yWWpqY0hYMmxCUWhRUmFzRm1xVk5aNDk2UjVFaU5GYXEwTjEwQUJWemM4Ukp6WmprTlhON1VwN2VlQWxIYklQMWJ6cVJkNkRmS0o2WjdfQjA2V0JuZWFwZ25kZVJQclFlVm5UWU8yWEl4RTNfb2JrZDU4UXYzNHFvVVJQLXBxY0o0Ti1Jb2p3blhJdFU2NGdkNjlQS0dLbjl3?oc=5"
     },
     {
       "id": "news-arzgmt",
@@ -18741,25 +20480,6 @@
       }
     },
     {
-      "id": "news-cch1no",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T23:55:51.000Z",
-      "description": "North Korea launches suspected missile off its eastern coast - Stars and Stripes (Stars and Stripes, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Stars and Stripes",
-      "axis": "Other",
-      "tags": [
-        "Stars and Stripes",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Stars and Stripes",
-      "source": "Stars and Stripes",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRlRPODNaT0ZTN0xrQm1sclVjTHVha0VIMDBwTFByRGYtM2tvU0hyd2FSOUtyeUZkWFFUQ1RIU3ZwSkUwMmxJY3BhbTJfODdKOUp0UWdyM1VOLTcwTlNib0hlWll3ajZiNGk3RjBISmpoRnI0UWtVbGQ0dl8xMkg0Q0tuUUx0cElYVXhaQnlXUkx2RnhNQ0VUemRMQ0VQZw?oc=5"
-    },
-    {
       "id": "news-1s7nr0i",
       "kind": "news",
       "date": "2026-12-08",
@@ -18910,1368 +20630,6 @@
       "locationStr": "Yonhap",
       "source": "Yonhap",
       "sourceUrl": "https://en.yna.co.kr/view/AEN20261209000500320"
-    },
-    {
-      "id": "news-1nkhkdu",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T20:16:01.000Z",
-      "description": "Zelenskyy: \"Russia Seeks to Deploy 50,000 More North Korean Troops\" - 아시아경제 (아시아경제, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "아시아경제",
-      "axis": "Other",
-      "tags": [
-        "아시아경제",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "아시아경제",
-      "source": "아시아경제",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBlb3otQzNwaGY0bDhQb0FBVk1ZbVJTVEg2emdhc2wwVzZ6bi12YWRxS19oZHZPMC0tSHZrNWh3bHJuZGVPaVJvREdwclMtVGRCN2ZnVFRGU3N2QzBwWUZ4b0puQXhqQXFmZzhSYmtwVUhpcHJCdVNr?oc=5"
-    },
-    {
-      "id": "news-l0sqe3",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T19:02:21.000Z",
-      "description": "North Korea’s Nuclear Weapons Are a ‘Clear and Present Danger’ to the USA (From FOX News) - Lexington Institute (Lexington Institute, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Lexington Institute",
-      "axis": "Other",
-      "tags": [
-        "Lexington Institute",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Lexington Institute",
-      "source": "Lexington Institute",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSFZsSC02S2ZWUE40VHNhVHdKd2NtemhoRmItV3RsVFpaQWZiWk5LSVpVZWZRNWdLSmN5a3ZLY0I5QkQ0SU5wbnVRUDY5RVU2SDBydXZ0cUc0SUJpT0NmblJ4MUI0Qkp5b0EwY0pwWDNocHFPZy1SVTB1ZmxiUm5KNkdLd0R4eVBWbkw0S3Z6MGFZZTR3VkNlX1ktaWgzY29UWnRteGpxbTFBM2tpb3M4cTBMd1g2Ulk?oc=5"
-    },
-    {
-      "id": "news-150ejs8",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T17:01:57.000Z",
-      "description": "(LEAD) S. Korean Nat'l security adviser seeks fresh momentum on key security issues during U.S. visit (Yonhap, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yonhap",
-      "axis": "Other",
-      "tags": [
-        "Yonhap",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Yonhap",
-      "source": "Yonhap",
-      "sourceUrl": "https://en.yna.co.kr/view/AEN20261209000251315"
-    },
-    {
-      "id": "news-3jyv5r",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T15:54:48.000Z",
-      "description": "North Korean Troops Become Drone Elite After Two Years in Ukraine - 조선일보 (조선일보, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "조선일보",
-      "axis": "Other",
-      "tags": [
-        "조선일보",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "조선일보",
-      "source": "조선일보",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWUxRLW1yVHhjellITmVLUzBCNWhkRlI5TDY5Mk1HOXdLdHhick9tckY3bmRoSWx5bVdyelJEVE9mVVVqWHNUNmNGMmcxZ1VVYjE4WG9KN09FZTFzU2I0SnJ3RWFGek9VeEVhV3pvMnFIZDNpSVoyNXhmcV9Ma3prbm1oS24?oc=5"
-    },
-    {
-      "id": "news-1xxt4to",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T15:36:38.000Z",
-      "description": "Rift between Russia and North Korea: Are Putin and Kim no longer friends? - DW.com (DW.com, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "DW.com",
-      "axis": "Other",
-      "tags": [
-        "DW.com",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "DW.com",
-      "source": "DW.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPXzI3NWp4bkl3VkhodDNHNkNoc3NTMGlVMmlNUEtkMjlxMFJscFFHRUR1QnNFTTItV3pQSXJSREg0ZTF1eXB5d085YnlXM29KaUpZUENKLU1Oa2NzNWhoczVUWk91LW9nZUo0SVgyVUVtLTNuYnJmZnlWSDluWmdRV0hlRGHSAYQBQVVfeXFMTnZ5Q3hPb09JelFuMlVZUEpIM2c4bGFZc3RGZGdwLUEyWThyaHdwRWJ5bzZCa2hSUkd3RHBCNzRqX196QmNWc01hSVpIa1VZT3czUUpURXBrU2V0bXVsdU1ISWp1TGZXM3hKbWdKR2lvZFFTa01ZY2hoLWk0T0JSYXpGVFR3?oc=5"
-    },
-    {
-      "id": "news-1pvqb8e",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T15:10:00.000Z",
-      "description": "Zelensky says Ukraine joining NATO would benefit Putin, too — because membership would prevent Kyiv from launching offensive operations - Meduza (Meduza, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Meduza",
-      "axis": "Other",
-      "tags": [
-        "Meduza",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Meduza",
-      "source": "Meduza",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPbm9BbDdRaU5xWm1rdXVuN3pEMjg4NHJBVmZpZTlhY3A4aXBUZmtpbmlGalZWZFh2MFBnSGNWSEJrbm9sbXMwcHdYYzJTSXFEdlY5aUFOc1JIVXllOURKX2lUTG5vYmIwcElnU2ROSmhfbU5ZVHVzdFJmdG5JbEVuMFQ2TFM2eXQydzQyUlNqMnVLMTQ5Zkt4TFYwa3I2V1JwYlNnZHBqclg1NTFtYzNhUGdYdm5oNFNpS1hlUUlQZjhqclJaVXE4UThYOVpDVmtNb2hneWJTVUVncW9tZnBJLXdSYkEzRlNJekRza29GMld5SVZpR1pjQ0ZUNndtS2hnLWfSAYcCQVVfeXFMUHQtYkdBV2p5RGtKOGVycF9ZUGtVRHl6M1NEcVZFVGdtaFIzSUVKWExjQmV0OE8zYkJfV0w3OTNNWTA0NHVpNmNLbkdGZ29hN0dMVmVOeTVaV1kxclV2eC1GLTgzZ2t4Q19KTnB4VXVVYk9PUzN0c3QzVHFQcnV6amxzeFQ5dTRwb3VJWXQzV1ZpaG1xc1VSX1dyQ1ZkUDFfZDBnRkFPbHNDQmVnSG4tMzBBcktabnRPMGNjUUxnRlNYb1h5TW1vYkRSbXl3anlvU3FwUnpGQ2FudkxHLWE0d3VEXzBoel81eTRWR0NXQk10WF8zSGZfVXlEQnZyM2h3SEVRdGdpRjA?oc=5"
-    },
-    {
-      "id": "news-5yptkg",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T12:53:22.000Z",
-      "description": "Russia Plans to Bring in Another 50,000 Troops from North Korea - Мілітарний (Мілітарний, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Мілітарний",
-      "axis": "Other",
-      "tags": [
-        "Мілітарний",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Мілітарний",
-      "source": "Мілітарний",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdG5MTDNzMWpjbkpaOVhCdGJ1UHZwU2MydEFTeG9lbFNlQURPdkE2dFp5dzUxRm1zVTNBNDVFX2l2VWhGZldrSzRnVUozSkVySGJiVXVCak1vRXRCTmh1a0w2aTllN18xOHg2ZTFtRE5keHd4dXNiNWtGc2dqWlJSYkpn?oc=5"
-    },
-    {
-      "id": "news-18belvf",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T12:51:53.000Z",
-      "description": "Zelenskyy claims Russia plans to deploy 50,000 additional North Korean troops - Anadolu Ajansı (Anadolu Ajansı, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Anadolu Ajansı",
-      "axis": "Other",
-      "tags": [
-        "Anadolu Ajansı",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Anadolu Ajansı",
-      "source": "Anadolu Ajansı",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVU1zRWVmalEzc1MtSTBTN3FMbGp6MGVmb1pMM2Y3SUZCa3E3N0xwQ3IzbkFFdXR4MEhMYVBOVWVpWU1wRmhJYl9XWVB1WVY1bjV6cEJFQnNzUW55bmtvVGRad0VKbS1vVnQtSjNFcklzTDVpNzZ1clpEQTlSYjJZWVVFRFdQS2F2cUFoSHVvUUt1SURHdV9hNmJ6Y2k5QUtzVUVPeFFRQ3dlX0JLNnE4cFdNdlVzVUZuOXZz?oc=5"
-    },
-    {
-      "id": "news-1q47n1x",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T12:48:11.000Z",
-      "description": "Russian drones have entered airspace of 10 countries: Zelenskyi warns of expanding Russian threat - Rubryka (Rubryka, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Rubryka",
-      "axis": "Other",
-      "tags": [
-        "Rubryka",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Rubryka",
-      "source": "Rubryka",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOelg5cDFlV1E3SkotRUttV2FRTmJGcmgwRVU5OHhvamFGcVNCczh0VjZ2SzFMZUExV2o0M2F4U3RwbWllV2dpQjNnWWJZeWwzS0xoU2VnRFVidkI1MzJXY3VMZ1Z3eDRYUHA4VVBqQ2VtSFZrUjUxc3JPVmtQb09FY2NmY0ZOX0tBZDdFempuM3A?oc=5"
-    },
-    {
-      "id": "news-1d2rr7p",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T11:29:29.000Z",
-      "description": "Russia Plans to Add 50,000 North Korean Troops to Its War Effort, Zelenskyy Says - UNITED24 Media (UNITED24 Media, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "UNITED24 Media",
-      "axis": "Other",
-      "tags": [
-        "UNITED24 Media",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "UNITED24 Media",
-      "source": "UNITED24 Media",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUlROLXN4c1BLdnAtb3FIYi1xNEp4YnNxSkJKSmtvRnE2MTlsZVFweDl0WjQ5R1psTWNHeDRXR2g3X1JjcldNU1hNV0RrR1VGUWplbWFPSFRtMHc1aUNPRGE4UEs3NEFvMWFKeXdXeWxvVXVhSXVQWmVzbW81azI3TjNvUFVRNjFwc05FRmE1c28tdDRPNXFPN2FZTk9EOVJROFZyLTFoRWRpN0o4bUVNR2VuOTJfY3loVmYtQWY2ZlQ5clE?oc=5"
-    },
-    {
-      "id": "news-105y8cz",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T11:22:03.000Z",
-      "description": "Seoul and Shanghai deepen tech ties, open new doors for Korean businesses (Korea Times, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Korea Times",
-      "axis": "Other",
-      "tags": [
-        "Korea Times",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Korea Times",
-      "source": "Korea Times",
-      "sourceUrl": "https://www.koreatimes.co.kr/business/others/20261208/seoul-and-shanghai-deepen-tech-ties-open-new-doors-for-korean-businesses?utm_source=rss"
-    },
-    {
-      "id": "news-112yb9a",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T11:22:03.000Z",
-      "description": "University of Seoul students publish study on colonial-era relocation of informal settlements in int'l journal (Korea Times, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Korea Times",
-      "axis": "Other",
-      "tags": [
-        "Korea Times",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Korea Times",
-      "source": "Korea Times",
-      "sourceUrl": "https://www.koreatimes.co.kr/southkorea/education/20261208/university-of-seoul-students-publish-study-on-colonial-era-relocation-of-informal-settlements-in-intl-journal?utm_source=rss"
-    },
-    {
-      "id": "news-1728j9f",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T11:22:03.000Z",
-      "description": "Calls growing for Korea to spur transition to post-quantum cryptography (Korea Times, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Korea Times",
-      "axis": "Other",
-      "tags": [
-        "Korea Times",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Korea Times",
-      "source": "Korea Times",
-      "sourceUrl": "https://www.koreatimes.co.kr/business/tech-science/20261208/calls-growing-for-korea-to-spur-transition-to-post-quantum-cryptography?utm_source=rss"
-    },
-    {
-      "id": "news-1acax7k",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T11:22:03.000Z",
-      "description": "Busan magic festival to bring Christmas wonder to audiences of all ages (Korea Times, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Korea Times",
-      "axis": "Other",
-      "tags": [
-        "Korea Times",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Busan",
-      "source": "Korea Times",
-      "sourceUrl": "https://www.koreatimes.co.kr/lifestyle/people-events/20261208/busan-magic-festival-to-bring-christmas-wonder-to-audiences-of-all-ages?utm_source=rss",
-      "lat": 35.18,
-      "lng": 129.08,
-      "coordsNote": "Headline gazetteer match: \"Busan\" (city); verify via source article."
-    },
-    {
-      "id": "news-1ioljj4",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T11:22:03.000Z",
-      "description": "Korean firms' potential role in focus for Texas power plant equipment orders (Korea Times, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Korea Times",
-      "axis": "Other",
-      "tags": [
-        "Korea Times",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Korea Times",
-      "source": "Korea Times",
-      "sourceUrl": "https://www.koreatimes.co.kr/economy/20261208/korean-firms-potential-role-in-focus-for-texas-power-plant-equipment-orders?utm_source=rss"
-    },
-    {
-      "id": "news-1irqrkp",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T11:22:03.000Z",
-      "description": "Korean won weakens against US dollar on foreign outflows (Korea Times, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Korea Times",
-      "axis": "Other",
-      "tags": [
-        "Korea Times",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Korea Times",
-      "source": "Korea Times",
-      "sourceUrl": "https://www.koreatimes.co.kr/economy/20261208/korean-won-weakens-against-us-dollar-on-foreign-outflows?utm_source=rss"
-    },
-    {
-      "id": "news-1q8udn",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T11:22:03.000Z",
-      "description": "Nvidia vs. SK hynix: 23-hour US trading challenges Korean stock market (Korea Times, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Korea Times",
-      "axis": "Other",
-      "tags": [
-        "Korea Times",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Korea Times",
-      "source": "Korea Times",
-      "sourceUrl": "https://www.koreatimes.co.kr/economy/20261208/nvidia-vs-sk-hynix-23-hour-us-trading-challenges-korean-stock-market?utm_source=rss"
-    },
-    {
-      "id": "news-1rwtn6k",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T11:22:03.000Z",
-      "description": "Medicube brings more K-beauty products to Korean pharmacies as tourist demand grows (Korea Times, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Korea Times",
-      "axis": "Other",
-      "tags": [
-        "Korea Times",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Korea Times",
-      "source": "Korea Times",
-      "sourceUrl": "https://www.koreatimes.co.kr/business/companies/20261208/medicube-brings-more-k-beauty-products-to-korean-pharmacies-as-tourist-demand-grows?utm_source=rss"
-    },
-    {
-      "id": "news-1vf0pw6",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T11:22:03.000Z",
-      "description": "Why Seoul sees heavy, persistent rain instead of snow this December (Korea Times, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Korea Times",
-      "axis": "Other",
-      "tags": [
-        "Korea Times",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Korea Times",
-      "source": "Korea Times",
-      "sourceUrl": "https://www.koreatimes.co.kr/southkorea/environment-animals/20261208/why-seoul-sees-heavy-persistent-rain-instead-of-snow-this-december?utm_source=rss"
-    },
-    {
-      "id": "news-1vgyqdn",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T11:22:03.000Z",
-      "description": "Seoul runs on coffee — now it's brewing up a greener future (Korea Times, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Korea Times",
-      "axis": "Other",
-      "tags": [
-        "Korea Times",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Korea Times",
-      "source": "Korea Times",
-      "sourceUrl": "https://www.koreatimes.co.kr/southkorea/environment-animals/20261208/seoul-runs-on-coffee-now-its-brewing-up-a-greener-future?utm_source=rss"
-    },
-    {
-      "id": "news-1w3n5lu",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T11:22:03.000Z",
-      "description": "Seoul architecture biennale turns to AI to let citizens shape 'Open Seoul' theme (Korea Times, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Korea Times",
-      "axis": "Other",
-      "tags": [
-        "Korea Times",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Korea Times",
-      "source": "Korea Times",
-      "sourceUrl": "https://www.koreatimes.co.kr/lifestyle/people-events/20261208/seoul-architecture-biennale-turns-to-ai-to-let-citizens-shape-open-seoul-theme?utm_source=rss"
-    },
-    {
-      "id": "news-954o2u",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T11:22:03.000Z",
-      "description": "Biz lobby group chief highlights Daegu's potential for AI hub (Korea Times, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Korea Times",
-      "axis": "Other",
-      "tags": [
-        "Korea Times",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Daegu",
-      "source": "Korea Times",
-      "sourceUrl": "https://www.koreatimes.co.kr/business/tech-science/20261208/biz-lobby-group-chief-highlights-daegus-potential-for-ai-hub?utm_source=rss",
-      "lat": 35.87,
-      "lng": 128.6,
-      "coordsNote": "Headline gazetteer match: \"Daegu\" (city); verify via source article."
-    },
-    {
-      "id": "news-b5yhrv",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T11:22:03.000Z",
-      "description": "Korean visitors from Busan praised for lifting car out of ditch in Japan (Korea Times, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Korea Times",
-      "axis": "Other",
-      "tags": [
-        "Korea Times",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Busan",
-      "source": "Korea Times",
-      "sourceUrl": "https://www.koreatimes.co.kr/southkorea/20261208/korean-visitors-from-busan-praised-for-lifting-car-out-of-ditch-in-japan?utm_source=rss",
-      "lat": 35.18,
-      "lng": 129.08,
-      "coordsNote": "Headline gazetteer match: \"Busan\" (city); verify via source article."
-    },
-    {
-      "id": "news-cv2ixh",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T11:22:03.000Z",
-      "description": "3 family members found dead in Jeju in suspected murder-suicide over debt (Korea Times, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Korea Times",
-      "axis": "Other",
-      "tags": [
-        "Korea Times",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Jeju",
-      "source": "Korea Times",
-      "sourceUrl": "https://www.koreatimes.co.kr/southkorea/law-crime/20261208/3-family-members-found-dead-in-jeju-in-suspected-murder-suicide-over-debt?utm_source=rss",
-      "lat": 33.48877,
-      "lng": 126.49871,
-      "coordsNote": "OSM geocode: matched \"Jeju\" → Jeju, South Korea; © OpenStreetMap contributors."
-    },
-    {
-      "id": "news-ebu123",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T11:22:03.000Z",
-      "description": "Museum brand unveils new collection inspired by traditional Korean culture (Korea Times, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Korea Times",
-      "axis": "Other",
-      "tags": [
-        "Korea Times",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Korea Times",
-      "source": "Korea Times",
-      "sourceUrl": "https://www.koreatimes.co.kr/lifestyle/20261208/museum-brand-unveils-new-collection-inspired-by-traditional-korean-culture?utm_source=rss"
-    },
-    {
-      "id": "news-evrfoj",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T11:22:03.000Z",
-      "description": "Incheon airport named Global Traveler's best in Asia for 10th straight year (Korea Times, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Korea Times",
-      "axis": "Other",
-      "tags": [
-        "Korea Times",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Incheon",
-      "source": "Korea Times",
-      "sourceUrl": "https://www.koreatimes.co.kr/southkorea/20261208/incheon-airport-named-global-travelers-best-in-asia-for-10th-straight-year?utm_source=rss",
-      "lat": 37.46,
-      "lng": 126.71,
-      "coordsNote": "Headline gazetteer match: \"Incheon\" (city); verify via source article."
-    },
-    {
-      "id": "news-lv2995",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T11:22:03.000Z",
-      "description": "Gov't, Nvidia join hands to establish AI-RAN research and testing hub in Korea (Korea Times, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Korea Times",
-      "axis": "Other",
-      "tags": [
-        "Korea Times",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Korea",
-      "source": "Korea Times",
-      "sourceUrl": "https://www.koreatimes.co.kr/business/tech-science/20261208/govt-nvidia-join-hands-to-establish-ai-ran-research-and-testing-hub-in-korea?utm_source=rss",
-      "lat": 36.63839,
-      "lng": 127.69612,
-      "coordsNote": "OSM geocode: matched \"Korea\" → South Korea; © OpenStreetMap contributors."
-    },
-    {
-      "id": "news-pipobq",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T11:22:03.000Z",
-      "description": "Seoul's Changsin Aquarium Alley gets colorful makeover (Korea Times, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Korea Times",
-      "axis": "Other",
-      "tags": [
-        "Korea Times",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Korea Times",
-      "source": "Korea Times",
-      "sourceUrl": "https://www.koreatimes.co.kr/southkorea/20261208/seouls-changsin-aquarium-alley-gets-colorful-makeover?utm_source=rss"
-    },
-    {
-      "id": "news-t7wn10",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T11:22:03.000Z",
-      "description": "Zeekr Korea to launch 3 new models in 2027 (Korea Times, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Korea Times",
-      "axis": "Other",
-      "tags": [
-        "Korea Times",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Korea Times",
-      "source": "Korea Times",
-      "sourceUrl": "https://www.koreatimes.co.kr/business/companies/20261208/zeekr-korea-to-launch-3-new-models-in-2027?utm_source=rss"
-    },
-    {
-      "id": "news-uf3dqo",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T11:22:03.000Z",
-      "description": "Stronger won trims Korea's 2027 foreign currency spending budget by $513 mil. (Korea Times, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Korea Times",
-      "axis": "Other",
-      "tags": [
-        "Korea Times",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Korea Times",
-      "source": "Korea Times",
-      "sourceUrl": "https://www.koreatimes.co.kr/economy/others/20261208/stronger-won-trims-koreas-2027-foreign-currency-spending-budget-by-513-mil?utm_source=rss"
-    },
-    {
-      "id": "news-vcgit9",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T11:22:03.000Z",
-      "description": "[COVER STORY] Korea to decide by Dec. 22 on $7.6 bil. US funding request for Texas energy project (Korea Times, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Korea Times",
-      "axis": "Other",
-      "tags": [
-        "Korea Times",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Korea Times",
-      "source": "Korea Times",
-      "sourceUrl": "https://www.koreatimes.co.kr/economy/20261208/cover-story-korea-to-decide-by-dec-22-on-76-bil-us-funding-request-for-texas-energy-project?utm_source=rss"
-    },
-    {
-      "id": "news-ymq7b6",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T11:22:03.000Z",
-      "description": "Sorry, New York, Seoul says it owns the night (Korea Times, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Korea Times",
-      "axis": "Other",
-      "tags": [
-        "Korea Times",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Korea Times",
-      "source": "Korea Times",
-      "sourceUrl": "https://www.koreatimes.co.kr/lifestyle/people-events/20261208/sorry-new-york-seoul-says-it-owns-the-night?utm_source=rss"
-    },
-    {
-      "id": "news-zc77ax",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T11:22:03.000Z",
-      "description": "Defense minister says AI to become even more powerful deterrent than nuclear weapons (Korea Times, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Korea Times",
-      "axis": "Other",
-      "tags": [
-        "Korea Times",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Korea Times",
-      "source": "Korea Times",
-      "sourceUrl": "https://www.koreatimes.co.kr/southkorea/defense/20261208/defense-minister-says-ai-to-become-even-more-powerful-deterrent-than-nuclear-weapons?utm_source=rss"
-    },
-    {
-      "id": "news-1aa0pxp",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T11:00:14.000Z",
-      "description": "North Korea’s nuclear weapons are a 'clear and present danger' to the USA - Fox News (Fox News, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Fox News",
-      "axis": "Other",
-      "tags": [
-        "Fox News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Fox News",
-      "source": "Fox News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNFRRT1dBb3FvQ0FQd0ZBWjFOcnJkbkx2cUV3bmdDbHhBY29mM1JLZk1DVk1raW83SXZUTHNQRlZhR1haVHRmdDFFeU94elUtTno1Y2poN2VDc0dqWURCYkZaY3BKOEJHNVlNYUhPXzlpejRLODhka2xpVEJaVWgwUmc2RmbSAYoBQVVfeXFMT2dYc1hZUW5kd1g3T3hnMmxoZF9YTXBNY3o4LXBaWmxENXlKSHhLLXRzeXpOQlhGWmM3bURqeHJpVDE3YXpCcEdVaTFfcUFkdmZhakxqRGEycDFrQzVXM1ZmOHB0ckdQTmh1VXFYV3pOTmNtRWd6aUFpSVBqd3B5UWR2VGFOcUFjMlpB?oc=5"
-    },
-    {
-      "id": "news-1dn1h4j",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T10:58:18.000Z",
-      "description": "Zelensky Says Russia Plans to Bring in 50,000 More North Korean Troops, Warns War Is Widening - Kyiv Post (Kyiv Post, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Kyiv Post",
-      "axis": "Other",
-      "tags": [
-        "Kyiv Post",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Kyiv Post",
-      "source": "Kyiv Post",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9RWk1aeExSc3FVZl8tNEJJUnlXeWFKM2NZSGZubC13T2FHZVYwbzV4VS1PTmdybDBsMlJKa0NaTVZkT0ZWNmkwSE1Qdw?oc=5"
-    },
-    {
-      "id": "news-1t04dkg",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T10:31:56.000Z",
-      "description": "Zelenskyy claims Russia plans to deploy 50,000 additional North Korean troops - Anadolu Ajansı (Anadolu Ajansı, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Anadolu Ajansı",
-      "axis": "Other",
-      "tags": [
-        "Anadolu Ajansı",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Anadolu Ajansı",
-      "source": "Anadolu Ajansı",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSFkySjdqMU8zLWdxaXl4ZkdnbUhVNDBBQWpta3FFcHlNWDhCMUtGLWFVci1uUEtEalZ0OG5wXzNMSkJGcDlLa0cwYUZHYXRYc0JBRkptWHFhd2JHN2M3Z0NIRmp6dXoydGxFTVRqY1hkcnlHckhVRzZrOVVra3NrNUFKYS1ZWDYxeDJqbWV1eWRwNmtwdV9MTVFUVVVxanZudklPTUVpTjRTT2FVSlFLSU4waEN2QjZZWHhlbGdUR2E?oc=5"
-    },
-    {
-      "id": "news-1z0c86x",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T10:17:00.000Z",
-      "description": "“You are not attacking anyone”: Zelenskyy urges partners to shoot down Russian missiles over Ukraine - Головне в Україні (Головне в Україні, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Головне в Україні",
-      "axis": "Other",
-      "tags": [
-        "Головне в Україні",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Головне в Україні",
-      "source": "Головне в Україні",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZjZPLWlOLTVOdkV6Wm1WS1VNM1g5cUNPSkEtdnhzcy1wV0hYS3d5c1IwNkRtcmRHck5NMUNacVVCb2VYdkZ6NzVIRmM4Qk5SWmFhbTJCQVU4UUZpTmd2bVh5Tk8tczNmTkctZTFlODY3bk1UbU5mOFhNcjdTNTkwSkx4T1YzUHd5S3dkRVdxZE53QUFwWi1UVDFiNl9iQURiSGh4N2l2Z1N0VnB5bE9lbXJnU0h3X2wwMW4xTHBPZGxUUDNmQUV1ZWtn0gHPAUFVX3lxTE9FeGlBWWljUkZhdmVWMzlIMGZ3MkM5U3NEd29nMVJJa1hHX1ptalVxTGQxWUZ4WWdOQlowTDhhc2VaZ0RoTkpiNUxrLWcwdUhlc3E0X0hBdFB1N2VFT1AtMVROc2NPNEtlZGt1QXlGaTZ1T2gyeVFUaS1XLXNzYjFZaTBvcmR0cXNoREo4VkRoS0RlamJXZzJLRnAxU0lhVnpwUlQ0bHBqSld3N1RMcUpLQzh6aWJZWWdlNmxiVHB6M2VMbTV4QV9KQjRBXzVTcw?oc=5"
-    },
-    {
-      "id": "news-v8g27e",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T09:53:00.000Z",
-      "description": "North Korea asks citizens to crowdfund Kim Jong Un’s dream warships despite widespread hunger - The Independent (The Independent, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Independent",
-      "axis": "Other",
-      "tags": [
-        "The Independent",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Independent",
-      "source": "The Independent",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTmFreDAxRmRHQzNoUDdmTmlDWjB5d1QxYmNKSWxEYmhrU2VSQ3FiLVpEcDYxV1RNTmF3R081RzFvUUZTNEJiM2xLUGZaZFBZZlpZdnNJX0Z3d0t1LWZVZUhBT01SOTQ2ZmtQOGI3eHhWVVJGLTNZbTItZ18yTzhXeXpSMVQ4d2tycnVrdXBZc0tacjM5eG9KMHZEaXhTY2Fa?oc=5"
-    },
-    {
-      "id": "news-svs68c",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T09:52:56.000Z",
-      "description": "Russia plans to recruit another 50,000 soldiers from North Korea for the war, according to Zelenskyy - UA.NEWS (UA.NEWS, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "UA.NEWS",
-      "axis": "Other",
-      "tags": [
-        "UA.NEWS",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "UA.NEWS",
-      "source": "UA.NEWS",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPc2R4bmZmN3B5TXUxbTh3Z0VJalBhZVZBSHB1LU0tYkt1Zkg2bWpJcmc0b01zWEZaRTlpcDBrNlB1SENOMkhvVWFnS2NyZEVNcndOREZNNDF6cFUwR20xSVpqY040YTdnY1labUlwUENIVS1rbko0VlhiSXpNd3NFN01ib0pFX0ZEZTA2VVc4ZWFNSFMxMFhIVzMwdl8zMVV3U3hOZllFdFpRQ19t?oc=5"
-    },
-    {
-      "id": "news-zlvoas",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T09:40:28.000Z",
-      "description": "S Korea, Poland sign MOU on mutual military logistics support (Yonhap, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yonhap",
-      "axis": "Other",
-      "tags": [
-        "Yonhap",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Yonhap",
-      "source": "Yonhap",
-      "sourceUrl": "https://en.yna.co.kr/view/AEN20261208010400315"
-    },
-    {
-      "id": "news-dgd3y7",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T09:34:00.000Z",
-      "description": "Russia plans to deploy 50,000 more North Korean troops — Zelenskyy - The New Voice of Ukraine (The New Voice of Ukraine, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The New Voice of Ukraine",
-      "axis": "Other",
-      "tags": [
-        "The New Voice of Ukraine",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The New Voice of Ukraine",
-      "source": "The New Voice of Ukraine",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObzlibktWSlQ1Y1FlQnd4UVZZdmVmdWNFdGo0NXZLVFZ5bnVOTTdtWm1BZDZWMjRuTXJFOHRNMTR2ZEZGU2lBbDZXNHhYak5IN0NuTnltOUtZczg0dVZsZXhvdEFMV2FaeGtCNHNKYUZ2SDg0akcxUmlUMkJLOWY2dW51a3pTTWlGT2dKRGxDcndvYy10dTVRS2lsci04bWlNaU5KeHlreExSNGlpWHpJNDV4WlR0dEpCYXgwVDN0cl9MS2ZYR25taF9n0gHGAUFVX3lxTE5PYkNDMUgxUXYyM0lqZm9ndDAyd2RDSE9yVGUxU1RSWGJQMmtLZm1qZFk1dkZLRnVXclBpaHRrMUtPU0dPblNiVzZsYTYyMEhpNGJOZDhVZ3FiWHQyeEd0cG0xUGphVEVtOGwtYmZiWkRFeUctRWJOQ0Y4bEVyY0hDT2N1cFdiOG5vSHFVQ3BITjJWckRNMVMxUFozN3YwOGlYTWtsRmZ1cHR1Qmx5T0V6YU96Z3VIa2NHc0xGN01fNHYwVVotdw?oc=5"
-    },
-    {
-      "id": "news-qik2h7",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T09:20:03.000Z",
-      "description": "Zelenskyy says Russia plans to deploy another 50,000 North Korean troops - RBC-Ukraine (RBC-Ukraine, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "RBC-Ukraine",
-      "axis": "Other",
-      "tags": [
-        "RBC-Ukraine",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "RBC-Ukraine",
-      "source": "RBC-Ukraine",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNT2N1bXBLOWVyNU91ZTVJbFhScmVoN3JaeUJ0T0xFMVRsdm5sNzdTcFQxY01LaWdHZ3pfcVZ3Yk1ud2hzMWU5QlNQWXRoR0IzR01oZlZzNjhWT0FjbFNaRnlMSDJZbVlWeG13UC0xMklUQTh6RmtuTjVoUFVtWk1ZT1BMUmFsNVRHUkN5ZWwxZDgtaXIxSU1vQg?oc=5"
-    },
-    {
-      "id": "news-1g18xoe",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T09:10:35.000Z",
-      "description": "Seoul’s foreign minister nominee voices support for UN sanctions on North Korea (NK News, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "NK News",
-      "axis": "Other",
-      "tags": [
-        "NK News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "NK News",
-      "source": "NK News",
-      "sourceUrl": "https://www.nknews.org/2026/12/seouls-foreign-minister-nominee-voices-support-for-un-sanctions-on-north-korea/"
-    },
-    {
-      "id": "news-1lai3bb",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T09:06:29.000Z",
-      "description": "North Korea turns to smartphone donation app to crowdfund warships (NK News, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "NK News",
-      "axis": "Other",
-      "tags": [
-        "NK News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "NK News",
-      "source": "NK News",
-      "sourceUrl": "https://www.nknews.org/2026/12/north-korea-turns-to-smartphone-donation-app-to-crowdfund-warships/"
-    },
-    {
-      "id": "news-jy24mw",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T09:02:00.000Z",
-      "description": "Zelenskyy Says Russia Plans To Bring In 50,000 More North Korean Troops, But Not To Fight Ukraine, And Accuses NATO Allies Of Ignoring Russian Provocations - uatv.ua (uatv.ua, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "uatv.ua",
-      "axis": "Other",
-      "tags": [
-        "uatv.ua",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "uatv.ua",
-      "source": "uatv.ua",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQbnMwb2w2WjFVd1NFXzhnTld2TFBSQk1QeXFzLU9aRkVtRzdHb1laOVZsT1BIdnVKZktqVDlvd3E0akVQd0ZvWXE3REg0STE1TUQtVjdOdXk4bEdSWkxjX2NEaVRCOHJFU0x5VlBqMGVncEgzS1pkMk9sSEU1VHI4MHlILXZCSkp4YjgwcER2UkdZbG1RSVQxZmRsTFUzVF9yYUZYMlJ0LUdUa0RhQURFTEZ4U2F0NEJvOTd6ZC1UVG1JanktUEswRTU1MmZSRkIzcW1lcXFSWU8yV0EtM2ZJX2pXUWF2blk2cVFmaGJlN0R0M0U5N01mdDQzUi0yVkdncmJv?oc=5"
-    },
-    {
-      "id": "news-1q6u7d9",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T08:59:00.000Z",
-      "description": "Russia plans to deploy further 50,000 North Korean troops, but not against Ukraine, - Zelenskyy - Цензор.НЕТ (Цензор.НЕТ, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Цензор.НЕТ",
-      "axis": "Other",
-      "tags": [
-        "Цензор.НЕТ",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Цензор.НЕТ",
-      "source": "Цензор.НЕТ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYi1ubzd2X0VoV2hTTFBxMGh4LTlSVDdSak9vNlpmT2JpZEFOX2VqOUxIWTdmbU1wTXZ2M3R5dVBTajRaMm41SWhjdDA5TU8xN010YS1OX3N0MEYxRW1TNlZjdnJucWF1RjBlVU1Mb1NaUTZDdUhBT0F2ckI2RXRHSkFKemJSUTZhWHNqYTRZN1NPdWNLaUN6N1VXbGxVb1R4TFYwc25VRGhrWkxQa1N0Uk9qMDdYUGJiUDk4TS0wejhaak1N?oc=5"
-    },
-    {
-      "id": "news-nt7ra0",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T08:50:40.000Z",
-      "description": "Russia plans to deploy 50,000 more North Koreans – Zelenskyy - Interfax-Ukraine (Interfax-Ukraine, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Interfax-Ukraine",
-      "axis": "Other",
-      "tags": [
-        "Interfax-Ukraine",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Interfax-Ukraine",
-      "source": "Interfax-Ukraine",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJbEFBN1kzbDV5OTBuaVhFcTZtYUYxdmFkdjZyblVtNWJ0UXZaWGV4V2R0d1MyTlJtSkJ2dkEyZ0pMTnpxeG52SVJtTy1XNVNLSnZ1d3pMeThWQTQ0cVhXYjRn0gFnQVVfeXFMTW9DT2EtRXhkN0doNUVDMEtSTmY1V3U0S2VRRXd2RGRmMnY3VlEyZVZveml0U1VxaENmeUItOXY1VmtlTE56SEZDRUx2V203RHlMcGYweEtiRi1OLVZ1SklEQTNXelF6dw?oc=5"
-    },
-    {
-      "id": "news-at8j1t",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T08:39:00.000Z",
-      "description": "Zelenskyy on Russian aggression: There are already no red lines - Українська правда (Українська правда, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Українська правда",
-      "axis": "Other",
-      "tags": [
-        "Українська правда",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Українська правда",
-      "source": "Українська правда",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hOXhibVlBTTlubnlRRHJ5TlFZek9NOFZacUxsQ0Y5clNkN3JlcTBOaTcwODNYOWN1VFRsdDkwbzMtejJEcnUyTldQd1habU9WcjF4c0VUckRwRFladVhia2JZalLSAXBBVV95cUxPWS14ZWxZWkoyLTc2NDF3WjVDQ19XVm1EUElhWUE4bUZxUHNVVnJYdEdhVHI4Z3k1RWYxY2JNV1ZRRXJHd3dVZmdnSlgtR0d1WTVMa2tRUmdEM2wxM0V3Z3VXbjAwY3QwWnVyQi1iQVRp?oc=5"
-    },
-    {
-      "id": "news-i729og",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T08:39:00.000Z",
-      "description": "Zelenskyy on Russian aggression: There are already no red lines - Yahoo (Yahoo, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yahoo",
-      "axis": "Other",
-      "tags": [
-        "Yahoo",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Yahoo",
-      "source": "Yahoo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcmxidUkxLVRBc0Y4S09DNkQxb1VLNndJX0dLcG5NV3Z4TkNjSkZjRlE5RnVZNG5kTmVsUVdudnNiT3FmVS1lN2FqY25BX2NUdDEya2lKQXJZby1xeS1nWGpGT3FPaTI0dmk1OHRDeElabl8xYkMwaDhWVEhtNWpXZ3ZsWlNLUTBuSVczazVCSUg1ek1qN2VkWW04U2k?oc=5"
-    },
-    {
-      "id": "news-1pjc95a",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T08:34:00.000Z",
-      "description": "“Against whom? Ukraine? No”: Zelensky reveals new military plans involving Russia and North Korea - Головне в Україні (Головне в Україні, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Головне в Україні",
-      "axis": "Other",
-      "tags": [
-        "Головне в Україні",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Головне в Україні",
-      "source": "Головне в Україні",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOEJHWk16bzY3UFZFbDlHUjIwejY2ZVRkLUVmT0NTajMwOW82LXB1clVSclpNZkU5bGJBQXBhUXkzSXl4b2JKaVlKTTlaY29IeVgxcURJZUVobEdIVVZXNVg5VkJqMDhVSVZHaUExMnJLdHJzSExRcThnOTk3XzFfRmQtVDFPbDN4OTdkMVU2ZWFyOU40VGptTU9sOUpqa3RPTXB0N05jV181RGdid0xLNTFRNGdZOGk4MjYzM0czbDRvczTSAcgBQVVfeXFMTjZIeU9SelpTRTVxU1YtQ2hOZ2RKem1keWk5N1B6c2pPRGQ5VmQ3Q1h0VjBBb3BYa0J0Q25GTk8ydjVpX0hkdzdmNEhkZTNvbzlvY1dQVWdPNWl1eFREckdVdzlOWVFUcGw4VEFfeUJLSnhiRjlwakdMdjd1UF9ZRlNSVjQxNE5mdzl6Y242NzdoV2tmOVB2SXdEb0lhbmlkcGxOVjd2akp4TFpVLTRXOXlWaEpUUjRjbkh5VlNHcDBnTHZsTm1CcUk?oc=5"
-    },
-    {
-      "id": "news-1d6i9jf",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T08:02:41.000Z",
-      "description": "3 family members found dead in Jeju in suspected murder-suicide over debt (Yonhap, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yonhap",
-      "axis": "Other",
-      "tags": [
-        "Yonhap",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Jeju",
-      "source": "Yonhap",
-      "sourceUrl": "https://en.yna.co.kr/view/AEN20261208007500315",
-      "lat": 33.48877,
-      "lng": 126.49871,
-      "coordsNote": "OSM geocode: matched \"Jeju\" → Jeju, South Korea; © OpenStreetMap contributors."
-    },
-    {
-      "id": "news-1lj1vhs",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T08:00:07.000Z",
-      "description": "(LEAD) Defense minister says AI to become even more powerful deterrent than nuclear weapons (Yonhap, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yonhap",
-      "axis": "Other",
-      "tags": [
-        "Yonhap",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Yonhap",
-      "source": "Yonhap",
-      "sourceUrl": "https://en.yna.co.kr/view/AEN20261208004751315"
-    },
-    {
-      "id": "news-y1ca2n",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T07:51:39.000Z",
-      "description": "North Korea airs new episodes of popular cartoon for first time in 14 years (NK News, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "NK News",
-      "axis": "Other",
-      "tags": [
-        "NK News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "NK News",
-      "source": "NK News",
-      "sourceUrl": "https://www.nknews.org/2026/12/north-korea-airs-new-episodes-of-popular-cartoon-for-first-time-in-14-years/"
-    },
-    {
-      "id": "news-95gugg",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T07:34:27.000Z",
-      "description": "(2nd LD) Seoul stocks snap 2-day losses despite AI woes (Yonhap, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yonhap",
-      "axis": "Other",
-      "tags": [
-        "Yonhap",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Yonhap",
-      "source": "Yonhap",
-      "sourceUrl": "https://en.yna.co.kr/view/AEN20261208005952320"
-    },
-    {
-      "id": "news-1dtt2mg",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T07:27:51.000Z",
-      "description": "S. Korean won weakens against U.S. dollar on foreign outflows (Yonhap, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yonhap",
-      "axis": "Other",
-      "tags": [
-        "Yonhap",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Yonhap",
-      "source": "Yonhap",
-      "sourceUrl": "https://en.yna.co.kr/view/AEN20261208007600320"
-    },
-    {
-      "id": "news-1aouwcp",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T07:25:45.000Z",
-      "description": "(LEAD) S. Korea reviews U.S. request for 2nd payment for Texas energy project (Yonhap, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yonhap",
-      "axis": "Other",
-      "tags": [
-        "Yonhap",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Yonhap",
-      "source": "Yonhap",
-      "sourceUrl": "https://en.yna.co.kr/view/AEN20261208007151320"
-    },
-    {
-      "id": "news-95g2q7",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T07:15:41.000Z",
-      "description": "(LEAD) Seoul stocks snap 2-day losses despite AI woes (Yonhap, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yonhap",
-      "axis": "Other",
-      "tags": [
-        "Yonhap",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Yonhap",
-      "source": "Yonhap",
-      "sourceUrl": "https://en.yna.co.kr/view/AEN20261208005951320"
-    },
-    {
-      "id": "news-1b8ludg",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T07:06:58.000Z",
-      "description": "Gov't, Nvidia join hands to establish AI-RAN research and testing hub in S. Korea (Yonhap, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yonhap",
-      "axis": "Other",
-      "tags": [
-        "Yonhap",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Yonhap",
-      "source": "Yonhap",
-      "sourceUrl": "https://en.yna.co.kr/view/AEN20261208007200320"
-    },
-    {
-      "id": "news-1alb1b7",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T07:01:23.000Z",
-      "description": "S. Korea reviews U.S. request for 2nd payment for Texas energy project (Yonhap, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yonhap",
-      "axis": "Other",
-      "tags": [
-        "Yonhap",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Yonhap",
-      "source": "Yonhap",
-      "sourceUrl": "https://en.yna.co.kr/view/AEN20261208007100320"
-    },
-    {
-      "id": "news-6k8ugf",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T07:00:39.000Z",
-      "description": "(LEAD) Museum brand unveils new collection inspired by traditional Korean culture (Yonhap, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yonhap",
-      "axis": "Other",
-      "tags": [
-        "Yonhap",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Yonhap",
-      "source": "Yonhap",
-      "sourceUrl": "https://en.yna.co.kr/view/AEN20261208005551315"
-    },
-    {
-      "id": "news-qj00dg",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T06:46:44.000Z",
-      "description": "Biz lobby group chief highlights Daegu's potential for AI hub (Yonhap, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yonhap",
-      "axis": "Other",
-      "tags": [
-        "Yonhap",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Daegu",
-      "source": "Yonhap",
-      "sourceUrl": "https://en.yna.co.kr/view/AEN20261208006300320",
-      "lat": 35.87,
-      "lng": 128.6,
-      "coordsNote": "Headline gazetteer match: \"Daegu\" (city); verify via source article."
-    },
-    {
-      "id": "news-91w7op",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T06:34:07.000Z",
-      "description": "Seoul stocks snap 2-day losses despite AI woes (Yonhap, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yonhap",
-      "axis": "Other",
-      "tags": [
-        "Yonhap",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Yonhap",
-      "source": "Yonhap",
-      "sourceUrl": "https://en.yna.co.kr/view/AEN20261208005900320"
-    },
-    {
-      "id": "news-7ralk7",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T06:30:58.000Z",
-      "description": "(URGENT) Seoul stocks snap 2-day losses despite AI woes (Yonhap, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yonhap",
-      "axis": "Other",
-      "tags": [
-        "Yonhap",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Yonhap",
-      "source": "Yonhap",
-      "sourceUrl": "https://en.yna.co.kr/view/AEN20261208005700320"
-    },
-    {
-      "id": "news-51rw6c",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T06:28:33.000Z",
-      "description": "Kim Jong Un&#8217;s state visit to China wasn’t a bid to revive Trump talks (NK News, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "NK News",
-      "axis": "Other",
-      "tags": [
-        "NK News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "NK News",
-      "source": "NK News",
-      "sourceUrl": "https://www.nknews.org/2026/12/kim-jong-uns-state-visit-to-china-wasnt-a-bid-to-revive-trump-talks/"
-    },
-    {
-      "id": "news-8elemg",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T06:07:25.000Z",
-      "description": "Zeekr to add 3 new models in S. Korea next year (Yonhap, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yonhap",
-      "axis": "Other",
-      "tags": [
-        "Yonhap",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Yonhap",
-      "source": "Yonhap",
-      "sourceUrl": "https://en.yna.co.kr/view/AEN20261208005800320"
-    },
-    {
-      "id": "news-1lfi0ga",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T06:00:02.000Z",
-      "description": "S. Korea to bolster defense power centered on AI, space, unmanned systems (Yonhap, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yonhap",
-      "axis": "Other",
-      "tags": [
-        "Yonhap",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Yonhap",
-      "source": "Yonhap",
-      "sourceUrl": "https://en.yna.co.kr/view/AEN20261208004700315"
-    },
-    {
-      "id": "news-6gozex",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T05:40:47.000Z",
-      "description": "Museum brand unveils new collection inspired by traditional Korean culture (Yonhap, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yonhap",
-      "axis": "Other",
-      "tags": [
-        "Yonhap",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Yonhap",
-      "source": "Yonhap",
-      "sourceUrl": "https://en.yna.co.kr/view/AEN20261208005500315"
-    },
-    {
-      "id": "news-17vmh9h",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T05:08:14.000Z",
-      "description": "What Slack chats reveal about the secret lives of North Korean IT scammers (NK News, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "NK News",
-      "axis": "Other",
-      "tags": [
-        "NK News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "NK News",
-      "source": "NK News",
-      "sourceUrl": "https://www.nknews.org/2026/12/what-slack-chats-reveal-about-the-secret-lives-of-north-korean-it-scammers/"
-    },
-    {
-      "id": "news-vjhpya",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T05:00:05.000Z",
-      "description": "Today in Korean history (Yonhap, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yonhap",
-      "axis": "Other",
-      "tags": [
-        "Yonhap",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Yonhap",
-      "source": "Yonhap",
-      "sourceUrl": "https://en.yna.co.kr/view/AEN20261208003000315"
-    },
-    {
-      "id": "news-b9lv0h",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T04:19:33.000Z",
-      "description": "North Koreans told to use app to donate for warships (BBC, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "BBC",
-      "axis": "Other",
-      "tags": [
-        "BBC",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "BBC",
-      "source": "BBC",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss"
     }
   ]
 }

@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "sahel",
-  "collectedAt": "2026-12-11T04:00:00.656Z",
+  "collectedAt": "2026-12-11T21:30:28.571Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 14
+      "count": 6
     },
     {
       "id": "aa-mali",
@@ -70,14 +70,14 @@
       "url": "https://rss.dw.com/xml/rss-en-africa",
       "status": "ok",
       "count": 0,
-      "filtered": 7
+      "filtered": 6
     },
     {
       "id": "gnews-jnim",
       "url": "https://news.google.com/rss/search?q=Mali%20Bamako%20JNIM%20attack&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-jnim request failed with HTTP 429"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "gnews-burkina",
@@ -89,9 +89,9 @@
     {
       "id": "gnews-niger",
       "url": "https://news.google.com/rss/search?q=Niger%20Niamey%20AES%20junta&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-niger request failed with HTTP 429"
+      "status": "ok",
+      "count": 45,
+      "filtered": 0
     },
     {
       "id": "reliefweb",
@@ -101,7 +101,7 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 49,
+  "count": 53,
   "events": [
     {
       "id": "gdelt-1337465539",
@@ -133,6 +133,210 @@
         "quadClass": 3,
         "goldstein": -2,
         "tone": -3.27,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1337530152",
+      "kind": "event",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T00:00:00.000Z",
+      "observedAt": "2026-12-11T10:30:00.000Z",
+      "description": "Threat — Unspecified → Africa near Burkina Faso. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 13,
+      "lng": -2,
+      "action": "Threat (GDELT 130)",
+      "actor": "Unspecified",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Burkina Faso",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://it-online.co.za/2026/12/11/africas-ai-revolution-opens-a-dangerous-new-digital-divide/",
+      "gdelt": {
+        "globalEventId": "1337530152",
+        "eventCode": "130",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": 0.41,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1337535186",
+      "kind": "event",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T00:00:00.000Z",
+      "observedAt": "2026-12-11T11:00:00.000Z",
+      "description": "Disapproval — Moscow → Mali near Niger. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 16,
+      "lng": 8,
+      "action": "Disapproval (GDELT 110)",
+      "actor": "Moscow",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Niger",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.dawn.com/news/2050536/world-powers-tussle-to-arm-west-africas-battling-armies",
+      "gdelt": {
+        "globalEventId": "1337535186",
+        "eventCode": "110",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -2.26,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1337571324",
+      "kind": "event",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T00:00:00.000Z",
+      "observedAt": "2026-12-11T15:15:00.000Z",
+      "description": "Rejection — Africa → Unspecified near Titao, Region du Nord, Burkina Faso. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 12.8167,
+      "lng": -2.46667,
+      "action": "Rejection (GDELT 120)",
+      "actor": "Africa",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Rejection"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Titao, Region du Nord, Burkina Faso",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.graphic.com.gh/news/general-news/ghana-news-towards-economic-emancipation-mahama-rallies-ghana-burkina-faso-for-unity.html",
+      "gdelt": {
+        "globalEventId": "1337571324",
+        "eventCode": "120",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4,
+        "tone": 2.56,
+        "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1337571811",
+      "kind": "event",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T00:00:00.000Z",
+      "observedAt": "2026-12-11T15:15:00.000Z",
+      "description": "Disapproval — President → Terrorist near Titao, Region du Nord, Burkina Faso. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 12.8167,
+      "lng": -2.46667,
+      "action": "Disapproval (GDELT 111)",
+      "actor": "President",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Titao, Region du Nord, Burkina Faso",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.graphic.com.gh/news/general-news/ghana-news-towards-economic-emancipation-mahama-rallies-ghana-burkina-faso-for-unity.html",
+      "gdelt": {
+        "globalEventId": "1337571811",
+        "eventCode": "111",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": 2.56,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1337582647",
+      "kind": "event",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T00:00:00.000Z",
+      "observedAt": "2026-12-11T16:30:00.000Z",
+      "description": "Fight — Unspecified → Trader near Titao, Region du Nord, Burkina Faso. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 12.8167,
+      "lng": -2.46667,
+      "action": "Fight (GDELT 190)",
+      "actor": "Unspecified",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Titao, Region du Nord, Burkina Faso",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.ghanamma.com/2026/12/11/burkina-faso-awards-mahama-its-grand-cross/",
+      "gdelt": {
+        "globalEventId": "1337582647",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": 2.7,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1337582877",
+      "kind": "event",
+      "date": "2026-12-11",
+      "isoDate": "2026-12-11T00:00:00.000Z",
+      "observedAt": "2026-12-11T16:30:00.000Z",
+      "description": "Fight — Burkina Faso → Trader near Titao, Region du Nord, Burkina Faso. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 12.8167,
+      "lng": -2.46667,
+      "action": "Fight (GDELT 190)",
+      "actor": "Burkina Faso",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Titao, Region du Nord, Burkina Faso",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.ghanamma.com/2026/12/11/burkina-faso-awards-mahama-its-grand-cross/",
+      "gdelt": {
+        "globalEventId": "1337582877",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": 2.7,
         "mentions": 4,
         "sources": 1
       }
@@ -1655,44 +1859,6 @@
         "mentions": 8,
         "sources": 1
       }
-    },
-    {
-      "id": "news-n053vo",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T11:10:22.000Z",
-      "description": "Senegal stun Mali in dramatic penalty shootout to reach U-17 World Cup semifinals (Africanews, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Africanews",
-      "axis": "Other",
-      "tags": [
-        "Africanews",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Africanews",
-      "source": "Africanews",
-      "sourceUrl": "http://www.africanews.com/2026/12/08/senegal-stun-mali-in-dramatic-penalty-shootout-to-reach-u17-world-cup-semifinals/"
-    },
-    {
-      "id": "news-cyj96p",
-      "kind": "news",
-      "date": "2026-12-08",
-      "isoDate": "2026-12-08T05:05:59.000Z",
-      "description": "Military Killed, Mutilated Civilians On Ethnic Basis (AllAfrica Mali, 2026-12-08. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "AllAfrica Mali",
-      "axis": "Other",
-      "tags": [
-        "AllAfrica Mali",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "AllAfrica Mali",
-      "source": "AllAfrica Mali",
-      "sourceUrl": "https://allafrica.com/stories/202612080015.html"
     }
   ]
 }
