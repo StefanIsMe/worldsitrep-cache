@@ -1,27 +1,27 @@
 {
   "schemaVersion": 1,
   "theatre": "houthis",
-  "collectedAt": "2026-12-16T15:41:59.253Z",
+  "collectedAt": "2026-12-16T17:11:32.786Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 15
+      "count": 7
     },
     {
       "id": "gcaptain",
       "url": "https://gcaptain.com/feed/",
       "status": "ok",
-      "count": 5,
-      "filtered": 7
+      "count": 2,
+      "filtered": 10
     },
     {
       "id": "bbc-yemen",
       "url": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
       "status": "ok",
       "count": 5,
-      "filtered": 22
+      "filtered": 24
     },
     {
       "id": "gnews-houthis",
@@ -40,9 +40,9 @@
     {
       "id": "splash247",
       "url": "https://splash247.com/feed/",
-      "status": "ok",
-      "count": 2,
-      "filtered": 8
+      "status": "failed",
+      "count": 0,
+      "error": "RSS splash247 request failed with HTTP 415"
     },
     {
       "id": "loadstar",
@@ -80,7 +80,7 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 286,
+  "count": 292,
   "events": [
     {
       "id": "news-9kh4jt",
@@ -161,6 +161,25 @@
       "locationStr": "The Loadstar",
       "source": "The Loadstar",
       "sourceUrl": "https://theloadstar.com/return-to-ocean-services-post-suez-a-threat-to-air-cargo/"
+    },
+    {
+      "id": "news-s31640",
+      "kind": "news",
+      "date": "2026-12-16",
+      "isoDate": "2026-12-16T10:51:00.000Z",
+      "description": "Saudi Arabia intercepts Houthi-launched cruise missile targeting Riyadh - Geo News (Geo News, 2026-12-16. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Geo News",
+      "axis": "Other",
+      "tags": [
+        "Geo News",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Geo News",
+      "source": "Geo News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOU3hTWkVlS2pqQUs0MkJBaklGWWZlWGtCdk5DNlBJa0hhZ0N6YlNmODV3NkxoQk5ETmlfM0c3blN3SDRYcm9tNzJTbzBoU1NQT0hqeFMzRlRQS2Fia004SEpRQVZmUnZNTnl4TGVfYWNzY2xRamNLNjJfNURCakQtLTNELXIzVHh2RTRHQXBhblhuOXZNSmZTWms2QWN2N0NtSTBxSGtPRQ?oc=5"
     },
     {
       "id": "news-11idhyo",
@@ -279,6 +298,25 @@
       "lat": 14.11962,
       "lng": 46.93065,
       "coordsNote": "OSM geocode: matched \"Riyadh\" → Ar Riyadh, Al Mahfad District, Abyan Governorate; © OpenStreetMap contributors."
+    },
+    {
+      "id": "news-1t64xp8",
+      "kind": "news",
+      "date": "2026-12-16",
+      "isoDate": "2026-12-16T05:20:39.000Z",
+      "description": "Yemeni army says 313 Houthis 'neutralised' in 695 military operations - The Express Tribune (The Express Tribune, 2026-12-16. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Express Tribune",
+      "axis": "Other",
+      "tags": [
+        "The Express Tribune",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Express Tribune",
+      "source": "The Express Tribune",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOa0lRclhVaS1EZzR1M1FGZ1p6Ny1pNTRVYzNldm9PdGJ6VXh4VUVieFpnclJKUXd6aVJyWG5FeUFZeFJjblYxb3dHWVpBNmxDOXA3V0gyeDFHSW1iVGhLSzV4NU9mQ1pPQkJIRXg4aXljYktadkMxbVBfTXVxWmJjeHJic0RkMEpIRnhhYndkUmZIYVk3Vk4tWno3YUgybERXdG00Q2R5RdIBrwFBVV95cUxOeEpJSGhrZFM5aTA5LXZZVWF6ekk1eWJDeUtyQ2NoTWs3dlFJYlRxM3pycFFvajl2UXhUcUk1LW1GekNGX0ZZYWN3bTExZmN1MWtTU2ZiN1lyUk9ROEEzVWNEdEpHdUM3eTJ3aXpfMFdhUDFtQ1lYb2EzRmYtZlp6RVRkMEQ4bDBSbEVRZmVSRlBGVktIcnFFLVNCQnJ2ZEJJZTFzbFQ0ZkFWMkpxcmNR?oc=5"
     },
     {
       "id": "news-1mlqxje",
@@ -2336,6 +2374,244 @@
         "goldstein": -10,
         "tone": -6.78,
         "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338350407",
+      "kind": "event",
+      "date": "2026-12-16",
+      "isoDate": "2026-12-16T00:00:00.000Z",
+      "observedAt": "2026-12-16T16:00:00.000Z",
+      "description": "Disapproval — Unspecified → Government Forces near Al-Maqatirah, La?ij, Yemen. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 13.2,
+      "lng": 44.1833,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "Unspecified",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Al-Maqatirah, La?ij, Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.arabnews.com/middle-east/yemeni-army-pushes-back-against-houthis-in-taiz-as-strikes-on-militia-positions-continue-3016725",
+      "gdelt": {
+        "globalEventId": "1338350407",
+        "eventCode": "112",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -4.58,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338351553",
+      "kind": "event",
+      "date": "2026-12-16",
+      "isoDate": "2026-12-16T00:00:00.000Z",
+      "observedAt": "2026-12-16T16:00:00.000Z",
+      "description": "Disapproval — Media → Unspecified near Yemen. Machine-coded by GDELT 2.1 (6 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Disapproval (GDELT 110)",
+      "actor": "Media",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://tribune.com.pk/story/2645841/trumps-g36-over-100-seek-g20-seats-only-16-make-the-cut",
+      "gdelt": {
+        "globalEventId": "1338351553",
+        "eventCode": "110",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -0.25,
+        "mentions": 6,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338351577",
+      "kind": "event",
+      "date": "2026-12-16",
+      "isoDate": "2026-12-16T00:00:00.000Z",
+      "observedAt": "2026-12-16T16:00:00.000Z",
+      "description": "Fight — Infantry → Unspecified near Jabal Habashi, Taizz, Yemen. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 13.4739,
+      "lng": 43.8881,
+      "action": "Fight (GDELT 190)",
+      "actor": "Infantry",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Jabal Habashi, Taizz, Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.arabnews.com/middle-east/yemeni-army-pushes-back-against-houthis-in-taiz-as-strikes-on-militia-positions-continue-3016725",
+      "gdelt": {
+        "globalEventId": "1338351577",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -4.58,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338351578",
+      "kind": "event",
+      "date": "2026-12-16",
+      "isoDate": "2026-12-16T00:00:00.000Z",
+      "observedAt": "2026-12-16T16:00:00.000Z",
+      "description": "Fight — Military → Unspecified near Jabal Habashi, Taizz, Yemen. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 13.4739,
+      "lng": 43.8881,
+      "action": "Fight (GDELT 195)",
+      "actor": "Military",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Jabal Habashi, Taizz, Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.arabnews.com/middle-east/yemeni-army-pushes-back-against-houthis-in-taiz-as-strikes-on-militia-positions-continue-3016725",
+      "gdelt": {
+        "globalEventId": "1338351578",
+        "eventCode": "195",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -4.58,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338351807",
+      "kind": "event",
+      "date": "2026-12-16",
+      "isoDate": "2026-12-16T00:00:00.000Z",
+      "observedAt": "2026-12-16T16:00:00.000Z",
+      "description": "Fight — Fighter → Unspecified near Republican Palace, Ma'rib, Yemen. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.4614,
+      "lng": 45.3067,
+      "action": "Fight (GDELT 190)",
+      "actor": "Fighter",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Republican Palace, Ma'rib, Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.arabnews.com/middle-east/yemeni-army-pushes-back-against-houthis-in-taiz-as-strikes-on-militia-positions-continue-3016725",
+      "gdelt": {
+        "globalEventId": "1338351807",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -4.58,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338352116",
+      "kind": "event",
+      "date": "2026-12-16",
+      "isoDate": "2026-12-16T00:00:00.000Z",
+      "observedAt": "2026-12-16T16:00:00.000Z",
+      "description": "Disapproval — Yemen → Government Forces near Al-Maqatirah, La?ij, Yemen. Machine-coded by GDELT 2.1 (6 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 13.2,
+      "lng": 44.1833,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Al-Maqatirah, La?ij, Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.arabnews.com/middle-east/yemeni-army-pushes-back-against-houthis-in-taiz-as-strikes-on-militia-positions-continue-3016725",
+      "gdelt": {
+        "globalEventId": "1338352116",
+        "eventCode": "112",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -4.58,
+        "mentions": 6,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338352132",
+      "kind": "event",
+      "date": "2026-12-16",
+      "isoDate": "2026-12-16T00:00:00.000Z",
+      "observedAt": "2026-12-16T16:00:00.000Z",
+      "description": "Disapproval — Mari → Government Forces near Al-Maqatirah, La?ij, Yemen. Machine-coded by GDELT 2.1 (6 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 13.2,
+      "lng": 44.1833,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "Mari",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Al-Maqatirah, La?ij, Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.arabnews.com/middle-east/yemeni-army-pushes-back-against-houthis-in-taiz-as-strikes-on-militia-positions-continue-3016725",
+      "gdelt": {
+        "globalEventId": "1338352132",
+        "eventCode": "112",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -4.58,
+        "mentions": 6,
         "sources": 1
       }
     },
@@ -8897,63 +9173,6 @@
         "mentions": 8,
         "sources": 2
       }
-    },
-    {
-      "id": "news-1oek8ms",
-      "kind": "news",
-      "date": "2026-12-13",
-      "isoDate": "2026-12-13T16:37:24.000Z",
-      "description": "US-Iran blockade: How risky is the Strait of Hormuz? Gulf shipping threat levels revealed - Gulf News (Gulf News, 2026-12-13. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Gulf News",
-      "axis": "Other",
-      "tags": [
-        "Gulf News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Gulf News",
-      "source": "Gulf News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdXM0UkFtX0laQXZvRHhSWG5kTFlBUExyZTRybG9YdXNFN2RtcUtUdU9MVzdYSnB5czMwRU8yTGp0T2JOdkxxYlRjQWpEUVRRNUFJR3BKY2NXelZHdlhmNFVublI0WDVBd1BTM29tVC0yT3BRUlVxOHU0NERxaHFGQTZhaHNOQUR0U2Y4cnFYcXVYWm81SDF5SEZtcU5aXzliUTF0ZzV3NWdGYjRJMTZrYjlwV2R6VWFsRGtmc0ljbzdVVDhkOU0ydTA2SdIB3gFBVV95cUxQeGlJV2pyRmhOX05sREplSVh6czFXRGcySkxWc2dhTkl0MzZVcmlzWWliWjRwS3dSX2FrSWhjakZWNldpZ3dybzJ5UmtHNTNLclRrM0ppQUVoQ3VXbDR3bl9DU1ZDMXZpZnlIdEU4SkNXVW9MMlZrS0dlampvUnNvS2pvNk82Um5WVlc3clhTRUl4Z1hrMU5vMkEwVHU2cEZpZHZNZUtjRGlyTXhKVkVBTC14YWloQlZlS01UNWwtS09SUlN3ckkzMGRDaVcxdzZ6TUlKWjFoMERUOW8xT2c?oc=5"
-    },
-    {
-      "id": "news-1kiifzf",
-      "kind": "news",
-      "date": "2026-12-13",
-      "isoDate": "2026-12-13T16:07:20.000Z",
-      "description": "Update: Iran Says Five Tankers Hit Naval Mines In Strait Of Hormuz, US Denies Any Ships Hit (gCaptain, 2026-12-13. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "gCaptain",
-      "axis": "Other",
-      "tags": [
-        "gCaptain",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "gCaptain",
-      "source": "gCaptain",
-      "sourceUrl": "https://gcaptain.com/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/"
-    },
-    {
-      "id": "news-1g7u6ei",
-      "kind": "news",
-      "date": "2026-12-13",
-      "isoDate": "2026-12-13T15:51:25.000Z",
-      "description": "Global Trade Chases AI Demand With Suez Transits Nearing Normal (gCaptain, 2026-12-13. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "gCaptain",
-      "axis": "Other",
-      "tags": [
-        "gCaptain",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "gCaptain",
-      "source": "gCaptain",
-      "sourceUrl": "https://gcaptain.com/global-trade-chases-ai-demand-with-suez-transits-nearing-normal/"
     }
   ]
 }
