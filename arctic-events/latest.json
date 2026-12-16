@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "arctic",
-  "collectedAt": "2026-12-16T21:42:29.141Z",
+  "collectedAt": "2026-12-16T22:42:43.661Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 0
+      "count": 3
     },
     {
       "id": "rci-arctic",
@@ -40,9 +40,9 @@
     {
       "id": "cryopolitics",
       "url": "https://www.cryopolitics.com/feed/",
-      "status": "ok",
-      "count": 3,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS cryopolitics request failed: fetch failed"
     },
     {
       "id": "gnews-svalbard",
@@ -73,8 +73,31 @@
       "note": "no single-country filter for this theatre"
     }
   ],
-  "count": 364,
+  "count": 366,
   "events": [
+    {
+      "id": "news-1cguwer",
+      "kind": "news",
+      "date": "2026-12-16",
+      "isoDate": "2026-12-16T22:00:00.000Z",
+      "description": "HX Expeditions coolcations: Antarctica, Greeland, Svalbard - Karryon (Karryon, 2026-12-16. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Karryon",
+      "axis": "Other",
+      "tags": [
+        "Karryon",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Svalbard",
+      "source": "Karryon",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KTEdUNFcwN2c3UlVlZk5QYkRnTVh2WjVfLWxqZ0ZUNV9sRVoyUmlqMWZETExmRWZseEVxcmMtM19rWWZEM05ZZ2szdVhaWUlkZ1ItSkxQbVEwWUNNcElxelplZUhPdXhHbmRFbw?oc=5",
+      "lat": 78.5,
+      "lng": 16,
+      "coordsNote": "Headline gazetteer match: \"Svalbard\" (region); verify via source article."
+    },
     {
       "id": "news-mh9ndl",
       "kind": "news",
@@ -4386,6 +4409,108 @@
         "goldstein": -5,
         "tone": -2.13,
         "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338398641",
+      "kind": "event",
+      "date": "2026-12-16",
+      "isoDate": "2026-12-16T00:00:00.000Z",
+      "observedAt": "2026-12-16T21:45:00.000Z",
+      "description": "Disapproval — Emirati → Costa Rica near Sweden. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 62,
+      "lng": 15,
+      "action": "Disapproval (GDELT 110)",
+      "actor": "Emirati",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Sweden",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.aol.com/articles/un-security-council-meets-last-153757000.html",
+      "gdelt": {
+        "globalEventId": "1338398641",
+        "eventCode": "110",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -3.13,
+        "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338398642",
+      "kind": "event",
+      "date": "2026-12-16",
+      "isoDate": "2026-12-16T00:00:00.000Z",
+      "observedAt": "2026-12-16T21:45:00.000Z",
+      "description": "Disapproval — Emirati → Sweden near Sweden. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 62,
+      "lng": 15,
+      "action": "Disapproval (GDELT 110)",
+      "actor": "Emirati",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Sweden",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.aol.com/articles/un-security-council-meets-last-153757000.html",
+      "gdelt": {
+        "globalEventId": "1338398642",
+        "eventCode": "110",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -3.13,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338400275",
+      "kind": "event",
+      "date": "2026-12-16",
+      "isoDate": "2026-12-16T00:00:00.000Z",
+      "observedAt": "2026-12-16T22:00:00.000Z",
+      "description": "Force posture — Military → Unspecified near Pituffik, Greenland (general), Greenland. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 76.534,
+      "lng": -68.704,
+      "action": "Force posture (GDELT 150)",
+      "actor": "Military",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Force posture"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Pituffik, Greenland (general), Greenland",
+      "source": "GDELT 2.1",
+      "sourceUrl": "http://www.europesun.com/news/279508048/greenland-will-be-american-forever-trump",
+      "gdelt": {
+        "globalEventId": "1338400275",
+        "eventCode": "150",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -7.2,
+        "tone": 0.92,
+        "mentions": 10,
         "sources": 1
       }
     },
@@ -11842,48 +11967,6 @@
       "locationStr": "Anchorage Daily News",
       "source": "Anchorage Daily News",
       "sourceUrl": "https://www.adn.com/nation-world/2026/12/13/zelenskyy-warns-partners-against-welcoming-russia-back-as-trump-presses-him-to-make-a-deal/"
-    },
-    {
-      "id": "news-51lf4u",
-      "kind": "news",
-      "date": "2026-12-13",
-      "isoDate": "2026-12-13T22:35:00.000Z",
-      "description": "Norway Seizes Russian Arctic Ship Over Ukraine Debt Claim - Demokratis.co.id (Demokratis.co.id, 2026-12-13. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Demokratis.co.id",
-      "axis": "Other",
-      "tags": [
-        "Demokratis.co.id",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Demokratis.co.id",
-      "source": "Demokratis.co.id",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9kR0RPZmhtdVlrM0JVbU5oSElULUNCc0NxNHQxQ05DOEN4SzdTRU56ZGJmLU1rWl8xQURXYTk5STU5SkQ0TjBNOVVoWDdsNjlUYUJzWlJLZ0QxbjNzVWlLdjNzX3VGbzFwaG9VMDBR?oc=5"
-    },
-    {
-      "id": "news-1bw7n88",
-      "kind": "news",
-      "date": "2026-12-13",
-      "isoDate": "2026-12-13T22:33:04.000Z",
-      "description": "Researchers fitted six narwhals in an East Greenland fjord with sensors. Diving nearly a mile down where ice keeps ships out, the animals recorded warm Atlantic water reaching the glaciers - Futura, le média qui explore le monde (Futura, le média qui explore le monde, 2026-12-13. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Futura, le média qui explore le monde",
-      "axis": "Other",
-      "tags": [
-        "Futura, le média qui explore le monde",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Greenland",
-      "source": "Futura, le média qui explore le monde",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNbDItWl9PZzZsQWUwODR0QWFwcmo0N0ZUemlMODVuSzkxNDVUc1JxZUVXWHNvemxUUmQyblhjQnl3VXY5cmdvYzJnX3l2ay1mWlJhNm54bV9PRUR4bFU2Snl4U0JuSG5wVHJNVWl3R1dRVG44b3h3LXQ2SEpWdHREQ2gxVHBEcWtiZDdwYVFWeHBhcGQ2WHpVenFheTVUNVBNTC0wZlh1SVhfU3AxNFRTbmloTENNemJicEo5UUxUZ1R5cUJZZjh1ZlByeEx2bS1LajNreVRpMW9OSFhxR19SV2xDS1VjME5jaTVxa1BOYW8yRmFnNnVEQzhPYzdpanlGVGNpRmh4ZjA0QzY3YmdXZEJXbi13bUx0YVl6Uk5kME80YVljcEQ4VFJESXpaTjIxX2x3Q1pFLTJFN3k2U1BQZWJqZW1oRXFibTRnWE53?oc=5",
-      "lat": 72,
-      "lng": -40,
-      "coordsNote": "Headline gazetteer match: \"Greenland\" (region); verify via source article."
     }
   ]
 }
