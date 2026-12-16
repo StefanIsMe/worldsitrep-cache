@@ -13,9 +13,9 @@ const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 // Thresholds sit well inside the site's own stale limits so the watchdog
 // heals snapshots before visitors see a stale flag.
 export const GROUPS = {
-  ukraine: { maxAgeMin: 75, snapshots: ['ukraine-events/latest.json'] },
+  ukraine: { maxAgeMin: 60, snapshots: ['ukraine-events/latest.json'] },
   theatres: {
-    maxAgeMin: 100,
+    maxAgeMin: 60,
     snapshots: [
       'taiwan-events/latest.json', 'gaza-events/latest.json', 'iran-events/latest.json',
       'sahel-events/latest.json', 'korea-events/latest.json', 'arctic-events/latest.json',
@@ -25,7 +25,8 @@ export const GROUPS = {
       'greenland-events/latest.json',
     ],
   },
-  cache: { maxAgeMin: 100, snapshots: ['markets-data/latest.json', 'hazards-data/latest.json', 'events-data/latest.json', 'news-data/latest.json'] },
+  // 60 min: the heartbeat checks every 30 min, and the site flags markets/news older than 2h.
+  cache: { maxAgeMin: 60, snapshots: ['markets-data/latest.json', 'hazards-data/latest.json', 'events-data/latest.json', 'news-data/latest.json'] },
   // optional: traffic collectors are best-effort (continue-on-error upstream).
   traffic: { maxAgeMin: 75, optional: true, snapshots: ['commercial-data/latest.json', 'maritime-data/latest.json'] },
   daily: { maxAgeMin: 30 * 60, snapshots: ['taiwan-data/latest.json', 'arctic-data/latest.json'] },
@@ -59,9 +60,16 @@ export async function snapshotAgeMin(root, rel, nowMs = Date.now()) {
   }
 }
 
-/** Groups that must be fresh once collectors have run (optional groups excluded). */
+// Strict mode runs after the collectors, minutes after the gate, so a group
+// that was just under its limit at the gate can cross it during the run.
+// Allow half the limit again before calling it broken.
+export const STRICT_GRACE = 1.5;
+
+/** Groups still stale after collecting (optional groups excluded). */
 export function strictFailures(report) {
-  return Object.entries(report).filter(([, r]) => r.stale && !r.optional).map(([g]) => g);
+  return Object.entries(report)
+    .filter(([, r]) => !r.optional && r.snapshots.some((s) => s.state !== 'ok' || s.ageMin > r.maxAgeMin * STRICT_GRACE))
+    .map(([g]) => g);
 }
 
 export async function checkFreshness(root = ROOT, nowMs = Date.now()) {
