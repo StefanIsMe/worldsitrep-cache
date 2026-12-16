@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { mkdtempSync, mkdirSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { checkFreshness, GROUPS, snapshotAgeMin } from '../scripts/check-freshness.mjs';
+import { checkFreshness, GROUPS, snapshotAgeMin, strictFailures } from '../scripts/check-freshness.mjs';
 
 const NOW = Date.parse('2026-09-22T04:00:00.000Z');
 const ago = (min) => new Date(NOW - min * 60000).toISOString();
@@ -32,6 +32,7 @@ put('us-election-events/latest.json', ago(10));
 put('houthis-events/latest.json', ago(10));
 put('myanmar-events/latest.json', ago(10));
 put('france-events/latest.json', ago(10));
+put('greenland-events/latest.json', ago(10));
 
 const r = await checkFreshness(tmp, NOW);
 assert.equal(r.ukraine.stale, true, 'ukraine past 75m is stale');
@@ -40,6 +41,9 @@ assert.equal(r.cache.stale, false, 'cache within 100m is fresh');
 assert.equal(r.traffic.stale, true, 'missing snapshot counts as stale');
 assert.equal(r.daily.stale, true, 'unparseable collectedAt counts as stale');
 assert.equal(r.territory.stale, false, 'territory within 30h is fresh');
+assert.deepEqual(strictFailures(r), ['ukraine', 'theatres', 'daily'], 'strict mode fails required stale groups, never optional traffic');
+assert.equal(r.traffic.optional, true);
+assert.ok(GROUPS.theatres.snapshots.includes('greenland-events/latest.json'), 'greenland wire is watched');
 assert.deepEqual(Object.keys(GROUPS), ['ukraine', 'theatres', 'cache', 'traffic', 'daily', 'territory']);
 
 const boundary = mkdtempSync(join(tmpdir(), 'wsr-fresh-2-'));
@@ -55,5 +59,12 @@ writeFileSync(join(unix, 'commercial-data', 'latest.json'), JSON.stringify({ tim
 const u = await snapshotAgeMin(unix, 'commercial-data/latest.json', NOW);
 assert.equal(u.state, 'ok', 'unix time fallback covers OpenSky-shaped snapshots');
 assert.ok(Math.abs(u.ageMin - 30) < 1e-6);
+
+const quiet = mkdtempSync(join(tmpdir(), 'wsr-fresh-4-'));
+mkdirSync(join(quiet, 'sahel-events'), { recursive: true });
+writeFileSync(join(quiet, 'sahel-events', 'latest.json'), JSON.stringify({ collectedAt: ago(300) }));
+writeFileSync(join(quiet, 'sahel-events', 'status.json'), JSON.stringify({ checkedAt: ago(20) }));
+const q = await snapshotAgeMin(quiet, 'sahel-events/latest.json', NOW);
+assert.ok(Math.abs(q.ageMin - 20) < 1e-6, 'a recent status.json check keeps an unchanged wire fresh');
 
 console.log('freshness gate tests passed');

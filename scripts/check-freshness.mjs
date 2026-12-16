@@ -1,8 +1,9 @@
 #!/usr/bin/env node
 // Freshness gate for the watchdog workflow (and local runs).
 // Reads every latest.json snapshot, reports ages, and exports which collector
-// groups are stale via $GITHUB_OUTPUT. Exit 0 always: staleness is a routing
-// signal, not an error.
+// groups are stale via $GITHUB_OUTPUT. By default exit 0: staleness is a
+// routing signal. With --strict (run AFTER the collectors) any non-optional
+// group that is still stale exits 1, so the run goes red instead of hiding it.
 import { appendFile, readFile } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -21,10 +22,12 @@ export const GROUPS = {
       'us-election-events/latest.json', 'houthis-events/latest.json',
       'myanmar-events/latest.json',
       'france-events/latest.json',
+      'greenland-events/latest.json',
     ],
   },
   cache: { maxAgeMin: 100, snapshots: ['markets-data/latest.json', 'hazards-data/latest.json', 'events-data/latest.json', 'news-data/latest.json'] },
-  traffic: { maxAgeMin: 75, snapshots: ['commercial-data/latest.json', 'maritime-data/latest.json'] },
+  // optional: traffic collectors are best-effort (continue-on-error upstream).
+  traffic: { maxAgeMin: 75, optional: true, snapshots: ['commercial-data/latest.json', 'maritime-data/latest.json'] },
   daily: { maxAgeMin: 30 * 60, snapshots: ['taiwan-data/latest.json', 'arctic-data/latest.json'] },
   territory: { maxAgeMin: 30 * 60, snapshots: ['territory-daily/latest.json'] },
 };
@@ -41,11 +44,24 @@ export async function snapshotAgeMin(root, rel, nowMs = Date.now()) {
       t = raw.time > 1e12 ? raw.time : raw.time * 1000;
     }
     if (!Number.isFinite(t)) return { rel, ageMin: null, state: 'unparseable' };
+    // Live-wire collectors leave latest.json untouched when nothing changed and
+    // record the check in a sibling status.json (checkedAt). A recent check
+    // means the wire is current, so count it.
+    try {
+      const status = JSON.parse(await readFile(resolve(root, dirname(rel), 'status.json'), 'utf8'));
+      const checked = Date.parse(status?.checkedAt);
+      if (Number.isFinite(checked) && checked > t && status?.ok !== false) t = checked;
+    } catch { /* no status.json: latest.json alone decides */ }
     return { rel, ageMin: (nowMs - t) / 60000, state: 'ok' };
   } catch (error) {
     if (error?.code === 'ENOENT') return { rel, ageMin: null, state: 'missing' };
     return { rel, ageMin: null, state: 'unreadable' };
   }
+}
+
+/** Groups that must be fresh once collectors have run (optional groups excluded). */
+export function strictFailures(report) {
+  return Object.entries(report).filter(([, r]) => r.stale && !r.optional).map(([g]) => g);
 }
 
 export async function checkFreshness(root = ROOT, nowMs = Date.now()) {
@@ -56,7 +72,7 @@ export async function checkFreshness(root = ROOT, nowMs = Date.now()) {
       snapshots.push(await snapshotAgeMin(root, rel, nowMs));
     }
     const stale = snapshots.some((s) => s.state !== 'ok' || s.ageMin > spec.maxAgeMin);
-    report[group] = { stale, maxAgeMin: spec.maxAgeMin, snapshots };
+    report[group] = { stale, optional: !!spec.optional, maxAgeMin: spec.maxAgeMin, snapshots };
   }
   return report;
 }
@@ -75,5 +91,13 @@ if (process.argv[1] && resolve(process.argv[1]).toLowerCase() === fileURLToPath(
     await appendFile(out, lines, 'utf8');
   } else {
     console.log(staleGroups.length === 0 ? 'all fresh' : `stale groups: ${staleGroups.join(',')}`);
+  }
+  if (process.argv.includes('--strict')) {
+    const failing = strictFailures(report);
+    if (failing.length) {
+      console.error(`::error title=Stale data after collecting::${failing.join(', ')} still stale after the collectors ran. Briefings are showing old data.`);
+      process.exit(1);
+    }
+    console.log('strict: every required snapshot is fresh');
   }
 }

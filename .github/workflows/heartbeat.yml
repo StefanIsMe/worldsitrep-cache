@@ -1,0 +1,59 @@
+name: Collector heartbeat
+
+# Why this exists: GitHub runs scheduled workflows in this repo only about
+# twice a day (measured 15-16 Dec 2026: the hourly theatre collector ran 2
+# times in 24h, the 30-minute watchdog 2 times), so every briefing's live wire
+# sat 10+ hours stale. This job keeps its own clock: every 30 minutes it
+# dispatches the freshness watchdog (which collects whatever is stale), and
+# near the 6-hour job limit it dispatches itself. GITHUB_TOKEN is allowed to
+# trigger workflow_dispatch, so no extra token or secret is needed.
+#
+# The cron line only restarts the chain if it ever breaks. Concurrency keeps
+# a single chain: a run started while one is going waits, and a newer waiting
+# run replaces an older one.
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "11 */3 * * *"
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: collector-heartbeat
+  cancel-in-progress: false
+
+jobs:
+  beat:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Dispatch the freshness watchdog every 30 minutes
+        shell: bash
+        run: |
+          start=$(date +%s)
+          fails=0
+          # 5h30m of beats, leaving room inside the 350-minute job limit.
+          while [ $(( $(date +%s) - start )) -lt 19800 ]; do
+            if gh workflow run check-freshness.yml --ref main; then
+              echo "$(date -u +%H:%MZ) watchdog dispatched"
+              fails=0
+            else
+              fails=$((fails + 1))
+              echo "::warning::watchdog dispatch failed ($fails in a row)"
+              if [ "$fails" -ge 3 ]; then
+                echo "::error title=Heartbeat broken::could not dispatch the freshness watchdog 3 times in a row"
+                exit 1
+              fi
+            fi
+            sleep 1800
+          done
+      - name: Hand over to the next heartbeat
+        if: always()
+        shell: bash
+        run: gh workflow run heartbeat.yml --ref main
