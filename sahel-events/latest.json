@@ -1,34 +1,34 @@
 {
   "schemaVersion": 1,
   "theatre": "sahel",
-  "collectedAt": "2026-12-15T05:44:29.154Z",
+  "collectedAt": "2026-12-16T01:38:01.207Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 33
+      "count": 24
     },
     {
       "id": "aa-mali",
       "url": "https://allafrica.com/tools/headlines/rdf/mali/headlines.rdf",
-      "status": "ok",
-      "count": 2,
-      "filtered": 6
+      "status": "failed",
+      "count": 0,
+      "error": "RSS aa-mali request failed: fetch failed"
     },
     {
       "id": "aa-burkina",
       "url": "https://allafrica.com/tools/headlines/rdf/burkinafaso/headlines.rdf",
-      "status": "ok",
-      "count": 3,
-      "filtered": 2
+      "status": "failed",
+      "count": 0,
+      "error": "RSS aa-burkina request failed: fetch failed"
     },
     {
       "id": "aa-niger",
       "url": "https://allafrica.com/tools/headlines/rdf/niger/headlines.rdf",
-      "status": "ok",
-      "count": 2,
-      "filtered": 2
+      "status": "failed",
+      "count": 0,
+      "error": "RSS aa-niger request failed: fetch failed"
     },
     {
       "id": "gnews-sahel",
@@ -56,21 +56,21 @@
       "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
       "status": "ok",
       "count": 0,
-      "filtered": 32
+      "filtered": 33
     },
     {
       "id": "africanews",
       "url": "https://www.africanews.com/feed/",
       "status": "ok",
-      "count": 7,
-      "filtered": 43
+      "count": 4,
+      "filtered": 46
     },
     {
       "id": "dw-africa",
       "url": "https://rss.dw.com/xml/rss-en-africa",
       "status": "ok",
       "count": 0,
-      "filtered": 6
+      "filtered": 4
     },
     {
       "id": "gnews-jnim",
@@ -82,9 +82,9 @@
     {
       "id": "gnews-burkina",
       "url": "https://news.google.com/rss/search?q=Burkina%20Faso%20junta%20attack&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-burkina request failed with HTTP 429"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "gnews-niger",
@@ -101,8 +101,220 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 52,
+  "count": 69,
   "events": [
+    {
+      "id": "gdelt-1338225785",
+      "kind": "event",
+      "date": "2026-12-16",
+      "isoDate": "2026-12-16T00:00:00.000Z",
+      "observedAt": "2026-12-16T00:00:00.000Z",
+      "description": "Disapproval — Niger → Iran near Niamey, Niamey, Niger. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 13.5167,
+      "lng": 2.11667,
+      "action": "Disapproval (GDELT 111)",
+      "actor": "Niger",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Niamey, Niamey, Niger",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.sott.net/article/509958-Iran-seals-strategic-partnership-with-Alliance-of-Sahel-States-to-combat-western-interference",
+      "gdelt": {
+        "globalEventId": "1338225785",
+        "eventCode": "111",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -4.85,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338235486",
+      "kind": "event",
+      "date": "2026-12-16",
+      "isoDate": "2026-12-16T00:00:00.000Z",
+      "observedAt": "2026-12-16T01:00:00.000Z",
+      "description": "Protest — Mali → Kenya near Mali. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 17,
+      "lng": -4,
+      "action": "Protest (GDELT 141)",
+      "actor": "Mali",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Protest"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Mali",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.healio.com/news/infectious-disease/20261215/monoclonal-antibody-offers-strong-malaria-protection-may-interfere-with-vaccination",
+      "gdelt": {
+        "globalEventId": "1338235486",
+        "eventCode": "141",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -6.5,
+        "tone": 0.19,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338237738",
+      "kind": "event",
+      "date": "2026-12-16",
+      "isoDate": "2026-12-16T00:00:00.000Z",
+      "observedAt": "2026-12-16T01:15:00.000Z",
+      "description": "Disapproval — Criminal → Unspecified near Diffa, Diffa, Niger. Machine-coded by GDELT 2.1 (3 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 13.3154,
+      "lng": 12.6113,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "Criminal",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Diffa, Diffa, Niger",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://naija247news.com/13000-expelled-nigerien-residents-seek-refuge-in-nigerias-yobe-state/",
+      "gdelt": {
+        "globalEventId": "1338237738",
+        "eventCode": "112",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -5.14,
+        "mentions": 3,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338240617",
+      "kind": "event",
+      "date": "2026-12-16",
+      "isoDate": "2026-12-16T00:00:00.000Z",
+      "observedAt": "2026-12-16T01:30:00.000Z",
+      "description": "Coercion — Chad → Citizen near Niamey, Niamey, Niger. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 13.5167,
+      "lng": 2.11667,
+      "action": "Coercion (GDELT 170)",
+      "actor": "Chad",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Niamey, Niamey, Niger",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://punchng.com/mahamids-expulsion-and-implications-for-nigeria/",
+      "gdelt": {
+        "globalEventId": "1338240617",
+        "eventCode": "170",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -7,
+        "tone": -5.94,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338240618",
+      "kind": "event",
+      "date": "2026-12-16",
+      "isoDate": "2026-12-16T00:00:00.000Z",
+      "observedAt": "2026-12-16T01:30:00.000Z",
+      "description": "Coercion — Chad → Niger near Niamey, Niamey, Niger. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 13.5167,
+      "lng": 2.11667,
+      "action": "Coercion (GDELT 170)",
+      "actor": "Chad",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Niamey, Niamey, Niger",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://punchng.com/mahamids-expulsion-and-implications-for-nigeria/",
+      "gdelt": {
+        "globalEventId": "1338240618",
+        "eventCode": "170",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -7,
+        "tone": -5.94,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "news-16edd2h",
+      "kind": "news",
+      "date": "2026-12-15",
+      "isoDate": "2026-12-15T14:31:42.000Z",
+      "description": "Iran and Sahel states pledge to strengthen ties at Niamey meeting (Africanews, 2026-12-15. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Africanews",
+      "axis": "Other",
+      "tags": [
+        "Africanews",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Niamey",
+      "source": "Africanews",
+      "sourceUrl": "http://www.africanews.com/2026/12/14/iran-and-sahel-states-pledge-to-strengthen-ties-at-niamey-meeting/",
+      "lat": 13.51,
+      "lng": 2.11,
+      "coordsNote": "Headline gazetteer match: \"Niamey\" (city); verify via source article."
+    },
+    {
+      "id": "news-pa8fce",
+      "kind": "news",
+      "date": "2026-12-15",
+      "isoDate": "2026-12-15T03:30:13.000Z",
+      "description": "Iran's foreign minister meets with his Sahel counterparts as Tehran seeks to strengthen ties - The Washington Post (The Washington Post, 2026-12-15. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Washington Post",
+      "axis": "Other",
+      "tags": [
+        "The Washington Post",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Washington Post",
+      "source": "The Washington Post",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQR0pIbUpCTjRhUjExZXl5UW1iR285MlJZNld1TGdxSGJVZXo3WHpuSDFJYW9QdFhSdDRaMVg2UzdtQzkyN3NXOGlUTFg1ZFpxTzNRUFZNME1PVW9feHJOUEtPVHROZWdsMDZzZnVUQ19yd0M2d0diZFBJTndRUWs3MXRITjBvYS14YlJrTlo2RWpfenZXemw3MEEwbVVETVdtLVJGeWVIa1AwdjJQbVUyY3R5ZzJudVZ5QmV2aFRjNHJQa0g2OEdjcU1uQQ?oc=5"
+    },
     {
       "id": "gdelt-1338040402",
       "kind": "event",
@@ -478,6 +690,584 @@
       }
     },
     {
+      "id": "gdelt-1338143398",
+      "kind": "event",
+      "date": "2026-12-15",
+      "isoDate": "2026-12-15T00:00:00.000Z",
+      "observedAt": "2026-12-15T14:15:00.000Z",
+      "description": "Threat — Democratic Republic Of Congo → Military near Mali. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 17,
+      "lng": -4,
+      "action": "Threat (GDELT 1384)",
+      "actor": "Democratic Republic Of Congo",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Mali",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.merip.org/2026/12/25-years-of-the-war-on-terror-precedents-and-legacies/",
+      "gdelt": {
+        "globalEventId": "1338143398",
+        "eventCode": "1384",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -7,
+        "tone": -6.68,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338144326",
+      "kind": "event",
+      "date": "2026-12-15",
+      "isoDate": "2026-12-15T00:00:00.000Z",
+      "observedAt": "2026-12-15T14:15:00.000Z",
+      "description": "Threat — United States → Military near Mali. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 17,
+      "lng": -4,
+      "action": "Threat (GDELT 1384)",
+      "actor": "United States",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Mali",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.merip.org/2026/12/25-years-of-the-war-on-terror-precedents-and-legacies/",
+      "gdelt": {
+        "globalEventId": "1338144326",
+        "eventCode": "1384",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -7,
+        "tone": -6.68,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338148893",
+      "kind": "event",
+      "date": "2026-12-15",
+      "isoDate": "2026-12-15T00:00:00.000Z",
+      "observedAt": "2026-12-15T14:45:00.000Z",
+      "description": "Disapproval — Armed Group → Unspecified near Niger. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 16,
+      "lng": 8,
+      "action": "Disapproval (GDELT 110)",
+      "actor": "Armed Group",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Niger",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.garoweonline.com/en/world/africa/araghchi-ghana-is-irans-top-trade-partner",
+      "gdelt": {
+        "globalEventId": "1338148893",
+        "eventCode": "110",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": 1.71,
+        "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338148894",
+      "kind": "event",
+      "date": "2026-12-15",
+      "isoDate": "2026-12-15T00:00:00.000Z",
+      "observedAt": "2026-12-15T14:45:00.000Z",
+      "description": "Disapproval — Armed Group → Unspecified near Niger. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 16,
+      "lng": 8,
+      "action": "Disapproval (GDELT 110)",
+      "actor": "Armed Group",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Niger",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.garoweonline.com/en/world/africa/araghchi-ghana-is-irans-top-trade-partner",
+      "gdelt": {
+        "globalEventId": "1338148894",
+        "eventCode": "110",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": 1.71,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338152226",
+      "kind": "event",
+      "date": "2026-12-15",
+      "isoDate": "2026-12-15T00:00:00.000Z",
+      "observedAt": "2026-12-15T15:15:00.000Z",
+      "description": "Fight — Producer → France near Niger. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 16,
+      "lng": 8,
+      "action": "Fight (GDELT 192)",
+      "actor": "Producer",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Niger",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.newstribune.com/news/2026/dec/15/iran-courts-pro-russia-african-bloc-to-counter-us/",
+      "gdelt": {
+        "globalEventId": "1338152226",
+        "eventCode": "192",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -9.5,
+        "tone": -1.74,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338152228",
+      "kind": "event",
+      "date": "2026-12-15",
+      "isoDate": "2026-12-15T00:00:00.000Z",
+      "observedAt": "2026-12-15T15:15:00.000Z",
+      "description": "Fight — Producer → France near Niger. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 16,
+      "lng": 8,
+      "action": "Fight (GDELT 192)",
+      "actor": "Producer",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Niger",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.newstribune.com/news/2026/dec/15/iran-courts-pro-russia-african-bloc-to-counter-us/",
+      "gdelt": {
+        "globalEventId": "1338152228",
+        "eventCode": "192",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -9.5,
+        "tone": -1.74,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338182952",
+      "kind": "event",
+      "date": "2026-12-15",
+      "isoDate": "2026-12-15T00:00:00.000Z",
+      "observedAt": "2026-12-15T18:30:00.000Z",
+      "description": "Fight — Unspecified → Niger near Niamey, Niamey, Niger. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 13.5167,
+      "lng": 2.11667,
+      "action": "Fight (GDELT 190)",
+      "actor": "Unspecified",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Niamey, Niamey, Niger",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.arabnews.com/world/destitute-arab-nomads-arrive-in-nigeria-to-uncertain-welcome-3016590",
+      "gdelt": {
+        "globalEventId": "1338182952",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -7.8,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338183037",
+      "kind": "event",
+      "date": "2026-12-15",
+      "isoDate": "2026-12-15T00:00:00.000Z",
+      "observedAt": "2026-12-15T18:30:00.000Z",
+      "description": "Fight — Farmer → Niger near Niamey, Niamey, Niger. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 13.5167,
+      "lng": 2.11667,
+      "action": "Fight (GDELT 190)",
+      "actor": "Farmer",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Niamey, Niamey, Niger",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.arabnews.com/world/destitute-arab-nomads-arrive-in-nigeria-to-uncertain-welcome-3016590",
+      "gdelt": {
+        "globalEventId": "1338183037",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -7.8,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338184148",
+      "kind": "event",
+      "date": "2026-12-15",
+      "isoDate": "2026-12-15T00:00:00.000Z",
+      "observedAt": "2026-12-15T18:30:00.000Z",
+      "description": "Fight — Niger → Unspecified near Niamey, Niamey, Niger. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 13.5167,
+      "lng": 2.11667,
+      "action": "Fight (GDELT 190)",
+      "actor": "Niger",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Niamey, Niamey, Niger",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.arabnews.com/world/destitute-arab-nomads-arrive-in-nigeria-to-uncertain-welcome-3016590",
+      "gdelt": {
+        "globalEventId": "1338184148",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -7.8,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338184152",
+      "kind": "event",
+      "date": "2026-12-15",
+      "isoDate": "2026-12-15T00:00:00.000Z",
+      "observedAt": "2026-12-15T18:30:00.000Z",
+      "description": "Coercion — Niger → Niger near Niamey, Niamey, Niger. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 13.5167,
+      "lng": 2.11667,
+      "action": "Coercion (GDELT 174)",
+      "actor": "Niger",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Niamey, Niamey, Niger",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.arabnews.com/world/destitute-arab-nomads-arrive-in-nigeria-to-uncertain-welcome-3016590",
+      "gdelt": {
+        "globalEventId": "1338184152",
+        "eventCode": "174",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -7.8,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338184175",
+      "kind": "event",
+      "date": "2026-12-15",
+      "isoDate": "2026-12-15T00:00:00.000Z",
+      "observedAt": "2026-12-15T18:30:00.000Z",
+      "description": "Fight — Niger → Farmer near Niamey, Niamey, Niger. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 13.5167,
+      "lng": 2.11667,
+      "action": "Fight (GDELT 190)",
+      "actor": "Niger",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Niamey, Niamey, Niger",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.arabnews.com/world/destitute-arab-nomads-arrive-in-nigeria-to-uncertain-welcome-3016590",
+      "gdelt": {
+        "globalEventId": "1338184175",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -7.8,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338190201",
+      "kind": "event",
+      "date": "2026-12-15",
+      "isoDate": "2026-12-15T00:00:00.000Z",
+      "observedAt": "2026-12-15T19:15:00.000Z",
+      "description": "Disapproval — President → Unspecified near Burkina Faso. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 13,
+      "lng": -2,
+      "action": "Disapproval (GDELT 111)",
+      "actor": "President",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Burkina Faso",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.ghanamma.com/2026/12/15/something-small-for-lunch-president-mahama-condemns-public-sector-solicitation-and-bribery/",
+      "gdelt": {
+        "globalEventId": "1338190201",
+        "eventCode": "111",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -5.01,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338192185",
+      "kind": "event",
+      "date": "2026-12-15",
+      "isoDate": "2026-12-15T00:00:00.000Z",
+      "observedAt": "2026-12-15T19:30:00.000Z",
+      "description": "Demand — President → Burkina Faso near Burkina Faso. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 13,
+      "lng": -2,
+      "action": "Demand (GDELT 1043)",
+      "actor": "President",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Demand"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Burkina Faso",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.ghanamma.com/2026/12/15/stop-demanding-something-small-for-lunch-from-citizens-mahama-to-public-servants/",
+      "gdelt": {
+        "globalEventId": "1338192185",
+        "eventCode": "1043",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -5,
+        "tone": -2.92,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338203725",
+      "kind": "event",
+      "date": "2026-12-15",
+      "isoDate": "2026-12-15T00:00:00.000Z",
+      "observedAt": "2026-12-15T21:00:00.000Z",
+      "description": "Coercion — Burkina Faso → Parliament near Burkina Faso. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 13,
+      "lng": -2,
+      "action": "Coercion (GDELT 172)",
+      "actor": "Burkina Faso",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Burkina Faso",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://pidgin.informationng.com/?p=36608",
+      "gdelt": {
+        "globalEventId": "1338203725",
+        "eventCode": "172",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -5.86,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338203726",
+      "kind": "event",
+      "date": "2026-12-15",
+      "isoDate": "2026-12-15T00:00:00.000Z",
+      "observedAt": "2026-12-15T21:00:00.000Z",
+      "description": "Coercion — Burkina Faso → Parliament near Burkina Faso. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 13,
+      "lng": -2,
+      "action": "Coercion (GDELT 172)",
+      "actor": "Burkina Faso",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Burkina Faso",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://pidgin.informationng.com/?p=36608",
+      "gdelt": {
+        "globalEventId": "1338203726",
+        "eventCode": "172",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -5.86,
+        "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338219269",
+      "kind": "event",
+      "date": "2026-12-15",
+      "isoDate": "2026-12-15T00:00:00.000Z",
+      "observedAt": "2026-12-15T23:00:00.000Z",
+      "description": "Coercion — Niger → Unspecified near Niger. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 16,
+      "lng": 8,
+      "action": "Coercion (GDELT 1711)",
+      "actor": "Niger",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Niger",
+      "source": "GDELT 2.1",
+      "sourceUrl": "http://www.miningmx.com/2026-12-15-orano-eyes-2028-revival-of-namibian-uranium-mine/",
+      "gdelt": {
+        "globalEventId": "1338219269",
+        "eventCode": "1711",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -9.2,
+        "tone": -0.34,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338219270",
+      "kind": "event",
+      "date": "2026-12-15",
+      "isoDate": "2026-12-15T00:00:00.000Z",
+      "observedAt": "2026-12-15T23:00:00.000Z",
+      "description": "Coercion — Niger → Unspecified near Niger. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 16,
+      "lng": 8,
+      "action": "Coercion (GDELT 1711)",
+      "actor": "Niger",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Niger",
+      "source": "GDELT 2.1",
+      "sourceUrl": "http://www.miningmx.com/2026-12-15-orano-eyes-2028-revival-of-namibian-uranium-mine/",
+      "gdelt": {
+        "globalEventId": "1338219270",
+        "eventCode": "1711",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -9.2,
+        "tone": -0.34,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
       "id": "news-14hh3fv",
       "kind": "news",
       "date": "2026-12-14",
@@ -514,29 +1304,6 @@
       "locationStr": "Bozeman Daily Chronicle",
       "source": "Bozeman Daily Chronicle",
       "sourceUrl": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPQjYzb2lWSGZON29TSXZWRldfS2FLSUFMSWFKU0w1ckFobElhdUxraHJFOURlVzV4T2NlQ2RseklHWjFGMUQ1U2VhYU9TYUN6YlFsN3RscFhaSlJEendCeXhPX3RvZUx1b196TVVFR3BRb1BJWmkxSHZiVXBDWlVEOE1oOF9aRExwcHZxbkc1cklZX0Jyai10U0FqSmxRajRxeWRWU0kyaXNLSFR0dkF4LXoxR3hJMnpFR3ZoSTZUeHM1STN5SHRMOVJjdWgzU3JUc0NBNHNkYXAyWnJER0ZUdnVsd0kwdTlPMnIyU0ZNMWlhNVJtV0s1QjZEUllCb0dBQXJHMTNZWFE5U29SZlY1aUd5dVo2c01iVGNwbVh4X1NoYk84?oc=5"
-    },
-    {
-      "id": "news-16edd2h",
-      "kind": "news",
-      "date": "2026-12-14",
-      "isoDate": "2026-12-14T19:24:42.000Z",
-      "description": "Iran and Sahel states pledge to strengthen ties at Niamey meeting (Africanews, 2026-12-14. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Africanews",
-      "axis": "Other",
-      "tags": [
-        "Africanews",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Niamey",
-      "source": "Africanews",
-      "sourceUrl": "http://www.africanews.com/2026/12/14/iran-and-sahel-states-pledge-to-strengthen-ties-at-niamey-meeting/",
-      "lat": 13.51,
-      "lng": 2.11,
-      "coordsNote": "Headline gazetteer match: \"Niamey\" (city); verify via source article."
     },
     {
       "id": "news-pc23uo",
@@ -636,6 +1403,25 @@
       "locationStr": "Africanews",
       "source": "Africanews",
       "sourceUrl": "http://www.africanews.com/2026/12/14/west-african-leaders-agree-to-normalize-ties-with-army-led-sahel-states/"
+    },
+    {
+      "id": "news-1t8wx7n",
+      "kind": "news",
+      "date": "2026-12-14",
+      "isoDate": "2026-12-14T02:08:00.000Z",
+      "description": "Nigeria offers ECOWAS brigade headquarters as Sahel talks go on - DNE Africa (DNE Africa, 2026-12-14. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "DNE Africa",
+      "axis": "Other",
+      "tags": [
+        "DNE Africa",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "DNE Africa",
+      "source": "DNE Africa",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83VUQ1MDNhblgyWXN6Tnd4R0ZPYVRscGJIREV4ZHJ2TFgwQy1CUHdkZUUwSkhLNWxEZGxKdjY4RmpGVS16T0lSNFdUSUdpWi1ycFNIcFFKM1FGdXVmdzRtcnQwb210aXZHcjI5ZkpwZ3A?oc=5"
     },
     {
       "id": "gdelt-1337894493",
@@ -1505,229 +2291,6 @@
       "locationStr": "Africanews",
       "source": "Africanews",
       "sourceUrl": "http://www.africanews.com/2026/12/13/relations-with-sahel-states-top-agenda-at-70th-ecowas-summit/"
-    },
-    {
-      "id": "gdelt-1337821413",
-      "kind": "event",
-      "date": "2026-12-13",
-      "isoDate": "2026-12-13T00:00:00.000Z",
-      "observedAt": "2026-12-13T14:45:00.000Z",
-      "description": "Rejection — Lawmaker → Democratic Party near Niger. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
-      "type": "other",
-      "lat": 16,
-      "lng": 8,
-      "action": "Rejection (GDELT 120)",
-      "actor": "Lawmaker",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Rejection"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
-      "locationStr": "Niger",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://leadership.ng/breaking-sokoto-assembly-member-habibu-modachi-is-dead/",
-      "gdelt": {
-        "globalEventId": "1337821413",
-        "eventCode": "120",
-        "geoType": 1,
-        "quadClass": 3,
-        "goldstein": -4,
-        "tone": -6.19,
-        "mentions": 10,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1337828113",
-      "kind": "event",
-      "date": "2026-12-13",
-      "isoDate": "2026-12-13T00:00:00.000Z",
-      "observedAt": "2026-12-13T16:00:00.000Z",
-      "description": "Rejection — Niger → Iran near Niamey, Niamey, Niger. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
-      "type": "other",
-      "lat": 13.5167,
-      "lng": 2.11667,
-      "action": "Rejection (GDELT 120)",
-      "actor": "Niger",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Rejection"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
-      "locationStr": "Niamey, Niamey, Niger",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://www.aljazeera.com/news/2026/12/13/araghchi-visits-libya-niger-why-is-iran-courting-tripoli-and-the-sahel",
-      "gdelt": {
-        "globalEventId": "1337828113",
-        "eventCode": "120",
-        "geoType": 4,
-        "quadClass": 3,
-        "goldstein": -4,
-        "tone": -0.42,
-        "mentions": 5,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1337832103",
-      "kind": "event",
-      "date": "2026-12-13",
-      "isoDate": "2026-12-13T00:00:00.000Z",
-      "observedAt": "2026-12-13T16:45:00.000Z",
-      "description": "Demand — Niger → Unspecified near Niger. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
-      "type": "other",
-      "lat": 16,
-      "lng": 8,
-      "action": "Demand (GDELT 100)",
-      "actor": "Niger",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Demand"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
-      "locationStr": "Niger",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://pmnewsnigeria.com/2026/12/13/yobe-confirms-influx-of-4784-refugees/",
-      "gdelt": {
-        "globalEventId": "1337832103",
-        "eventCode": "100",
-        "geoType": 1,
-        "quadClass": 3,
-        "goldstein": -5,
-        "tone": -4.42,
-        "mentions": 10,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1337832104",
-      "kind": "event",
-      "date": "2026-12-13",
-      "isoDate": "2026-12-13T00:00:00.000Z",
-      "observedAt": "2026-12-13T16:45:00.000Z",
-      "description": "Coercion — Niger → Unspecified near Niger. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
-      "type": "other",
-      "lat": 16,
-      "lng": 8,
-      "action": "Coercion (GDELT 174)",
-      "actor": "Niger",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Coercion"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
-      "locationStr": "Niger",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://pmnewsnigeria.com/2026/12/13/yobe-confirms-influx-of-4784-refugees/",
-      "gdelt": {
-        "globalEventId": "1337832104",
-        "eventCode": "174",
-        "geoType": 1,
-        "quadClass": 4,
-        "goldstein": -5,
-        "tone": -4.42,
-        "mentions": 10,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1337839873",
-      "kind": "event",
-      "date": "2026-12-13",
-      "isoDate": "2026-12-13T00:00:00.000Z",
-      "observedAt": "2026-12-13T18:15:00.000Z",
-      "description": "Rejection — Niger → President near Niger. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
-      "type": "other",
-      "lat": 16,
-      "lng": 8,
-      "action": "Rejection (GDELT 120)",
-      "actor": "Niger",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Rejection"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
-      "locationStr": "Niger",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://blueprint.ng/nans-niger-republic-rejects-self-acclaimed-president/",
-      "gdelt": {
-        "globalEventId": "1337839873",
-        "eventCode": "120",
-        "geoType": 1,
-        "quadClass": 3,
-        "goldstein": -4,
-        "tone": -0.98,
-        "mentions": 8,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1337855832",
-      "kind": "event",
-      "date": "2026-12-13",
-      "isoDate": "2026-12-13T00:00:00.000Z",
-      "observedAt": "2026-12-13T21:30:00.000Z",
-      "description": "Demand — Media → Niger near Niger. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
-      "type": "other",
-      "lat": 16,
-      "lng": 8,
-      "action": "Demand (GDELT 100)",
-      "actor": "Media",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Demand"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
-      "locationStr": "Niger",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://thesun.ng/nans-scribe-queries-uwaisus-claim-to-presidency/",
-      "gdelt": {
-        "globalEventId": "1337855832",
-        "eventCode": "100",
-        "geoType": 1,
-        "quadClass": 3,
-        "goldstein": -5,
-        "tone": -1.07,
-        "mentions": 2,
-        "sources": 1
-      }
-    },
-    {
-      "id": "news-ilr69p",
-      "kind": "news",
-      "date": "2026-12-12",
-      "isoDate": "2026-12-12T09:46:40.000Z",
-      "description": "Burkina Faso's national day marked with parade showcasing military (Africanews, 2026-12-12. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Africanews",
-      "axis": "Other",
-      "tags": [
-        "Africanews",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Africanews",
-      "source": "Africanews",
-      "sourceUrl": "http://www.africanews.com/2026/12/12/burkina-fasos-national-day-marked-with-parade-showcasing-military/"
     }
   ]
 }
