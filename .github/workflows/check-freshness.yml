@@ -118,7 +118,25 @@ jobs:
           ok=0
           for i in 1 2 3; do
             if git pull --rebase origin main && git push; then ok=1; break; fi
-            echo "Watchdog: push attempt $i failed; retrying in 10s"
+            # Another writer (e.g. the site repo's traffic collector) pushed the
+            # same snapshot files meanwhile and the rebase conflicted. Rebuild
+            # our commit on top of theirs: keep their newer copy of any file
+            # both sides changed, keep ours for everything else.
+            git rebase --abort 2>/dev/null || true
+            mine_commit=$(git rev-parse HEAD)
+            mine=$(git diff --name-only HEAD~1 HEAD)
+            git fetch origin main
+            theirs=$(git diff --name-only HEAD~1 origin/main)
+            git reset -q --hard origin/main
+            for f in $mine; do
+              if ! printf '%s\n' "$theirs" | grep -qxF -- "$f"; then
+                git checkout "$mine_commit" -- "$f" 2>/dev/null || true
+              fi
+            done
+            git add -A -- $mine 2>/dev/null || true
+            if git diff --cached --quiet; then ok=1; echo "Watchdog: upstream already has everything"; break; fi
+            git commit -q -m "chore: watchdog freshness refresh"
+            echo "Watchdog: push attempt $i conflicted; rebuilt on upstream, retrying in 10s"
             sleep 10
           done
           if [ "$ok" = "0" ]; then echo "Watchdog: push failed after 3 attempts"; exit 1; fi
