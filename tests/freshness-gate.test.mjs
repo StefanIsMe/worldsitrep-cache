@@ -12,7 +12,7 @@ const put = (rel, collectedAt) => {
   mkdirSync(join(tmp, rel.split('/')[0]), { recursive: true });
   writeFileSync(join(tmp, rel), JSON.stringify({ collectedAt }));
 };
-put('ukraine-events/latest.json', ago(200)); // stale (>75m)
+put('ukraine-events/latest.json', ago(200)); // stale (>60m)
 put('markets-data/latest.json', ago(10));
 put('hazards-data/latest.json', ago(10));
 put('events-data/latest.json', ago(10));
@@ -43,6 +43,15 @@ assert.equal(r.daily.stale, true, 'unparseable collectedAt counts as stale');
 assert.equal(r.territory.stale, false, 'territory within 30h is fresh');
 assert.deepEqual(strictFailures(r), ['ukraine', 'theatres', 'daily'], 'strict mode fails required stale groups, never optional traffic');
 assert.equal(r.traffic.optional, true);
+{
+  // Grace: just past the limit after a long run is not a failure; 1.5x is.
+  const just = { cache: { stale: true, optional: false, maxAgeMin: 60, snapshots: [{ state: 'ok', ageMin: 70 }] } };
+  assert.deepEqual(strictFailures(just), [], 'crossing the limit during the run is not broken');
+  const late = { cache: { stale: true, optional: false, maxAgeMin: 60, snapshots: [{ state: 'ok', ageMin: 95 }] } };
+  assert.deepEqual(strictFailures(late), ['cache']);
+  const gone = { cache: { stale: true, optional: false, maxAgeMin: 60, snapshots: [{ state: 'missing', ageMin: null }] } };
+  assert.deepEqual(strictFailures(gone), ['cache'], 'a missing snapshot always fails');
+}
 assert.ok(GROUPS.theatres.snapshots.includes('greenland-events/latest.json'), 'greenland wire is watched');
 assert.deepEqual(Object.keys(GROUPS), ['ukraine', 'theatres', 'cache', 'traffic', 'daily', 'territory']);
 
