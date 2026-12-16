@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "sahel",
-  "collectedAt": "2026-12-16T12:55:23.008Z",
+  "collectedAt": "2026-12-16T15:41:59.253Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 7
+      "count": 4
     },
     {
       "id": "aa-mali",
@@ -47,9 +47,9 @@
     {
       "id": "france24-africa",
       "url": "https://www.france24.com/en/africa/rss",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS france24-africa request failed with HTTP 403"
+      "status": "ok",
+      "count": 1,
+      "filtered": 29
     },
     {
       "id": "bbc-africa",
@@ -62,8 +62,8 @@
       "id": "africanews",
       "url": "https://www.africanews.com/feed/",
       "status": "ok",
-      "count": 5,
-      "filtered": 45
+      "count": 3,
+      "filtered": 47
     },
     {
       "id": "dw-africa",
@@ -101,8 +101,27 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 78,
+  "count": 82,
   "events": [
+    {
+      "id": "news-qonwef",
+      "kind": "news",
+      "date": "2026-12-16",
+      "isoDate": "2026-12-16T15:21:18.000Z",
+      "description": "EU urged to demand release of ousted Niger leader before engaging with junta (RFI Africa, 2026-12-16. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "RFI Africa",
+      "axis": "Other",
+      "tags": [
+        "RFI Africa",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "RFI Africa",
+      "source": "RFI Africa",
+      "sourceUrl": "https://www.rfi.fr/en/africa/20261216-eu-urged-to-demand-release-of-ousted-niger-leader-before-engaging-with-junta"
+    },
     {
       "id": "news-12bo5hc",
       "kind": "news",
@@ -527,6 +546,142 @@
         "goldstein": -4,
         "tone": -2.67,
         "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338326732",
+      "kind": "event",
+      "date": "2026-12-16",
+      "isoDate": "2026-12-16T00:00:00.000Z",
+      "observedAt": "2026-12-16T13:30:00.000Z",
+      "description": "Demand — Niger → Ecowas near Niamey, Niamey, Niger. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 13.5167,
+      "lng": 2.11667,
+      "action": "Demand (GDELT 1053)",
+      "actor": "Niger",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Demand"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Niamey, Niamey, Niger",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.africanews.com/2026/12/16/niger-lawyers-urge-eu-ecowas-to-demand-bazoums-release/",
+      "gdelt": {
+        "globalEventId": "1338326732",
+        "eventCode": "1053",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -5,
+        "tone": -0.65,
+        "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338326733",
+      "kind": "event",
+      "date": "2026-12-16",
+      "isoDate": "2026-12-16T00:00:00.000Z",
+      "observedAt": "2026-12-16T13:30:00.000Z",
+      "description": "Demand — Niger → Ecowas near Niamey, Niamey, Niger. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 13.5167,
+      "lng": 2.11667,
+      "action": "Demand (GDELT 1053)",
+      "actor": "Niger",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Demand"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Niamey, Niamey, Niger",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.africanews.com/2026/12/16/niger-lawyers-urge-eu-ecowas-to-demand-bazoums-release/",
+      "gdelt": {
+        "globalEventId": "1338326733",
+        "eventCode": "1053",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -5,
+        "tone": -0.65,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338328683",
+      "kind": "event",
+      "date": "2026-12-16",
+      "isoDate": "2026-12-16T00:00:00.000Z",
+      "observedAt": "2026-12-16T13:45:00.000Z",
+      "description": "Disapproval — France → Chad near Niamey, Niamey, Niger. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 13.5167,
+      "lng": 2.11667,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "France",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Niamey, Niamey, Niger",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://allafrica.com/stories/202612160388.html",
+      "gdelt": {
+        "globalEventId": "1338328683",
+        "eventCode": "112",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -2.97,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338329090",
+      "kind": "event",
+      "date": "2026-12-16",
+      "isoDate": "2026-12-16T00:00:00.000Z",
+      "observedAt": "2026-12-16T13:45:00.000Z",
+      "description": "Reduced relations — Niger → Government near Niamey, Niamey, Niger. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 13.5167,
+      "lng": 2.11667,
+      "action": "Reduced relations (GDELT 160)",
+      "actor": "Niger",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Reduced relations"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Niamey, Niamey, Niger",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://allafrica.com/stories/202612160388.html",
+      "gdelt": {
+        "globalEventId": "1338329090",
+        "eventCode": "160",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -4,
+        "tone": -2.97,
+        "mentions": 2,
         "sources": 1
       }
     },
@@ -2548,25 +2703,6 @@
         "mentions": 2,
         "sources": 1
       }
-    },
-    {
-      "id": "news-6iytmz",
-      "kind": "news",
-      "date": "2026-12-13",
-      "isoDate": "2026-12-13T15:04:45.000Z",
-      "description": "Relations with Sahel states top agenda at 70th ECOWAS summit (Africanews, 2026-12-13. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Africanews",
-      "axis": "Other",
-      "tags": [
-        "Africanews",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Africanews",
-      "source": "Africanews",
-      "sourceUrl": "http://www.africanews.com/2026/12/13/relations-with-sahel-states-top-agenda-at-70th-ecowas-summit/"
     }
   ]
 }
