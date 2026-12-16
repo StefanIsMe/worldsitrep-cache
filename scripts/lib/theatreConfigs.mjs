@@ -623,6 +623,41 @@ export const THEATRES = {
       { names: ['Shan State'], lat: 21.50, lng: 98.00, label: 'Shan State', level: 'region' },
     ],
   },
+  // Greenland contest (own brief at /brief/greenland/contest; added 2026-12-16
+  // after the site asked for greenland-events/latest.json and got a 404).
+  greenland: {
+    id: 'greenland',
+    dir: 'greenland-events',
+    gdelt: { fips: ['GL'], defaultGeo: 'Greenland' },
+    actorMap: [
+      ['GREENLAND|NUUK|NIELSEN|NAALAKKERSUISUT|INUIT', 'Greenland'],
+      ['DENMARK|DANISH|COPENHAGEN|FREDERIKSEN|RASMUSSEN', 'Denmark'],
+      ['UNITED STATES|U\\.S\\.|WASHINGTON|TRUMP|PENTAGON', 'United States'],
+      ['CHINA|BEIJING', 'China'],
+      ['RUSSIA|RUSSIAN|MOSCOW', 'Russia'],
+    ],
+    rssFeeds: [
+      gnews('gnews-greenland-us', 'greenland', 'Greenland Trump Denmark'),
+      gnews('gnews-greenland-nuuk', 'greenland', 'Greenland Nuuk government'),
+      gnews('gnews-greenland-security', 'greenland', 'Greenland Pituffik military'),
+    ],
+    reliefwebIso3: null,
+    osm: { countryCodes: ['gl'], bbox: [59.0, -74.0, 84.0, -10.0] },
+    gazetteer: [
+      { names: ['Nuuk'], lat: 64.18, lng: -51.72, label: 'Nuuk', level: 'city', capital: true },
+      { names: ['Ilulissat'], lat: 69.22, lng: -51.1, label: 'Ilulissat', level: 'city' },
+      { names: ['Sisimiut'], lat: 66.94, lng: -53.67, label: 'Sisimiut', level: 'city' },
+      { names: ['Kangerlussuaq'], lat: 67.01, lng: -50.69, label: 'Kangerlussuaq', level: 'city' },
+      { names: ['Narsarsuaq'], lat: 61.16, lng: -45.43, label: 'Narsarsuaq', level: 'city' },
+      { names: ['Qaqortoq'], lat: 60.72, lng: -46.04, label: 'Qaqortoq', level: 'city' },
+      { names: ['Aasiaat'], lat: 68.71, lng: -52.87, label: 'Aasiaat', level: 'city' },
+      { names: ['Tasiilaq'], lat: 65.61, lng: -37.64, label: 'Tasiilaq', level: 'city' },
+      { names: ['Narsaq'], lat: 60.91, lng: -46.05, label: 'Narsaq', level: 'city' },
+      { names: ['Upernavik'], lat: 72.79, lng: -56.15, label: 'Upernavik', level: 'city' },
+      { names: ['Pituffik', 'Thule'], lat: 76.53, lng: -68.83, label: 'Pituffik', level: 'city' },
+      { names: ['Greenland'], lat: 72.0, lng: -40.0, label: 'Greenland', level: 'region' },
+    ],
+  },
   france: {
     id: 'france',
     dir: 'france-events',

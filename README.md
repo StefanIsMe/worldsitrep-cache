@@ -191,8 +191,14 @@ the other 10 theatre live-wire feeds (one shared GDELT download per run).
 `.github/workflows/collect-territory.yml` runs daily (04:13 UTC, after the mirror's ~03:00 UTC refresh) for the Ukraine territory snapshot; the watchdog also heals it inline when `territory-daily/latest.json` is older than 30h.
 `.github/workflows/collect-traffic.yml` runs twice hourly (minutes 17, 47).
 `.github/workflows/check-freshness.yml` (watchdog) runs every 30 minutes and
-collects inline for whichever snapshot groups are stale. All run unit tests
-first and commit only meaningful snapshot changes.
+collects inline for whichever snapshot groups are stale, then fails the run
+(red) if a required group is still stale. All run unit tests first and commit
+only meaningful snapshot changes.
+
+`.github/workflows/heartbeat.yml` (added Dec 2026) is the real clock: by then
+GitHub fired this repo's crons only about twice a day, so it dispatches the
+watchdog every 30 minutes from one long job and re-dispatches itself before
+the 6-hour limit. GITHUB_TOKEN can dispatch workflows, so no extra secret.
 
 GitHub treats schedules as best-effort: in September 2026 the hourly jobs
 here were observed running only every 3-6h. Three mitigations keep data

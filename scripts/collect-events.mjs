@@ -24,6 +24,7 @@ export const THEATER_QUERIES = {
   houthis: "Houthis Yemen Red Sea",
   myanmar: "Myanmar civil war",
   france: "France student protests",
+  greenland: "Greenland Denmark United States",
 };
 
 // HDX CKAN package_search terms per theatre (metadata only).
