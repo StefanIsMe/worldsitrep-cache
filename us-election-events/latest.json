@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "us-election",
-  "collectedAt": "2026-12-17T21:14:43.573Z",
+  "collectedAt": "2026-12-17T21:32:21.508Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -41,8 +41,8 @@
       "id": "thehill",
       "url": "https://thehill.com/feed/",
       "status": "ok",
-      "count": 32,
-      "filtered": 18
+      "count": 29,
+      "filtered": 21
     },
     {
       "id": "politico-congress",
@@ -75,16 +75,16 @@
     {
       "id": "gnews-protest",
       "url": "https://news.google.com/rss/search?q=Trump%20protest%20National%20Guard%20deployment&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 49,
-      "filtered": 1
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-protest request failed with HTTP 429"
     },
     {
       "id": "gnews-courts",
       "url": "https://news.google.com/rss/search?q=federal%20judge%20blocks%20executive%20order%20ruling&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "count": 49,
-      "filtered": 1
+      "count": 48,
+      "filtered": 2
     },
     {
       "id": "gnews-midterms",
@@ -104,6 +104,44 @@
   "count": 367,
   "events": [
     {
+      "id": "news-aoxdpf",
+      "kind": "news",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T21:30:46.000Z",
+      "description": "Sen. Cortez-Masto says Commerce Secretary Lutnick failed to enforce U.S. export laws (NPR, 2026-12-17. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "NPR",
+      "axis": "Other",
+      "tags": [
+        "NPR",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "NPR",
+      "source": "NPR",
+      "sourceUrl": "https://www.npr.org/2026/12/17/nx-s1-6080219/sen-cortez-masto-says-commerce-secretary-lutnick-failed-to-enforce-u-s-export-laws"
+    },
+    {
+      "id": "news-rgq03y",
+      "kind": "news",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T21:26:37.000Z",
+      "description": "Congress sends bill boosting national parks funding to Trump&#8217;s desk (The Hill, 2026-12-17. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/policy/energy-environment/6289241-america-the-beautiful-nps-fws-national-parks-funding/"
+    },
+    {
       "id": "news-djojfe",
       "kind": "news",
       "date": "2026-12-17",
@@ -121,6 +159,25 @@
       "locationStr": "The Hill",
       "source": "The Hill",
       "sourceUrl": "https://thehill.com/regulation/court-battles/6289106-five-charged-security-clearance-scheme/"
+    },
+    {
+      "id": "news-19g21og",
+      "kind": "news",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T21:11:17.000Z",
+      "description": "What to expect from the 120th Congress starting in January, led by Democrats (PBS NewsHour, 2026-12-17. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "PBS NewsHour",
+      "axis": "Other",
+      "tags": [
+        "PBS NewsHour",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "PBS NewsHour",
+      "source": "PBS NewsHour",
+      "sourceUrl": "https://www.pbs.org/newshour/politics/what-to-expect-from-the-120th-congress-starting-in-january-led-by-democrats"
     },
     {
       "id": "news-183miu8",
@@ -482,6 +539,29 @@
       "locationStr": "Axios",
       "source": "Axios",
       "sourceUrl": "https://www.axios.com/2026/12/17/trump-veto-override-epstein-house-congress"
+    },
+    {
+      "id": "news-3s8ftw",
+      "kind": "news",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T19:15:28.000Z",
+      "description": "2028 Democratic Presidential Primary: Latest Polls - The New York Times (The New York Times, 2026-12-17. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The New York Times",
+      "axis": "Other",
+      "tags": [
+        "The New York Times",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "New York",
+      "source": "The New York Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSUg2TUVZbERhNXlwUVNleEdVNkg5Q1ZLeGlCdzFtREVyYk5LNTF1b3QyNmFkZ1hRVGttMWM0SGczeXFLRU5OMWFNZHU2eXNtdml4NzRza2Vtd1Q4YWw0aUlvOWdOdTJoalhyWmpPNm1ZOEhaRnVtaGlWclo2U3NleWxBVjJNY29ocHB5ZTJfWQ?oc=5",
+      "lat": 40.71,
+      "lng": -74,
+      "coordsNote": "Headline gazetteer match: \"New York\" (city); verify via source article."
     },
     {
       "id": "news-1vfhqfk",
@@ -3263,25 +3343,6 @@
       "sourceUrl": "https://thehill.com/policy/healthcare/6285646-trump-extends-obamacare-deadline/"
     },
     {
-      "id": "news-1jm9mr5",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T19:39:33.000Z",
-      "description": "US appeals court rejects union lawsuits over Trump order curbing federal worker bargaining - Reuters (Reuters, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Reuters",
-      "axis": "Other",
-      "tags": [
-        "Reuters",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Reuters",
-      "source": "Reuters",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPU3gzQnoyMVdZbzhyckJoSllCRzNEWGNGdDM4STU4ZUhMZF9FbDZ2YXhUWThUaVNqakdIM1pUd0tyR1R5bWl0ei16LUVPWHBEQ2tZM1htYVY1bGdoVVRMT2ZXQlN2UUpIM3B6Y0xQWGduWFlFTVJ6N1hHRjNfVUVJc2FXanBqUjZ4ZW1nNktILTZFbDNjaEktTGFoalg3MHp3cTJFY1JuQXhwbHRxakdtOXVWcExwZXFjUEo0OThpRkNwaGw2VWdaSTJ6VkI?oc=5"
-    },
-    {
       "id": "news-rewoah",
       "kind": "news",
       "date": "2026-12-16",
@@ -5188,27 +5249,23 @@
       "coordsNote": "Headline gazetteer match: \"New York\" (city); verify via source article."
     },
     {
-      "id": "news-3s8ftw",
+      "id": "news-1jm9mr5",
       "kind": "news",
       "date": "2026-12-15",
-      "isoDate": "2026-12-15T21:33:30.000Z",
-      "description": "2028 Democratic Presidential Primary: Latest Polls - The New York Times (The New York Times, 2026-12-15. Headline + link only.)",
+      "isoDate": "2026-12-15T21:31:00.000Z",
+      "description": "US appeals court rejects union lawsuits over Trump order curbing federal worker bargaining - Reuters (Reuters, 2026-12-15. Headline + link only.)",
       "type": "other",
       "action": "News report",
-      "actor": "The New York Times",
+      "actor": "Reuters",
       "axis": "Other",
       "tags": [
-        "The New York Times",
-        "headline",
-        "headline-geocoded"
+        "Reuters",
+        "headline"
       ],
-      "coordsTier": "approximate",
-      "locationStr": "New York",
-      "source": "The New York Times",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSUg2TUVZbERhNXlwUVNleEdVNkg5Q1ZLeGlCdzFtREVyYk5LNTF1b3QyNmFkZ1hRVGttMWM0SGczeXFLRU5OMWFNZHU2eXNtdml4NzRza2Vtd1Q4YWw0aUlvOWdOdTJoalhyWmpPNm1ZOEhaRnVtaGlWclo2U3NleWxBVjJNY29ocHB5ZTJfWQ?oc=5",
-      "lat": 40.71,
-      "lng": -74,
-      "coordsNote": "Headline gazetteer match: \"New York\" (city); verify via source article."
+      "coordsTier": "unplaced",
+      "locationStr": "Reuters",
+      "source": "Reuters",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPU3gzQnoyMVdZbzhyckJoSllCRzNEWGNGdDM4STU4ZUhMZF9FbDZ2YXhUWThUaVNqakdIM1pUd0tyR1R5bWl0ei16LUVPWHBEQ2tZM1htYVY1bGdoVVRMT2ZXQlN2UUpIM3B6Y0xQWGduWFlFTVJ6N1hHRjNfVUVJc2FXanBqUjZ4ZW1nNktILTZFbDNjaEktTGFoalg3MHp3cTJFY1JuQXhwbHRxakdtOXVWcExwZXFjUEo0OThpRkNwaGw2VWdaSTJ6VkI?oc=5"
     },
     {
       "id": "news-1uoc3lr",
@@ -6421,6 +6478,25 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Wa2FQWEl6Q01iTWhxV2M3c1VoTzFnSDR3VEhRTWU3cU5YOUlEckYyTWVORVFGRi1fOUJCZFVSUVR6cmROcjl0MlZnVWxSQmxReGZSTHJDM05pSnF2eFl4Z2o0TUpMUmlUYTJiNg?oc=5"
     },
     {
+      "id": "news-tjg9hp",
+      "kind": "news",
+      "date": "2026-12-15",
+      "isoDate": "2026-12-15T08:00:00.000Z",
+      "description": "2026 U.S. House Election Results - AP News (AP News, 2026-12-15. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "AP News",
+      "axis": "Other",
+      "tags": [
+        "AP News",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "AP News",
+      "source": "AP News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUM0VmeFZ2SjF1RGJlVENLazFvbHZxWjRIYUlNMFlKal9sRW1ySS1UQWo4djh3cWpLcXJLWWFuWXBmdkllMTd2aVRhWF9YZFM5ZGRmN3pxZW5nWERXMjREbTVDeGF2RXRfM3ZTUw?oc=5"
+    },
+    {
       "id": "news-1hcpdk4",
       "kind": "news",
       "date": "2026-12-15",
@@ -7103,82 +7179,6 @@
       "locationStr": "PBS NewsHour",
       "source": "PBS NewsHour",
       "sourceUrl": "https://www.pbs.org/newshour/politics/watch-u-s-and-vietnam-sign-trade-deal-that-ends-nearly-all-tariffs-on-american-goods"
-    },
-    {
-      "id": "news-1nbb8dj",
-      "kind": "news",
-      "date": "2026-12-14",
-      "isoDate": "2026-12-14T21:18:16.000Z",
-      "description": "Preliminary Voter Poll results in Senate races - ABC7 Bay Area (ABC7 Bay Area, 2026-12-14. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "ABC7 Bay Area",
-      "axis": "Other",
-      "tags": [
-        "ABC7 Bay Area",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "ABC7 Bay Area",
-      "source": "ABC7 Bay Area",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAhBVV95cUxPSnZBdWhuVWRidTJIaUVENllDSU52Ymhpb1hxVDdsZTFXRUZNTFl6T2tFc1E2cVN0cXhuRlNWNHAxTmRacGRQMTVFSjhfekF3RVZnaFFxQm9VNzNGRFNlVkNWUEdyR2NZVG5icTY3eS1vOVVSUVFMekJoR1RJVHEzOENYNDlvVjdSSGduOHdyZnZGZW9IdmczTmotVDFsRzQ0MnRsSFdmZVp0V1RzOWdLTmdEX0ttWG80UkRtV2hoMlBKLWhxVXBnZzh4SllyOXVaRDlYSDZVWjZWTmVmempqMDd3dUNIdVVUMk44VVlZbEstX2JBVEVJYXl4VTRJMXI5VlNMN1VIRHpjS21mZzBGWUtHUFlvYUllYjE5eE8zek9jUXNVaDJjZVBkbUZBdFUybHk2SkNxYTJndDlIWmh3SlZkem55ZTJ2RUZ1UzNzUGxYZmttdkoyS080TXUxZjNnaDFoWE1jdEFCdGZXNFVOMjZ2X2laYlYzY0otWWJ1RUZJTVJtVlU0WHFrUVJzZVdSbmpuUkU3VWgtTFBSU1VoQmlrR2xCVWo1bzhJNVFFNEJxWEd3TDZnRUVfako5VXN6NGd1T2twQ1JnS1N3aTBNbGhFMzAtcGkwS0xTUHRhYlpEenZTQzlIS3Y0QXJwVzBIcVphNWhTS21DaTJVTVBrbDByY0VSR0lQWjRqaE5rQm1DVkZENmEzSEc5M29SVHBOaDhyaU9aeGVURmI3RDc1eEY4Ty1kdUU3QV81Y1hJWDB3VUN1ZmdWWmpzTk5fWnhFZ2dXcXBqUDBjdEJFZ09WbTlHX3dMSTJVbmtQcGhDR1BsSlZtVGtDYnU3bW5EWHlWdDFWY0NsenZwRWMtSGNQa3R0UDlvQk9zTWVOaEtjNnVfUmh5UHoyQlh3dDd6TUR2czllQ1F4b2hzMWcyaGl3WW1LNFVGRWxtblBWOUdFQ1lzUXlXUFFJaWdUODBKOUhyV29zeFZLNjVsS1JPV1pzb3h5WFd2a0ZPbmhXU0lwNkZGaWR0aWZybGt5cEVvX1lodFBtNWdRbmtkVURWVnpZTGNiY1dkU1lDUlB4X0UzSHdJWUtkNVo4OGtSZzRmYkJrNUNBeC1Obm9ITWFmR0VON2pyNHgwT2NvN2xjTW1saGRXdVUxczVjNjUtZkpsNEFZbGtMdi1rVDNKS0oxekJxQmlSMHdfZW1IaEZJbWFfRjZLZWx3QWxScXVlbzllOG9FTVZ3d1V4SWJQdzhRNXVBYjN4cEpLcnpWQjZvbGw5MHhjQWloSTlQby1Xclo2Y3JaX3lOMVJlaVFOeUp1TlVWMHNEdm95T1FRUGZJM18wNVI2Q1l3TDc5ZDV6ZkRkYlVfMjJaTXpPTTlpZTFQa0pvMFJtMG9SSl93Yzc1U1dUcVV2LUYtX3Z6SkVnRnRrd3lleVpCdms3NUcyZW0zRjlHYQ?oc=5"
-    },
-    {
-      "id": "news-dvygzk",
-      "kind": "news",
-      "date": "2026-12-14",
-      "isoDate": "2026-12-14T21:15:41.000Z",
-      "description": "Oversight Democrats demand full investigation into Epstein network after new report (The Hill, 2026-12-14. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/homenews/house/6279782-house-oversight-epstein-network-probe/"
-    },
-    {
-      "id": "news-1in4ru4",
-      "kind": "news",
-      "date": "2026-12-14",
-      "isoDate": "2026-12-14T21:15:23.000Z",
-      "description": "Trump seeks oil deal with China (The Hill, 2026-12-14. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/policy/energy-environment/6279833-trump-g20-china-oil-deal-xi-jinping-florida/"
-    },
-    {
-      "id": "news-gc3q7y",
-      "kind": "news",
-      "date": "2026-12-14",
-      "isoDate": "2026-12-14T21:15:23.000Z",
-      "description": "Federal judge halts prosecution of Comey on leak charges, citing statute of limitations (The Hill, 2026-12-14. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/homenews/6279817-comey-prosecution-attempt-leaks-statute-limitations/"
     }
   ]
 }

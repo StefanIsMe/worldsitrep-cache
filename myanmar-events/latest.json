@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "myanmar",
-  "collectedAt": "2026-12-17T21:14:43.573Z",
+  "collectedAt": "2026-12-17T21:32:21.508Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 7
+      "count": 10
     },
     {
       "id": "irrawaddy",
@@ -19,9 +19,9 @@
     {
       "id": "myanmar-now",
       "url": "https://myanmar-now.org/en/feed/",
-      "status": "ok",
-      "count": 10,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS myanmar-now request failed with HTTP 403"
     },
     {
       "id": "dvb",
@@ -66,7 +66,7 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 172,
+  "count": 173,
   "events": [
     {
       "id": "news-1cnphor",
@@ -1383,6 +1383,108 @@
         "goldstein": -2,
         "tone": -8.03,
         "mentions": 6,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338584728",
+      "kind": "event",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T00:00:00.000Z",
+      "observedAt": "2026-12-17T21:15:00.000Z",
+      "description": "Fight — Bangladesh → Myanmar near Arakan, Yangon, Myanmar. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 16.7769,
+      "lng": 96.1911,
+      "action": "Fight (GDELT 192)",
+      "actor": "Bangladesh",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Arakan, Yangon, Myanmar",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.thedailystar.net/slow-reads/geopolitical-insights/news/the-quiet-frontier-myanmar-and-the-making-bangladesh-1971-4363461",
+      "gdelt": {
+        "globalEventId": "1338584728",
+        "eventCode": "192",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -9.5,
+        "tone": -3.27,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338584734",
+      "kind": "event",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T00:00:00.000Z",
+      "observedAt": "2026-12-17T21:15:00.000Z",
+      "description": "Fight — Buddhist → Myanmar near Arakan, Yangon, Myanmar. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 16.7769,
+      "lng": 96.1911,
+      "action": "Fight (GDELT 192)",
+      "actor": "Buddhist",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Arakan, Yangon, Myanmar",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.thedailystar.net/slow-reads/geopolitical-insights/news/the-quiet-frontier-myanmar-and-the-making-bangladesh-1971-4363461",
+      "gdelt": {
+        "globalEventId": "1338584734",
+        "eventCode": "192",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -9.5,
+        "tone": -3.27,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338585579",
+      "kind": "event",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T00:00:00.000Z",
+      "observedAt": "2026-12-17T21:15:00.000Z",
+      "description": "Fight — Myanmar → Unspecified near Arakan, Yangon, Myanmar. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 16.7769,
+      "lng": 96.1911,
+      "action": "Fight (GDELT 192)",
+      "actor": "Myanmar",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Arakan, Yangon, Myanmar",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.thedailystar.net/slow-reads/geopolitical-insights/news/the-quiet-frontier-myanmar-and-the-making-bangladesh-1971-4363461",
+      "gdelt": {
+        "globalEventId": "1338585579",
+        "eventCode": "192",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -9.5,
+        "tone": -3.27,
+        "mentions": 1,
         "sources": 1
       }
     },
@@ -3959,44 +4061,6 @@
       "lat": 23.41283,
       "lng": 95.8354,
       "coordsNote": "OSM geocode: matched \"Zin\" → Zin, Kanbalu Township, Kanbalu District; © OpenStreetMap contributors."
-    },
-    {
-      "id": "news-nzsh2b",
-      "kind": "news",
-      "date": "2026-12-14",
-      "isoDate": "2026-12-14T21:19:08.000Z",
-      "description": "Report says Myanmar, Nigeria rank highest in 2026 conflict index - Yahoo (Yahoo, 2026-12-14. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yahoo",
-      "axis": "Other",
-      "tags": [
-        "Yahoo",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Yahoo",
-      "source": "Yahoo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTEg3WDFXMER4dDQxNk02WWVhcFpqQ2haUVNLd3dkbVBBaEZTV3Ftb0Fyalhsb3VjNFlJdllySXpfM3JjZ2UzRldtVVM4ZXpqbUFEN0E1OWlHZ1Fzb3ZBMnl0UFFCSG1iRHo3ekhJOUF5NHdCOEdCdk9fQTdGSzRwR3BQYXlPRFo5TVZoWlE5YnJQUnc?oc=5"
-    },
-    {
-      "id": "news-u5ls61",
-      "kind": "news",
-      "date": "2026-12-14",
-      "isoDate": "2026-12-14T21:19:08.000Z",
-      "description": "Report says Myanmar, Nigeria rank highest in 2026 conflict index - upi (upi, 2026-12-14. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "upi",
-      "axis": "Other",
-      "tags": [
-        "upi",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "upi",
-      "source": "upi",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONHBHOEl2OThmRExDalFvQVJCRzViWmI1Znp2d2thcnBrdHZ0NjdfcEtrUElKNUtoaDJCRXdiODNnbTc1RmNxbnZldUlTRHhQUl9nOXZVTE80N01qVk5Bc0RLQTZsMG5VYnBpdVU2QU91aEdycUROY2RNclpFSUxfWjBsWHdScVVXTFBEdTBwRDI1V2Z0NTJNWEZxYndGdlJFbjI0YWdRMW9vQVlHSnNpanUxa2NNUWcyb014VFFNWHIyTGPSAcgBQVVfeXFMTVZMaF9VVXcyU2lFYUl2clB6b1BDdHQ2bURodnFwbFdNd0hCYnJWSXhtRzNacUd1bVlnanhxTnp3UndiT01VLUUyODhHNjRJZS1JQXVmUk1KeGRtdEg2QXI2d2VGVVB1cDVTVmt2a2RSc2dOeG9hRFZqUktkalMwSXVKUDBmaEJoamstU2o3WnJnMVpQUzU3RVNQa3pLQ21wRl9XREFRWUx0VV85cm1ESjJoenoySkVpbXpCR1ZvekRtaXBiU3RteUo?oc=5"
     }
   ]
 }
