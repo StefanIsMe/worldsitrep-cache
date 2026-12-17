@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "us-election",
-  "collectedAt": "2026-12-17T15:59:23.527Z",
+  "collectedAt": "2026-12-17T16:58:52.853Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -33,9 +33,9 @@
     {
       "id": "gnews-policy",
       "url": "https://news.google.com/rss/search?q=Trump%20tariffs%20executive%20order&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-policy request failed with HTTP 429"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "thehill",
@@ -75,9 +75,9 @@
     {
       "id": "gnews-protest",
       "url": "https://news.google.com/rss/search?q=Trump%20protest%20National%20Guard%20deployment&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-protest request failed with HTTP 429"
     },
     {
       "id": "gnews-courts",
@@ -101,13 +101,127 @@
       "note": "no single-country filter for this theatre"
     }
   ],
-  "count": 349,
+  "count": 352,
   "events": [
+    {
+      "id": "news-77dqqf",
+      "kind": "news",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T16:49:00.000Z",
+      "description": "Live updates: House overrides Trump veto on Epstein bill; Lutnick clashes with Senate Republicans, Democrats (The Hill, 2026-12-17. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/homenews/administration/6286684-live-updates-lutnick-senate-banking-trump-epstein-veto/"
+    },
+    {
+      "id": "news-164gj3j",
+      "kind": "news",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T16:40:33.000Z",
+      "description": "Why Trump said he vetoed the Epstein files bill (Axios, 2026-12-17. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Axios",
+      "axis": "Other",
+      "tags": [
+        "Axios",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Axios",
+      "source": "Axios",
+      "sourceUrl": "https://www.axios.com/2026/12/17/trump-epstein-veto-statement"
+    },
+    {
+      "id": "news-28igeh",
+      "kind": "news",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T16:27:25.000Z",
+      "description": "Trump says Amazon, Microsoft will sign AI accord (The Hill, 2026-12-17. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/policy/technology/6287907-amazon-microsoft-sign-white-house-ai-accord/"
+    },
+    {
+      "id": "news-1m1dsgw",
+      "kind": "news",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T16:18:00.000Z",
+      "description": "Republicans Divided on Carrying Trump’s Legacy Into 2028 - Newsweek (Newsweek, 2026-12-17. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Newsweek",
+      "axis": "Other",
+      "tags": [
+        "Newsweek",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Newsweek",
+      "source": "Newsweek",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxON0xNcTRoR2NlZjdFenkweXRKYkVoeWJDTnlhS2JXUG4xbkhNZElIYjJKZU1mUmFlejlEZE40ZlFNQmE4R252SWZuZ2FUV2NaeFEwUi1IZXR6TEdTRlE1Q0N0RWEtMWJ2djZDS09rRVpwdU1qNmdCTGtDOHctRzJQWkZjWmk?oc=5"
+    },
+    {
+      "id": "news-df7ze",
+      "kind": "news",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T16:14:16.000Z",
+      "description": "When did a GOP Congress last override a Republican president’s veto? (The Hill, 2026-12-17. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/homenews/administration/6287731-gop-congress-veto-override-republican-president/"
+    },
+    {
+      "id": "news-17jb641",
+      "kind": "news",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T16:13:05.000Z",
+      "description": "House votes overwhelmingly to override Trump's Epstein transparency bill veto. Senate comes next (PBS NewsHour, 2026-12-17. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "PBS NewsHour",
+      "axis": "Other",
+      "tags": [
+        "PBS NewsHour",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "PBS NewsHour",
+      "source": "PBS NewsHour",
+      "sourceUrl": "https://www.pbs.org/newshour/politics/house-votes-overwhelmingly-to-override-trumps-epstein-transparency-bill-veto-senate-comes-next"
+    },
     {
       "id": "news-6x3gn0",
       "kind": "news",
       "date": "2026-12-17",
-      "isoDate": "2026-12-17T15:49:22.000Z",
+      "isoDate": "2026-12-17T16:08:29.000Z",
       "description": "Trump's Epstein veto overridden by House (Axios, 2026-12-17. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -121,6 +235,63 @@
       "locationStr": "Axios",
       "source": "Axios",
       "sourceUrl": "https://www.axios.com/2026/12/17/trump-veto-override-epstein-house-congress"
+    },
+    {
+      "id": "news-1fixs5j",
+      "kind": "news",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T16:08:21.000Z",
+      "description": "Epstein survivor reacts to Trump's veto of Epstein transparency legislation (NPR, 2026-12-17. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "NPR",
+      "axis": "Other",
+      "tags": [
+        "NPR",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "NPR",
+      "source": "NPR",
+      "sourceUrl": "https://www.npr.org/2026/12/17/nx-s1-6082670/epstein-survivor-reacts-to-trumps-veto-of-epstein-transparency-legislation"
+    },
+    {
+      "id": "news-bkgnvg",
+      "kind": "news",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T16:03:38.000Z",
+      "description": "Senate Banking panel seeks testimony from Nvidia executives, Commerce official (The Hill, 2026-12-17. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/policy/technology/6287582-senate-requests-nvidia-testimony/"
+    },
+    {
+      "id": "news-vf5raw",
+      "kind": "news",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T15:59:59.000Z",
+      "description": "Read Trump's full statement on vetoing the 2nd Epstein files release bill (PBS NewsHour, 2026-12-17. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "PBS NewsHour",
+      "axis": "Other",
+      "tags": [
+        "PBS NewsHour",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "PBS NewsHour",
+      "source": "PBS NewsHour",
+      "sourceUrl": "https://www.pbs.org/newshour/politics/read-trumps-full-statement-on-vetoing-the-2nd-epstein-files-release-bill"
     },
     {
       "id": "news-1wzust6",
@@ -142,25 +313,6 @@
       "sourceUrl": "https://thehill.com/homenews/house/6287646-house-overrides-trump-veto-epstein-files-bill/"
     },
     {
-      "id": "news-77dqqf",
-      "kind": "news",
-      "date": "2026-12-17",
-      "isoDate": "2026-12-17T15:48:00.000Z",
-      "description": "Live updates: House overrides Trump veto on Epstein bill; Lutnick expects Alice Huang indictment &#8216;soon&#8217; (The Hill, 2026-12-17. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/homenews/administration/6286684-live-updates-lutnick-senate-banking-trump-epstein-veto/"
-    },
-    {
       "id": "news-1ypwhzl",
       "kind": "news",
       "date": "2026-12-17",
@@ -178,25 +330,6 @@
       "locationStr": "The Hill",
       "source": "The Hill",
       "sourceUrl": "https://thehill.com/homenews/campaign/data-nerds/6287674-democrats-see-favorability-rising-post-midterms-live-discussion/"
-    },
-    {
-      "id": "news-164gj3j",
-      "kind": "news",
-      "date": "2026-12-17",
-      "isoDate": "2026-12-17T15:36:18.000Z",
-      "description": "Why Trump said he vetoed the Epstein files bill (Axios, 2026-12-17. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Axios",
-      "axis": "Other",
-      "tags": [
-        "Axios",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Axios",
-      "source": "Axios",
-      "sourceUrl": "https://www.axios.com/2026/12/17/trump-epstein-veto-statement"
     },
     {
       "id": "news-i1anxi",
@@ -564,7 +697,7 @@
       "kind": "news",
       "date": "2026-12-17",
       "isoDate": "2026-12-17T13:55:15.000Z",
-      "description": "Watch live: House seeks to override Trump&#8217;s veto on second Epstein files bill (The Hill, 2026-12-17. Headline + link only.)",
+      "description": "Watch: House seeks to override Trump&#8217;s veto on second Epstein files bill (The Hill, 2026-12-17. Headline + link only.)",
       "type": "other",
       "action": "News report",
       "actor": "The Hill",
@@ -6725,82 +6858,6 @@
       "locationStr": "Mississippi Free Press",
       "source": "Mississippi Free Press",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOWdXbkZiVnhNUkNRMVc1bWR3QzNUeTV6OHZPTWZ1SjFiRGtLdGs0VHpkSUxCV3FyV0E4R2dyanB4UDFSSmF5eTFFYzFTYnFWS1NaNEM4WTY4N01kZ1RNTk14U2xpZG5WVkFyTU5zc3ZIbk5EX2dJY3lIRXo0NmhSWHV3TE9Bb2xQN1ZlR3UxNENJcnB2NTI3TlQtbEF6cW54a2E2RlRsdjJQRGRIQ21oRVlCeVZHT21uLVNtN0otaERJd0toUlpjbUxR?oc=5"
-    },
-    {
-      "id": "news-l0d5ir",
-      "kind": "news",
-      "date": "2026-12-14",
-      "isoDate": "2026-12-14T16:54:29.000Z",
-      "description": "Supreme Court allows laws in 2 states requiring Ten Commandments in public schools (PBS NewsHour, 2026-12-14. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "PBS NewsHour",
-      "axis": "Other",
-      "tags": [
-        "PBS NewsHour",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "PBS NewsHour",
-      "source": "PBS NewsHour",
-      "sourceUrl": "https://www.pbs.org/newshour/nation/supreme-court-allows-laws-in-2-states-requiring-ten-commandments-in-public-schools"
-    },
-    {
-      "id": "news-1qgs6m7",
-      "kind": "news",
-      "date": "2026-12-14",
-      "isoDate": "2026-12-14T16:51:00.000Z",
-      "description": "Judge Shuts Down Trump’s Prized Golf Course Revamp Until He Follows the Law - Talking Points Memo (Talking Points Memo, 2026-12-14. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Talking Points Memo",
-      "axis": "Other",
-      "tags": [
-        "Talking Points Memo",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Talking Points Memo",
-      "source": "Talking Points Memo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVnNNN0FqNmdJb0pJeHdweExaTmVzYmxYcWNNb0thVFBKUjVJOERWTTNsQXZrc24wQl9HQ0k2dHpuU2djX3g0Zks5aEx2V1ZBUXpuQ2dCcGdDT0dYdmdyc3g2dGVUQmxZeHlpaEtsa3d5bndOdVZRR25OcGNsSndIUk5wNEFZMjF5RUhfQUVIaVFwdko3STRUSHo3d1FMekxNVDM1enIyYWhpOVVuSHY1Q3J6X0J6Y0tv?oc=5"
-    },
-    {
-      "id": "news-yta3ic",
-      "kind": "news",
-      "date": "2026-12-14",
-      "isoDate": "2026-12-14T16:27:56.000Z",
-      "description": "Supreme Court lets Louisiana, Texas mandate Ten Commandments in public schools (Axios, 2026-12-14. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Axios",
-      "axis": "Other",
-      "tags": [
-        "Axios",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Axios",
-      "source": "Axios",
-      "sourceUrl": "https://www.axios.com/local/new-orleans/2026/12/14/supreme-court-ten-commandments-schools-texas-louisiana"
-    },
-    {
-      "id": "news-vge5jn",
-      "kind": "news",
-      "date": "2026-12-14",
-      "isoDate": "2026-12-14T16:15:09.000Z",
-      "description": "White House says there is no active criminal investigation of Federal Reserve governor Lisa Cook (PBS NewsHour, 2026-12-14. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "PBS NewsHour",
-      "axis": "Other",
-      "tags": [
-        "PBS NewsHour",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "PBS NewsHour",
-      "source": "PBS NewsHour",
-      "sourceUrl": "https://www.pbs.org/newshour/politics/white-house-says-there-is-no-active-criminal-investigation-of-federal-reserve-governor-lisa-cook"
     }
   ]
 }

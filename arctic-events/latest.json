@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "arctic",
-  "collectedAt": "2026-12-17T15:59:23.527Z",
+  "collectedAt": "2026-12-17T16:58:52.853Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 5
+      "count": 13
     },
     {
       "id": "rci-arctic",
@@ -19,9 +19,9 @@
     {
       "id": "gnews-arctic",
       "url": "https://news.google.com/rss/search?q=Arctic%20Greenland&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-arctic request failed with HTTP 429"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "guardian-arctic",
@@ -40,9 +40,9 @@
     {
       "id": "cryopolitics",
       "url": "https://www.cryopolitics.com/feed/",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS cryopolitics request failed: fetch failed"
+      "status": "ok",
+      "count": 3,
+      "filtered": 0
     },
     {
       "id": "gnews-svalbard",
@@ -54,16 +54,16 @@
     {
       "id": "gnews-greenland",
       "url": "https://news.google.com/rss/search?q=Greenland%20Nuuk%20Arctic%20military&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 48,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-greenland request failed with HTTP 429"
     },
     {
       "id": "gnews-nsr",
       "url": "https://news.google.com/rss/search?q=Northern%20Sea%20Route%20Russia%20Arctic&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-nsr request failed with HTTP 429"
     },
     {
       "id": "reliefweb",
@@ -73,8 +73,31 @@
       "note": "no single-country filter for this theatre"
     }
   ],
-  "count": 359,
+  "count": 368,
   "events": [
+    {
+      "id": "news-1hi3fcw",
+      "kind": "news",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T16:28:01.000Z",
+      "description": "Let Trump believe he got Greenland, professor says - Arctic Today (Arctic Today, 2026-12-17. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Arctic Today",
+      "axis": "Other",
+      "tags": [
+        "Arctic Today",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Greenland",
+      "source": "Arctic Today",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRXNXT0FmUWN3Q191a1ljc3pWUnFGQllFWG15OVBfR18tNnF3V0lMeklRWWR2ZTVDRXhVRWE4YkZjM29tY3dpX2doRHdjLVF3MjVrWUxhZm1WTXZVdTZva2FHS2FESS11ZjFRZThhSGtzenF0UWtVSE1hV3pncGxWTVE5RTE?oc=5",
+      "lat": 72,
+      "lng": -40,
+      "coordsNote": "Headline gazetteer match: \"Greenland\" (region); verify via source article."
+    },
     {
       "id": "news-1phmecq",
       "kind": "news",
@@ -2268,6 +2291,278 @@
         "goldstein": -2,
         "tone": 1.56,
         "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338536542",
+      "kind": "event",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T00:00:00.000Z",
+      "observedAt": "2026-12-17T15:45:00.000Z",
+      "description": "Disapproval — University → Unspecified near Yrttiaho, Northern Ostrobothnia, Finland. Machine-coded by GDELT 2.1 (6 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 64.3667,
+      "lng": 26.3333,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "University",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Yrttiaho, Northern Ostrobothnia, Finland",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.techtimes.com/articles/332639/20261216/finland-surveillance-law-vote-clears-way-home-eavesdropping-wiretaps-without-suspicion.htm",
+      "gdelt": {
+        "globalEventId": "1338536542",
+        "eventCode": "112",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -2.67,
+        "mentions": 6,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338536545",
+      "kind": "event",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T00:00:00.000Z",
+      "observedAt": "2026-12-17T15:45:00.000Z",
+      "description": "Disapproval — University → Finland near Yrttiaho, Northern Ostrobothnia, Finland. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 64.3667,
+      "lng": 26.3333,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "University",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Yrttiaho, Northern Ostrobothnia, Finland",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.techtimes.com/articles/332639/20261216/finland-surveillance-law-vote-clears-way-home-eavesdropping-wiretaps-without-suspicion.htm",
+      "gdelt": {
+        "globalEventId": "1338536545",
+        "eventCode": "112",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -2.67,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338536546",
+      "kind": "event",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T00:00:00.000Z",
+      "observedAt": "2026-12-17T15:45:00.000Z",
+      "description": "Disapproval — University → Finland near Yrttiaho, Northern Ostrobothnia, Finland. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 64.3667,
+      "lng": 26.3333,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "University",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Yrttiaho, Northern Ostrobothnia, Finland",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.techtimes.com/articles/332639/20261216/finland-surveillance-law-vote-clears-way-home-eavesdropping-wiretaps-without-suspicion.htm",
+      "gdelt": {
+        "globalEventId": "1338536546",
+        "eventCode": "112",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -2.67,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338536572",
+      "kind": "event",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T00:00:00.000Z",
+      "observedAt": "2026-12-17T15:45:00.000Z",
+      "description": "Disapproval — Finland → Russia near Yrttiaho, Northern Ostrobothnia, Finland. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 64.3667,
+      "lng": 26.3333,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "Finland",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Yrttiaho, Northern Ostrobothnia, Finland",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.techtimes.com/articles/332639/20261216/finland-surveillance-law-vote-clears-way-home-eavesdropping-wiretaps-without-suspicion.htm",
+      "gdelt": {
+        "globalEventId": "1338536572",
+        "eventCode": "112",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -2.67,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338537002",
+      "kind": "event",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T00:00:00.000Z",
+      "observedAt": "2026-12-17T15:45:00.000Z",
+      "description": "Disapproval — Border Guard → Intelligence near Yrttiaho, Northern Ostrobothnia, Finland. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 64.3667,
+      "lng": 26.3333,
+      "action": "Disapproval (GDELT 110)",
+      "actor": "Border Guard",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Yrttiaho, Northern Ostrobothnia, Finland",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.techtimes.com/articles/332639/20261216/finland-surveillance-law-vote-clears-way-home-eavesdropping-wiretaps-without-suspicion.htm",
+      "gdelt": {
+        "globalEventId": "1338537002",
+        "eventCode": "110",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -2.67,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338539709",
+      "kind": "event",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T00:00:00.000Z",
+      "observedAt": "2026-12-17T16:00:00.000Z",
+      "description": "Fight — Microsoft → Government near Finland. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 64,
+      "lng": 26,
+      "action": "Fight (GDELT 190)",
+      "actor": "Microsoft",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Finland",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.theepochtimes.com/us/justice-department-confirms-legacy-system-hacked-using-ai-6137910",
+      "gdelt": {
+        "globalEventId": "1338539709",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -6.03,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338542141",
+      "kind": "event",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T00:00:00.000Z",
+      "observedAt": "2026-12-17T16:15:00.000Z",
+      "description": "Threat — Military → Unspecified near Whitehall, Orkney Islands, United Kingdom. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 59.15,
+      "lng": -2.61667,
+      "action": "Threat (GDELT 1384)",
+      "actor": "Military",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Whitehall, Orkney Islands, United Kingdom",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.ibtimes.co.uk/lord-dannatt-backs-prince-harry-police-protection-1839430",
+      "gdelt": {
+        "globalEventId": "1338542141",
+        "eventCode": "1384",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -7,
+        "tone": -1.48,
+        "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338544183",
+      "kind": "event",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T00:00:00.000Z",
+      "observedAt": "2026-12-17T16:30:00.000Z",
+      "description": "Disapproval — Britain → Russia near Finland. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 64,
+      "lng": 26,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "Britain",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Finland",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.almontasaf.net/news155501.html",
+      "gdelt": {
+        "globalEventId": "1338544183",
+        "eventCode": "112",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -8.81,
+        "mentions": 1,
         "sources": 1
       }
     },
