@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "myanmar",
-  "collectedAt": "2026-12-17T21:32:21.508Z",
+  "collectedAt": "2026-12-17T22:44:58.526Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 10
+      "count": 11
     },
     {
       "id": "irrawaddy",
@@ -19,9 +19,9 @@
     {
       "id": "myanmar-now",
       "url": "https://myanmar-now.org/en/feed/",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS myanmar-now request failed with HTTP 403"
+      "status": "ok",
+      "count": 10,
+      "filtered": 0
     },
     {
       "id": "dvb",
@@ -1485,6 +1485,40 @@
         "goldstein": -9.5,
         "tone": -3.27,
         "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338590172",
+      "kind": "event",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T00:00:00.000Z",
+      "observedAt": "2026-12-17T22:00:00.000Z",
+      "description": "Coercion — Burmese → Unspecified near Myanmar. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 22,
+      "lng": 98,
+      "action": "Coercion (GDELT 172)",
+      "actor": "Burmese",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Myanmar",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.switsalone.com/from-braids-to-wigs-affordable-salons-to-get-your-hair-done-in-freetown/",
+      "gdelt": {
+        "globalEventId": "1338590172",
+        "eventCode": "172",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": 5.46,
+        "mentions": 8,
         "sources": 1
       }
     },
@@ -4038,29 +4072,6 @@
       "locationStr": "DVB English",
       "source": "DVB English",
       "sourceUrl": "https://english.dvb.no/i-am-a-rohingya-doctor-who-had-nothing-to-offer-refugees-in-bangladesh/"
-    },
-    {
-      "id": "news-hm3f9z",
-      "kind": "news",
-      "date": "2026-12-14",
-      "isoDate": "2026-12-14T22:38:23.000Z",
-      "description": "Who is Min Zin? The other American held in China whose wife hopes Trump raises his case with Xi - Nacionale (Nacionale, 2026-12-14. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Nacionale",
-      "axis": "Other",
-      "tags": [
-        "Nacionale",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Zin",
-      "source": "Nacionale",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRjFMc1VsdENIcE5vMDhOSDJVenM0bEtrOFM2QWE5N2VFS3RZYXZ1SVF4REhqbUhtdFZ2QWhEa0Vra0VqVFBBeWZ5NmRQM0RFUmVZNTB3aDRENVdURlBzOXRSZGVrSnFpWkJldnFCdW02S1FQb0ZoU3hkMmdkZy1tdW1wd21pWTYxbTF1S2ZnX3hIRDBySjdvTTN4NlR2QQ?oc=5",
-      "lat": 23.41283,
-      "lng": 95.8354,
-      "coordsNote": "OSM geocode: matched \"Zin\" → Zin, Kanbalu Township, Kanbalu District; © OpenStreetMap contributors."
     }
   ]
 }

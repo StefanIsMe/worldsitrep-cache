@@ -1,34 +1,34 @@
 {
   "schemaVersion": 1,
   "theatre": "sahel",
-  "collectedAt": "2026-12-17T21:32:21.508Z",
+  "collectedAt": "2026-12-17T22:44:58.526Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 17
+      "count": 18
     },
     {
       "id": "aa-mali",
       "url": "https://allafrica.com/tools/headlines/rdf/mali/headlines.rdf",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS aa-mali request failed: fetch failed"
+      "status": "ok",
+      "count": 2,
+      "filtered": 6
     },
     {
       "id": "aa-burkina",
       "url": "https://allafrica.com/tools/headlines/rdf/burkinafaso/headlines.rdf",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS aa-burkina request failed: fetch failed"
+      "status": "ok",
+      "count": 3,
+      "filtered": 2
     },
     {
       "id": "aa-niger",
       "url": "https://allafrica.com/tools/headlines/rdf/niger/headlines.rdf",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS aa-niger request failed: fetch failed"
+      "status": "ok",
+      "count": 3,
+      "filtered": 4
     },
     {
       "id": "gnews-sahel",
@@ -101,7 +101,7 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 161,
+  "count": 162,
   "events": [
     {
       "id": "news-1m3wk66",
@@ -2488,6 +2488,40 @@
         "goldstein": -9,
         "tone": -0.68,
         "mentions": 16,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338592411",
+      "kind": "event",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T00:00:00.000Z",
+      "observedAt": "2026-12-17T22:15:00.000Z",
+      "description": "Fight — Mali → Military near Bamako, Bamako, Mali. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 12.65,
+      "lng": -8,
+      "action": "Fight (GDELT 190)",
+      "actor": "Mali",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Bamako, Bamako, Mali",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://diplomat.so/articles/1648/JNIM-Claims-Strike-on-Russian-and-Malian-Forces-in-Gao",
+      "gdelt": {
+        "globalEventId": "1338592411",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -6.33,
+        "mentions": 1,
         "sources": 1
       }
     },
