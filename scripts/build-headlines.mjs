@@ -70,7 +70,19 @@ export function titleFromDescription(description) {
   const raw = decodeEntities(description).replace(/\s+/g, " ").trim();
   const stripped = raw.replace(/\s*\([^()]*\d{4}-\d{2}-\d{2}\.\s*Headline \+ link only\.\)\s*$/i, "").trim();
   // Google News titles carry a trailing " - Outlet"; the outlet is already in `source`.
-  return stripped.replace(/\s+-\s+[^-]{2,60}$/, "").trim();
+  // Some feeds repeat their section too ("… - War on Gaza - War on Gaza"):
+  // collapse repeated trailing segments first.
+  return dropRepeatedSuffix(dropRepeatedSuffix(stripped).replace(/\s+-\s+[^-]{2,60}$/, "").trim());
+}
+
+/** "Title - Section - Section" -> "Title - Section" (any number of repeats). */
+export function dropRepeatedSuffix(text) {
+  let s = String(text || "");
+  for (;;) {
+    const m = s.match(/^(.*?)(\s+[-–—|]\s+[^-–—|]{1,60})\2$/);
+    if (!m) return s;
+    s = m[1] + m[2];
+  }
 }
 
 export function relevanceScore(title) {
