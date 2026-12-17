@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "sahel",
-  "collectedAt": "2026-12-17T19:44:37.450Z",
+  "collectedAt": "2026-12-17T21:14:43.573Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 14
+      "count": 17
     },
     {
       "id": "aa-mali",
@@ -75,9 +75,9 @@
     {
       "id": "gnews-jnim",
       "url": "https://news.google.com/rss/search?q=Mali%20Bamako%20JNIM%20attack&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-jnim request failed with HTTP 429"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "gnews-burkina",
@@ -101,7 +101,7 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 158,
+  "count": 160,
   "events": [
     {
       "id": "news-1i0h8cv",
@@ -2367,6 +2367,108 @@
         "goldstein": -5,
         "tone": -5.73,
         "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338576924",
+      "kind": "event",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T00:00:00.000Z",
+      "observedAt": "2026-12-17T20:15:00.000Z",
+      "description": "Disapproval — China → Terrorist near Bougouni, Sikasso, Mali. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 11.417,
+      "lng": -7.47899,
+      "action": "Disapproval (GDELT 1124)",
+      "actor": "China",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Bougouni, Sikasso, Mali",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.winnipegfreepress.com/world/2026/12/17/malian-army-says-it-rescued-18-chinese-mining-workers-abducted-by-armed-group",
+      "gdelt": {
+        "globalEventId": "1338576924",
+        "eventCode": "1124",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -0.68,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338577520",
+      "kind": "event",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T00:00:00.000Z",
+      "observedAt": "2026-12-17T20:15:00.000Z",
+      "description": "Assault — Mali → Armed Group near Zamana, Mali (general), Mali. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "strike",
+      "lat": 10.9333,
+      "lng": -8.11667,
+      "action": "Assault (GDELT 181)",
+      "actor": "Mali",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Assault"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Zamana, Mali (general), Mali",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.winnipegfreepress.com/world/2026/12/17/malian-army-says-it-rescued-18-chinese-mining-workers-abducted-by-armed-group",
+      "gdelt": {
+        "globalEventId": "1338577520",
+        "eventCode": "181",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -9,
+        "tone": -0.68,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338577525",
+      "kind": "event",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T00:00:00.000Z",
+      "observedAt": "2026-12-17T20:15:00.000Z",
+      "description": "Assault — Mali → Mali near Bamako, Bamako, Mali. Machine-coded by GDELT 2.1 (16 mentions, 1 source); open the source article for details.",
+      "type": "strike",
+      "lat": 12.65,
+      "lng": -8,
+      "action": "Assault (GDELT 181)",
+      "actor": "Mali",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Assault"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Bamako, Bamako, Mali",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.winnipegfreepress.com/world/2026/12/17/malian-army-says-it-rescued-18-chinese-mining-workers-abducted-by-armed-group",
+      "gdelt": {
+        "globalEventId": "1338577525",
+        "eventCode": "181",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -9,
+        "tone": -0.68,
+        "mentions": 16,
         "sources": 1
       }
     },
@@ -5294,25 +5396,6 @@
       "locationStr": "myMotherLode.com",
       "source": "myMotherLode.com",
       "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaFV0SmdkbEZuVGFXUzNpVTNiNUM4Sm9UbExLdmVnMXJKLW42MVBxdVpnaTFCVHhmRkwxVlVERmtqaDdrZWc0cXlNMjhEd3A4YUxaN2VCYUprTThCdVdwcWNhc3Z2VWU1SzhLUHdhQzFCa1B4UHZ4cDFUQ2ZRR0RuZWFRcnNISjRYWWhCMy1Dal9aMHJlMk9xVzFrY1NEMWxLMC01SS1DRWZabVk0emw1YnZvWUhWc1o5WnBCRVhwYzBWOHNEZExTcDNzMmZIR29rT1V4ZVJWVjXSAd4BQVVfeXFMT0JiU2dCZnBpZ1MtenI4djBWVG5WYTJwTk40S2Z1Uk01U2xINmNvSWw4VXg2S2V2blk1WUI2dVRSWGdJcmtDTHNGb2RRUlhaUVZsN1JPbi1lNndIXzhQZ1NtTWRYclAxbXNPX3ZQU2VQWkliaGZNbnhzVzJ2RnM0WlphQjhRUF9WQU01ZmN0T2g2Wk5rWTM4dDl5SmJoVVZwdGJCd0piZ3ZIcUdXM2k0ZFR4WHpwRE1XQ2FmMWYtaDIwRmFaYkJ0Vk5pZ3F2QzB2dkFGd2RYSW1RZGppZnN3?oc=5"
-    },
-    {
-      "id": "news-14hh3fv",
-      "kind": "news",
-      "date": "2026-12-14",
-      "isoDate": "2026-12-14T20:40:27.000Z",
-      "description": "ECOWAS reaches out to the Alliance of Sahel States [Africanews Today] (Africanews, 2026-12-14. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Africanews",
-      "axis": "Other",
-      "tags": [
-        "Africanews",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Africanews",
-      "source": "Africanews",
-      "sourceUrl": "http://www.africanews.com/2026/12/14/ecowas-reaches-out-to-the-alliance-of-sahel-states-africanews-today/"
     }
   ]
 }
