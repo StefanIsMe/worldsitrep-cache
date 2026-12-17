@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "houthis",
-  "collectedAt": "2026-12-17T14:14:32.246Z",
+  "collectedAt": "2026-12-17T14:31:58.610Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 10
+      "count": 8
     },
     {
       "id": "gcaptain",
@@ -20,8 +20,8 @@
       "id": "bbc-yemen",
       "url": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
       "status": "ok",
-      "count": 5,
-      "filtered": 25
+      "count": 4,
+      "filtered": 24
     },
     {
       "id": "gnews-houthis",
@@ -61,9 +61,9 @@
     {
       "id": "gnews-hodeidah",
       "url": "https://news.google.com/rss/search?q=Hodeidah%20Sanaa%20airstrike%20Houthi&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-hodeidah request failed with HTTP 429"
     },
     {
       "id": "gnews-mandeb",
@@ -80,7 +80,7 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 348,
+  "count": 349,
   "events": [
     {
       "id": "news-12cf48q",
@@ -127,6 +127,25 @@
       "lat": 15.5,
       "lng": 41.5,
       "coordsNote": "Headline gazetteer match: \"Red Sea\" (region); verify via source article."
+    },
+    {
+      "id": "news-e7qxls",
+      "kind": "news",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T12:00:59.000Z",
+      "description": "More tankers hit mines in Hormuz; child casualties in Yemen’s fighting - Al Jazeera (Al Jazeera, 2026-12-17. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Al Jazeera",
+      "axis": "Other",
+      "tags": [
+        "Al Jazeera",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Al Jazeera",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ2tfQWI1OXA5MEd5SnZ0dFY4RHZZUFpEajVGMFJFaDlTbXpGZHgxZG9ZcHB5Skd2cExQbk9oalFUZ21FU3FUcEh4TVA5XzdNU0NqRE1GWVVucjl2RXl1UnIyUWtmbDNPa1E5dDM2X0I4U1dGdHhRdW5acDVHTG9VSEViRFBoWlN6c0ZMelNOMVc2c2FNcUhHb3JNSnd2d25ucjhmcUkteWZDY3k5RndoU18yWF9SUUVLcHhtY2JR?oc=5"
     },
     {
       "id": "news-1iavzzm",

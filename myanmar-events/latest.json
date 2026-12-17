@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "myanmar",
-  "collectedAt": "2026-12-17T14:14:32.246Z",
+  "collectedAt": "2026-12-17T14:31:58.610Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -20,7 +20,7 @@
       "id": "myanmar-now",
       "url": "https://myanmar-now.org/en/feed/",
       "status": "ok",
-      "count": 10,
+      "count": 0,
       "filtered": 0
     },
     {
@@ -47,9 +47,9 @@
     {
       "id": "gnews-war",
       "url": "https://news.google.com/rss/search?q=Myanmar%20civil%20war&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-war request failed with HTTP 429"
     },
     {
       "id": "gnews-rakhine",
@@ -66,8 +66,31 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 166,
+  "count": 167,
   "events": [
+    {
+      "id": "news-1ru3jqk",
+      "kind": "news",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T14:21:43.000Z",
+      "description": "IDPs in Rakhine State urgently need blankets and warm clothes as winter sets in - Burma News International (Burma News International, 2026-12-17. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Burma News International",
+      "axis": "Other",
+      "tags": [
+        "Burma News International",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Rakhine State",
+      "source": "Burma News International",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcDlLQ0ZVbGlOY0xJcnBFSWlkNXhEU2UwQkt1aXNleko4NzZsajlLZEN5Z21RdWhsekNWbG9MSjN0LTdRMkh4Z2RLYmdwdW1OZENWWDdwN2NFWjk1cXp3RmZrWTNGTFZnSEpMcXVIa0NsbEZSUjE0SnZDUlJ0ZFhWeVU3bWN2enRVdUtKWHVOMEdHdjNCMTEyTG4xNllGZDlYZEVvNnoxSQ?oc=5",
+      "lat": 20.5,
+      "lng": 93,
+      "coordsNote": "Headline gazetteer match: \"Rakhine State\" (region); verify via source article."
+    },
     {
       "id": "news-119q4d0",
       "kind": "news",
