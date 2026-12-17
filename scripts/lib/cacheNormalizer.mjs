@@ -11,6 +11,16 @@ export function toProbability(value) {
   return Math.round(Math.min(n, 1) * 1000) / 10;
 }
 
+/** YES price of one rung, 0-1 (outcomePrices[0], else lastTradePrice). */
+function rungPrice(m) {
+  let price = Number(m?.lastTradePrice ?? 0);
+  try {
+    const op = typeof m?.outcomePrices === "string" ? JSON.parse(m.outcomePrices) : m?.outcomePrices;
+    if (Array.isArray(op) && op.length > 0) price = parseFloat(op[0]);
+  } catch { /* keep lastTradePrice */ }
+  return Number.isFinite(price) ? price : 0;
+}
+
 /** Normalize one Polymarket Gamma event envelope for a theatre. */
 export function normalizeGammaEvent(input, theatre) {
   const ev = Array.isArray(input) ? input[0] : input?.events?.[0] || input;
@@ -24,12 +34,15 @@ export function normalizeGammaEvent(input, theatre) {
   const now = Date.now();
   const unexpired = open.filter((r) => !r.endDate || Date.parse(r.endDate) >= now);
   const byVol = (rs) => [...rs].sort((a, b) => (Number(b.volume) || 0) - (Number(a.volume) || 0));
-  const m = byVol(unexpired)[0] || byVol(open)[0] || rungs[0] || ev;
-  let price = m.lastTradePrice ?? 0;
-  try {
-    const op = typeof m.outcomePrices === "string" ? JSON.parse(m.outcomePrices) : m.outcomePrices;
-    if (Array.isArray(op) && op.length > 0) price = parseFloat(op[0]);
-  } catch { /* keep lastTradePrice */ }
+  // Mutually exclusive answers ("Who will Trump endorse first?", "Venezuela
+  // leader end of 2026?") are shown by their current leader: the most traded
+  // answer is often a long shot people bet against (Richard Grenell at <1%).
+  // Untraded placeholder answers ("Person A" at 50%) never lead.
+  const traded = unexpired.filter((r) => (Number(r.volume) || 0) > 0);
+  const exclusive = Boolean(ev.negRisk || ev.enableNegRisk) && traded.length > 1;
+  const byPrice = (rs) => [...rs].sort((a, b) => rungPrice(b) - rungPrice(a));
+  const m = (exclusive ? byPrice(traded)[0] : null) || byVol(unexpired)[0] || byVol(open)[0] || rungs[0] || ev;
+  const price = rungPrice(m);
   const volumeNum = Number(m.volume) || 0;
   // Polymarket's own recent moves for the tracked rung, in percentage points
   // (oneHourPriceChange 0.012 -> 1.2). Null when Gamma does not report one.
@@ -40,7 +53,11 @@ export function normalizeGammaEvent(input, theatre) {
   return {
     id: String(slug),
     theatre,
-    title: String(ev.title || m.question || slug),
+    // An event with several rungs or answers is quoted by the one rung the
+    // price belongs to ("Putin out ... by December 31, 2026?", not "by...?").
+    title: String((rungs.length > 1 && m.question) || ev.title || m.question || slug),
+    eventTitle: String(ev.title || m.question || slug),
+    ...(rungs.length > 1 && m.groupItemTitle ? { outcome: String(m.groupItemTitle) } : {}),
     url: "https://polymarket.com/event/" + String(slug),
     volume: volumeNum ? "$" + volumeNum.toLocaleString("en-US") : undefined,
     volumeNum,

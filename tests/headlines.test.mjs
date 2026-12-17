@@ -52,3 +52,13 @@ const mixed = interleave([[{ title: "a", publishedAt: "3" }, { title: "b", publi
 assert.equal(mixed.length, 3, "cross-theatre duplicate dropped");
 assert.deepEqual(mixed.map((m) => m.publishedAt), ["3", "2", "1"], "round-robin keeps every theatre represented");
 console.log("headlines tests passed");
+
+{
+  const { titleFromDescription: tfd } = await import("../scripts/build-headlines.mjs");
+  assert.equal(
+    tfd("Board of Peace insists on Hamas disarmament - War on Gaza - War on Gaza - Ahram Online (Ahram Online, 2026-12-16. Headline + link only.)"),
+    "Board of Peace insists on Hamas disarmament - War on Gaza",
+  );
+  assert.equal(tfd("Talks resume - Reuters (Reuters, 2026-12-16. Headline + link only.)"), "Talks resume");
+  console.log("repeated headline suffix test passed");
+}
