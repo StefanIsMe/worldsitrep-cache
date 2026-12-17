@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "gaza",
-  "collectedAt": "2026-12-17T22:44:58.526Z",
+  "collectedAt": "2026-12-17T23:49:00.259Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 701
+      "count": 71
     },
     {
       "id": "bbc-me",
@@ -20,8 +20,8 @@
       "id": "jpost",
       "url": "https://www.jpost.com/rss/rssfeedsfrontpage.aspx",
       "status": "ok",
-      "count": 18,
-      "filtered": 8
+      "count": 19,
+      "filtered": 7
     },
     {
       "id": "gnews-gaza",
@@ -55,7 +55,7 @@
       "id": "nyt-me",
       "url": "https://rss.nytimes.com/services/xml/rss/nyt/MiddleEast.xml",
       "status": "ok",
-      "count": 20,
+      "count": 19,
       "filtered": 12
     },
     {
@@ -89,6 +89,48 @@
   ],
   "count": 1500,
   "events": [
+    {
+      "id": "news-1amhkmq",
+      "kind": "news",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T22:29:44.000Z",
+      "description": "Otzma Yehudit MK says police attacked her at Jerusalem protest, blames Golan for violence (Jerusalem Post, 2026-12-17. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Jerusalem Post",
+      "axis": "Other",
+      "tags": [
+        "Jerusalem Post",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Jerusalem",
+      "source": "Jerusalem Post",
+      "sourceUrl": "https://www.jpost.com/israel-news/article-918610",
+      "lat": 31.77,
+      "lng": 35.21,
+      "coordsNote": "Headline gazetteer match: \"Jerusalem\" (city); verify via source article."
+    },
+    {
+      "id": "news-uz093m",
+      "kind": "news",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T22:20:17.000Z",
+      "description": "France submits UN draft resolution seeking four-month extension of UNIFIL presence in Lebanon (Jerusalem Post, 2026-12-17. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Jerusalem Post",
+      "axis": "Other",
+      "tags": [
+        "Jerusalem Post",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Jerusalem Post",
+      "source": "Jerusalem Post",
+      "sourceUrl": "https://www.jpost.com/middle-east/article-918611"
+    },
     {
       "id": "news-1p5ypzr",
       "kind": "news",
@@ -49961,74 +50003,6 @@
         "goldstein": -10,
         "tone": -4.42,
         "mentions": 2,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1338587083",
-      "kind": "event",
-      "date": "2026-12-17",
-      "isoDate": "2026-12-17T00:00:00.000Z",
-      "observedAt": "2026-12-17T21:30:00.000Z",
-      "description": "Fight — Defense Secretary → Iran near Gaza, Israel (general), Israel. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
-      "type": "combat",
-      "lat": 31.4167,
-      "lng": 34.3333,
-      "action": "Fight (GDELT 190)",
-      "actor": "Defense Secretary",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Fight"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
-      "locationStr": "Gaza, Israel (general), Israel",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://truthout.org/articles/us-military-unlawfully-moved-troops-to-civilian-areas-during-iran-war/",
-      "gdelt": {
-        "globalEventId": "1338587083",
-        "eventCode": "190",
-        "geoType": 4,
-        "quadClass": 4,
-        "goldstein": -10,
-        "tone": -4.45,
-        "mentions": 1,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1338587147",
-      "kind": "event",
-      "date": "2026-12-17",
-      "isoDate": "2026-12-17T00:00:00.000Z",
-      "observedAt": "2026-12-17T21:30:00.000Z",
-      "description": "Rejection — Iranian → Civilian near Gaza, Israel (general), Israel. Machine-coded by GDELT 2.1 (3 mentions, 1 source); open the source article for details.",
-      "type": "other",
-      "lat": 31.4167,
-      "lng": 34.3333,
-      "action": "Rejection (GDELT 120)",
-      "actor": "Iranian",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Rejection"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
-      "locationStr": "Gaza, Israel (general), Israel",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://truthout.org/articles/us-military-unlawfully-moved-troops-to-civilian-areas-during-iran-war/",
-      "gdelt": {
-        "globalEventId": "1338587147",
-        "eventCode": "120",
-        "geoType": 4,
-        "quadClass": 3,
-        "goldstein": -4,
-        "tone": -4.45,
-        "mentions": 3,
         "sources": 1
       }
     }
