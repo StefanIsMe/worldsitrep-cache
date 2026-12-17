@@ -66,7 +66,7 @@ jobs:
         env:
           RELIEFWEB_APPNAME: ${{ secrets.RELIEFWEB_APPNAME }}
       - name: Collect cache snapshots (stale)
-        if: steps.gate.outputs.stale_cache == 'true'
+        if: steps.gate.outputs.stale_cache == 'true' || steps.gate.outputs.stale_quiet == 'true'
         run: |
           node tests/markets-normalizer.test.mjs
           node tests/hazards-normalizer.test.mjs
