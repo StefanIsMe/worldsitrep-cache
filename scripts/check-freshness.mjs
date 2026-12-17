@@ -29,7 +29,12 @@ export const GROUPS = {
     ],
   },
   // 60 min: the heartbeat checks every 30 min, and the site flags markets/news older than 2h.
-  cache: { maxAgeMin: 60, snapshots: ['markets-data/latest.json', 'hazards-data/latest.json', 'events-data/latest.json', 'news-data/latest.json'] },
+  cache: { maxAgeMin: 60, snapshots: ['markets-data/latest.json'] },
+  // Hazards, events and news are rewritten only when their content changes
+  // ("No meaningful change; left latest unchanged"), so a quiet hour is not a
+  // failure. They are collected with the cache group every hour; only a full
+  // day without a rewrite means a broken collector.
+  quiet: { maxAgeMin: 24 * 60, snapshots: ['hazards-data/latest.json', 'events-data/latest.json', 'news-data/latest.json'] },
   // optional: traffic collectors are best-effort (continue-on-error upstream).
   traffic: { maxAgeMin: 75, optional: true, snapshots: ['commercial-data/latest.json', 'maritime-data/latest.json'] },
   daily: { maxAgeMin: 30 * 60, snapshots: ['taiwan-data/latest.json', 'arctic-data/latest.json'] },

@@ -53,7 +53,9 @@ assert.equal(r.traffic.optional, true);
   assert.deepEqual(strictFailures(gone), ['cache'], 'a missing snapshot always fails');
 }
 assert.ok(GROUPS.theatres.snapshots.includes('greenland-events/latest.json'), 'greenland wire is watched');
-assert.deepEqual(Object.keys(GROUPS), ['ukraine', 'theatres', 'cache', 'traffic', 'daily', 'territory']);
+assert.deepEqual(Object.keys(GROUPS), ['ukraine', 'theatres', 'cache', 'quiet', 'traffic', 'daily', 'territory']);
+assert.ok(GROUPS.quiet.maxAgeMin >= 24 * 60, 'change-only snapshots get a day before they count as broken');
+assert.ok(GROUPS.theatres.snapshots.includes('headlines-data/latest.json'), 'headline digest ages with the wires');
 
 const boundary = mkdtempSync(join(tmpdir(), 'wsr-fresh-2-'));
 mkdirSync(join(boundary, 'ukraine-events'), { recursive: true });
