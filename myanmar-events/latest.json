@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "myanmar",
-  "collectedAt": "2026-12-17T07:12:55.845Z",
+  "collectedAt": "2026-12-17T08:13:18.683Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 0
+      "count": 3
     },
     {
       "id": "irrawaddy",
@@ -54,9 +54,9 @@
     {
       "id": "gnews-rakhine",
       "url": "https://news.google.com/rss/search?q=Rakhine%20Arakan%20Army&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-rakhine request failed with HTTP 429"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "reliefweb",
@@ -68,6 +68,44 @@
   ],
   "count": 151,
   "events": [
+    {
+      "id": "news-1lbul48",
+      "kind": "news",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T07:47:31.000Z",
+      "description": "Analysis | Myanmar’s New Peace Plan: More Doors, the Same Gatekeeper? - The Irrawaddy (The Irrawaddy, 2026-12-17. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Irrawaddy",
+      "axis": "Other",
+      "tags": [
+        "The Irrawaddy",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Irrawaddy",
+      "source": "The Irrawaddy",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRmgwZzBEbW9UUTRjNk0wRUd0Y093RHUweDgtcUo1M1VuUklVbk1YTy1qVzhFOE5YSzdESXdGcUJBbWU0R21NYmdkQzF3dXRvVEo4clRrWGR6SXA0emJ1N0lMaHlNV1paNi1ia1NSR0ZhNUw3b1dTb19IeUJQWXFiTTlUT1plLVBaNEF2UjF3bmt0N0FNeUl2RXI4blB5VUk1TTFmbg?oc=5"
+    },
+    {
+      "id": "news-1scizo",
+      "kind": "news",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T06:31:38.000Z",
+      "description": "Insein Prison authorities accused of restricting healthcare and demanding bribes (DVB English, 2026-12-17. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "DVB English",
+      "axis": "Other",
+      "tags": [
+        "DVB English",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "DVB English",
+      "source": "DVB English",
+      "sourceUrl": "https://english.dvb.no/families-accuse-insein-prison-authorities-of-restricting-healthcare-and-demanding-bribes/"
+    },
     {
       "id": "news-no4ypp",
       "kind": "news",
@@ -292,6 +330,108 @@
       "lat": 15.79803,
       "lng": 94.77819,
       "coordsNote": "OSM geocode: matched \"Aung Hlaing\" → Aung Hlaing, Labutta Township, Labutta; © OpenStreetMap contributors."
+    },
+    {
+      "id": "gdelt-1338467891",
+      "kind": "event",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T00:00:00.000Z",
+      "observedAt": "2026-12-17T08:00:00.000Z",
+      "description": "Fight — Myanmar junta → Unspecified near Arakan State, Rakhine State, Myanmar. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 19,
+      "lng": 94.25,
+      "action": "Fight (GDELT 190)",
+      "actor": "Myanmar junta",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 5); verify via source article.",
+      "locationStr": "Arakan State, Rakhine State, Myanmar",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.bnionline.net/en/news/myanmar-juntas-trade-blockades-and-banking-restrictions-disrupt-financial-flows-arakan",
+      "gdelt": {
+        "globalEventId": "1338467891",
+        "eventCode": "190",
+        "geoType": 5,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -7.56,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338467892",
+      "kind": "event",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T00:00:00.000Z",
+      "observedAt": "2026-12-17T08:00:00.000Z",
+      "description": "Fight — Myanmar junta → Bank near Arakan State, Rakhine State, Myanmar. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 19,
+      "lng": 94.25,
+      "action": "Fight (GDELT 190)",
+      "actor": "Myanmar junta",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 5); verify via source article.",
+      "locationStr": "Arakan State, Rakhine State, Myanmar",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.bnionline.net/en/news/myanmar-juntas-trade-blockades-and-banking-restrictions-disrupt-financial-flows-arakan",
+      "gdelt": {
+        "globalEventId": "1338467892",
+        "eventCode": "190",
+        "geoType": 5,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -7.56,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338467893",
+      "kind": "event",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T00:00:00.000Z",
+      "observedAt": "2026-12-17T08:00:00.000Z",
+      "description": "Fight — Myanmar junta → Myanmar near Arakan State, Rakhine State, Myanmar. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 19,
+      "lng": 94.25,
+      "action": "Fight (GDELT 190)",
+      "actor": "Myanmar junta",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 5); verify via source article.",
+      "locationStr": "Arakan State, Rakhine State, Myanmar",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.bnionline.net/en/news/myanmar-juntas-trade-blockades-and-banking-restrictions-disrupt-financial-flows-arakan",
+      "gdelt": {
+        "globalEventId": "1338467893",
+        "eventCode": "190",
+        "geoType": 5,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -7.56,
+        "mentions": 2,
+        "sources": 1
+      }
     },
     {
       "id": "news-1a2jnvl",
@@ -3262,113 +3402,6 @@
       "locationStr": "Reuters",
       "source": "Reuters",
       "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNY0k2aTRyeWtUdWl5M251cGJlTkMteC1uVzMzdl9kUTQ5WklEN3gzYS1CMHI1TjNHejdmWm1ob0x6TjhURXhsaWkyWUZaaDdCTEhXYzM3ZUFRNEltSkp1TjhRZlRPRE14MWdRWllxOC1GTG1jdjhuQ081d2pkQ0I4bVNQcHBlb3VfenNESUlQbXREbUdUYTZsejYzR3VuTWtzSHA0bTAxWGdzMGlwZWlsWVhQZGEwck5TbkJjWFIwajRPaWRzckhR?oc=5"
-    },
-    {
-      "id": "news-19q3y1p",
-      "kind": "news",
-      "date": "2026-12-14",
-      "isoDate": "2026-12-14T07:45:28.000Z",
-      "description": "At least 10 casualties in KIA drone strike on regime outpost in Sagaing Region (DVB English, 2026-12-14. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "DVB English",
-      "axis": "Other",
-      "tags": [
-        "DVB English",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Sagaing Region",
-      "source": "DVB English",
-      "sourceUrl": "https://english.dvb.no/at-least-10-troops-killed-or-injured-in-kia-drone-strike-on-regime-outpost/",
-      "lat": 22,
-      "lng": 95.5,
-      "coordsNote": "Headline gazetteer match: \"Sagaing Region\" (region); verify via source article."
-    },
-    {
-      "id": "news-ddqbk8",
-      "kind": "news",
-      "date": "2026-12-14",
-      "isoDate": "2026-12-14T07:43:57.000Z",
-      "description": "The Wrong Kind of Technology Transfer: How Criminal Industries Take Root in Myanmar (The Irrawaddy, 2026-12-14. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Irrawaddy",
-      "axis": "Other",
-      "tags": [
-        "The Irrawaddy",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Myanmar",
-      "source": "The Irrawaddy",
-      "sourceUrl": "https://www.irrawaddy.com/opinion/guest-column/the-wrong-kind-of-technology-transfer-how-criminal-industries-take-root-in-myanmar.html",
-      "lat": 17.17505,
-      "lng": 95.99997,
-      "coordsNote": "OSM geocode: matched \"Myanmar\" → Myanmar; © OpenStreetMap contributors."
-    },
-    {
-      "id": "news-g77o2t",
-      "kind": "news",
-      "date": "2026-12-14",
-      "isoDate": "2026-12-14T07:42:02.000Z",
-      "description": "Over 10,000 rally in Shan State capital to denounce ICJ Rohingya genocide ruling (DVB English, 2026-12-14. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "DVB English",
-      "axis": "Other",
-      "tags": [
-        "DVB English",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Shan State",
-      "source": "DVB English",
-      "sourceUrl": "https://english.dvb.no/at-least-10000-rally-in-shan-state-capital-to-denounce-icj-genocide-ruling/",
-      "lat": 21.5,
-      "lng": 98,
-      "coordsNote": "Headline gazetteer match: \"Shan State\" (region); verify via source article."
-    },
-    {
-      "id": "news-1yevngg",
-      "kind": "news",
-      "date": "2026-12-14",
-      "isoDate": "2026-12-14T07:34:52.000Z",
-      "description": "Footage of fighters from Myanmar and Philippines misrepresented as Bangladesh insurgent group - AFP Fact Check (AFP Fact Check, 2026-12-14. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "AFP Fact Check",
-      "axis": "Other",
-      "tags": [
-        "AFP Fact Check",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "AFP Fact Check",
-      "source": "AFP Fact Check",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5XZEEyRm0talZDMmJGeG1KXzhMNlZHN3VrLVB0eG94WWVDVElidnJuaGJlVXdsMHd3MHlteWl1SzdiY0hKTlNQajNmZjkxWVJ0UVBkYzItcS0?oc=5"
-    },
-    {
-      "id": "news-1qi2ia9",
-      "kind": "news",
-      "date": "2026-12-14",
-      "isoDate": "2026-12-14T07:31:00.000Z",
-      "description": "Footage of fighters from Myanmar and Philippines misrepresented as Bangladesh insurgent group - Yahoo (Yahoo, 2026-12-14. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yahoo",
-      "axis": "Other",
-      "tags": [
-        "Yahoo",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Yahoo",
-      "source": "Yahoo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZkNVTmtjTW9YU21lSG1YY0tmVkNHYzVwWTVnb01YdG1RNlFlQVpPMGx5bTF3REhKaklack9NTTFjb2R1Z1A4Wi0xNTIxblE1eEphWXlCTTNGWmZkQzNBMERKUThNWUw4bEhwcWFBRXBmN3dLN3E3OTRUYmJ0aGhBQnViYnNpQ2ZZU0RTYm12NWhhUlc3MW1nWklYd3U3cUNqTHI4cmgxSldnR1cx?oc=5"
     }
   ]
 }
