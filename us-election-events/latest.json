@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "us-election",
-  "collectedAt": "2026-12-17T16:58:52.853Z",
+  "collectedAt": "2026-12-17T18:14:28.699Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -33,23 +33,23 @@
     {
       "id": "gnews-policy",
       "url": "https://news.google.com/rss/search?q=Trump%20tariffs%20executive%20order&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-policy request failed with HTTP 429"
     },
     {
       "id": "thehill",
       "url": "https://thehill.com/feed/",
       "status": "ok",
-      "count": 31,
-      "filtered": 19
+      "count": 33,
+      "filtered": 17
     },
     {
       "id": "politico-congress",
       "url": "https://rss.politico.com/congress.xml",
       "status": "ok",
-      "count": 19,
-      "filtered": 11
+      "count": 18,
+      "filtered": 12
     },
     {
       "id": "pbs-politics",
@@ -69,15 +69,15 @@
       "id": "axios",
       "url": "https://api.axios.com/feed/",
       "status": "ok",
-      "count": 31,
-      "filtered": 19
+      "count": 32,
+      "filtered": 18
     },
     {
       "id": "gnews-protest",
       "url": "https://news.google.com/rss/search?q=Trump%20protest%20National%20Guard%20deployment&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-protest request failed with HTTP 429"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "gnews-courts",
@@ -89,9 +89,9 @@
     {
       "id": "gnews-midterms",
       "url": "https://news.google.com/rss/search?q=US%20midterm%20elections%202026%20polls&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-midterms request failed with HTTP 429"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "reliefweb",
@@ -101,14 +101,174 @@
       "note": "no single-country filter for this theatre"
     }
   ],
-  "count": 352,
+  "count": 358,
   "events": [
+    {
+      "id": "news-xqfghi",
+      "kind": "news",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T18:14:38.000Z",
+      "description": "DOJ sues Houston over order limiting city police&#8217;s ability to work with ICE (The Hill, 2026-12-17. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Houston",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/regulation/court-battles/6288329-doj-lawsuit-houston-ice-police-collaboration/",
+      "lat": 29.76,
+      "lng": -95.37,
+      "coordsNote": "Headline gazetteer match: \"Houston\" (city); verify via source article."
+    },
+    {
+      "id": "news-1dcd7yt",
+      "kind": "news",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T18:13:49.000Z",
+      "description": "Conservative watchdog sues DHS for holding bodycam footage from Ilhan Omar raid (The Hill, 2026-12-17. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/regulation/court-battles/6288086-judicial-watch-dhs-lawsuit-ilhan-omar-raid-records/"
+    },
+    {
+      "id": "news-1p3dyki",
+      "kind": "news",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T18:11:54.000Z",
+      "description": "Lutnick goes toe-to-toe with senators in contentious Nvidia hearing (Axios, 2026-12-17. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Axios",
+      "axis": "Other",
+      "tags": [
+        "Axios",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Axios",
+      "source": "Axios",
+      "sourceUrl": "https://www.axios.com/2026/12/17/nvidia-congress-commerce-howard-lutnick"
+    },
+    {
+      "id": "news-1qpu78w",
+      "kind": "news",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T18:11:24.000Z",
+      "description": "Blanche says he does not have &#8216;knowledge&#8217; of Alice Huang indictment after Lutnick prediction (The Hill, 2026-12-17. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/homenews/administration/6288399-blanche-lutnick-alice-huang-megaspeed/"
+    },
+    {
+      "id": "news-1v2xy7q",
+      "kind": "news",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T18:09:44.000Z",
+      "description": "Furious federal judge threatens contempt after Pentagon orders trans troops back to work in their ‘birth sex’ - Advocate.com (Advocate.com, 2026-12-17. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Advocate.com",
+      "axis": "Other",
+      "tags": [
+        "Advocate.com",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Advocate.com",
+      "source": "Advocate.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQU0JwVVRfYXA1YXlXRnFQUXV3dzZ1QVZoTDFCQ3RhU05SYTZuQUU4ZHVXY3cxZm1ybWhrS1ZreC1nMGMtQlVOVkdvV1ZaZ0ExY3h0R2l4OWs2SmNLX05rZ29SajNDNEdYc05Ib3loN1Q2YzVRZXdIYjhtSFEwOUVkTHNvLWE?oc=5"
+    },
+    {
+      "id": "news-1plptg9",
+      "kind": "news",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T18:02:11.000Z",
+      "description": "AG Blanche says he has no knowledge on Alice Huang indictment (Axios, 2026-12-17. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Axios",
+      "axis": "Other",
+      "tags": [
+        "Axios",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Axios",
+      "source": "Axios",
+      "sourceUrl": "https://www.axios.com/2026/12/17/blanche-alice-huang-indictment-lutnick-testimony"
+    },
+    {
+      "id": "news-xsu0",
+      "kind": "news",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T17:57:30.000Z",
+      "description": "Trump to meet Israel’s new prime minister next week in Florida (The Hill, 2026-12-17. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Florida",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/policy/international/6288367-trump-eisenkot-meeting-mar-a-lago/",
+      "lat": 27.75677,
+      "lng": -81.46398,
+      "coordsNote": "OSM geocode: matched \"Florida\" → Florida, United States; © OpenStreetMap contributors."
+    },
+    {
+      "id": "news-t4b2zq",
+      "kind": "news",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T17:53:07.000Z",
+      "description": "Trump fires Tammy Bruce from her UN post (Axios, 2026-12-17. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Axios",
+      "axis": "Other",
+      "tags": [
+        "Axios",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Axios",
+      "source": "Axios",
+      "sourceUrl": "https://www.axios.com/2026/12/17/trump-fires-tammy-bruce-un"
+    },
     {
       "id": "news-77dqqf",
       "kind": "news",
       "date": "2026-12-17",
-      "isoDate": "2026-12-17T16:49:00.000Z",
-      "description": "Live updates: House overrides Trump veto on Epstein bill; Lutnick clashes with Senate Republicans, Democrats (The Hill, 2026-12-17. Headline + link only.)",
+      "isoDate": "2026-12-17T17:50:27.000Z",
+      "description": "Live updates: Senate set to vote on override of Trump veto; Lutnick clashes with Senate Republicans, Democrats (The Hill, 2026-12-17. Headline + link only.)",
       "type": "other",
       "action": "News report",
       "actor": "The Hill",
@@ -121,6 +281,139 @@
       "locationStr": "The Hill",
       "source": "The Hill",
       "sourceUrl": "https://thehill.com/homenews/administration/6286684-live-updates-lutnick-senate-banking-trump-epstein-veto/"
+    },
+    {
+      "id": "news-uagc44",
+      "kind": "news",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T17:39:08.000Z",
+      "description": "Watch live: Senate weighs in after House votes to override Trump veto on Epstein bill (The Hill, 2026-12-17. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/homenews/senate/6288068-watch-live-senate-vote-donald-trump-veto-jeffrey-epstein-files-bill/"
+    },
+    {
+      "id": "news-161n7h",
+      "kind": "news",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T17:30:00.000Z",
+      "description": "Congress suffers holiday overload (The Hill, 2026-12-17. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/opinion/congress-blog/6286820-gop-congress-spending-crunch/"
+    },
+    {
+      "id": "news-s57ae0",
+      "kind": "news",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T17:23:27.000Z",
+      "description": "Senate won&#8217;t vote on Trump&#8217;s controversial government watchdog nominee Eric Ueland (The Hill, 2026-12-17. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/homenews/senate/6288165-senate-omits-ueland-gao-vote/"
+    },
+    {
+      "id": "news-17g0rnp",
+      "kind": "news",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T17:19:43.000Z",
+      "description": "AP source: Trump fires Tammy Bruce as his deputy UN ambassador following turmoil (PBS NewsHour, 2026-12-17. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "PBS NewsHour",
+      "axis": "Other",
+      "tags": [
+        "PBS NewsHour",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "PBS NewsHour",
+      "source": "PBS NewsHour",
+      "sourceUrl": "https://www.pbs.org/newshour/politics/ap-source-trump-fires-tammy-bruce-as-his-deputy-un-ambassador-following-turmoil"
+    },
+    {
+      "id": "news-l4roek",
+      "kind": "news",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T17:18:27.000Z",
+      "description": "US population grew at slowest rate in history amid Trump immigration crackdown (The Hill, 2026-12-17. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/homenews/administration/6288110-us-population-growth-census-trump-immigration-crackdown-florida-texas-california/"
+    },
+    {
+      "id": "news-xvumzm",
+      "kind": "news",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T17:15:02.000Z",
+      "description": "Blanche on Lutnick’s prediction of Alice Huang indictment: ‘That’s not knowledge I have’ (Politico, 2026-12-17. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Politico",
+      "axis": "Other",
+      "tags": [
+        "Politico",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Politico",
+      "source": "Politico",
+      "sourceUrl": "https://www.politico.com/live-updates/2026/12/17/congress/todd-blanche-howard-lutnick-alice-huang-indictment-01218245"
+    },
+    {
+      "id": "news-qpi72",
+      "kind": "news",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T17:02:22.000Z",
+      "description": "These are the 5 Republicans who backed Trump’s veto of the Epstein bill (The Hill, 2026-12-17. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/homenews/house/6288144-trump-epstein-bill-veto-override-5-republicans-opposed/"
     },
     {
       "id": "news-164gj3j",
@@ -522,25 +815,6 @@
       "sourceUrl": "https://www.pbs.org/newshour/politics/trump-vetoes-2nd-epstein-files-bill-daring-congress-to-override-him"
     },
     {
-      "id": "news-1p3dyki",
-      "kind": "news",
-      "date": "2026-12-17",
-      "isoDate": "2026-12-17T14:37:06.000Z",
-      "description": "Lutnick faces Congress over Nvidia chip-smuggling allegations (Axios, 2026-12-17. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Axios",
-      "axis": "Other",
-      "tags": [
-        "Axios",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Axios",
-      "source": "Axios",
-      "sourceUrl": "https://www.axios.com/2026/12/17/nvidia-congress-commerce-howard-lutnick"
-    },
-    {
       "id": "news-14516em",
       "kind": "news",
       "date": "2026-12-17",
@@ -678,7 +952,7 @@
       "kind": "news",
       "date": "2026-12-17",
       "isoDate": "2026-12-17T13:57:38.000Z",
-      "description": "Watch live: Lutnick faces Senate grilling over US chip exports (The Hill, 2026-12-17. Headline + link only.)",
+      "description": "Lutnick faces Senate grilling over US chip exports (The Hill, 2026-12-17. Headline + link only.)",
       "type": "other",
       "action": "News report",
       "actor": "The Hill",
@@ -691,6 +965,29 @@
       "locationStr": "The Hill",
       "source": "The Hill",
       "sourceUrl": "https://thehill.com/homenews/senate/6287036-watch-live-howard-lutnick-senate-banking-committee-nvidia-megaspeed-us-export-controls-chip-scandal/"
+    },
+    {
+      "id": "news-1tvjgy9",
+      "kind": "news",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T13:56:00.000Z",
+      "description": "The Democrats’ Midterm Wave Was Even Bigger Than It Appeared - The New York Times (The New York Times, 2026-12-17. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The New York Times",
+      "axis": "Other",
+      "tags": [
+        "The New York Times",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "New York",
+      "source": "The New York Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOakg0V29fY3BzN1Q2WXMxZ0dIcnc0aGtyRGwwY0Zia29YY3V5OW1YeTBPX1V2cnhaVXgycmFZMlN1dlFmR09JRlNySU1YY04zb3NLNE5ReTlMYnA0Tl80b0s4X2tWTU5HZHlObm16SExtSWNOWk9iZzFaWldORHl4SA?oc=5",
+      "lat": 40.71,
+      "lng": -74,
+      "coordsNote": "Headline gazetteer match: \"New York\" (city); verify via source article."
     },
     {
       "id": "news-1muqvuu",
@@ -1114,7 +1411,7 @@
       "id": "news-rj4cnp",
       "kind": "news",
       "date": "2026-12-17",
-      "isoDate": "2026-12-17T10:00:38.000Z",
+      "isoDate": "2026-12-17T10:05:49.000Z",
       "description": "How Democratic governors could test Trump's National Guard deployment - Axios (Axios, 2026-12-17. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -1134,7 +1431,7 @@
       "kind": "news",
       "date": "2026-12-17",
       "isoDate": "2026-12-17T10:00:00.000Z",
-      "description": "WATCH LIVE: Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal (NPR, 2026-12-17. Headline + link only.)",
+      "description": "Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal (NPR, 2026-12-17. Headline + link only.)",
       "type": "other",
       "action": "News report",
       "actor": "NPR",
@@ -1548,29 +1845,6 @@
       "sourceUrl": "https://thehill.com/homenews/house/6286626-house-extends-fisa-section-702/"
     },
     {
-      "id": "news-1tvjgy9",
-      "kind": "news",
-      "date": "2026-12-17",
-      "isoDate": "2026-12-17T02:27:22.000Z",
-      "description": "The Democrats’ Midterm Wave Was Even Bigger Than It Appeared - The New York Times (The New York Times, 2026-12-17. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The New York Times",
-      "axis": "Other",
-      "tags": [
-        "The New York Times",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "New York",
-      "source": "The New York Times",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOakg0V29fY3BzN1Q2WXMxZ0dIcnc0aGtyRGwwY0Zia29YY3V5OW1YeTBPX1V2cnhaVXgycmFZMlN1dlFmR09JRlNySU1YY04zb3NLNE5ReTlMYnA0Tl80b0s4X2tWTU5HZHlObm16SExtSWNOWk9iZzFaWldORHl4SA?oc=5",
-      "lat": 40.71,
-      "lng": -74,
-      "coordsNote": "Headline gazetteer match: \"New York\" (city); verify via source article."
-    },
-    {
       "id": "news-11otmnz",
       "kind": "news",
       "date": "2026-12-17",
@@ -1826,7 +2100,7 @@
       "kind": "news",
       "date": "2026-12-16",
       "isoDate": "2026-12-16T23:00:02.000Z",
-      "description": "Fox News Poll: Voters want leaders to compromise but expect gridlock - Fox News (Fox News, 2026-12-16. Headline + link only.)",
+      "description": "Fox News Poll: Voters want leaders to compromise, but expect gridlock - Fox News (Fox News, 2026-12-16. Headline + link only.)",
       "type": "other",
       "action": "News report",
       "actor": "Fox News",
@@ -4149,6 +4423,29 @@
       "sourceUrl": "https://thehill.com/homenews/senate/6283221-democrats-unveil-ai-data-center-tax/"
     },
     {
+      "id": "news-6bbf8r",
+      "kind": "news",
+      "date": "2026-12-15",
+      "isoDate": "2026-12-15T21:36:56.000Z",
+      "description": "Latest Senate Polls: Midterm Elections 2026 - The New York Times (The New York Times, 2026-12-15. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The New York Times",
+      "axis": "Other",
+      "tags": [
+        "The New York Times",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "New York",
+      "source": "The New York Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Kem1zNEtLLXJhQndGWG1LTlI2UWtfWGlqdzJwTGFhV2c1ZUpYYTlNQnNaMW9HUGlHN281RzZpTktsSXVEVXhnS1diRndPbzQwYmtnM2NQSkY5VUstWFAta2ZuVlpRYkhMZk5hNEZrN0Vpdw?oc=5",
+      "lat": 40.71,
+      "lng": -74,
+      "coordsNote": "Headline gazetteer match: \"New York\" (city); verify via source article."
+    },
+    {
       "id": "news-upokun",
       "kind": "news",
       "date": "2026-12-15",
@@ -4304,6 +4601,144 @@
       "locationStr": "Reuters",
       "source": "Reuters",
       "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPU3gzQnoyMVdZbzhyckJoSllCRzNEWGNGdDM4STU4ZUhMZF9FbDZ2YXhUWThUaVNqakdIM1pUd0tyR1R5bWl0ei16LUVPWHBEQ2tZM1htYVY1bGdoVVRMT2ZXQlN2UUpIM3B6Y0xQWGduWFlFTVJ6N1hHRjNfVUVJc2FXanBqUjZ4ZW1nNktILTZFbDNjaEktTGFoalg3MHp3cTJFY1JuQXhwbHRxakdtOXVWcExwZXFjUEo0OThpRkNwaGw2VWdaSTJ6VkI?oc=5"
+    },
+    {
+      "id": "news-1uoc3lr",
+      "kind": "news",
+      "date": "2026-12-15",
+      "isoDate": "2026-12-15T21:29:56.000Z",
+      "description": "Texas U.S. Senate Election 2026: Latest Polls - The New York Times (The New York Times, 2026-12-15. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The New York Times",
+      "axis": "Other",
+      "tags": [
+        "The New York Times",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "New York",
+      "source": "The New York Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRnFTY28wbS10QjZaN2NoLURKTUNYNkRlVXJFenVsTWphQVBQS2lySHdTOVVKTGhSSVRsX2JSeVEwUE9hMWpVdWU5Z2JESHJSalV5ZFEtQm5sTzY3LWQ5NFR3WjhLeE9IaUQ4VDRoZkhUOHRxQkc1cnR1TG5YVThJLVlJeW10QkxBYVE?oc=5",
+      "lat": 40.71,
+      "lng": -74,
+      "coordsNote": "Headline gazetteer match: \"New York\" (city); verify via source article."
+    },
+    {
+      "id": "news-1uxlmb5",
+      "kind": "news",
+      "date": "2026-12-15",
+      "isoDate": "2026-12-15T21:29:51.000Z",
+      "description": "South Carolina U.S. Senate Election 2026: Latest Polls - The New York Times (The New York Times, 2026-12-15. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The New York Times",
+      "axis": "Other",
+      "tags": [
+        "The New York Times",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "New York",
+      "source": "The New York Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdkY4cUNkU3d4TjhlMXVheDVxWVBMQVZ3eDF0V20zbzBsRmpqbm1ETjBKZlFWVFEwbVZmMmM4T0FKUXBMVkNRWk1xTW1nQ093S2ZJTEtxWXB4bkpCWXJVTmZiYklNdjk4WnpYclEzMUVLM0dQQ0tkYW1jc3dqR29mdmVqUVc3UzR1MzN0dS1rLVliMWpUcHc?oc=5",
+      "lat": 40.71,
+      "lng": -74,
+      "coordsNote": "Headline gazetteer match: \"New York\" (city); verify via source article."
+    },
+    {
+      "id": "news-18ptf34",
+      "kind": "news",
+      "date": "2026-12-15",
+      "isoDate": "2026-12-15T21:29:47.000Z",
+      "description": "Ohio U.S. Senate Election 2026: Latest Polls - The New York Times (The New York Times, 2026-12-15. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The New York Times",
+      "axis": "Other",
+      "tags": [
+        "The New York Times",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "New York",
+      "source": "The New York Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQN2lXa00zcnFKYUgxYWR3eG1ISjJSaTV6dDVTYUpQZXpuNERsMWtRT0pUQXFiNWZxOHRvc0xWR0tHbUJadkg5bXVDMHRrLWZ6X3RaeW91aV95OU5FalpRd0hiUWhtaVpidWt1WDVSWWgwa1NNS3dRb29Mc1pIeUV4c1ZTc1RnQkVQ?oc=5",
+      "lat": 40.71,
+      "lng": -74,
+      "coordsNote": "Headline gazetteer match: \"New York\" (city); verify via source article."
+    },
+    {
+      "id": "news-1wo1jqx",
+      "kind": "news",
+      "date": "2026-12-15",
+      "isoDate": "2026-12-15T21:29:47.000Z",
+      "description": "North Carolina U.S. Senate Election 2026: Latest Polls - The New York Times (The New York Times, 2026-12-15. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The New York Times",
+      "axis": "Other",
+      "tags": [
+        "The New York Times",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "New York",
+      "source": "The New York Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcG0yWVJ4b1FCblhNSEdUeDZTb1BHUEh2TjItUTN6MjlsV09ZYlA0aHZ4R0V0b2ZjRTA0SHJkTGJxaDJPaXh0OEIxZFhIVWhsd0t2bFBRYTdrc3p1cHZCTmp4UC1UR183S0loRDU2QmE4cGVMZWt4LVA2T05wUHhJQTJ0Q1d3d1M2Q180dWpHTHVFblVaV3c?oc=5",
+      "lat": 40.71,
+      "lng": -74,
+      "coordsNote": "Headline gazetteer match: \"New York\" (city); verify via source article."
+    },
+    {
+      "id": "news-e6nu4j",
+      "kind": "news",
+      "date": "2026-12-15",
+      "isoDate": "2026-12-15T21:29:36.000Z",
+      "description": "Maine U.S. Senate Election 2026: Latest Polls - The New York Times (The New York Times, 2026-12-15. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The New York Times",
+      "axis": "Other",
+      "tags": [
+        "The New York Times",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "New York",
+      "source": "The New York Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVG0tYTZPYnNRdmxPbi1IUXhlZG5aRW1EVXhoVWNyR2MzZTlRQWUtNUhxRkVsNTRoZWhsbXdHblNXMVZPbHFTaHlsVWRlcTNiUEtocGo2TGdOV0czWGppRXVPb2gzSDZXNWZhdHdUQ2NOMHdONlpZTW81T21NU3dwSXB6R05tNWpfc1E?oc=5",
+      "lat": 40.71,
+      "lng": -74,
+      "coordsNote": "Headline gazetteer match: \"New York\" (city); verify via source article."
+    },
+    {
+      "id": "news-y8p9fb",
+      "kind": "news",
+      "date": "2026-12-15",
+      "isoDate": "2026-12-15T21:27:52.000Z",
+      "description": "Michigan U.S. Senate Election 2026: Latest Polls - The New York Times (The New York Times, 2026-12-15. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The New York Times",
+      "axis": "Other",
+      "tags": [
+        "The New York Times",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "New York",
+      "source": "The New York Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZXg4R2RiNm5LQjloa25FZEFhY2tCX2k3U0ExVEJnNzVWeW1Ba21fbkRxYlFFX3M2TDdLeGlQUnViWGNfbFZWdlBiVHhNNUFqZE5ISjhsdlB5dGRPZ3ZaRVlpd24ybWMyX0dXUFFIWUFhbnM0c05DX1JLVmVYT0NFT1pFcHBGYU9hLXAyOXRR?oc=5",
+      "lat": 40.71,
+      "lng": -74,
+      "coordsNote": "Headline gazetteer match: \"New York\" (city); verify via source article."
     },
     {
       "id": "news-uy97d2",
@@ -6573,291 +7008,6 @@
       "locationStr": "Democracy Forward",
       "source": "Democracy Forward",
       "sourceUrl": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOcld6TkxCQlZWQUdTQ2ZaZGcwVHpKbjN5THlKeEF1bjh1TkdXQ180bDdndllRREN3YjJUbmp5MGNVWEtTVGNQeWdFVlZzSVRMd0h1QllpZDlwLXM4MFlDaWdrdjduUFBuZ0ZjRkE3N3NtN1JCQXRjeW83bVRQT1Y4WEpmeXQtckpjMm5SXy1VOEtZZFFHamRjVEltZXdZbnpHLUhFc2trUjhYZkVmSERsNUV0VU1HSUJVYl9tRF9CVUpoUUFvX1l3Uk1hUFl1X3J1eHYtc1BONVhjYW9KRTM5MGZlLWNRQnBwSXlENG51MUFvWEdkb3JrRjg3YmhSdw?oc=5"
-    },
-    {
-      "id": "news-hdsa3b",
-      "kind": "news",
-      "date": "2026-12-14",
-      "isoDate": "2026-12-14T18:12:56.000Z",
-      "description": "Ocasio-Cortez: National Guard members feel &#8216;uncomfortable&#8217; while deployed in DC (The Hill, 2026-12-14. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/homenews/state-watch/6279187-ocasia-cortez-opposes-national-guard-nyc/"
-    },
-    {
-      "id": "news-xbbub5",
-      "kind": "news",
-      "date": "2026-12-14",
-      "isoDate": "2026-12-14T18:12:00.000Z",
-      "description": "Ocasio-Cortez: National Guard members feel ‘uncomfortable’ while deployed in DC - The Hill (The Hill, 2026-12-14. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeVBsaDk3Rkg5Q1BGVWgtclY4c3BvN0FIYk1sRV9HRXlQR09FNHU2T2o5N1J0djBnenlxaFJOZ25lXzlVUWxFaHdaVnFXSjI1YUo5eHhxNmROdURjdVQzZFB6TFZnZmU4S1o5WWNHRlN0N0NKTE1hbGxSMVJqQU5XR0NzSlBVdnVnMTV3Sk8xSEh1Tm1Y0gGaAUFVX3lxTE9GZHJIT3daaDlSYjMxWkhMRkd5YzNJUi05d0Qtd3dBV0szTTlicEptd0lKWFRPODg1QXJnRTdibTFHeTkwQmItbVFybFN1M2ZfVjlDYjkxWndEcFl2ZXd3M01WOTJ4WDVGYlBCaGc4ZXBHM0RQb2pJcDg1WFZ6MEpiV0FNaDUyWk1ISml1VENjQWltSmFmY2Z6eFE?oc=5"
-    },
-    {
-      "id": "news-1pkwx0o",
-      "kind": "news",
-      "date": "2026-12-14",
-      "isoDate": "2026-12-14T18:10:41.000Z",
-      "description": "Vietnam dropping tariffs on US industrial goods (The Hill, 2026-12-14. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/homenews/administration/6279212-vietnam-tariffs-us-industrial-goods-trump/"
-    },
-    {
-      "id": "news-dmbxaw",
-      "kind": "news",
-      "date": "2026-12-14",
-      "isoDate": "2026-12-14T18:00:00.000Z",
-      "description": "The midterms are over. The conservative comeback begins. (The Hill, 2026-12-14. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/opinion/campaign/6278077-republican-defeat-lessons-learned/"
-    },
-    {
-      "id": "news-4qls1l",
-      "kind": "news",
-      "date": "2026-12-14",
-      "isoDate": "2026-12-14T17:59:42.000Z",
-      "description": "National Exit Polls: Election 2026 Results - NBC News (NBC News, 2026-12-14. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "NBC News",
-      "axis": "Other",
-      "tags": [
-        "NBC News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "NBC News",
-      "source": "NBC News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BNG5VS2hjNDU4QlBQYWw4c001RDh5LUg4dGxrc1dMSjdueXB1Z19pVnNIQnZaNE1HdDk3QzdZM0dIdFlGZWkzeEFucjhhUWc3VnJuZWl1QWFBanBhakg1N090d1NnVk40dFE?oc=5"
-    },
-    {
-      "id": "news-rrk5wm",
-      "kind": "news",
-      "date": "2026-12-14",
-      "isoDate": "2026-12-14T17:59:42.000Z",
-      "description": "U.S. Senate Election 2026 Live Results: Democrats Win Majority - NBC News (NBC News, 2026-12-14. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "NBC News",
-      "axis": "Other",
-      "tags": [
-        "NBC News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "NBC News",
-      "source": "NBC News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HT01FMldrNmE3Z1pmR3lRYmxaMVhxNDN1MF9maXpIV1hiU2xLWnpuWURkeEFhXzVEMmdjR3dreFgyeWZxZDYxTVVxSWh4cUFGMkc4N3Bja2RzQm1KS2x3clhsR0I2WVR4WXVOTUNtRQ?oc=5"
-    },
-    {
-      "id": "news-ba7ly0",
-      "kind": "news",
-      "date": "2026-12-14",
-      "isoDate": "2026-12-14T17:44:54.000Z",
-      "description": "Golden Trump statue greets world leaders at G20 (The Hill, 2026-12-14. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/policy/international/6279260-trump-gold-statue-g20-summit/"
-    },
-    {
-      "id": "news-1e6lnhh",
-      "kind": "news",
-      "date": "2026-12-14",
-      "isoDate": "2026-12-14T17:37:45.000Z",
-      "description": "DC Council Presses Alaska's Incoming Governor to Pull National Guard Troops Out of Washington - Military.com (Military.com, 2026-12-14. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Military.com",
-      "axis": "Other",
-      "tags": [
-        "Military.com",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Military.com",
-      "source": "Military.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObUtjcTh4Wk5QNEVFU08zcV9SNk10Qks5TW1ZQ2syb3BEOEdWV2txb1Nva3pQbXNiMGhDbGlKNk53S09vLWZkcGhjY0FiYjFrN1ZiZzRCTVIxeGhqRWJOZUJHbzBuU0FkSFpUU1BfbHFISU9NLWMzZUZCUjE5VFBRanh3X285Z2d4NmExT3o5c0wtUndmTTAyVWhB?oc=5"
-    },
-    {
-      "id": "news-lhyuah",
-      "kind": "news",
-      "date": "2026-12-14",
-      "isoDate": "2026-12-14T17:30:00.000Z",
-      "description": "We need a Democratic Royal Rumble for 2028 (The Hill, 2026-12-14. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/opinion/campaign/6277614-democratic-party-needs-royal-rumble/"
-    },
-    {
-      "id": "news-263vs0",
-      "kind": "news",
-      "date": "2026-12-14",
-      "isoDate": "2026-12-14T17:25:20.000Z",
-      "description": "Trump: Putin agrees to extend holiday ceasefire with Ukraine (Axios, 2026-12-14. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Axios",
-      "axis": "Other",
-      "tags": [
-        "Axios",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Axios",
-      "source": "Axios",
-      "sourceUrl": "https://www.axios.com/2026/12/14/ukraine-war-ceasefire-putin-zelensky-trump"
-    },
-    {
-      "id": "news-1ev5gt8",
-      "kind": "news",
-      "date": "2026-12-14",
-      "isoDate": "2026-12-14T17:22:28.000Z",
-      "description": "New AP poll shows America’s frustration with the cost of living hits a year-end high - Fast Company (Fast Company, 2026-12-14. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Fast Company",
-      "axis": "Other",
-      "tags": [
-        "Fast Company",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Fast Company",
-      "source": "Fast Company",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUF9IZUlWVmc5elR3NGk2Vjh4T2JITGwzRGcyajhyNFJkOHN0Z1RWQjUyckNjdHMyTEJPNmRJZ0JLN1FMVFVBMV9SRjNzaHRXcmluVUNlYUY4X1hfdG1RWXhnSEdYWnZxczZJVjE0MldXQVVQY0xxVXFiWjVRM1k3SE4yZFF6dUdkWjV4VldGWlE1VWs0Q3BKbGZGeVd3Y0hzem56VW5LVnJJUQ?oc=5"
-    },
-    {
-      "id": "news-1ufpu4k",
-      "kind": "news",
-      "date": "2026-12-14",
-      "isoDate": "2026-12-14T17:21:59.000Z",
-      "description": "States with new Democratic governors begin pulling National Guard troops from D.C. - Washington Times (Washington Times, 2026-12-14. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Washington Times",
-      "axis": "Other",
-      "tags": [
-        "Washington Times",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Washington Times",
-      "source": "Washington Times",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOVFhb0NuS0FXZlRESi0xbFNwM0tSOGxpTlFlMmxsdm9hVEFTRVpwVzg4T2dGLXJaSHdFb0MtNUJjYUlkM3MzSXJIRFZsYnJFVWZmX0pOdHhVRHYxSEpqODl0SUZFUklPUmdXQjJKejZ4WUJVY2tIMXVDS2VRbFRwMDFaQTVoNUp4T3J1Wkd6WUlvUU04c0s5X1ZCWkdpLURjdDI2TUYwdVVlSWJPSUtHYTAtdWlHQWRM?oc=5"
-    },
-    {
-      "id": "news-ys7fla",
-      "kind": "news",
-      "date": "2026-12-14",
-      "isoDate": "2026-12-14T17:06:46.000Z",
-      "description": "Tillis: 2028 GOP candidates shouldn&#8217;t try to recreate Trump &#8216;magic&#8217; (The Hill, 2026-12-14. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/homenews/campaign/6278873-tillis-urges-gop-return-reagan/"
-    },
-    {
-      "id": "news-h1yi66",
-      "kind": "news",
-      "date": "2026-12-14",
-      "isoDate": "2026-12-14T17:01:45.000Z",
-      "description": "Fed governor Cook's lawyer calls White House hearing \"an ambush\" (Axios, 2026-12-14. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Axios",
-      "axis": "Other",
-      "tags": [
-        "Axios",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Axios",
-      "source": "Axios",
-      "sourceUrl": "https://www.axios.com/2026/12/14/lisa-cook-hearing-ambush-mortgage-fraud"
-    },
-    {
-      "id": "news-1wa9kmo",
-      "kind": "news",
-      "date": "2026-12-14",
-      "isoDate": "2026-12-14T17:00:27.000Z",
-      "description": "Opinion | Young People Turned Out in Record Numbers in the 2026 Midterms, Driven by the Economy - Mississippi Free Press (Mississippi Free Press, 2026-12-14. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Mississippi Free Press",
-      "axis": "Other",
-      "tags": [
-        "Mississippi Free Press",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Mississippi Free Press",
-      "source": "Mississippi Free Press",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOWdXbkZiVnhNUkNRMVc1bWR3QzNUeTV6OHZPTWZ1SjFiRGtLdGs0VHpkSUxCV3FyV0E4R2dyanB4UDFSSmF5eTFFYzFTYnFWS1NaNEM4WTY4N01kZ1RNTk14U2xpZG5WVkFyTU5zc3ZIbk5EX2dJY3lIRXo0NmhSWHV3TE9Bb2xQN1ZlR3UxNENJcnB2NTI3TlQtbEF6cW54a2E2RlRsdjJQRGRIQ21oRVlCeVZHT21uLVNtN0otaERJd0toUlpjbUxR?oc=5"
     }
   ]
 }
