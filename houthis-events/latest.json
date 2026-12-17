@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "houthis",
-  "collectedAt": "2026-12-17T14:31:58.610Z",
+  "collectedAt": "2026-12-17T14:45:39.949Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 8
+      "count": 15
     },
     {
       "id": "gcaptain",
@@ -54,16 +54,16 @@
     {
       "id": "france24-me",
       "url": "https://www.france24.com/en/middle-east/rss",
-      "status": "ok",
-      "count": 4,
-      "filtered": 26
+      "status": "failed",
+      "count": 0,
+      "error": "RSS france24-me request failed with HTTP 403"
     },
     {
       "id": "gnews-hodeidah",
       "url": "https://news.google.com/rss/search?q=Hodeidah%20Sanaa%20airstrike%20Houthi&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-hodeidah request failed with HTTP 429"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "gnews-mandeb",
@@ -80,31 +80,8 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 349,
+  "count": 355,
   "events": [
-    {
-      "id": "news-12cf48q",
-      "kind": "news",
-      "date": "2026-12-17",
-      "isoDate": "2026-12-17T12:46:48.000Z",
-      "description": "Iran war live: Children among casualties in fighting near Yemen’s Taiz - Al Jazeera (Al Jazeera, 2026-12-17. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Al Jazeera",
-      "axis": "Other",
-      "tags": [
-        "Al Jazeera",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Taiz",
-      "source": "Al Jazeera",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ2tfQWI1OXA5MEd5SnZ0dFY4RHZZUFpEajVGMFJFaDlTbXpGZHgxZG9ZcHB5Skd2cExQbk9oalFUZ21FU3FUcEh4TVA5XzdNU0NqRE1GWVVucjl2RXl1UnIyUWtmbDNPa1E5dDM2X0I4U1dGdHhRdW5acDVHTG9VSEViRFBoWlN6c0ZMelNOMVc2c2FNcUhHb3JNSnd2d25ucjhmcUkteWZDY3k5RndoU18yWF9SUUVLcHhtY2JR0gHDAUFVX3lxTE1YU0NwdTh5WUNSVXpsWFN4SkxRamkyR2J5THI4cEtMWjlrMzdvektuTkI0QnhTd3A2Vlc3YVJkWkF2VUJwdVRsSjFWNmdjV0g1bkZ1MF91V2NnR3d2Sk1SU2FGVTdFNFI4VURvMjBUa0VMdzQ5Q2ZqQ2Y1U1Q4cFV1dndVUnF2a2hUVDdSbFI3V1dpWFB6djFhdGVnTFFVWFhhMmRfZHRRM1pEa1lBNWpSTFlwYjZYNUF6ZUVZYUM1TDNjaw?oc=5",
-      "lat": 13.58,
-      "lng": 44.02,
-      "coordsNote": "Headline gazetteer match: \"Taiz\" (city); verify via source article."
-    },
     {
       "id": "news-75snxz",
       "kind": "news",
@@ -245,6 +222,29 @@
       "locationStr": "Splash247",
       "source": "Splash247",
       "sourceUrl": "https://splash247.com/nordic-american-tankers-pockets-more-than-100m-for-16-year-old-suezmax/"
+    },
+    {
+      "id": "news-12cf48q",
+      "kind": "news",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T09:01:06.000Z",
+      "description": "Iran war live: Children among casualties in fighting near Yemen’s Taiz - Al Jazeera (Al Jazeera, 2026-12-17. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Al Jazeera",
+      "axis": "Other",
+      "tags": [
+        "Al Jazeera",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Taiz",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ2tfQWI1OXA5MEd5SnZ0dFY4RHZZUFpEajVGMFJFaDlTbXpGZHgxZG9ZcHB5Skd2cExQbk9oalFUZ21FU3FUcEh4TVA5XzdNU0NqRE1GWVVucjl2RXl1UnIyUWtmbDNPa1E5dDM2X0I4U1dGdHhRdW5acDVHTG9VSEViRFBoWlN6c0ZMelNOMVc2c2FNcUhHb3JNSnd2d25ucjhmcUkteWZDY3k5RndoU18yWF9SUUVLcHhtY2JR0gHDAUFVX3lxTE1YU0NwdTh5WUNSVXpsWFN4SkxRamkyR2J5THI4cEtMWjlrMzdvektuTkI0QnhTd3A2Vlc3YVJkWkF2VUJwdVRsSjFWNmdjV0g1bkZ1MF91V2NnR3d2Sk1SU2FGVTdFNFI4VURvMjBUa0VMdzQ5Q2ZqQ2Y1U1Q4cFV1dndVUnF2a2hUVDdSbFI3V1dpWFB6djFhdGVnTFFVWFhhMmRfZHRRM1pEa1lBNWpSTFlwYjZYNUF6ZUVZYUM1TDNjaw?oc=5",
+      "lat": 13.58,
+      "lng": 44.02,
+      "coordsNote": "Headline gazetteer match: \"Taiz\" (city); verify via source article."
     },
     {
       "id": "news-7at0st",
@@ -2764,6 +2764,244 @@
         "goldstein": -4,
         "tone": -2.08,
         "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338522016",
+      "kind": "event",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T00:00:00.000Z",
+      "observedAt": "2026-12-17T14:15:00.000Z",
+      "description": "Threat — Unspecified → Military near Marib, Ma'rib, Yemen. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.461,
+      "lng": 45.3253,
+      "action": "Threat (GDELT 130)",
+      "actor": "Unspecified",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Marib, Ma'rib, Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://english.aawsat.com/arab-world/5353802-taiz-repels-houthi-attacks-intensive-air-support",
+      "gdelt": {
+        "globalEventId": "1338522016",
+        "eventCode": "130",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -3.24,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338522297",
+      "kind": "event",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T00:00:00.000Z",
+      "observedAt": "2026-12-17T14:15:00.000Z",
+      "description": "Disapproval — Djibouti → Unspecified near Yemen. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Disapproval (GDELT 111)",
+      "actor": "Djibouti",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.arabnews.com/world/seven-missing-after-ship-blaze-off-djibouti-india-condemns-attack-3016842",
+      "gdelt": {
+        "globalEventId": "1338522297",
+        "eventCode": "111",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -5.08,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338523291",
+      "kind": "event",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T00:00:00.000Z",
+      "observedAt": "2026-12-17T14:15:00.000Z",
+      "description": "Fight — Yemen → Kingdom near Yemen. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Fight (GDELT 190)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.presstv.co.uk/Detail/2026/12/17/783395/press-tvs-news-headlines",
+      "gdelt": {
+        "globalEventId": "1338523291",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -9.57,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338523292",
+      "kind": "event",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T00:00:00.000Z",
+      "observedAt": "2026-12-17T14:15:00.000Z",
+      "description": "Threat — Yemen → Military near Marib, Ma'rib, Yemen. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.461,
+      "lng": 45.3253,
+      "action": "Threat (GDELT 130)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Marib, Ma'rib, Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://english.aawsat.com/arab-world/5353802-taiz-repels-houthi-attacks-intensive-air-support",
+      "gdelt": {
+        "globalEventId": "1338523292",
+        "eventCode": "130",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -3.24,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338523293",
+      "kind": "event",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T00:00:00.000Z",
+      "observedAt": "2026-12-17T14:15:00.000Z",
+      "description": "Fight — Yemen → Saudi Arabia near Yemen. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Fight (GDELT 190)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.presstv.co.uk/Detail/2026/12/17/783395/press-tvs-news-headlines",
+      "gdelt": {
+        "globalEventId": "1338523293",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -9.57,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338525413",
+      "kind": "event",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T00:00:00.000Z",
+      "observedAt": "2026-12-17T14:30:00.000Z",
+      "description": "Fight — Saudi Arabia → Yemen near Yemen. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Fight (GDELT 190)",
+      "actor": "Saudi Arabia",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://gcaptain.com/china-and-houthis-traded-red-sea-safe-passage-for-arms-parts/",
+      "gdelt": {
+        "globalEventId": "1338525413",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -1.92,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338525704",
+      "kind": "event",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T00:00:00.000Z",
+      "observedAt": "2026-12-17T14:30:00.000Z",
+      "description": "Fight — Yemen → Saudi Arabia near Yemen. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Fight (GDELT 190)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://gcaptain.com/china-and-houthis-traded-red-sea-safe-passage-for-arms-parts/",
+      "gdelt": {
+        "globalEventId": "1338525704",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -1.92,
+        "mentions": 5,
         "sources": 1
       }
     },
@@ -6687,7 +6925,7 @@
       "kind": "news",
       "date": "2026-12-15",
       "isoDate": "2026-12-15T19:00:00.000Z",
-      "description": "Opinion | The international Houthi threat demands the G-20’s attention - The Washington Post (The Washington Post, 2026-12-15. Headline + link only.)",
+      "description": "Opinion | G-20 leaders shouldn’t ignore the Houthi threat - The Washington Post (The Washington Post, 2026-12-15. Headline + link only.)",
       "type": "other",
       "action": "News report",
       "actor": "The Washington Post",
@@ -10662,25 +10900,6 @@
       "locationStr": "Middle East Monitor",
       "source": "Middle East Monitor",
       "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQzNCREIwOS1ZWDdXUm0zTG5jdWltdndjeW9tN2ZjU1JjZjhXZGZERkpyRHlkZjFIVEhNYzloNGZUeGl6a1UxM2lMTjV0LTB5V3VjWl8ySldsNHJnYlF0M2RvU2NVOHRlWW1Ma0VYUXdaWk1DbHliM0tGc1ItYS02RTlaNjhIUUdJUmlVWjhlS0hqY21iREFUM0x1TW5tSFBXcEF2VnNmYUtyMktCZkRV0gG0AUFVX3lxTE5Jd01CN2xwa2FSemFZWGhHOWVtTG9CYmJCeWlpWWszcExYMWVpcUlNS3RjUTBuNmtRZUNOZDFnNl94U3NVUE0xQ1VIVHh1aU4xMkZhVlkzZGF4c1lvWFdFWEZ4TnRmZ29OYzNxN1hBN01mb0ZQTUZmekxoYmVsS1NaVTJSdGdSUWpZNF9wXzAxQk11WmZPRmxaMGxISDJGelByZDNDYlpDaFBCWFl6SE05VVVPRA?oc=5"
-    },
-    {
-      "id": "news-ojl0ei",
-      "kind": "news",
-      "date": "2026-12-14",
-      "isoDate": "2026-12-14T14:34:00.000Z",
-      "description": "World: Trump warns US may act over Houthi attacks on Saudi Arabia - DNE Africa (DNE Africa, 2026-12-14. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "DNE Africa",
-      "axis": "Other",
-      "tags": [
-        "DNE Africa",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "DNE Africa",
-      "source": "DNE Africa",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5OLXNBQS1HcmQwUlg5Y3ViREhyTEJNeHhGNUJoZ0RqTDdMNENONVJVX0pMZ0lMdG5KOVFCLTZjM3BvX1cyZnh2dE0xTHUxUU91TUR4ZGt1aUpyV012XzdJaTRycVRXaE9vSDZlMERR?oc=5"
     }
   ]
 }
