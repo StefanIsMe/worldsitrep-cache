@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "us-election",
-  "collectedAt": "2026-12-17T14:45:39.949Z",
+  "collectedAt": "2026-12-17T15:59:23.527Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -27,22 +27,22 @@
       "id": "gnews-election",
       "url": "https://news.google.com/rss/search?q=US%20election%20Trump%202028&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "count": 41,
-      "filtered": 9
+      "count": 42,
+      "filtered": 8
     },
     {
       "id": "gnews-policy",
       "url": "https://news.google.com/rss/search?q=Trump%20tariffs%20executive%20order&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-policy request failed with HTTP 429"
     },
     {
       "id": "thehill",
       "url": "https://thehill.com/feed/",
       "status": "ok",
-      "count": 30,
-      "filtered": 20
+      "count": 31,
+      "filtered": 19
     },
     {
       "id": "politico-congress",
@@ -55,8 +55,8 @@
       "id": "pbs-politics",
       "url": "https://www.pbs.org/newshour/feeds/rss/politics",
       "status": "ok",
-      "count": 17,
-      "filtered": 3
+      "count": 18,
+      "filtered": 2
     },
     {
       "id": "rollcall-congress",
@@ -69,8 +69,8 @@
       "id": "axios",
       "url": "https://api.axios.com/feed/",
       "status": "ok",
-      "count": 32,
-      "filtered": 18
+      "count": 31,
+      "filtered": 19
     },
     {
       "id": "gnews-protest",
@@ -83,15 +83,15 @@
       "id": "gnews-courts",
       "url": "https://news.google.com/rss/search?q=federal%20judge%20blocks%20executive%20order%20ruling&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "count": 49,
-      "filtered": 1
+      "count": 48,
+      "filtered": 2
     },
     {
       "id": "gnews-midterms",
       "url": "https://news.google.com/rss/search?q=US%20midterm%20elections%202026%20polls&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-midterms request failed with HTTP 429"
     },
     {
       "id": "reliefweb",
@@ -101,14 +101,52 @@
       "note": "no single-country filter for this theatre"
     }
   ],
-  "count": 341,
+  "count": 349,
   "events": [
+    {
+      "id": "news-6x3gn0",
+      "kind": "news",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T15:49:22.000Z",
+      "description": "Trump's Epstein veto overridden by House (Axios, 2026-12-17. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Axios",
+      "axis": "Other",
+      "tags": [
+        "Axios",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Axios",
+      "source": "Axios",
+      "sourceUrl": "https://www.axios.com/2026/12/17/trump-veto-override-epstein-house-congress"
+    },
+    {
+      "id": "news-1wzust6",
+      "kind": "news",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T15:48:15.000Z",
+      "description": "House overrides Trump&#8217;s veto on Epstein files bill (The Hill, 2026-12-17. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/homenews/house/6287646-house-overrides-trump-veto-epstein-files-bill/"
+    },
     {
       "id": "news-77dqqf",
       "kind": "news",
       "date": "2026-12-17",
-      "isoDate": "2026-12-17T14:41:00.000Z",
-      "description": "Live updates: GOP set to override Trump veto on Epstein bill; Lutnick faces Senate Banking buzzsaw (The Hill, 2026-12-17. Headline + link only.)",
+      "isoDate": "2026-12-17T15:48:00.000Z",
+      "description": "Live updates: House overrides Trump veto on Epstein bill; Lutnick expects Alice Huang indictment &#8216;soon&#8217; (The Hill, 2026-12-17. Headline + link only.)",
       "type": "other",
       "action": "News report",
       "actor": "The Hill",
@@ -121,6 +159,234 @@
       "locationStr": "The Hill",
       "source": "The Hill",
       "sourceUrl": "https://thehill.com/homenews/administration/6286684-live-updates-lutnick-senate-banking-trump-epstein-veto/"
+    },
+    {
+      "id": "news-1ypwhzl",
+      "kind": "news",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T15:40:36.000Z",
+      "description": "Democrats no longer unpopular as Republicans&#8217; favorability falls: Join the live discussion (The Hill, 2026-12-17. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/homenews/campaign/data-nerds/6287674-democrats-see-favorability-rising-post-midterms-live-discussion/"
+    },
+    {
+      "id": "news-164gj3j",
+      "kind": "news",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T15:36:18.000Z",
+      "description": "Why Trump said he vetoed the Epstein files bill (Axios, 2026-12-17. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Axios",
+      "axis": "Other",
+      "tags": [
+        "Axios",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Axios",
+      "source": "Axios",
+      "sourceUrl": "https://www.axios.com/2026/12/17/trump-epstein-veto-statement"
+    },
+    {
+      "id": "news-i1anxi",
+      "kind": "news",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T15:34:38.000Z",
+      "description": "Deluzio hires former Fetterman finance director ahead of Senate challenge (The Hill, 2026-12-17. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/homenews/campaign/6287516-deluzio-fetterman-staffer-2028-senate-challenge/"
+    },
+    {
+      "id": "news-qq4pws",
+      "kind": "news",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T15:30:00.000Z",
+      "description": "Is JD Vance a socialist or a realist? (The Hill, 2026-12-17. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/opinion/finance/6285801-us-wealth-inequality-midterms/"
+    },
+    {
+      "id": "news-q6wjzr",
+      "kind": "news",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T15:28:15.000Z",
+      "description": "Lutnick: Alice Huang, who had affair with Nvidia CEO Jensen Huang, will be indicted (The Hill, 2026-12-17. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/homenews/administration/6287604-lutnick-expects-alice-huang-indictment/"
+    },
+    {
+      "id": "news-142l1si",
+      "kind": "news",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T15:15:10.000Z",
+      "description": "Democrats declare victory over GOP push to name new GAO chief (Politico, 2026-12-17. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Politico",
+      "axis": "Other",
+      "tags": [
+        "Politico",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Politico",
+      "source": "Politico",
+      "sourceUrl": "https://www.politico.com/live-updates/2026/12/17/congress/eric-ueland-gao-nomination-dead-01217754"
+    },
+    {
+      "id": "news-1w1kk2g",
+      "kind": "news",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T15:08:22.000Z",
+      "description": "Kamala Harris actively considers 2028 presidential run as Democrats weigh their options - The American Bazaar (The American Bazaar, 2026-12-17. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The American Bazaar",
+      "axis": "Other",
+      "tags": [
+        "The American Bazaar",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The American Bazaar",
+      "source": "The American Bazaar",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYllNWmtvbVBFdTNkeXBXMjJNSW9sdkxpZ3FEOUVGblMwb2FlTmhnZ2hjRXhvNnluRXFndHZsVHdOX1puYjFwbTRRNW5BelUwZ2stdHczV2ZCc1dCSDRGdDdQcHNtbDkwYXhuUXA3ZjNEcTZ5aDB5eUxGdE8ySTlfbkdqQnkzMTJNWDdlVUhWeVp5VW5mcFJzYVk5Wk9ZRnh4cGN3ZWRaWWs2Q2c0SDNZMWxTM09EVE5CYTdPdFl0Uk5rckF3Y053dTE3UHo?oc=5"
+    },
+    {
+      "id": "news-1ppbu7b",
+      "kind": "news",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T15:08:18.000Z",
+      "description": "\"Disgust\": Republicans rage over Trump's Epstein act veto (Axios, 2026-12-17. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Axios",
+      "axis": "Other",
+      "tags": [
+        "Axios",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Axios",
+      "source": "Axios",
+      "sourceUrl": "https://www.axios.com/2026/12/17/trump-epstein-files-veto-republican-react-rage"
+    },
+    {
+      "id": "news-bheuht",
+      "kind": "news",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T15:08:16.000Z",
+      "description": "Nvidia board, Kessler must testify before Senate Banking, Scott says (Politico, 2026-12-17. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Politico",
+      "axis": "Other",
+      "tags": [
+        "Politico",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Politico",
+      "source": "Politico",
+      "sourceUrl": "https://www.politico.com/live-updates/2026/12/17/congress/nvidia-board-kessler-must-testify-before-senate-banking-scott-says-01217587"
+    },
+    {
+      "id": "news-1lm5a65",
+      "kind": "news",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T15:00:00.000Z",
+      "description": "Democrats can start unifying America with education (The Hill, 2026-12-17. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/opinion/6285665-governors-opt-in-education-funding/"
+    },
+    {
+      "id": "news-1cyj1ar",
+      "kind": "news",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T14:46:08.000Z",
+      "description": "WATCH: Lutnick says indictments of Alice Huang and her husband are coming 'very, very soon' (PBS NewsHour, 2026-12-17. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "PBS NewsHour",
+      "axis": "Other",
+      "tags": [
+        "PBS NewsHour",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "PBS NewsHour",
+      "source": "PBS NewsHour",
+      "sourceUrl": "https://www.pbs.org/newshour/politics/watch-lutnick-says-indictments-of-alice-huang-and-her-husband-are-coming-very-very-soon"
+    },
+    {
+      "id": "news-a4190p",
+      "kind": "news",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T14:40:25.000Z",
+      "description": "Trump vetoes 2nd Epstein files bill, daring Congress to override him (PBS NewsHour, 2026-12-17. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "PBS NewsHour",
+      "axis": "Other",
+      "tags": [
+        "PBS NewsHour",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "PBS NewsHour",
+      "source": "PBS NewsHour",
+      "sourceUrl": "https://www.pbs.org/newshour/politics/trump-vetoes-2nd-epstein-files-bill-daring-congress-to-override-him"
     },
     {
       "id": "news-1p3dyki",
@@ -146,7 +412,7 @@
       "kind": "news",
       "date": "2026-12-17",
       "isoDate": "2026-12-17T14:33:54.000Z",
-      "description": "GOP Senate banking chair to Lutnick: &#8216;Our tweets, Mr. Secretary, they matter&#8217; (The Hill, 2026-12-17. Headline + link only.)",
+      "description": "GOP Senate Banking chair to Lutnick: &#8216;Our tweets, Mr. Secretary, they matter&#8217; (The Hill, 2026-12-17. Headline + link only.)",
       "type": "other",
       "action": "News report",
       "actor": "The Hill",
@@ -159,25 +425,6 @@
       "locationStr": "The Hill",
       "source": "The Hill",
       "sourceUrl": "https://thehill.com/homenews/senate/6287209-tim-scott-lutnick-hearing-export-controls/"
-    },
-    {
-      "id": "news-1ppbu7b",
-      "kind": "news",
-      "date": "2026-12-17",
-      "isoDate": "2026-12-17T14:32:20.000Z",
-      "description": "\"Disgust\": Republicans rage over Trump's Epstein act veto (Axios, 2026-12-17. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Axios",
-      "axis": "Other",
-      "tags": [
-        "Axios",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Axios",
-      "source": "Axios",
-      "sourceUrl": "https://www.axios.com/2026/12/17/trump-epstein-files-veto-republican-react-rage"
     },
     {
       "id": "news-1prhxln",
@@ -598,25 +845,6 @@
       "sourceUrl": "https://www.axios.com/2026/12/17/trump-epstein-files-bill-veto"
     },
     {
-      "id": "news-164gj3j",
-      "kind": "news",
-      "date": "2026-12-17",
-      "isoDate": "2026-12-17T11:32:08.000Z",
-      "description": "Why Trump said he vetoed the Epstein files bill (Axios, 2026-12-17. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Axios",
-      "axis": "Other",
-      "tags": [
-        "Axios",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Axios",
-      "source": "Axios",
-      "sourceUrl": "https://www.axios.com/2026/12/17/trump-epstein-veto-statement"
-    },
-    {
       "id": "news-87wqis",
       "kind": "news",
       "date": "2026-12-17",
@@ -1001,7 +1229,7 @@
       "kind": "news",
       "date": "2026-12-17",
       "isoDate": "2026-12-17T05:26:09.000Z",
-      "description": "Trump vetoes Epstein transparency bill, as lawmakers look to override (NPR, 2026-12-17. Headline + link only.)",
+      "description": "House overrides Trump's veto of Epstein transparency bill, setting up Senate vote (NPR, 2026-12-17. Headline + link only.)",
       "type": "other",
       "action": "News report",
       "actor": "NPR",
@@ -1115,7 +1343,7 @@
       "kind": "news",
       "date": "2026-12-17",
       "isoDate": "2026-12-17T03:51:31.000Z",
-      "description": "Kamala Harris ‘actively thinking’ about 2028 run (The Hill, 2026-12-17. Headline + link only.)",
+      "description": "Kamala Harris &#8216;actively thinking&#8217; about 2028 run (The Hill, 2026-12-17. Headline + link only.)",
       "type": "other",
       "action": "News report",
       "actor": "The Hill",
@@ -1522,7 +1750,7 @@
       "kind": "news",
       "date": "2026-12-16",
       "isoDate": "2026-12-16T22:52:15.000Z",
-      "description": "Rep. Henry Cuellar, who Trump pardoned, may now be facing a censure in the House (NPR, 2026-12-16. Headline + link only.)",
+      "description": "Rep. Henry Cuellar, whom Trump pardoned, may now be facing a censure in the House (NPR, 2026-12-16. Headline + link only.)",
       "type": "other",
       "action": "News report",
       "actor": "NPR",
@@ -1636,18 +1864,18 @@
       "kind": "news",
       "date": "2026-12-16",
       "isoDate": "2026-12-16T21:56:46.000Z",
-      "description": "Trump’s Media Watchdog Faces Setback in Feud With Disney, TV Stations - Bloomberg.com (Bloomberg.com, 2026-12-16. Headline + link only.)",
+      "description": "Trump’s Media Watchdog Faces Setback in Feud With Disney, TV Stations - Bloomberg (Bloomberg, 2026-12-16. Headline + link only.)",
       "type": "other",
       "action": "News report",
-      "actor": "Bloomberg.com",
+      "actor": "Bloomberg",
       "axis": "Other",
       "tags": [
-        "Bloomberg.com",
+        "Bloomberg",
         "headline"
       ],
       "coordsTier": "unplaced",
-      "locationStr": "Bloomberg.com",
-      "source": "Bloomberg.com",
+      "locationStr": "Bloomberg",
+      "source": "Bloomberg",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ0hMbTB0YW5XQ2VpOG8yNjVzSTgtdWROSVJ3V0tjTW5tbWYwTGlFcnlaZHJkZ3BHeWxTQUN1QXFMcVczM1ZZY0xvcWNiYjJydXVfLUV6eXBQNWM1NFRQdGhaa1YtaXQ3MTA2Y0FBeS1nM0FmeF94WHZJUTF0U2p3T2lDa3A3T3FYVnRXSEpqY3l0cmJKVXc3cm5Od1Y0ZW1CMHlfTm5NZm9WTnBSNGtoQTBfOGJQVDY0d3dJ?oc=5"
     },
     {
@@ -6573,94 +6801,6 @@
       "locationStr": "PBS NewsHour",
       "source": "PBS NewsHour",
       "sourceUrl": "https://www.pbs.org/newshour/politics/white-house-says-there-is-no-active-criminal-investigation-of-federal-reserve-governor-lisa-cook"
-    },
-    {
-      "id": "news-seqaqa",
-      "kind": "news",
-      "date": "2026-12-14",
-      "isoDate": "2026-12-14T15:24:10.000Z",
-      "description": "Democratic socialist Nithya Raman sworn in as 44th mayor of Los Angeles (PBS NewsHour, 2026-12-14. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "PBS NewsHour",
-      "axis": "Other",
-      "tags": [
-        "PBS NewsHour",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Los Angeles",
-      "source": "PBS NewsHour",
-      "sourceUrl": "https://www.pbs.org/newshour/nation/democratic-socialist-nithya-raman-sworn-in-as-44th-mayor-of-los-angeles",
-      "lat": 34.05,
-      "lng": -118.24,
-      "coordsNote": "Headline gazetteer match: \"Los Angeles\" (city); verify via source article."
-    },
-    {
-      "id": "news-qq0hv9",
-      "kind": "news",
-      "date": "2026-12-14",
-      "isoDate": "2026-12-14T15:00:32.000Z",
-      "description": "Is Donald Trump running for office in 2028? Old video resurfaces - USA Today (USA Today, 2026-12-14. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "USA Today",
-      "axis": "Other",
-      "tags": [
-        "USA Today",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "USA Today",
-      "source": "USA Today",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQREV4X2VWMkFfR0xUdU8yMk5scFNLTk12dllTVWMwTjBkWFh2UWJ3V0Q1b1pUc28zVnMzUGxzZ1k2Wm9mUDJoejlQZUtpTkFkU0xZYm9Ub2tXVHkzdEF1T0ExSDZpVjhTc1ZvTFlKTmlla1hvdlJQMkI1ekZsSnZBZUZ3WENULUNGN3hmeW5IdUk2ZDBFM21pRzVfakN4Zw?oc=5"
-    },
-    {
-      "id": "news-1n5ddpa",
-      "kind": "news",
-      "date": "2026-12-14",
-      "isoDate": "2026-12-14T14:50:12.000Z",
-      "description": "Democrats pick Philadelphia to host the party's 2028 national convention - PBS (PBS, 2026-12-14. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "PBS",
-      "axis": "Other",
-      "tags": [
-        "PBS",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Philadelphia",
-      "source": "PBS",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcG94WmloeXBZMmVFdVlYV3N4eDlyem5XOFZTeHIxTk1RRTRacC1ublhWclhzcm5YREJtQmg5czhLS0lleF9aS3ZmSzlOS05HalM0TmxuM0ZfYXItUHJLeVZIX08tRmFnSjZfRjVJaDZ5ZXB0QXotSzBnNnZnREtodldELVgzVWFLcVJvM0JTMzM3TXVzaEp4YUNpNU9vUGlGby1tQ2U5bEQ3QlFiQkE?oc=5",
-      "lat": 39.95,
-      "lng": -75.17,
-      "coordsNote": "Headline gazetteer match: \"Philadelphia\" (city); verify via source article."
-    },
-    {
-      "id": "news-qt65iy",
-      "kind": "news",
-      "date": "2026-12-14",
-      "isoDate": "2026-12-14T14:50:12.000Z",
-      "description": "Democrats pick Philadelphia to host the party's 2028 national convention (PBS NewsHour, 2026-12-14. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "PBS NewsHour",
-      "axis": "Other",
-      "tags": [
-        "PBS NewsHour",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Philadelphia",
-      "source": "PBS NewsHour",
-      "sourceUrl": "https://www.pbs.org/newshour/politics/democrats-pick-philadelphia-to-host-the-partys-2028-national-convention",
-      "lat": 39.95,
-      "lng": -75.17,
-      "coordsNote": "Headline gazetteer match: \"Philadelphia\" (city); verify via source article."
     }
   ]
 }

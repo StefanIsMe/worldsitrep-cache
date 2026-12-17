@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "korea",
-  "collectedAt": "2026-12-17T14:45:39.949Z",
+  "collectedAt": "2026-12-17T15:59:23.527Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 5
+      "count": 10
     },
     {
       "id": "yna-nk",
@@ -27,8 +27,8 @@
       "id": "korea-times",
       "url": "https://feed.koreatimes.co.kr/k/allnews.xml",
       "status": "ok",
-      "count": 22,
-      "filtered": 28
+      "count": 1,
+      "filtered": 1
     },
     {
       "id": "gnews-korea",
@@ -82,9 +82,9 @@
     {
       "id": "gnews-yongbyon",
       "url": "https://news.google.com/rss/search?q=North%20Korea%20Yongbyon%20nuclear&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-yongbyon request failed with HTTP 429"
     },
     {
       "id": "reliefweb",
@@ -94,8 +94,27 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 673,
+  "count": 683,
   "events": [
+    {
+      "id": "news-19samwd",
+      "kind": "news",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T15:57:03.000Z",
+      "description": "Cafe owners boil ramen, factories sit empty in shadow of Korea's chip boom (Korea Times, 2026-12-17. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Korea Times",
+      "axis": "Other",
+      "tags": [
+        "Korea Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Korea Times",
+      "source": "Korea Times",
+      "sourceUrl": "https://www.koreatimes.co.kr/southkorea/20261218/cafe-owners-boil-ramen-factories-sit-empty-in-shadow-of-koreas-chip-boom?utm_source=rss"
+    },
     {
       "id": "news-11ygrhe",
       "kind": "news",
@@ -705,7 +724,7 @@
       "id": "news-jpj0gk",
       "kind": "news",
       "date": "2026-12-17",
-      "isoDate": "2026-12-17T08:55:10.000Z",
+      "isoDate": "2026-12-17T08:53:52.000Z",
       "description": "North Korea's Kim pushes to expand weapons production during factory visit, KCNA says - Awani International (Awani International, 2026-12-17. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -5602,6 +5621,312 @@
         "quadClass": 3,
         "goldstein": -2,
         "tone": -3.82,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338529573",
+      "kind": "event",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T00:00:00.000Z",
+      "observedAt": "2026-12-17T15:00:00.000Z",
+      "description": "Demand — Commerce Secretary → Washington near Seoul, Soul-t'ukpyolsi, South Korea. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 37.5664,
+      "lng": 127,
+      "action": "Demand (GDELT 100)",
+      "actor": "Commerce Secretary",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Demand"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Seoul, Soul-t'ukpyolsi, South Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.ibtimes.com/lutnick-exige-retratacao-financial-times-samsung-3810994",
+      "gdelt": {
+        "globalEventId": "1338529573",
+        "eventCode": "100",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -5,
+        "tone": -4,
+        "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338529774",
+      "kind": "event",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T00:00:00.000Z",
+      "observedAt": "2026-12-17T15:00:00.000Z",
+      "description": "Rejection — South Korea → Industry near Seoul, Soul-t'ukpyolsi, South Korea. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 37.5664,
+      "lng": 127,
+      "action": "Rejection (GDELT 120)",
+      "actor": "South Korea",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Rejection"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Seoul, Soul-t'ukpyolsi, South Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.ibtimes.com/lutnick-exige-retratacao-financial-times-samsung-3810994",
+      "gdelt": {
+        "globalEventId": "1338529774",
+        "eventCode": "120",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4,
+        "tone": -4,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338529777",
+      "kind": "event",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T00:00:00.000Z",
+      "observedAt": "2026-12-17T15:00:00.000Z",
+      "description": "Rejection — South Korea → President near Seoul, Soul-t'ukpyolsi, South Korea. Machine-coded by GDELT 2.1 (6 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 37.5664,
+      "lng": 127,
+      "action": "Rejection (GDELT 120)",
+      "actor": "South Korea",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Rejection"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Seoul, Soul-t'ukpyolsi, South Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.ibtimes.com/lutnick-exige-retratacao-financial-times-samsung-3810994",
+      "gdelt": {
+        "globalEventId": "1338529777",
+        "eventCode": "120",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4,
+        "tone": -4,
+        "mentions": 6,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338529778",
+      "kind": "event",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T00:00:00.000Z",
+      "observedAt": "2026-12-17T15:00:00.000Z",
+      "description": "Rejection — South Korea → President near Seoul, Soul-t'ukpyolsi, South Korea. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 37.5664,
+      "lng": 127,
+      "action": "Rejection (GDELT 120)",
+      "actor": "South Korea",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Rejection"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Seoul, Soul-t'ukpyolsi, South Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.ibtimes.com/lutnick-exige-retratacao-financial-times-samsung-3810994",
+      "gdelt": {
+        "globalEventId": "1338529778",
+        "eventCode": "120",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4,
+        "tone": -4,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338529780",
+      "kind": "event",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T00:00:00.000Z",
+      "observedAt": "2026-12-17T15:00:00.000Z",
+      "description": "Rejection — South Korea → South Korea near Seoul, Soul-t'ukpyolsi, South Korea. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 37.5664,
+      "lng": 127,
+      "action": "Rejection (GDELT 120)",
+      "actor": "South Korea",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Rejection"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Seoul, Soul-t'ukpyolsi, South Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.ibtimes.com/lutnick-exige-retratacao-financial-times-samsung-3810994",
+      "gdelt": {
+        "globalEventId": "1338529780",
+        "eventCode": "120",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4,
+        "tone": -4,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338530178",
+      "kind": "event",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T00:00:00.000Z",
+      "observedAt": "2026-12-17T15:00:00.000Z",
+      "description": "Disapproval — Reuters → Prison near South Korea. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 37,
+      "lng": 127.5,
+      "action": "Disapproval (GDELT 1122)",
+      "actor": "Reuters",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "South Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://sl.china-embassy.gov.cn/eng/fyrth/202612/t20261217_12081821.htm",
+      "gdelt": {
+        "globalEventId": "1338530178",
+        "eventCode": "1122",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": 2.28,
+        "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338530180",
+      "kind": "event",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T00:00:00.000Z",
+      "observedAt": "2026-12-17T15:00:00.000Z",
+      "description": "Coercion — Reuters → South Korea near South Korea. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 37,
+      "lng": 127.5,
+      "action": "Coercion (GDELT 173)",
+      "actor": "Reuters",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "South Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://sl.china-embassy.gov.cn/eng/fyrth/202612/t20261217_12081821.htm",
+      "gdelt": {
+        "globalEventId": "1338530180",
+        "eventCode": "173",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": 2.28,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338530182",
+      "kind": "event",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T00:00:00.000Z",
+      "observedAt": "2026-12-17T15:00:00.000Z",
+      "description": "Coercion — Reuters → South Korea near South Korea. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 37,
+      "lng": 127.5,
+      "action": "Coercion (GDELT 173)",
+      "actor": "Reuters",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "South Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://sl.china-embassy.gov.cn/eng/fyrth/202612/t20261217_12081821.htm",
+      "gdelt": {
+        "globalEventId": "1338530182",
+        "eventCode": "173",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": 2.28,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338534726",
+      "kind": "event",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T00:00:00.000Z",
+      "observedAt": "2026-12-17T15:30:00.000Z",
+      "description": "Force posture — Lawmaker → Washington near South Korea. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 37,
+      "lng": 127.5,
+      "action": "Force posture (GDELT 154)",
+      "actor": "Lawmaker",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Force posture"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "South Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://newsroomamerica.com/?before=131592",
+      "gdelt": {
+        "globalEventId": "1338534726",
+        "eventCode": "154",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -7.2,
+        "tone": -2.86,
         "mentions": 10,
         "sources": 1
       }
