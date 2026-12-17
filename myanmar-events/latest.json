@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "myanmar",
-  "collectedAt": "2026-12-17T05:43:16.925Z",
+  "collectedAt": "2026-12-17T07:12:55.845Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -54,9 +54,9 @@
     {
       "id": "gnews-rakhine",
       "url": "https://news.google.com/rss/search?q=Rakhine%20Arakan%20Army&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-rakhine request failed with HTTP 429"
     },
     {
       "id": "reliefweb",
@@ -66,8 +66,27 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 150,
+  "count": 151,
   "events": [
+    {
+      "id": "news-no4ypp",
+      "kind": "news",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T05:37:18.000Z",
+      "description": "Vietnam hosts Myanmar weapons pavilion as Taiwan tools found in defense plants (DVB English, 2026-12-17. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "DVB English",
+      "axis": "Other",
+      "tags": [
+        "DVB English",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "DVB English",
+      "source": "DVB English",
+      "sourceUrl": "https://english.dvb.no/vietnam-hosts-myanmar-weapons-pavilion-as-taiwan-tools-found-in-defense-plants/"
+    },
     {
       "id": "news-7e6ng6",
       "kind": "news",
@@ -124,6 +143,29 @@
       "locationStr": "orfonline.org",
       "source": "orfonline.org",
       "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQM3R5cE5fUk5VV3BJMnVFeUZkbmZ5UU1sZkZyMjlSYlQtdUNoa0daUkJ4d0ZieG5IUzE5TURBbTF3S1FNNnFtWFgzNEVyRzUyVW5QN0V6V2pYZ0NiWVBEZ0x5QTVjTHlwelIwak14Uzl6R3llREZNYmpiYVBfcHEwRTdwOGthdHlYM0VYdEVBOUZadHZkSy04RHRpRThvRFlLZE0tYXF3?oc=5"
+    },
+    {
+      "id": "news-5ey43j",
+      "kind": "news",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T04:05:10.000Z",
+      "description": "Municipal workers demolish 100 homes along Yangon-Pyay railway (DVB English, 2026-12-17. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "DVB English",
+      "axis": "Other",
+      "tags": [
+        "DVB English",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Yangon",
+      "source": "DVB English",
+      "sourceUrl": "https://english.dvb.no/municipal-workers-demolish-100-homes-along-yangon-pyay-railway/",
+      "lat": 16.84,
+      "lng": 96.17,
+      "coordsNote": "Headline gazetteer match: \"Yangon\" (city); verify via source article."
     },
     {
       "id": "news-1sh190h",
@@ -3327,29 +3369,6 @@
       "locationStr": "Yahoo",
       "source": "Yahoo",
       "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZkNVTmtjTW9YU21lSG1YY0tmVkNHYzVwWTVnb01YdG1RNlFlQVpPMGx5bTF3REhKaklack9NTTFjb2R1Z1A4Wi0xNTIxblE1eEphWXlCTTNGWmZkQzNBMERKUThNWUw4bEhwcWFBRXBmN3dLN3E3OTRUYmJ0aGhBQnViYnNpQ2ZZU0RTYm12NWhhUlc3MW1nWklYd3U3cUNqTHI4cmgxSldnR1cx?oc=5"
-    },
-    {
-      "id": "news-1f3sbtm",
-      "kind": "news",
-      "date": "2026-12-14",
-      "isoDate": "2026-12-14T06:37:31.000Z",
-      "description": "827 Thais detained in Myanmar... What drove them there? - Thai PBS World (Thai PBS World, 2026-12-14. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Thai PBS World",
-      "axis": "Other",
-      "tags": [
-        "Thai PBS World",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Myanmar",
-      "source": "Thai PBS World",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81cDlzcmEzNkpNSmg1MnctXzB3SmxEM2NWN1AwSU1ucE9ETlhrb0lqQlA1cktFdUdlZHdJR25RNEhFNDZzX0Zhb2dGMzNITDZtZlAtTlhB?oc=5",
-      "lat": 17.17505,
-      "lng": 95.99997,
-      "coordsNote": "OSM geocode: matched \"Myanmar\" → Myanmar; © OpenStreetMap contributors."
     }
   ]
 }
