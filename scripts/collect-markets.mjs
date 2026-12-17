@@ -18,10 +18,15 @@ export const THEATER_SLUGS = {
     "russia-x-ukraine-peace-talks-byptptpt-20260609012540716",
     "russia-x-ukraine-any-diplomatic-meeting-byptptpt-20260819",
     "putin-out-before-2027",
+    "russia-military-action-against-eu-country-byptptpt",
   ],
   taiwan: ["will-china-invade-taiwan-before-2027", "will-china-invade-taiwan-by-december-31-2027"],
-  gaza: ["israel-x-hamas-ceasefire-phase-ii-by-october-31"],
-  iran: ["will-the-us-invade-iran-before-2027"],
+  gaza: ["israel-x-hamas-ceasefire-phase-ii-by-october-31", "will-hamaz-disarm-by-december-31"],
+  iran: [
+    "will-the-us-invade-iran-before-2027",
+    "israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
+    "iran-full-airspace-closure-byptptpt-20260625195253028",
+  ],
   korea: [
     "will-north-and-south-korea-engage-in-direct-talks-by-2027",
     "kim-jong-un-out-as-supreme-leader-of-north-korea-before-2027",

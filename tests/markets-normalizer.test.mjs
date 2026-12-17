@@ -18,6 +18,15 @@ assert.equal(ev.theatre, "ukraine");
 assert.equal(ev.url, "https://polymarket.com/event/test-event");
 assert.equal(ev.probability, 42);
 assert.equal(ev.closed, false);
+assert.equal(ev.change24h, null, "no Gamma move reported, no change");
+{
+  const moved = normalizeGammaEvent(
+    [{ slug: "m", title: "M?", markets: [{ volume: "5", outcomePrices: "[\"0.3\",\"0.7\"]", oneDayPriceChange: 0.034, oneHourPriceChange: -0.0012 }] }],
+    "iran",
+  );
+  assert.equal(moved.change24h, 3.4, "24h move in points");
+  assert.equal(moved.change1h, -0.1, "1h move in points");
+}
 assert.ok(!ev.url.includes("?r="), "no referral codes in market URLs");
 
 const picked = selectLiveMarkets([
