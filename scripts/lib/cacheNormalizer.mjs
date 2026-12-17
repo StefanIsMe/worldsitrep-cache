@@ -31,6 +31,12 @@ export function normalizeGammaEvent(input, theatre) {
     if (Array.isArray(op) && op.length > 0) price = parseFloat(op[0]);
   } catch { /* keep lastTradePrice */ }
   const volumeNum = Number(m.volume) || 0;
+  // Polymarket's own recent moves for the tracked rung, in percentage points
+  // (oneHourPriceChange 0.012 -> 1.2). Null when Gamma does not report one.
+  const pts = (v) => {
+    const n = Number(v);
+    return v == null || v === "" || !Number.isFinite(n) ? null : Math.round(n * 1000) / 10;
+  };
   return {
     id: String(slug),
     theatre,
@@ -40,6 +46,8 @@ export function normalizeGammaEvent(input, theatre) {
     volumeNum,
     endDate: m.endDate || ev.endDate,
     probability: toProbability(price),
+    change1h: pts(m.oneHourPriceChange),
+    change24h: pts(m.oneDayPriceChange),
     closed: Boolean(ev.closed || (rungs.length > 0 && open.length === 0)),
   };
 }

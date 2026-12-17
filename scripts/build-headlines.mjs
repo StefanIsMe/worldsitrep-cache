@@ -116,6 +116,38 @@ export function selectTheatre(theatre, events, now = Date.now()) {
   return rows.slice(0, PER_THEATRE);
 }
 
+/**
+ * How busy a theatre's wire is right now: on-topic news reports (not GDELT
+ * day-stamped events, which carry no time of day) counted over the last
+ * 1/3/6/24/48 hours, deduplicated by title, off-topic beats dropped. The site
+ * compares the last 6 hours with the theatre's own 48-hour pace to tell a
+ * surge from a normally busy feed.
+ */
+export function activityFor(events, now = Date.now()) {
+  const counts = { news1h: 0, news3h: 0, news6h: 0, news24h: 0, news48h: 0 };
+  let latest = 0;
+  const seen = new Set();
+  for (const e of Array.isArray(events) ? events : []) {
+    if (!e || e.kind !== "news") continue;
+    const at = Date.parse(e.isoDate || "");
+    if (!Number.isFinite(at) || at - now > 3600 * 1000) continue;
+    const ageH = (now - at) / 3600000;
+    if (ageH > 48) continue;
+    const title = titleFromDescription(e.description);
+    if (title.length < 12 || relevanceScore(title) < 0) continue;
+    const key = normKey(title);
+    if (seen.has(key)) continue;
+    seen.add(key);
+    counts.news48h++;
+    if (ageH <= 24) counts.news24h++;
+    if (ageH <= 6) counts.news6h++;
+    if (ageH <= 3) counts.news3h++;
+    if (ageH <= 1) counts.news1h++;
+    if (at > latest) latest = at;
+  }
+  return { ...counts, latestAt: latest ? new Date(latest).toISOString() : null };
+}
+
 /** Round-robin interleave (each theatre's list is already ranked). */
 export function interleave(lists, max = GLOBAL_MAX) {
   const out = [];
@@ -148,7 +180,8 @@ async function main() {
     try {
       const env = JSON.parse(await readFile(file, "utf8"));
       const items = selectTheatre(id, env.events || env.items, now);
-      theatres[id] = { status: "ok", wireCollectedAt: env.collectedAt || null, count: items.length, items };
+      const activity = activityFor(env.events || env.items, now);
+      theatres[id] = { status: "ok", wireCollectedAt: env.collectedAt || null, count: items.length, activity, items };
       lists.push(items);
     } catch (error) {
       theatres[id] = { status: "error", error: String(error?.message || error).slice(0, 200), count: 0, items: [] };

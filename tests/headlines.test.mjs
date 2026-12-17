@@ -1,5 +1,29 @@
 import assert from "node:assert/strict";
-import { titleFromDescription, relevanceScore, selectTheatre, interleave, decodeEntities } from "../scripts/build-headlines.mjs";
+import { titleFromDescription, relevanceScore, selectTheatre, interleave, decodeEntities, activityFor } from "../scripts/build-headlines.mjs";
+
+{
+  const now = Date.parse("2026-12-17T12:00:00Z");
+  const at = (h) => new Date(now - h * 3600000).toISOString();
+  const news = (id, h, title) => ({ id, kind: "news", isoDate: at(h), description: title + " (BBC, 2026-12-17. Headline + link only.)", sourceUrl: "https://x/" + id });
+  const a = activityFor([
+    news("a", 0.5, "Missile strike hits port city overnight"),
+    news("b", 2, "Ceasefire talks resume in the capital"),
+    news("b2", 2.5, "Ceasefire talks resume in the capital"),
+    news("c", 5, "Troops mass near the northern border"),
+    news("d", 20, "Parliament votes on new sanctions package"),
+    news("e", 40, "Navy drills continue off the coast today"),
+    news("f", 60, "Old story that is far too old to count"),
+    news("g", 1, "Tigers defeat Twins to open KBO postseason series"),
+    { id: "h", kind: "event", isoDate: at(1), description: "GDELT event" },
+  ], now);
+  assert.deepEqual(
+    { ...a, latestAt: undefined },
+    { news1h: 1, news3h: 2, news6h: 3, news24h: 4, news48h: 5, latestAt: undefined },
+    "windows count deduped on-topic news only",
+  );
+  assert.equal(a.latestAt, at(0.5), "latest report time kept");
+  assert.equal(activityFor([], now).news6h, 0, "empty wire is quiet");
+}
 
 assert.equal(
   titleFromDescription("Iran rejects pressure, remains open to dialogue: Araghchi (IRNA English, 2026-10-17. Headline + link only.)"),
