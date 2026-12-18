@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "ukraine",
-  "collectedAt": "2026-12-18T19:13:04.614Z",
+  "collectedAt": "2026-12-18T20:15:53.170Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 47
+      "count": 11
     },
     {
       "id": "kyiv-independent",
@@ -26,20 +26,19 @@
       "url": "https://news.google.com/rss/search?q=Ukraine%20war&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "failed",
       "count": 0,
-      "error": "RSS gnews-war request failed with HTTP 503"
+      "error": "RSS gnews-war request failed with HTTP 429"
     },
     {
       "id": "gnews-strikes",
       "url": "https://news.google.com/rss/search?q=Ukraine%20drones%20OR%20missiles%20OR%20Kyiv%20strike&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-strikes request failed with HTTP 503"
+      "status": "ok",
+      "count": 50
     },
     {
       "id": "kyiv-post",
       "url": "https://www.kyivpost.com/feed",
       "status": "ok",
-      "count": 46
+      "count": 45
     },
     {
       "id": "ukrinform-en",
@@ -68,23 +67,20 @@
     {
       "id": "gnews-frontline",
       "url": "https://news.google.com/rss/search?q=Ukraine%20frontline%20Pokrovsk%20Kupiansk%20offensive&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-frontline request failed with HTTP 503"
+      "status": "ok",
+      "count": 50
     },
     {
       "id": "gnews-blackout",
       "url": "https://news.google.com/rss/search?q=Ukraine%20blackout%20energy%20grid%20strikes&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-blackout request failed with HTTP 503"
+      "status": "ok",
+      "count": 50
     },
     {
       "id": "gnews-peace",
       "url": "https://news.google.com/rss/search?q=Ukraine%20peace%20talks%20ceasefire%20negotiations&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-peace request failed with HTTP 503"
+      "status": "ok",
+      "count": 50
     },
     {
       "id": "isw-assessments",
@@ -103,6 +99,109 @@
   ],
   "count": 1500,
   "events": [
+    {
+      "id": "news-1ite24f",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T19:56:34.000Z",
+      "description": "EU bans exports to Russia of key explosives component after Kyiv Independent investigation (Kyiv Independent, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Kyiv Independent",
+      "axis": "Other",
+      "tags": [
+        "Kyiv Independent",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Kyiv Independent",
+      "source": "Kyiv Independent",
+      "sourceUrl": "https://kyivindependent.com/eu-bans-exports-to-russia-of-key-explosives-component-after-kyiv-independent-investigation/"
+    },
+    {
+      "id": "news-1r61676",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T19:54:00.000Z",
+      "description": "Power outage schedules to be in effect in most Ukrainian regions on Saturday (Ukrinform, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Ukrinform",
+      "axis": "Other",
+      "tags": [
+        "Ukrinform",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Ukrinform",
+      "source": "Ukrinform",
+      "sourceUrl": "https://www.ukrinform.net/rubric-economy/4196866-power-outage-schedules-to-be-in-effect-in-most-ukrainian-regions-on-saturday.html"
+    },
+    {
+      "id": "news-4989r1",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T19:39:00.000Z",
+      "description": "Two injured and art college damaged in Russian attack on Dnipro (Ukrainska Pravda, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Ukrainska Pravda",
+      "axis": "Other",
+      "tags": [
+        "Ukrainska Pravda",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Dnipro",
+      "source": "Ukrainska Pravda",
+      "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/18/8068447/",
+      "lat": 48.46,
+      "lng": 35.05,
+      "coordsNote": "Headline gazetteer match: \"Dnipro\" (city); verify via source article."
+    },
+    {
+      "id": "news-qegpmc",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T19:30:00.000Z",
+      "description": "DM Khmara visits Center Task Force in Donetsk region (Ukrinform, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Ukrinform",
+      "axis": "Other",
+      "tags": [
+        "Ukrinform",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Donetsk region",
+      "source": "Ukrinform",
+      "sourceUrl": "https://www.ukrinform.net/rubric-ato/4196862-dm-khmara-visits-center-task-force-in-donetsk-region.html",
+      "lat": 48.02,
+      "lng": 37.8,
+      "coordsNote": "Headline gazetteer match: \"Donetsk\" (region); verify via source article."
+    },
+    {
+      "id": "news-1xek2v6",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T19:24:29.000Z",
+      "description": "Ukrainian Women Composers Take Center Stage (Kyiv Post, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Kyiv Post",
+      "axis": "Other",
+      "tags": [
+        "Kyiv Post",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Kyiv Post",
+      "source": "Kyiv Post",
+      "sourceUrl": "https://www.kyivpost.com/post/93405"
+    },
     {
       "id": "news-1chs42p",
       "kind": "news",
@@ -144,6 +243,29 @@
       "lat": 47.84,
       "lng": 35.14,
       "coordsNote": "Headline gazetteer match: \"Zaporizhzhia\" (city); verify via source article."
+    },
+    {
+      "id": "news-1xek2v4",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T19:00:05.000Z",
+      "description": "Estonia’s Defense Minister Opens New Estonian Honorary Consulate in Odesa (Kyiv Post, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Kyiv Post",
+      "axis": "Other",
+      "tags": [
+        "Kyiv Post",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Odesa",
+      "source": "Kyiv Post",
+      "sourceUrl": "https://www.kyivpost.com/post/93403",
+      "lat": 46.48,
+      "lng": 30.73,
+      "coordsNote": "Headline gazetteer match: \"Odesa\" (city); verify via source article."
     },
     {
       "id": "news-4988xp",
@@ -647,6 +769,25 @@
       "locationStr": "Kyiv Post",
       "source": "Kyiv Post",
       "sourceUrl": "https://www.kyivpost.com/post/93393"
+    },
+    {
+      "id": "news-1yfhl0v",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T17:20:20.000Z",
+      "description": "Ukrainian Forces Target Russian Military Airfield, Troops Concentrations - Kyiv Post (Kyiv Post, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Kyiv Post",
+      "axis": "Other",
+      "tags": [
+        "Kyiv Post",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Kyiv Post",
+      "source": "Kyiv Post",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE03OE5JZ2tKOUJYaVA4aGR3Z3RKdUg4NUpDUENIVjBmQ0ZoMlV0R3RjZFNjOHhOX3FpZmt4MkpwY2I4ZHlZcXFwTmFwMA?oc=5"
     },
     {
       "id": "news-mxdmzp",
@@ -1639,6 +1780,29 @@
       "sourceUrl": "https://en.interfax.com.ua/news/general/1254786.html"
     },
     {
+      "id": "news-158bhaa",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T14:53:02.000Z",
+      "description": "Russian attack on Zaporizhzhia kills ballerina Nataliia Korobochka - The Kyiv Independent (The Kyiv Independent, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Kyiv Independent",
+      "axis": "Other",
+      "tags": [
+        "The Kyiv Independent",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Zaporizhzhia",
+      "source": "The Kyiv Independent",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObVhvR3l1RWw0ZXlwdEwybWlLWFBEdXdNQWY5UXFjcTZ3Sk5KcDQxbG5yb1lHQWJBM3VrQUNiZWs1aXJ1cGZSUzN4LWRjaVRubnFWV2JTRmJqVDJzSDRQU3dpMVdrN0dxazlWQWE2Znc1N0ZULV8wUll2bDR1OGJlUm9mbG4yOVBERXdaZGx1TjF3Ykl4T0pYbG43cWhVT1Rf?oc=5",
+      "lat": 47.84,
+      "lng": 35.14,
+      "coordsNote": "Headline gazetteer match: \"Zaporizhzhia\" (city); verify via source article."
+    },
+    {
       "id": "news-5zue7h",
       "kind": "news",
       "date": "2026-12-18",
@@ -1930,6 +2094,29 @@
       "locationStr": "Kyiv Independent",
       "source": "Kyiv Independent",
       "sourceUrl": "https://kyivindependent.com/sweden-pledges-additional-68-million-in-military-aid-to-ukraine/"
+    },
+    {
+      "id": "news-1o02a75",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T14:09:34.000Z",
+      "description": "OPINION: Crimea: From Strategic Fortress to Logistical Liability - Kyiv Post (Kyiv Post, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Kyiv Post",
+      "axis": "Other",
+      "tags": [
+        "Kyiv Post",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Crimea",
+      "source": "Kyiv Post",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XbGRyXzhTNUV1WVlYVXlZLVo3VUY1YmY0bTF2Ul93R3JxVWQyblFKR3NpemZZUjQ1TXJvUmIzMWhpNEp3S1ZxV2llb2ljczQ?oc=5",
+      "lat": 45.3,
+      "lng": 34.4,
+      "coordsNote": "Headline gazetteer match: \"Crimea\" (region); verify via source article."
     },
     {
       "id": "news-15oa9cp",
@@ -17832,6 +18019,312 @@
         "goldstein": -5,
         "tone": -9.05,
         "mentions": 3,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338747316",
+      "kind": "event",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "observedAt": "2026-12-18T19:30:00.000Z",
+      "description": "Fight — Unspecified → Civilian near Dnipro, Ukraine (general), Ukraine. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 46.4975,
+      "lng": 32.3086,
+      "action": "Fight (GDELT 190)",
+      "actor": "Unspecified",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Dnipro, Ukraine (general), Ukraine",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.unocha.org:443/news/todays-top-news-haiti-south-america-yemen-ukraine",
+      "gdelt": {
+        "globalEventId": "1338747316",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -3.66,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338747335",
+      "kind": "event",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "observedAt": "2026-12-18T19:30:00.000Z",
+      "description": "Threat — Unspecified → Haiti near Dnipro, Ukraine (general), Ukraine. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 46.4975,
+      "lng": 32.3086,
+      "action": "Threat (GDELT 130)",
+      "actor": "Unspecified",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Dnipro, Ukraine (general), Ukraine",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.unocha.org:443/news/todays-top-news-haiti-south-america-yemen-ukraine",
+      "gdelt": {
+        "globalEventId": "1338747335",
+        "eventCode": "130",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -3.66,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338749472",
+      "kind": "event",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "observedAt": "2026-12-18T19:45:00.000Z",
+      "description": "Disapproval — Prime Minister → Vladimir Putin near Ukraine. Machine-coded by GDELT 2.1 (6 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 49,
+      "lng": 32,
+      "action": "Disapproval (GDELT 110)",
+      "actor": "Prime Minister",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Ukraine",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.thehindu.com/opinion/letters/letters-to-the-editor-december-19-2026/article71832387.ece",
+      "gdelt": {
+        "globalEventId": "1338749472",
+        "eventCode": "110",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -1.05,
+        "mentions": 6,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338749473",
+      "kind": "event",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "observedAt": "2026-12-18T19:45:00.000Z",
+      "description": "Disapproval — Prime Minister → Vladimir Putin near Ukraine. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 49,
+      "lng": 32,
+      "action": "Disapproval (GDELT 110)",
+      "actor": "Prime Minister",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Ukraine",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.thehindu.com/opinion/letters/letters-to-the-editor-december-19-2026/article71832387.ece",
+      "gdelt": {
+        "globalEventId": "1338749473",
+        "eventCode": "110",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -1.05,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338749475",
+      "kind": "event",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "observedAt": "2026-12-18T19:45:00.000Z",
+      "description": "Disapproval — Prime Minister → Ukraine near Ukraine. Machine-coded by GDELT 2.1 (6 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 49,
+      "lng": 32,
+      "action": "Disapproval (GDELT 110)",
+      "actor": "Prime Minister",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Ukraine",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.thehindu.com/opinion/letters/letters-to-the-editor-december-19-2026/article71832387.ece",
+      "gdelt": {
+        "globalEventId": "1338749475",
+        "eventCode": "110",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -1.05,
+        "mentions": 6,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338749861",
+      "kind": "event",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "observedAt": "2026-12-18T19:45:00.000Z",
+      "description": "Fight — Russian forces → Unspecified near Ukraine. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 49,
+      "lng": 32,
+      "action": "Fight (GDELT 193)",
+      "actor": "Russian forces",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Ukraine",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://isis-online.org/isis-reports/monthly-analysis-of-russian-shahed-deployment-against-ukraine-updated-part-2",
+      "gdelt": {
+        "globalEventId": "1338749861",
+        "eventCode": "193",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -1.65,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338749877",
+      "kind": "event",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "observedAt": "2026-12-18T19:45:00.000Z",
+      "description": "Disapproval — Russian forces → Unspecified near Ukraine. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 49,
+      "lng": 32,
+      "action": "Disapproval (GDELT 110)",
+      "actor": "Russian forces",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Ukraine",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.thehindu.com/opinion/letters/letters-to-the-editor-december-19-2026/article71832387.ece",
+      "gdelt": {
+        "globalEventId": "1338749877",
+        "eventCode": "110",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -1.05,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338749879",
+      "kind": "event",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "observedAt": "2026-12-18T19:45:00.000Z",
+      "description": "Disapproval — Russian forces → Vladimir Putin near Ukraine. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 49,
+      "lng": 32,
+      "action": "Disapproval (GDELT 110)",
+      "actor": "Russian forces",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Ukraine",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.thehindu.com/opinion/letters/letters-to-the-editor-december-19-2026/article71832387.ece",
+      "gdelt": {
+        "globalEventId": "1338749879",
+        "eventCode": "110",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -1.05,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338749880",
+      "kind": "event",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "observedAt": "2026-12-18T19:45:00.000Z",
+      "description": "Disapproval — Russian forces → Ukraine near Ukraine. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 49,
+      "lng": 32,
+      "action": "Disapproval (GDELT 110)",
+      "actor": "Russian forces",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Ukraine",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.thehindu.com/opinion/letters/letters-to-the-editor-december-19-2026/article71832387.ece",
+      "gdelt": {
+        "globalEventId": "1338749880",
+        "eventCode": "110",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -1.05,
+        "mentions": 1,
         "sources": 1
       }
     },
@@ -38543,6 +39036,74 @@
       }
     },
     {
+      "id": "gdelt-1338747289",
+      "kind": "event",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T00:00:00.000Z",
+      "observedAt": "2026-12-18T19:30:00.000Z",
+      "description": "Fight — Authorities → Civilian near Kherson, Khersons'ka Oblast', Ukraine. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 46.6558,
+      "lng": 32.6178,
+      "action": "Fight (GDELT 190)",
+      "actor": "Authorities",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Kherson, Khersons'ka Oblast', Ukraine",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.unocha.org:443/news/todays-top-news-haiti-south-america-yemen-ukraine",
+      "gdelt": {
+        "globalEventId": "1338747289",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -3.66,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338747290",
+      "kind": "event",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T00:00:00.000Z",
+      "observedAt": "2026-12-18T19:30:00.000Z",
+      "description": "Fight — Authorities → Civilian near Dnipro, Ukraine (general), Ukraine. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 46.4975,
+      "lng": 32.3086,
+      "action": "Fight (GDELT 190)",
+      "actor": "Authorities",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Dnipro, Ukraine (general), Ukraine",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.unocha.org:443/news/todays-top-news-haiti-south-america-yemen-ukraine",
+      "gdelt": {
+        "globalEventId": "1338747290",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -3.66,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
       "id": "news-9nzmd",
       "kind": "news",
       "date": "2026-12-16",
@@ -40464,418 +41025,6 @@
       "locationStr": "Ukrainska Pravda",
       "source": "Ukrainska Pravda",
       "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/16/8068068/"
-    },
-    {
-      "id": "news-1qaqj9h",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T15:59:00.000Z",
-      "description": "Ukraine reaches agreement on return of civilians from Russian captivity – Vereshchuk (Ukrinform, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Ukrinform",
-      "axis": "Other",
-      "tags": [
-        "Ukrinform",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Ukrinform",
-      "source": "Ukrinform",
-      "sourceUrl": "https://www.ukrinform.net/rubric-society/4196004-ukraine-reaches-agreement-on-return-of-civilians-from-russian-captivity-vereshchuk.html"
-    },
-    {
-      "id": "news-1nlcdr5",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T15:57:07.000Z",
-      "description": "Kremlin Seeks Public Opinion on Nuclear Escalation - Kyiv Post (Kyiv Post, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Kyiv Post",
-      "axis": "Other",
-      "tags": [
-        "Kyiv Post",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Kyiv Post",
-      "source": "Kyiv Post",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1OVnE0VDNnb2l0VWRFbS1leE8tVm5lRUw2T2RmU0ZCeEt6Rzd4T1U5MGVIa0sweThsZTMzUW9xUFBReEtYNnFnS0NLUQ?oc=5"
-    },
-    {
-      "id": "news-1xek0gx",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T15:56:00.000Z",
-      "description": "Russia Polls Citizens on Nuclear Strike Against Ukraine (Kyiv Post, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Kyiv Post",
-      "axis": "Other",
-      "tags": [
-        "Kyiv Post",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Kyiv Post",
-      "source": "Kyiv Post",
-      "sourceUrl": "https://www.kyivpost.com/post/93152"
-    },
-    {
-      "id": "news-bpd8bu",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T15:55:00.000Z",
-      "description": "Zelensky ready to STEP DOWN if Russia AGREES to end Ukraine war! Robby Soave | RISING - The Hill (The Hill, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbjVXU0NfejVDakpOQUxTVlJFLVV3Y0JscnhwdXRpTk5PYmdrRVhMb0w2QmJ3Mk50dnpIX1JtbUxjRWZvU1FsYWFJNTQzaGEwSDlKOVZVVzhxbXlEdXB3SFJ4MFVpVXUwZTZ1dnhXZ0JKZDRQYllObElyaWs5aTZnTVdXdDF0eVhqS0pRM19kV2RlbUNJODlsMlRFbi1uX3k3cjlvcTRHbzBSMjdxNjFnV2tRVG4yS1JBR3pGZ0h1RkxRakFNVXfSAcsBQVVfeXFMT2tiYWJCb2syT0RuZF9lLXY4LXpMVWI2NUI1Umt2Y1FBbkNRYVQ5LVI0R2dyc05tc2gwNDQ4X3k3LUgzWExjazNDeTZDcVlwSUFTdDJ2YmkwUElzcGtOMXp3clQ3am1UdEh0YlZLSjhfcmVBOVUtcnVuRTluWk9yb2xQajdBRHZBOS1kZzFFcy1WWEhvR2k0Szh5STh3cDVWUHBMZEtFYXktSE5QNkF3Sml5LWUxSG5BNnFWdDZXenU4M3JIMW1UbDZxeWM?oc=5"
-    },
-    {
-      "id": "news-43lqn9",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T15:38:00.000Z",
-      "description": "Death toll from Russian strikes on Kharkiv rises to three, 25 injured (Ukrinform, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Ukrinform",
-      "axis": "Other",
-      "tags": [
-        "Ukrinform",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Kharkiv",
-      "source": "Ukrinform",
-      "sourceUrl": "https://www.ukrinform.net/rubric-ato/4195991-death-toll-from-russian-strikes-on-kharkiv-rises-to-three-25-injured.html",
-      "lat": 49.99,
-      "lng": 36.23,
-      "coordsNote": "Headline gazetteer match: \"Kharkiv\" (city); verify via source article."
-    },
-    {
-      "id": "news-18dn4yc",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T15:33:12.000Z",
-      "description": "Deadly Serbian Factory Blast Fuels Suspicions Of Russian Sabotage (RFE/RL, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "RFE/RL",
-      "axis": "Other",
-      "tags": [
-        "RFE/RL",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "RFE/RL",
-      "source": "RFE/RL",
-      "sourceUrl": "https://www.rferl.org/a/russia-serbia-precedent-explosion-bulgaria/33921989.html"
-    },
-    {
-      "id": "news-1qsokal",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T15:32:33.000Z",
-      "description": "Number of casualties in Kharkiv reaches 8; one person in serious condition (Interfax-Ukraine, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Interfax-Ukraine",
-      "axis": "Other",
-      "tags": [
-        "Interfax-Ukraine",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Kharkiv",
-      "source": "Interfax-Ukraine",
-      "sourceUrl": "https://en.interfax.com.ua/news/general/1253398.html",
-      "lat": 49.99,
-      "lng": 36.23,
-      "coordsNote": "Headline gazetteer match: \"Kharkiv\" (city); verify via source article."
-    },
-    {
-      "id": "news-1k9wuvx",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T15:23:44.000Z",
-      "description": "Ukraine’s Flamingo Missile Sets 2,185-Km Range Record in Strike on Russian Rocket Fuel Plant - UNITED24 Media (UNITED24 Media, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "UNITED24 Media",
-      "axis": "Other",
-      "tags": [
-        "UNITED24 Media",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "UNITED24 Media",
-      "source": "UNITED24 Media",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTFU3MnNvZ1puaEo1SVl3R2FxWGpfSDN2YjhJcGtlUUd5MWhJemRoaUt6MkFFMmVvTkttVEdzY1VkdGVLRlpfSWM1VkJlYkhPRExVV2VPcm9wT2UySVdSdDVxZFltY2pwRmEtZEZ4MkpfTE1uUlRzb2Q2aWctVXBEUzE3VkhReFAxd2VuT2gwY3poanlfN0M5OGxJZVZaVDZJT25ZVzF4QnVvbGM2UUdnRTlFY0lpT1lYQ1A1VXkwZ0d6WmttcDROQnZsOHVVQVU1SGZJ?oc=5"
-    },
-    {
-      "id": "news-j643iu",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T15:18:21.000Z",
-      "description": "Ukraine could lose its chance to join the EU. Is Zelensky to blame? (Kyiv Independent, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Kyiv Independent",
-      "axis": "Other",
-      "tags": [
-        "Kyiv Independent",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Kyiv Independent",
-      "source": "Kyiv Independent",
-      "sourceUrl": "https://kyivindependent.com/ukraine-could-lose-its-chance-to-join-the-eu-is-zelensky-to-blame/"
-    },
-    {
-      "id": "news-1jl04ae",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T15:18:00.000Z",
-      "description": "Zelensky says U.S. halting supplies of anti-ballistic missiles (Ukrinform, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Ukrinform",
-      "axis": "Other",
-      "tags": [
-        "Ukrinform",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Ukrinform",
-      "source": "Ukrinform",
-      "sourceUrl": "https://www.ukrinform.net/rubric-polytics/4195970-zelensky-says-us-halting-supplies-of-antiballistic-missiles.html"
-    },
-    {
-      "id": "news-4bjeq5",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T15:04:10.000Z",
-      "description": "Russia launches daytime missile, drone attacks on Kharkiv, killing at least 4, injuring over 20 (Kyiv Independent, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Kyiv Independent",
-      "axis": "Other",
-      "tags": [
-        "Kyiv Independent",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Kharkiv",
-      "source": "Kyiv Independent",
-      "sourceUrl": "https://kyivindependent.com/russia-launches-daytime-missile-drone-attacks-on-kharkiv-killing-at-least-2-injuring-over-20/",
-      "lat": 49.99,
-      "lng": 36.23,
-      "coordsNote": "Headline gazetteer match: \"Kharkiv\" (city); verify via source article."
-    },
-    {
-      "id": "news-20erx4",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T15:03:00.000Z",
-      "description": "Russians strike Kharkiv market: baby and teenager among eight injured (Ukrainska Pravda, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Ukrainska Pravda",
-      "axis": "Other",
-      "tags": [
-        "Ukrainska Pravda",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Kharkiv",
-      "source": "Ukrainska Pravda",
-      "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/16/8068057/",
-      "lat": 49.99,
-      "lng": 36.23,
-      "coordsNote": "Headline gazetteer match: \"Kharkiv\" (city); verify via source article."
-    },
-    {
-      "id": "news-on2dhi",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T15:01:53.000Z",
-      "description": "Russian Strike on Kyiv Kills Ukrainian Musician Who Led National Philharmonic Folk Ensemble for 18 Years - UNITED24 Media (UNITED24 Media, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "UNITED24 Media",
-      "axis": "Other",
-      "tags": [
-        "UNITED24 Media",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Kyiv",
-      "source": "UNITED24 Media",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTk5GMlBkeFBDS3NVYWxaZHFQNTdGRFFtM0RoaTc0N0lfdzg4Q2NDbUpiT3BoWnUtWThLT0F5eFV5MkpvRlU4YVV3ZXlONHpCeTM4OEJROExpMlNWcnBjVHFKS2R2NVBnenE1TF9xVk1tNk82TC10ZjRaOWZrejZYekJsQkczMnN2dWlMQVdVMHBWYU1KYTNnM2RHNFZUYWgweE5lWi14MXpTdnVhWktqZXFJck1RQUJ6MG5jcTFUWlJQanJURzZCSWdPZjFsLWlsX2tETmlvbEoxMEQzSzJoTTZKek5rQQ?oc=5",
-      "lat": 50.45,
-      "lng": 30.52,
-      "coordsNote": "Headline gazetteer match: \"Kyiv\" (city); verify via source article."
-    },
-    {
-      "id": "news-pzu8b3",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T15:00:00.000Z",
-      "description": "Russia loses initiative on battlefield, starts hunting civilians – Zelensky (Ukrinform, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Ukrinform",
-      "axis": "Other",
-      "tags": [
-        "Ukrinform",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Ukrinform",
-      "source": "Ukrinform",
-      "sourceUrl": "https://www.ukrinform.net/rubric-polytics/4195962-russia-loses-initiative-on-battlefield-starts-hunting-civilians-zelensky.html"
-    },
-    {
-      "id": "news-192hute",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T14:58:37.000Z",
-      "description": "Freyja Anti-Ballistic Interceptor for Ukraine to Fly First Test in Early 2027 - The Defense Post (The Defense Post, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Defense Post",
-      "axis": "Other",
-      "tags": [
-        "The Defense Post",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Defense Post",
-      "source": "The Defense Post",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54eVhZLVZ1Y2pxVlBVd1ZJN1hZaU5PMDRSVlpIY3ZrX2xyNk5Fako4ZVlMVldiS3Qydk1wdnRKaWFaT2xmUXZqaFZmU0NkTzlfTl9zbENLVkVEdTV3U2tUa25RM2FEa09rZHFhaHpVMGV4X3VaMFE?oc=5"
-    },
-    {
-      "id": "news-1g8bfdz",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T14:54:21.000Z",
-      "description": "Ukraine war latest: Kyiv 'strikes Crimea bridge' described as Putin's 'pride and joy' - Sky News (Sky News, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Sky News",
-      "axis": "Other",
-      "tags": [
-        "Sky News",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Crimea",
-      "source": "Sky News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQV2NGalZsdERxYW1LdS1WWGg3OF9laGJWUHZxQWZuWGpnMW9kRkd5X3JwY2RNNWlLMTJYX1hHUTN2V3dORm5YalFkTXNXWGxOems1YlJkZGFhTzVtMW52MHNqLXhXRmdIOVVIRGdOZEs1dngzOXdiT1B3aTNBWERHdXFGVXJoYm93MDVqV1VYSEE1SWotcmdmeUdvN1RQT0lyU1hmUkJRdE9USm0wcWhxTkJHUkZ6Zw?oc=5",
-      "lat": 45.3,
-      "lng": 34.4,
-      "coordsNote": "Headline gazetteer match: \"Crimea\" (region); verify via source article."
-    },
-    {
-      "id": "news-1s2u6y6",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T14:54:21.000Z",
-      "description": "Ukraine war latest: Kyiv 'strikes Crimea bridge' described as Putin's 'pride and joy' - Sky News (Sky News, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Sky News",
-      "axis": "Other",
-      "tags": [
-        "Sky News",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Crimea",
-      "source": "Sky News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZVdIa0pZYjV2bldOZHFGNmJnRGhqQlpGeHdIZmFhMHJPQVhyUjRKcHhLVlk4TVJfMFowdTZNVjU4ZllGWG03WjdLV2l6LXdtU0ZqaUwzTnR0Ul9FbWdHYTdMcTluY0FreXlFSkF6VUMwcHd3UGxLZEUyd1lYaVVxRkxTSXRqZkhvTjdDakIybXZsVUF3M3A0bnZDamJfaURXNjJ6Qg?oc=5",
-      "lat": 45.3,
-      "lng": 34.4,
-      "coordsNote": "Headline gazetteer match: \"Crimea\" (region); verify via source article."
-    },
-    {
-      "id": "news-tdosaq",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T14:54:10.000Z",
-      "description": "Trump’s embrace of Putin at the G20 is a wakeup call for Europe - CNN (CNN, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "CNN",
-      "axis": "Other",
-      "tags": [
-        "CNN",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "CNN",
-      "source": "CNN",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5yMWtsRTVYdENLM3JHa0NSYkJYV0lMa2lnWjdlM1hiVE9ZRVo5M3FhVU1Ramx3UDcwa3AtdU9qcUZ0VFdIcHM1cFllTVhscXFQZWpQN2QwRWhkQTdQMW9yMHE2MFpZM2lWTlRWZ2RqYVQtZXVkdFJTamh1LXo?oc=5"
-    },
-    {
-      "id": "news-1xek0g5",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T14:54:00.000Z",
-      "description": "Russian Strikes Kill 3 in Kharkiv, Hit Apartment Blocks (Kyiv Post, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Kyiv Post",
-      "axis": "Other",
-      "tags": [
-        "Kyiv Post",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Kharkiv",
-      "source": "Kyiv Post",
-      "sourceUrl": "https://www.kyivpost.com/post/93147",
-      "lat": 49.99,
-      "lng": 36.23,
-      "coordsNote": "Headline gazetteer match: \"Kharkiv\" (city); verify via source article."
-    },
-    {
-      "id": "news-20erva",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T14:45:00.000Z",
-      "description": "US envoys Kushner and Witkoff describe their impressions after meeting POWs (Ukrainska Pravda, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Ukrainska Pravda",
-      "axis": "Other",
-      "tags": [
-        "Ukrainska Pravda",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Ukrainska Pravda",
-      "source": "Ukrainska Pravda",
-      "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/16/8068055/"
     }
   ]
 }
