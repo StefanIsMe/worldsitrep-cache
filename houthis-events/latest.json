@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "houthis",
-  "collectedAt": "2026-12-18T13:45:36.618Z",
+  "collectedAt": "2026-12-18T14:27:22.893Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 22
+      "count": 23
     },
     {
       "id": "gcaptain",
@@ -40,9 +40,9 @@
     {
       "id": "splash247",
       "url": "https://splash247.com/feed/",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS splash247 request failed with HTTP 415"
+      "status": "ok",
+      "count": 2,
+      "filtered": 8
     },
     {
       "id": "loadstar",
@@ -54,9 +54,9 @@
     {
       "id": "france24-me",
       "url": "https://www.france24.com/en/middle-east/rss",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS france24-me request failed with HTTP 403"
+      "status": "ok",
+      "count": 5,
+      "filtered": 25
     },
     {
       "id": "gnews-hodeidah",
@@ -80,8 +80,31 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 319,
+  "count": 322,
   "events": [
+    {
+      "id": "news-10y213j",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T13:43:10.000Z",
+      "description": "Iran-backed Houthi rebels say airstrike in Yemen kills 2 children, and other Mideast news - Seattle Post-Intelligencer (Seattle Post-Intelligencer, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Seattle Post-Intelligencer",
+      "axis": "Other",
+      "tags": [
+        "Seattle Post-Intelligencer",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Yemen",
+      "source": "Seattle Post-Intelligencer",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObUstSGR2eUdrR3NqMS14SEJLTFVQVy1wS3ZrZjcwWHlfWWJwUldsaDZRY1dyamdLLWl5QTVlUUt5RDREMWpFWFV0bkdWcnpncFdzTnUtTE1sb0tSWVo2Z2d2d1U1MVZWRGdfYktFOEM2RTNiVmR3QmhxM3U5XzdqVVRBLUxrVkIzUHZEeHdteFZSSkxrSHBHNw?oc=5",
+      "lat": 16.34712,
+      "lng": 47.89153,
+      "coordsNote": "OSM geocode: matched \"Yemen\" → Yemen; © OpenStreetMap contributors."
+    },
     {
       "id": "news-1tszwgp",
       "kind": "news",
@@ -100,6 +123,29 @@
       "locationStr": "The Loadstar",
       "source": "The Loadstar",
       "sourceUrl": "https://theloadstar.com/eu-hits-russia-with-more-trade-sanctions-but-hauliers-have-concerns/"
+    },
+    {
+      "id": "news-ry9frk",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T12:30:26.000Z",
+      "description": "Houthi rebels tighten siege of key Yemeni city, Taiz (France 24 Middle East, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "France 24 Middle East",
+      "axis": "Other",
+      "tags": [
+        "France 24 Middle East",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Taiz",
+      "source": "France 24 Middle East",
+      "sourceUrl": "https://www.france24.com/en/tv-shows/the-observers/20261218-houthi-rebels-tighten-siege-yemen-taiz",
+      "lat": 13.58,
+      "lng": 44.02,
+      "coordsNote": "Headline gazetteer match: \"Taiz\" (city); verify via source article."
     },
     {
       "id": "news-1u63i3f",
@@ -1161,6 +1207,40 @@
         "goldstein": -7,
         "tone": -5.14,
         "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338694302",
+      "kind": "event",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "observedAt": "2026-12-18T13:15:00.000Z",
+      "description": "Rejection — Paris → Unspecified near Yemen. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Rejection (GDELT 120)",
+      "actor": "Paris",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Rejection"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.khabaragency.net/news257341.html",
+      "gdelt": {
+        "globalEventId": "1338694302",
+        "eventCode": "120",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -4,
+        "tone": -8.33,
+        "mentions": 10,
         "sources": 1
       }
     },
