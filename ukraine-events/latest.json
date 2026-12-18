@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "ukraine",
-  "collectedAt": "2026-12-18T20:15:53.170Z",
+  "collectedAt": "2026-12-18T21:16:18.080Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 11
+      "count": 6
     },
     {
       "id": "kyiv-independent",
@@ -24,9 +24,8 @@
     {
       "id": "gnews-war",
       "url": "https://news.google.com/rss/search?q=Ukraine%20war&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-war request failed with HTTP 429"
+      "status": "ok",
+      "count": 50
     },
     {
       "id": "gnews-strikes",
@@ -44,7 +43,7 @@
       "id": "ukrinform-en",
       "url": "https://www.ukrinform.net/rss/block-lastnews",
       "status": "ok",
-      "count": 28
+      "count": 29
     },
     {
       "id": "interfax-ukraine",
@@ -99,6 +98,204 @@
   ],
   "count": 1500,
   "events": [
+    {
+      "id": "news-1s2u6y6",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T21:07:42.000Z",
+      "description": "Ukraine war latest: Kyiv 'strikes Crimea bridge' described as Putin's 'pride and joy' - Sky News (Sky News, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Sky News",
+      "axis": "Other",
+      "tags": [
+        "Sky News",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Crimea",
+      "source": "Sky News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZVdIa0pZYjV2bldOZHFGNmJnRGhqQlpGeHdIZmFhMHJPQVhyUjRKcHhLVlk4TVJfMFowdTZNVjU4ZllGWG03WjdLV2l6LXdtU0ZqaUwzTnR0Ul9FbWdHYTdMcTluY0FreXlFSkF6VUMwcHd3UGxLZEUyd1lYaVVxRkxTSXRqZkhvTjdDakIybXZsVUF3M3A0bnZDamJfaURXNjJ6Qg?oc=5",
+      "lat": 45.3,
+      "lng": 34.4,
+      "coordsNote": "Headline gazetteer match: \"Crimea\" (region); verify via source article."
+    },
+    {
+      "id": "news-7t7c8",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T21:05:14.000Z",
+      "description": "Ukraine reportedly strikes Russia's Ilsky oil refinery - The Kyiv Independent (The Kyiv Independent, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Kyiv Independent",
+      "axis": "Other",
+      "tags": [
+        "The Kyiv Independent",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Kyiv Independent",
+      "source": "The Kyiv Independent",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdUdtLTdiRkt4eDBvczZweXp1QzFNR1cyQmdMcEpUSWFTWDk5SDNvSzlTVU9SVzdsNnN0dzJXS3hBNHQyMjdfVXJLdVQtZEtOM1Bxc1NaOVp3NGN6T2RET2lWSW5WY0tMT3dDdEIwLWxFTy1hd1ZwcTFaM2ZVczVIdFFUbzRYODZhR2c?oc=5"
+    },
+    {
+      "id": "news-za9b4m",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T21:05:14.000Z",
+      "description": "Ukraine reportedly strikes Russia's Ilsky oil refinery (Kyiv Independent, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Kyiv Independent",
+      "axis": "Other",
+      "tags": [
+        "Kyiv Independent",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Kyiv Independent",
+      "source": "Kyiv Independent",
+      "sourceUrl": "https://kyivindependent.com/ukraine-reportedly-strikes-russias-ilsky-oil-refinery/"
+    },
+    {
+      "id": "news-12f49ej",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T20:56:18.000Z",
+      "description": "Ukraine war live: Kyiv’s ambassador to the UK hands in resignation unexpectedly - The Independent (The Independent, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Independent",
+      "axis": "Other",
+      "tags": [
+        "The Independent",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Independent",
+      "source": "The Independent",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQmVkbjhPWUZNUHlkM1VXZlZSNm9TMUc3TTBqQnYxc1pUTHVmMGR2T25rSnBFRzJ2R1dKbjFWX3dvY0tMM2NldkUzY1lIcDF6LU0tbE9uVGs1YWxIcC12bnQxRjltZ3hocm1SMVJPMFZoNzdZblYzNUE0LWh0ZVNxWnM0NnRKT0ZIUWsxd2w0VkRBeVNRTWNHZGZZa2J2Vi1DWDhMYjhFeXZud0pWcnlMMlU5UXFDOHB2MlhWcA?oc=5"
+    },
+    {
+      "id": "news-al2d5q",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T20:48:06.000Z",
+      "description": "Ukraine gets its first Gripens early next year. With Meteor missiles, they could fill the gap the stalled Patriots leave (Euromaidan Press, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Euromaidan Press",
+      "axis": "Other",
+      "tags": [
+        "Euromaidan Press",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Euromaidan Press",
+      "source": "Euromaidan Press",
+      "sourceUrl": "https://euromaidanpress.com/2026/12/18/gripens-coming-soon/"
+    },
+    {
+      "id": "news-1y3z8vf",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T20:48:02.000Z",
+      "description": "A Flamingo flew a record 2,185 km to hit Russia&#8217;s Iskander fuel plant in Perm. Ukraine had sent it on a new route (Euromaidan Press, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Euromaidan Press",
+      "axis": "Other",
+      "tags": [
+        "Euromaidan Press",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Euromaidan Press",
+      "source": "Euromaidan Press",
+      "sourceUrl": "https://euromaidanpress.com/2026/12/18/perm-gunpowder-strike/"
+    },
+    {
+      "id": "news-1d88o4g",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T20:46:47.000Z",
+      "description": "How Wagner Veterans Bring Drone Warfare Training Into Russia’s Medical Colleges - UNITED24 Media (UNITED24 Media, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "UNITED24 Media",
+      "axis": "Other",
+      "tags": [
+        "UNITED24 Media",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "UNITED24 Media",
+      "source": "UNITED24 Media",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOGdSMVM1MmwwejI3d2lkU1c0a2ZZSVg3UlktdENmY3BUWlNVSS1VT1hGQ3dfa0hQeGNUT3F2M1BfR2tYRkFYdUo5MHIxalR2QnM5QzZhMElmWGhDQTh4aHJ1aDI2bWpmYURuS0wzUTU2WjNyNXdRWTZteGFUM3liM1ZxYVRZWUVxZ1N4RnhsWTY1TFQ5d2hncUxUcHhOUUFJTmt4bFZvOWNURHYxTFJVVjF2QlRyb0laV3pFRjM4SkJzNTg?oc=5"
+    },
+    {
+      "id": "news-1vw3lyb",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T20:40:00.000Z",
+      "description": "Russian attack on Dnipro damages college building, leaves one person injured (Ukrinform, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Ukrinform",
+      "axis": "Other",
+      "tags": [
+        "Ukrinform",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Dnipro",
+      "source": "Ukrinform",
+      "sourceUrl": "https://www.ukrinform.net/rubric-ato/4196878-russian-attack-on-dnipro-damages-college-building-leaves-one-person-injured.html",
+      "lat": 48.46,
+      "lng": 35.05,
+      "coordsNote": "Headline gazetteer match: \"Dnipro\" (city); verify via source article."
+    },
+    {
+      "id": "news-1xek2vz",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T20:28:38.000Z",
+      "description": "New Abu Dhabi Peace Talks Possible After New Year, Zelensky Says (Kyiv Post, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Kyiv Post",
+      "axis": "Other",
+      "tags": [
+        "Kyiv Post",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Kyiv Post",
+      "source": "Kyiv Post",
+      "sourceUrl": "https://www.kyivpost.com/post/93411"
+    },
+    {
+      "id": "news-1brlrf0",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T20:18:00.000Z",
+      "description": "President’s Office denies Zaluzhnyi has submitted resignation as Ukraine’s Ambassador to UK (Ukrinform, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Ukrinform",
+      "axis": "Other",
+      "tags": [
+        "Ukrinform",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Ukrinform",
+      "source": "Ukrinform",
+      "sourceUrl": "https://www.ukrinform.net/rubric-polytics/4196873-presidents-office-denies-zaluzhnyi-has-submitted-resignation-as-ukraines-ambassador-to-uk.html"
+    },
     {
       "id": "news-1ite24f",
       "kind": "news",
@@ -203,6 +400,63 @@
       "sourceUrl": "https://www.kyivpost.com/post/93405"
     },
     {
+      "id": "news-1u1ofi0",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T19:13:00.000Z",
+      "description": "‘Black Swan’ coup, frozen frontline & Belarus 2.0 – Three ways the Ukraine war could finally end in 2027 - The Sun (The Sun, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Sun",
+      "axis": "Other",
+      "tags": [
+        "The Sun",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Sun",
+      "source": "The Sun",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1HQXV3Q2ZkVkRCUHBMUGxPc1dyZlVDREFyZkN2U2RuZGhrSC1zVEpKNEhFOURDZ1VhbFlRMkIxQ1BzMHQ0Y1pDMUt2cmhhU2ZzekVMZzhNT2ZDMHNPSm04bWxPbWlmLUlyT3JUZXlIdGloT0JjaE43dA?oc=5"
+    },
+    {
+      "id": "news-1bqtld3",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T19:09:28.000Z",
+      "description": "This Ukrainian shelter was the pulse of the community. Then a Russian strike killed 72 - The Globe and Mail (The Globe and Mail, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Globe and Mail",
+      "axis": "Other",
+      "tags": [
+        "The Globe and Mail",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Globe and Mail",
+      "source": "The Globe and Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcGtyajBUQmdsWUtWN3RrcjQwMmpZRzZiamZrVUFsQkpoTHNLZ1JXMEdnTlRydExIM1hWUnlUNVJEaGh6ZjFoUnhqdkptRF8tUUFyd2ItTFJiVjVuMFRqTmNqcHduSmxMNlFoUDdaT0tMemh0dk0tLWpCOVVPbExCcTNVNlZNUl9lc0hOZlRSWmdoRzlDN0xDajNB?oc=5"
+    },
+    {
+      "id": "news-133dlhg",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T19:08:03.000Z",
+      "description": "Russia Reports Blackouts Across Areas It Annexed in Ukraine - Bloomberg.com (Bloomberg.com, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Bloomberg.com",
+      "axis": "Other",
+      "tags": [
+        "Bloomberg.com",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Bloomberg.com",
+      "source": "Bloomberg.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTmFId2lObWxTbEZ0TjAzMWszSGJxR2VjM1UwRjFXUzV4S1BBSUJfS29wZGJOcHJzR0xrZHFmYU9sRy1EY0VKMWpqOGZXeU00TFJlbnpVR0xhUWREVV95b0RPS0QybURTQ050ckdkelJwTnBEWTdLU0FCWFg5NnBIbFJ0ZjZOMGtiQnZpRXljSlE5QV9FR0FMUG11R3g1OHI4TVhjczI5dHN1c3RZMWlF?oc=5"
+    },
+    {
       "id": "news-1chs42p",
       "kind": "news",
       "date": "2026-12-18",
@@ -268,6 +522,29 @@
       "coordsNote": "Headline gazetteer match: \"Odesa\" (city); verify via source article."
     },
     {
+      "id": "news-1civk9f",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T19:00:04.000Z",
+      "description": "Power cuts hit Russian-annexed Crimea, Russian-held Kherson, Zaporizhzhia, officials say - ThePrint (ThePrint, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "ThePrint",
+      "axis": "Other",
+      "tags": [
+        "ThePrint",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Zaporizhzhia",
+      "source": "ThePrint",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMEFPTkhwM0U0SVBwcnlRWTFHeTlOa0ZLWGpNYkJhTEpPLWFzNWNLbmtRQ0dRcmdwYXNQclhPbzJiWGI5UHBzX3VGSFNyN3dncGJRdWJ1Y2E1dFB3WE9oNGNLOF9vRmxtUTZLUElkd2ltSGtYOFdjMmpnTzMyVmtuVHo0QWtaM1B4LXhsaHpZUG1yYnhpa1d3Vk1kbDRISzFzTGNDRWpXN0lOOTVqRE92WEhvN3NZeGRRaUF2MtIBwgFBVV95cUxPUEZodFQ5enVlV2FJVkEwV1hFMS1TN2ZVcUtHWmM1MXBNdk9OZVRNd3FGU0NNbm5DU2xxMWFIZDd4ZTdvYmtUaEVnaUEyVXEwRzFCbHpJcXZGWThZUGluSnplYUJVSnBYMlBIN2ZvQkR5NDkwVjRfVXcyMTBYR3FzdndRdGxxdXNhcmhaMzZnZzAxOXYyZzV6TDJLTW05blJYSVdocjNla05FMDhEZXVqZldLN2V3aUMzNnpteGd0UTc2dw?oc=5",
+      "lat": 47.84,
+      "lng": 35.14,
+      "coordsNote": "Headline gazetteer match: \"Zaporizhzhia\" (city); verify via source article."
+    },
+    {
       "id": "news-4988xp",
       "kind": "news",
       "date": "2026-12-18",
@@ -285,6 +562,29 @@
       "locationStr": "Ukrainska Pravda",
       "source": "Ukrainska Pravda",
       "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/18/8068438/"
+    },
+    {
+      "id": "news-1wjeyp2",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T18:48:24.000Z",
+      "description": "Ukraine war latest: Dobropillia cleared of Russian troops despite being outnumbered 4 to 1, Ukraine says - The Kyiv Independent (The Kyiv Independent, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Kyiv Independent",
+      "axis": "Other",
+      "tags": [
+        "The Kyiv Independent",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Dobropillia",
+      "source": "The Kyiv Independent",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOHVNZ2daa3NLMmh3WWZ5ZHdOMkFybEZfM3NURlFRWTJMNDdKMU5EbXVuckUyVGpRYlRWY0U0UzZxRl9ISmNyRm1XeUVOMW9SaWlKc0hYX3RsUXRDYk1sWVgwSzZCMXVUS0ZuQTNRVWNEY2hQdkhxMXVDaGhONXJNVzhuUzdwNXFIZUtGUTJ6Y095SHUzdHhNT1dEVUJNY1lmQTRNZ0tjU2lWOWhKWENwN3hHWFRkOW1qVVhNSkowQV8zcVI3TGxYX2xmZw?oc=5",
+      "lat": 48.47,
+      "lng": 37.08,
+      "coordsNote": "Headline gazetteer match: \"Dobropillia\" (city); verify via source article."
     },
     {
       "id": "news-pap63v",
@@ -308,6 +608,25 @@
       "lat": 48.47,
       "lng": 37.08,
       "coordsNote": "Headline gazetteer match: \"Dobropillia\" (city); verify via source article."
+    },
+    {
+      "id": "news-13h0r7q",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T18:46:25.000Z",
+      "description": "Ukraine’s ambassador to UK resigns from high-profile post - Financial Times (Financial Times, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Financial Times",
+      "axis": "Other",
+      "tags": [
+        "Financial Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Financial Times",
+      "source": "Financial Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQWpOLW1QVWZ2aF9QYk5NTFdscm02YTdiRU1kdFdPZ25mSGI3eFgyS1U0bk5Na2dxUDRza1g5cDNnWnhzdU1aaGJkUnkxeWRVQUZYZU5TRmxaZXdZNjUwYTliZTJmcWhrQzhsbW9uM21IWlFiNU5aYWQxQmhaMTNRU3Q1MUg?oc=5"
     },
     {
       "id": "news-pu9uvy",
@@ -430,6 +749,52 @@
       "locationStr": "Ukrainska Pravda",
       "source": "Ukrainska Pravda",
       "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/18/8068435/"
+    },
+    {
+      "id": "news-1xul48",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T18:31:35.000Z",
+      "description": "Ukraine missiles strike bridge linking occupied Crimea to Russia - Morning Star | The People’s Daily | Morning Star (Morning Star | The People’s Daily | Morning Star, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Morning Star | The People’s Daily | Morning Star",
+      "axis": "Other",
+      "tags": [
+        "Morning Star | The People’s Daily | Morning Star",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Crimea",
+      "source": "Morning Star | The People’s Daily | Morning Star",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUDFQS01xNkJuOFZ1VFhxRVVQQ250dEVHb3pJU3ZGVnN2MWVqNUlRVDYzZEJCMDBmMF9FbXdIRXZscWgtTHFvcWNvOWVNQXVkYmhFVF9JUHhKQmljZEFkcEhOMXJxNkFmWUFta3BIOFAtLThQQWpfM1huM09SZ1pHS1gzLVQ4YkVIcjRBeVBpYkJoOTM3QlA3ZlZSc2JBTUR6MXdB?oc=5",
+      "lat": 45.3,
+      "lng": 34.4,
+      "coordsNote": "Headline gazetteer match: \"Crimea\" (region); verify via source article."
+    },
+    {
+      "id": "news-i1w1sa",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T18:22:59.000Z",
+      "description": "Ukraine strikes Russian bridge to Crimea, Russia says - BBC (BBC, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "BBC",
+      "axis": "Other",
+      "tags": [
+        "BBC",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Crimea",
+      "source": "BBC",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zTGhqQndydTNTVzlvUGVTbndfbEh5WE1CVWNUNU82NkZHUG5GOTRpQUIzVWtwTjJEWHp4RlhzSF9UbExQd1dDVDdKNGFXN2VwODY1RnlFaFg0Qm8?oc=5",
+      "lat": 45.3,
+      "lng": 34.4,
+      "coordsNote": "Headline gazetteer match: \"Crimea\" (region); verify via source article."
     },
     {
       "id": "news-1lcwewv",
@@ -609,29 +974,6 @@
       "locationStr": "Ukrinform",
       "source": "Ukrinform",
       "sourceUrl": "https://www.ukrinform.net/rubric-society/4196842-warsaw-police-investigating-attack-on-ukrainian-man-motivated-by-national-hatred.html"
-    },
-    {
-      "id": "news-12f49ej",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T17:56:18.000Z",
-      "description": "Ukraine war live: Crimea Bridge bombarded as ‘Kyiv targets Putin’s prized structure’ - The Independent (The Independent, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Independent",
-      "axis": "Other",
-      "tags": [
-        "The Independent",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Crimea",
-      "source": "The Independent",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQmVkbjhPWUZNUHlkM1VXZlZSNm9TMUc3TTBqQnYxc1pUTHVmMGR2T25rSnBFRzJ2R1dKbjFWX3dvY0tMM2NldkUzY1lIcDF6LU0tbE9uVGs1YWxIcC12bnQxRjltZ3hocm1SMVJPMFZoNzdZblYzNUE0LWh0ZVNxWnM0NnRKT0ZIUWsxd2w0VkRBeVNRTWNHZGZZa2J2Vi1DWDhMYjhFeXZud0pWcnlMMlU5UXFDOHB2MlhWcA?oc=5",
-      "lat": 45.3,
-      "lng": 34.4,
-      "coordsNote": "Headline gazetteer match: \"Crimea\" (region); verify via source article."
     },
     {
       "id": "news-1pixtzz",
@@ -1121,6 +1463,25 @@
       "sourceUrl": "https://kyivindependent.com/the-kyiv-independent-launches-audience-and-community-department/"
     },
     {
+      "id": "news-tnzf6f",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T16:28:55.000Z",
+      "description": "Russian strike sets wooden Ukrainian church ablaze - Al Jazeera (Al Jazeera, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Al Jazeera",
+      "axis": "Other",
+      "tags": [
+        "Al Jazeera",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Al Jazeera",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbXROT0xTOXNpZFNLeEU0LU9fREpRS2ZpTlZ2eHB6Znd2X09zZkZQRm85N1NkN2F2Q2hWRmlEejdLTjdQUEM4TVRJaXl1c1BiSkZlUzA3Vm92TjVwa0w1R2ljb2J0c2RTS0FMZndyY0hzbUFaTjh4d0lJWWE5bWZmRzgyVm5UcWo2RnlPZ2dDeHlLWEdoRnNDNjVJOTJwSWpkZzFOdDkzQ2ZIdWxFVjYxM1AzNNIBuAFBVV95cUxNbWVrNUJwdDRlS0E0RThhM1l3Zmh5d2ZjQzVjYlJUUWltb2k0RmMzVldNUVdLMkNXWVBpWS1JNkRuRFdRWjJOOFYtX0dCZkZ5d1BoNl9nZE1kVlQ0ZHM2RTBVNG1QZXUzU09PM3g4S2djZFdMM0N4X1loUXEzVjVDRWNHNkZERXBLeFJSYnM0RFVmQi10MTNHUzJoUi01anRuY1VsSDNCbmFCX1dXaXJIS1FZSE1MU0Uy?oc=5"
+    },
+    {
       "id": "news-1rvcs30",
       "kind": "news",
       "date": "2026-12-18",
@@ -1582,48 +1943,6 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSjNGOG90RHozUEhOUWJEdUZaRU1hbXV5c3luelp6MFJaQmRUWk5kWkt5Y0pqLXg4Rmt4MFdWS2NfQU9lRnBjUjVWUjBUU01hTXdTZWI0Ql9kRy1tTThpSjZvNXlGMFc4MkRwUjB5b3FadDdDTEtwZGtoQ3drOEhvckV1dTFEdkdURUEwMmpqbzdyVVlnVjJBRDhJc3pQX2lsWm41cERrZTJsRlduUEQ4VW5ZOWRLQQ?oc=5"
     },
     {
-      "id": "news-1t52zkb",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T15:16:27.000Z",
-      "description": "Scrolling for Love as the Missiles Fall in Ukraine - The New York Times (The New York Times, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The New York Times",
-      "axis": "Other",
-      "tags": [
-        "The New York Times",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The New York Times",
-      "source": "The New York Times",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZkZmVEFtcHdUaXVNYWJmQWhiR0pPb0ZjNnRVRWMxVHFidHZsZHhGVTFEMWJUU3FCUDFVbFB0NHVfWTR3a1VEOHFTdlBCZzR3cW84MmJNVGp5dXFPUzc0N3MxN3BKMVZoMVRwczBHeVBtbG1DTV9VOFBkRWppMThtTndPeXU2cGxrVV93dUR1LXpybnlrYW1EZ1hMeXhpQQ?oc=5"
-    },
-    {
-      "id": "news-i1w1sa",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T15:16:26.000Z",
-      "description": "Ukraine strikes Russian bridge to Crimea, Russia says - BBC (BBC, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "BBC",
-      "axis": "Other",
-      "tags": [
-        "BBC",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Crimea",
-      "source": "BBC",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zTGhqQndydTNTVzlvUGVTbndfbEh5WE1CVWNUNU82NkZHUG5GOTRpQUIzVWtwTjJEWHp4RlhzSF9UbExQd1dDVDdKNGFXN2VwODY1RnlFaFg0Qm8?oc=5",
-      "lat": 45.3,
-      "lng": 34.4,
-      "coordsNote": "Headline gazetteer match: \"Crimea\" (region); verify via source article."
-    },
-    {
       "id": "news-1mm2dxc",
       "kind": "news",
       "date": "2026-12-18",
@@ -1999,6 +2318,25 @@
       "locationStr": "UNITED24 Media",
       "source": "UNITED24 Media",
       "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOGc4SWxkU2VUN3dnOHlUSlROaHQtTHdtZWc1Y1VXVm4yM0s2VlU0di1WbnZyRmdDbWVKeVlyYmV3N3ZGbGZYdmJxckZuSWdzU2FyWUJhM2JhZFlBX2VVbDNLR1hNZ0JVQTF6bTdYd0V5eTV1N0p6SVJJUExHRmVybWRjMW96c3E3X0V4RWVBSDh2cU1rYXROYlFFTWNnVHUzcG1ERWpyd01oeDVNMFJuTWpIdTd6TEM3RlpneThLak80Mnc0Vm9sS2VPT2taS05SWjJGQXM2VQ?oc=5"
+    },
+    {
+      "id": "news-v3rrj2",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T14:28:07.000Z",
+      "description": "‘Torture is the norm’: Freed Ukrainian POWs reveal horrors endured behind Russian prison walls - Fox News (Fox News, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Fox News",
+      "axis": "Other",
+      "tags": [
+        "Fox News",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Fox News",
+      "source": "Fox News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQVA5aGg1RHFFVVk4VllObHhLaHpueXFETWc1NE5ZM1ozZjR5Tnc2T19jYkJnT1B2bVhQYzY3VHJCdkdJOGhnYlY2Ym90QnF4aVNOR1ZpOE1VVy1ESTY1UmZoRjZ1N3RlbXRRUmg2WXZpNk9FRDhncmg1aW8yT0R1UjhRNFJIYUJCODBLUzZaeDZ1YW9LNVA3eWJqMFUxc2RXRWxRWkMzR1hUemZE0gGyAUFVX3lxTE9lM0U3YjdMUjZhcVlkMDNMUnZwcjlrNHZpZWN3TEFKS09MVS1XT2d6VC1VVmJCRkhrb0wxanYyVFdYdEhjSjBCVGNmYWgtSGM1dUFQWFdPVVpaVzRocTNpLTZFcGsxUEJDT01SMUpIZWR1YThkbzUyVGhsd3phZTd0aEsxcWk0QnFldUNXamxNUnRnakg3aXVKUzFIb3o4X2VNVGdTdjdZaGpkQ01UN1dob0E?oc=5"
     },
     {
       "id": "news-1ekaex9",
@@ -2422,6 +2760,25 @@
       "locationStr": "Kyiv Independent",
       "source": "Kyiv Independent",
       "sourceUrl": "https://kyivindependent.com/putin-increases-size-of-russian-army-for-5th-time-in-2026/"
+    },
+    {
+      "id": "news-fvzke8",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T13:32:05.000Z",
+      "description": "Between Power Cuts And Air Raids: A Day In The Life Of A Kyiv Family - Radio Free Europe/Radio Liberty (Radio Free Europe/Radio Liberty, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Radio Free Europe/Radio Liberty",
+      "axis": "Other",
+      "tags": [
+        "Radio Free Europe/Radio Liberty",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Radio Free Europe/Radio Liberty",
+      "source": "Radio Free Europe/Radio Liberty",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNjlaeVpxeUMwQjNaLWNod282NlNGYk5JdFdXamFBcFZuaEVDa2FLeTNMVGJmSndpOXRKZVJJV2oxNy1kaFlTSEtianVQNjgtTG9aalFuNmdsY1YyQUN2WS1EYXIzR3BxRHBoOHA3bEVndlQwR0FHam9ldFVCbFdOX09aYkfSAYcBQVVfeXFMT00zeFhwTUlZM0pwakhfYzZkRy1Sbkh5X0tsWk9MSWxqYTZQWFl0Z2dvbTZRbFI0TngteFdNbS1MMzVKQ3NyLWdwc3dGdGhqZDRMaWJyWjZkTmZ0S1JzV29BbEhzejNpSkpKZ1ByWlBEUlN6eFA2WTRNRHNNeGxIaTJXVTZ3OS1N?oc=5"
     },
     {
       "id": "news-ybkm98",
@@ -4281,6 +4638,25 @@
       "sourceUrl": "https://www.kyivpost.com/post/93276"
     },
     {
+      "id": "news-lvk1w3",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T09:00:00.000Z",
+      "description": "Russian attacks leave consumers without power in seven regions – Ukrenergo - Ukrinform (Ukrinform, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Ukrinform",
+      "axis": "Other",
+      "tags": [
+        "Ukrinform",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Ukrinform",
+      "source": "Ukrinform",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYVBnblBKOGRKVk9LY3I1ZjhYSks0VG01clI2aEhUNFBwSl9uMUdvcERPSUNiXzZqaDQxSU95T0xpVzdVQktwZUNkUXdVeV9VRTBfODNPQndkRVQxeVNIeE5HYzdMZTE2ZU5HejZCLWtVRng5aDI2c1U0bkZrcWk5OEhpa1MtZUFYNDdiUHY2Uk0wZFZYM28ycFJrWFlCX3JwMmNiS1JFTF8waHYxbFI0eHZuY3QtNkNuaGRzVXdDaXdleWVO0gHKAUFVX3lxTE40alN3SE1fcmpTR21mNFF5UGs5RmpwSGJPZFdxZ20xRVNSVnRRQWJaYXRiRmdEdXpuTV96ZUVpWTdUb09GRVI3amh1YWwteE1RdDd4ZldKVHFRNW02d1N1U3JjVGFQQXVnaFRQSElBa0VUUzVnbWN4cTJHdlkzbnVRTzd0Si0yTHBUbWpldnBIN1JrQ3R6UmNhWUR4QnI2OVlZSVpHVFp1dWlhS2lJZDUxX0huS0Z4VnhHbTdwMzFpbURrSmhiMzUtYmc?oc=5"
+    },
+    {
       "id": "news-yok2f",
       "kind": "news",
       "date": "2026-12-18",
@@ -5257,6 +5633,25 @@
       "coordsNote": "Headline gazetteer match: \"Dnipro\" (city); verify via source article."
     },
     {
+      "id": "news-1t52zkb",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T05:03:03.000Z",
+      "description": "Scrolling for Love as the Missiles Fall in Ukraine - The New York Times (The New York Times, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The New York Times",
+      "axis": "Other",
+      "tags": [
+        "The New York Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The New York Times",
+      "source": "The New York Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZkZmVEFtcHdUaXVNYWJmQWhiR0pPb0ZjNnRVRWMxVHFidHZsZHhGVTFEMWJUU3FCUDFVbFB0NHVfWTR3a1VEOHFTdlBCZzR3cW84MmJNVGp5dXFPUzc0N3MxN3BKMVZoMVRwczBHeVBtbG1DTV9VOFBkRWppMThtTndPeXU2cGxrVV93dUR1LXpybnlrYW1EZ1hMeXhpQQ?oc=5"
+    },
+    {
       "id": "news-1m24gd0",
       "kind": "news",
       "date": "2026-12-18",
@@ -5280,18 +5675,18 @@
       "kind": "news",
       "date": "2026-12-18",
       "isoDate": "2026-12-18T05:00:00.000Z",
-      "description": "Russia’s War on Ukraine Is Now a War on Europe - Bloomberg (Bloomberg, 2026-12-18. Headline + link only.)",
+      "description": "Russia’s War on Ukraine Is Now a War on Europe - Bloomberg.com (Bloomberg.com, 2026-12-18. Headline + link only.)",
       "type": "other",
       "action": "News report",
-      "actor": "Bloomberg",
+      "actor": "Bloomberg.com",
       "axis": "Other",
       "tags": [
-        "Bloomberg",
+        "Bloomberg.com",
         "headline"
       ],
       "coordsTier": "unplaced",
-      "locationStr": "Bloomberg",
-      "source": "Bloomberg",
+      "locationStr": "Bloomberg.com",
+      "source": "Bloomberg.com",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ0pUMHM3Tk40bkNXd3V1ejBRV3RwSzJoOEJoSEZWbFdrbXdDNkNZOFdoMEVuN0hOcDRvcHpLZFVGVVZwV1g1MFY3VUYycGdfZUhKOVNGVUxhajJuYllmNUdSV3Nwem5yY1IzZ0RkWXBTMDBmWS1mZ0syaGd3dTBDcDJWaGozS2F6ekYxbzVmNnluZnNnclh5bHBjS3BwdXhkeGc?oc=5"
     },
     {
@@ -18329,6 +18724,210 @@
       }
     },
     {
+      "id": "gdelt-1338753434",
+      "kind": "event",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "observedAt": "2026-12-18T20:15:00.000Z",
+      "description": "Fight — The European Union → Unspecified near Ukraine. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 49,
+      "lng": 32,
+      "action": "Fight (GDELT 190)",
+      "actor": "The European Union",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Ukraine",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://sofmag.com/explosives-trade-europe-serbia/",
+      "gdelt": {
+        "globalEventId": "1338753434",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -6.21,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338753753",
+      "kind": "event",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "observedAt": "2026-12-18T20:15:00.000Z",
+      "description": "Fight — Russian forces → Unspecified near Ukraine. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 49,
+      "lng": 32,
+      "action": "Fight (GDELT 192)",
+      "actor": "Russian forces",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Ukraine",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://sofmag.com/explosives-trade-europe-serbia/",
+      "gdelt": {
+        "globalEventId": "1338753753",
+        "eventCode": "192",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -9.5,
+        "tone": -6.21,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338755200",
+      "kind": "event",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "observedAt": "2026-12-18T20:30:00.000Z",
+      "description": "Rejection — President → Ukraine near Ukraine. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 49,
+      "lng": 32,
+      "action": "Rejection (GDELT 120)",
+      "actor": "President",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Rejection"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Ukraine",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://en.interfax.com.ua/news/general/1254936.html",
+      "gdelt": {
+        "globalEventId": "1338755200",
+        "eventCode": "120",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -4,
+        "tone": 1.09,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338757435",
+      "kind": "event",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "observedAt": "2026-12-18T20:45:00.000Z",
+      "description": "Fight — Ukraine → Russian forces near Ukraine. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 49,
+      "lng": 32,
+      "action": "Fight (GDELT 195)",
+      "actor": "Ukraine",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Ukraine",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://morningstaronline.co.uk/article/ukraine-missiles-strike-bridge-linking-occupied-crimea-russia",
+      "gdelt": {
+        "globalEventId": "1338757435",
+        "eventCode": "195",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -5.77,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338759631",
+      "kind": "event",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "observedAt": "2026-12-18T21:00:00.000Z",
+      "description": "Disapproval — Russian forces → Ukraine near Ukraine. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 49,
+      "lng": 32,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "Russian forces",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Ukraine",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.sbs.com.au/news/article/russia-accuses-ukraine-of-striking-key-bridge-to-occupied-crimea/52iudd9me",
+      "gdelt": {
+        "globalEventId": "1338759631",
+        "eventCode": "112",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -5.42,
+        "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338760778",
+      "kind": "event",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "observedAt": "2026-12-18T21:15:00.000Z",
+      "description": "Reduced relations — Ukraine → Government near Ukraine. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 49,
+      "lng": 32,
+      "action": "Reduced relations (GDELT 162)",
+      "actor": "Ukraine",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Reduced relations"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Ukraine",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.dailydemocrat.com/2026/12/18/matt-rexroad-putin-may-be-trumps-friend-he-is-no-friend-of-freedom/",
+      "gdelt": {
+        "globalEventId": "1338760778",
+        "eventCode": "162",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -5.6,
+        "tone": 0,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
       "id": "news-496ubd",
       "kind": "news",
       "date": "2026-12-18",
@@ -18599,7 +19198,7 @@
       "id": "news-w20cvx",
       "kind": "news",
       "date": "2026-12-17",
-      "isoDate": "2026-12-17T21:44:00.000Z",
+      "isoDate": "2026-12-17T21:45:23.000Z",
       "description": "Opinion | Ukraine Is Our War, Like It or Not - WSJ (WSJ, 2026-12-17. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -18619,18 +19218,18 @@
       "kind": "news",
       "date": "2026-12-17",
       "isoDate": "2026-12-17T21:39:19.000Z",
-      "description": "Utah governor disagrees with Trump's rhetoric around war in Ukraine - KSL (KSL, 2026-12-17. Headline + link only.)",
+      "description": "Utah governor disagrees with Trump's rhetoric around war in Ukraine - KSL News (KSL News, 2026-12-17. Headline + link only.)",
       "type": "other",
       "action": "News report",
-      "actor": "KSL",
+      "actor": "KSL News",
       "axis": "Other",
       "tags": [
-        "KSL",
+        "KSL News",
         "headline"
       ],
       "coordsTier": "unplaced",
-      "locationStr": "KSL",
-      "source": "KSL",
+      "locationStr": "KSL News",
+      "source": "KSL News",
       "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWWdocHdFdW1Ha0FXVXJoOUtiTzFHdldoMTJLU3ZlRDBldWFVeUN6SFE4OE9OcWlTUnU3TUJ5eXFKVGtxVlBSdzFZaEVFOVQtY05EOGg5S3ZKUkFZbWhITDItejJhb1MtUnpPWHpuTWFONFVMLUNIamdXUzFBRWtlT0M4ZkhkRld3a1hKU2gzdEdJY3VCcl90OXVZLXdPM1NmeTFFRnZ3?oc=5"
     },
     {
@@ -18895,6 +19494,25 @@
       "lat": 48.47,
       "lng": 37.08,
       "coordsNote": "Headline gazetteer match: \"Dobropillia\" (city); verify via source article."
+    },
+    {
+      "id": "news-1js004w",
+      "kind": "news",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T20:30:00.000Z",
+      "description": "Putin outlines plans to modernize Russia’s military and vows to meet war goals in Ukraine - Japan Today (Japan Today, 2026-12-17. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Japan Today",
+      "axis": "Other",
+      "tags": [
+        "Japan Today",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Japan Today",
+      "source": "Japan Today",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSm9FckhFTjgyX0tINzBCNU9NWDFINlY0UnVjdlBfM2VLcTlEejRmWlFmbnVGbUlxeU9LeDZSU0xTWTFPM1Q2RVRyRmxiMVk2Ri04X0ZFQ0NUY2djajgtdV85aVgwbkpqWURrcW9ldEZzbUVGejZKR2pWU2pIVjk3eWVRb0IyLW1yLW4xeUlIbWVxTXlQMl9DbzVKdHgwa3BxN0Q4ZGhCRUgxTjBnR1M1X1NMeUhCbmhwYkI5VndJUEFTakhZeE9R?oc=5"
     },
     {
       "id": "news-t9t8oo",
@@ -40484,547 +41102,6 @@
       "locationStr": "Interfax-Ukraine",
       "source": "Interfax-Ukraine",
       "sourceUrl": "https://en.interfax.com.ua/news/general/1253480.html"
-    },
-    {
-      "id": "news-1y3bwr2",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T17:58:00.000Z",
-      "description": "Russian drone strikes energy facility in Khmelnytskyi region, emergency power cuts introduced (Ukrinform, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Ukrinform",
-      "axis": "Other",
-      "tags": [
-        "Ukrinform",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Khmelnytskyi region",
-      "source": "Ukrinform",
-      "sourceUrl": "https://www.ukrinform.net/rubric-economy/4196042-russian-drone-strikes-energy-facility-in-khmelnytskyi-region-emergency-power-cuts-introduced.html",
-      "lat": 49.42,
-      "lng": 26.99,
-      "coordsNote": "Headline gazetteer match: \"Khmelnytskyi\" (region); verify via source article."
-    },
-    {
-      "id": "news-1f3kaab",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T17:55:48.000Z",
-      "description": "Winter Is Coming, Interceptors Are Running Low: Macron Names 12 Countries That Could Help Ukraine - Kyiv Post (Kyiv Post, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Kyiv Post",
-      "axis": "Other",
-      "tags": [
-        "Kyiv Post",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Kyiv Post",
-      "source": "Kyiv Post",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Tc0x4ZmR0OGZNVUJQLVpWRU43eEJGVlNzODF5R2c1eEpEcDNYTncwSWdidXFTeGxYR2J3YWRXLVBGcTNTS1lDWVhkYw?oc=5"
-    },
-    {
-      "id": "news-p7rqr8",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T17:53:34.000Z",
-      "description": "Ukraine raises $7.7 million for war effort with first-ever sale of seized crypto - CoinDesk (CoinDesk, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "CoinDesk",
-      "axis": "Other",
-      "tags": [
-        "CoinDesk",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "CoinDesk",
-      "source": "CoinDesk",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYUhGT0VwSjZYWGlkSXRBdUV0WUFTR3dxMjdDQTVLNk9Mc3dwYlRLY2JYQXlRSXpOX3FBMkNVd2dYVTBUeEh3WjJLcHNQejNtemhnUmFvV1FTUmU3ejA5RHRreUlWNWtOZl9IOS00enVVT2d0UTRFSDFJSTNVS3ZHY3pRV2RwMGo4Ymd3SDlZTUhtUGpwdVpaZ1dMTDJsb1R5VktNSW1zUGVoY3FaWjkwTFBUZVViM3dzcTU0ZEV2eUxnTC1rcWc?oc=5"
-    },
-    {
-      "id": "news-1xek0hv",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T17:52:50.000Z",
-      "description": "Macron Urges 12 Countries to Send Ukraine Spare Patriot Interceptors (Kyiv Post, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Kyiv Post",
-      "axis": "Other",
-      "tags": [
-        "Kyiv Post",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Kyiv Post",
-      "source": "Kyiv Post",
-      "sourceUrl": "https://www.kyivpost.com/post/93163"
-    },
-    {
-      "id": "news-db29cq",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T17:51:35.000Z",
-      "description": "Zelenskyy invited to address EU summit in Brussels on Wed – Costa's spokesperson (Interfax-Ukraine, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Interfax-Ukraine",
-      "axis": "Other",
-      "tags": [
-        "Interfax-Ukraine",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Interfax-Ukraine",
-      "source": "Interfax-Ukraine",
-      "sourceUrl": "https://en.interfax.com.ua/news/general/1253476.html"
-    },
-    {
-      "id": "news-20euc7",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T17:48:00.000Z",
-      "description": "Zelenskyy to address EU leaders in Brussels on evening of 16 December (Ukrainska Pravda, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Ukrainska Pravda",
-      "axis": "Other",
-      "tags": [
-        "Ukrainska Pravda",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Ukrainska Pravda",
-      "source": "Ukrainska Pravda",
-      "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/16/8068083/"
-    },
-    {
-      "id": "news-w191z0",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T17:39:36.000Z",
-      "description": "Olympic movement backs Russia’s return to sport despite Ukraine war and EU ban - Yahoo Sports (Yahoo Sports, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yahoo Sports",
-      "axis": "Other",
-      "tags": [
-        "Yahoo Sports",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Yahoo Sports",
-      "source": "Yahoo Sports",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQenpBRG01Rk1BRVA2YjRUME9BZm80OFBza2Q4SDlyNDItVEVHQWNaclR5bWl4MGRsQ2JOckdkcjRvSFNuUjR1ZHNxb2kyc0JmSUNaZWx4SHgzQUtwcl9uaGJmX2Fpc0pYcWRTdFNDZ2RfbFlNcjNTSmIzWS10a1VVbzFMTXRzUGh5LXRLYmRXRWhIbDlqdnlpMjhB?oc=5"
-    },
-    {
-      "id": "news-1rjrodg",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T17:35:50.000Z",
-      "description": "Russian Missiles Hit Kyiv as Ukraine and Russia Conduct Largest Prisoner Swap: Peace Faces a Test - Latin Times (Latin Times, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Latin Times",
-      "axis": "Other",
-      "tags": [
-        "Latin Times",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Kyiv",
-      "source": "Latin Times",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52REtUU2x5akJPNDFiUHYya2tfdGhLMDhUMmtZcndzODN3ODV1VENtamo0Zy1xdnAzSm50a0w2TjlUVk8ydkZDRllHZWFGdjl5THE1WExJMGdGTEp1WmtvTzVLVnBUekVjWG9ieGJfbi1rNUNhSnU3eEFqTWF4MzA?oc=5",
-      "lat": 50.45,
-      "lng": 30.52,
-      "coordsNote": "Headline gazetteer match: \"Kyiv\" (city); verify via source article."
-    },
-    {
-      "id": "news-9f9ez8",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T17:35:46.000Z",
-      "description": "New Freyja system is set to go into operation next year – Zelenskyy (Interfax-Ukraine, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Interfax-Ukraine",
-      "axis": "Other",
-      "tags": [
-        "Interfax-Ukraine",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Interfax-Ukraine",
-      "source": "Interfax-Ukraine",
-      "sourceUrl": "https://en.interfax.com.ua/news/general/1253470.html"
-    },
-    {
-      "id": "news-q5a47w",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T17:33:43.000Z",
-      "description": "Ukraine police investigate possible illegal hunting after French influencer's photo sparks outrage (Kyiv Independent, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Kyiv Independent",
-      "axis": "Other",
-      "tags": [
-        "Kyiv Independent",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Kyiv Independent",
-      "source": "Kyiv Independent",
-      "sourceUrl": "https://kyivindependent.com/ukraine-police-investigate-possible-illegal-hunting-after-french-influencers-photo-sparks-outrage/"
-    },
-    {
-      "id": "news-1s9vae3",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T17:30:25.000Z",
-      "description": "Nearly 4 mln people in Ukraine forced to leave their homes over past year – IOM Director General (Interfax-Ukraine, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Interfax-Ukraine",
-      "axis": "Other",
-      "tags": [
-        "Interfax-Ukraine",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Interfax-Ukraine",
-      "source": "Interfax-Ukraine",
-      "sourceUrl": "https://en.interfax.com.ua/news/general/1253468.html"
-    },
-    {
-      "id": "news-11njq9r",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T17:27:00.000Z",
-      "description": "Olympic movement backs Russia return to sport despite Ukraine war and EU ban - The Independent (The Independent, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Independent",
-      "axis": "Other",
-      "tags": [
-        "The Independent",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Independent",
-      "source": "The Independent",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOY1I2aVh4OUM3bjZDQUtmYXhJN3FYVXQtb1BNa1NEODVJMzg5ek9wM3BfM2VLRnNidUVjQWV4WXJRZ2o0b3llTXYteGFydW42X2dWVnIteU1SLUp3TkY1UFJNemJ2OXRqVHZsSll2TG5aUmVaQVREd19xc2lOZGJKeE4tU1M1b3p3UnFTQmx5bWhzR192dHRidS10U2JnUFZka2l2aDNORUJ0X1lZ?oc=5"
-    },
-    {
-      "id": "news-1ess200",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T17:24:00.000Z",
-      "description": "Russian attacks on Odesa region spark fires, leave two people injured (Ukrinform, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Ukrinform",
-      "axis": "Other",
-      "tags": [
-        "Ukrinform",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Odesa region",
-      "source": "Ukrinform",
-      "sourceUrl": "https://www.ukrinform.net/rubric-ato/4196029-russian-attacks-on-odesa-region-spark-fires-leave-two-people-injured.html",
-      "lat": 46.48,
-      "lng": 30.73,
-      "coordsNote": "Headline gazetteer match: \"Odesa\" (region); verify via source article."
-    },
-    {
-      "id": "news-20eu9g",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T17:16:00.000Z",
-      "description": "Russians attack Odesa: fire breaks out, 16-year-old boy injured – photos (Ukrainska Pravda, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Ukrainska Pravda",
-      "axis": "Other",
-      "tags": [
-        "Ukrainska Pravda",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Odesa",
-      "source": "Ukrainska Pravda",
-      "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/16/8068080/",
-      "lat": 46.48,
-      "lng": 30.73,
-      "coordsNote": "Headline gazetteer match: \"Odesa\" (city); verify via source article."
-    },
-    {
-      "id": "news-17a463g",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T17:13:02.000Z",
-      "description": "What kind of investment does Ukraine need to avoid? (Kyiv Independent, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Kyiv Independent",
-      "axis": "Other",
-      "tags": [
-        "Kyiv Independent",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Kyiv Independent",
-      "source": "Kyiv Independent",
-      "sourceUrl": "https://kyivindependent.com/what-kind-of-investment-does-ukraine-need-to-avoid/"
-    },
-    {
-      "id": "news-1xek0h2",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T17:10:00.000Z",
-      "description": "US Envoys Join Trilateral Talks on Holiday Ceasefire During POW Exchange (Kyiv Post, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Kyiv Post",
-      "axis": "Other",
-      "tags": [
-        "Kyiv Post",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Kyiv Post",
-      "source": "Kyiv Post",
-      "sourceUrl": "https://www.kyivpost.com/post/93157"
-    },
-    {
-      "id": "news-1oe2g0l",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T17:08:37.000Z",
-      "description": "Two people injured in Russian attacks in Dnipropetrovsk region (Interfax-Ukraine, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Interfax-Ukraine",
-      "axis": "Other",
-      "tags": [
-        "Interfax-Ukraine",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Dnipropetrovsk region",
-      "source": "Interfax-Ukraine",
-      "sourceUrl": "https://en.interfax.com.ua/news/general/1253462.html",
-      "lat": 48.46,
-      "lng": 35.05,
-      "coordsNote": "Headline gazetteer match: \"Dnipropetrovsk\" (region); verify via source article."
-    },
-    {
-      "id": "news-14fq363",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T17:08:00.000Z",
-      "description": "Russia and Ukraine conduct their biggest prisoner swap of the war as US envoys watch - AP News (AP News, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "AP News",
-      "axis": "Other",
-      "tags": [
-        "AP News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "AP News",
-      "source": "AP News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMDRtRTJka3d2X0VXMVVLWFJCWGQ3Vk03YXZ3LXVwd1dOakxEbWlZUklvV2hiUTZ6LTE4YXpuWEFkdU1zMTUxcTZMNDFNVkJ1WEZrSFdzeEZKaTJKTXhra2ZvbWs1X052b1ZBMlFsY0ozcGd4V3UzN1hMVFVLR3NFNWhYWVRTc2RmeklDSjlJS1RNZXlvTDFVQTFXa1JFMm8zVVhQYk5MYw?oc=5"
-    },
-    {
-      "id": "news-17fa3mb",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T17:00:00.000Z",
-      "description": "Ukrposhta vehicle comes under Russian fire in Zaporizhzhia region, two employees injured (Ukrinform, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Ukrinform",
-      "axis": "Other",
-      "tags": [
-        "Ukrinform",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Zaporizhzhia region",
-      "source": "Ukrinform",
-      "sourceUrl": "https://www.ukrinform.net/rubric-ato/4196026-ukrposhta-vehicle-comes-under-russian-fire-in-zaporizhzhia-region-two-employees-injured.html",
-      "lat": 47.84,
-      "lng": 35.14,
-      "coordsNote": "Headline gazetteer match: \"Zaporizhzhia\" (region); verify via source article."
-    },
-    {
-      "id": "news-hsnmo5",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T17:00:00.000Z",
-      "description": "G20 Summit Exposes Deep Divisions Between Trump and Europe Over Russia - Crude Oil Prices Today | OilPrice.com (Crude Oil Prices Today | OilPrice.com, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Crude Oil Prices Today | OilPrice.com",
-      "axis": "Other",
-      "tags": [
-        "Crude Oil Prices Today | OilPrice.com",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Crude Oil Prices Today | OilPrice.com",
-      "source": "Crude Oil Prices Today | OilPrice.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOUdiVF9rYXFxcFpiVXQ5QmhKNVZGWlhLZ0ZKSXRFZ1hLTEE4cmYyNy1qOHAwNklTN2N6UXBCbk5VWVN6WU9GekZGMFJoOFVJbUZHWUtpNWhFUUFHSnBTUzhiZHpaUkJuLVJXMXFuYWhQVExuc0VLLWswSU50bXh6SEdnMjdMVEcwd2dTZjlPbktDWE85aXhUYzVuN3g4dVV0WkhUS3BCLXZpNEJ6aVFmRGQ5ZmF2UdIBuwFBVV95cUxQNTAxUzBjYkNfVmU4Q1FqSDYzUk1fMl9JSVF3T21OeENHVk41ZjNfSkFtY0xzWmpiQVMzTVJHMExqbTBabFJNQVlXTC1xdkxtbklZaWFYNFEzQUZ4LWZCelctcWNHOG5VeTYwMUctc2xyc0Qzc1BZNzZ5MllEYmhNODBuaEF6T3d6VWk0aDJPbG5tT3hubkZ6WFkwbDBOUmZxb1BlaUdHbUJ4bjBwRkFhZ1VJbmlmeU9xMm40?oc=5"
-    },
-    {
-      "id": "news-o55eik",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T16:47:25.000Z",
-      "description": "Macron rebukes Trump over his Ukraine remarks as Zelenskyy seeks missile defense help in Paris - PBS (PBS, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "PBS",
-      "axis": "Other",
-      "tags": [
-        "PBS",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "PBS",
-      "source": "PBS",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVWZUUTdITDJuM193V0tQSE1zNGhiTkd1bTFZS0N4NmlBY2lSclJ5ZVQ4VXlfb1JYQ1oyU2JLNEVVTXJTazVVTlMxWGlpOGstQWFwLTc5ZlpwNFY2NTZvai1rNjR1Snl6WjJDejhmYXdqSDVwOGhhX3pwS01kUGJGX1FtTjZTdzdaM0RJc3FKSlZhUDJSUVFveWFxVnR4bzk1QTBSYXNYVnNDRExqYl9YT0hiNkduSXBfdDd6NUJzQ3V1YmQtVElDVA?oc=5"
-    },
-    {
-      "id": "news-20eth1",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T16:37:00.000Z",
-      "description": "Kushner and Witkoff again sidestep question on Russia's invasion of Ukraine (Ukrainska Pravda, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Ukrainska Pravda",
-      "axis": "Other",
-      "tags": [
-        "Ukrainska Pravda",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Ukrainska Pravda",
-      "source": "Ukrainska Pravda",
-      "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/16/8068072/"
-    },
-    {
-      "id": "news-1mt8avr",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T16:34:00.000Z",
-      "description": "The Ukraine war is in the hands of private tech - The Washington Post (The Washington Post, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Washington Post",
-      "axis": "Other",
-      "tags": [
-        "The Washington Post",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Washington Post",
-      "source": "The Washington Post",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNN05pa2doNnhUcUx3c3R6RXBYaTR5U0Rvdno5UExkbU1pR2xwd0V5VTNHS3U4WFZ6cUZaYTY2akxRZzFPNUV5cjNTNjNxMHBHeVZONWdpLW80OVNwNzNyNm5lZVZuZXNqX2tzUGx1ZEhrM0FQREg1Q2N3dU5kRHJ2TUFIMG1FbzBKV0xLUmhtQ0xDVzFranh1SWcwdGUzMWNhZkpWUnpNZGV0eGpRWE5HRnRHaFFoQ1VERmowcERBWVNwZEZrT2RBN2hLUFQtWjRQZ092QlVISVF4cG83RlNnYkxac3BWdGs?oc=5"
-    },
-    {
-      "id": "news-k9bszd",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T16:31:00.000Z",
-      "description": "How to deescalate the Ukraine war - The Washington Post (The Washington Post, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Washington Post",
-      "axis": "Other",
-      "tags": [
-        "The Washington Post",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Washington Post",
-      "source": "The Washington Post",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeXpxdXBhN2t3ZDJlZFhQU0FZTDJqeGE5M1QxVmN6WFhybGpyR2k4VFJ0cUFIdy16REV6cUt4YTAtbkJQN0hrTmZ1OUJ3RHpoWlNNS3o5Wi1fWC1lSmlaZnVHdldhdEhCNXlYUXQxVi03emZLVG5EUDFrM2x0REdWa1FTQlFVQlBRRURMaloySnRSeFhvMk9UcUg1UjFDSWh4eG9BWjhKeG15b1RXOFFFS0dlSXhfVTEtQVVubU84LThSRjJYamxhUWVoVUVfcWV0MTBhbg?oc=5"
-    },
-    {
-      "id": "news-imxedr",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T16:21:00.000Z",
-      "description": "Russian forces strike shopping center in Kharkiv region, three injured (Ukrinform, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Ukrinform",
-      "axis": "Other",
-      "tags": [
-        "Ukrinform",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Kharkiv region",
-      "source": "Ukrinform",
-      "sourceUrl": "https://www.ukrinform.net/rubric-ato/4196014-russian-forces-strike-shopping-center-in-kharkiv-region-three-injured.html",
-      "lat": 49.99,
-      "lng": 36.23,
-      "coordsNote": "Headline gazetteer match: \"Kharkiv\" (region); verify via source article."
-    },
-    {
-      "id": "news-ofgjry",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T16:20:08.000Z",
-      "description": "Ukrainian-European air defense initiative Freyja to launch in 2027, Zelensky says (Kyiv Independent, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Kyiv Independent",
-      "axis": "Other",
-      "tags": [
-        "Kyiv Independent",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Kyiv Independent",
-      "source": "Kyiv Independent",
-      "sourceUrl": "https://kyivindependent.com/ukrainian-european-air-defense-initiative-freyja-to-launch-in-2027-zelensky-says/"
-    },
-    {
-      "id": "news-20essa",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T16:13:00.000Z",
-      "description": "They returned with poetry and song: what we know about the Ukrainian soldiers freed from captivity on 15-16 December (Ukrainska Pravda, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Ukrainska Pravda",
-      "axis": "Other",
-      "tags": [
-        "Ukrainska Pravda",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Ukrainska Pravda",
-      "source": "Ukrainska Pravda",
-      "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/16/8068068/"
     }
   ]
 }
