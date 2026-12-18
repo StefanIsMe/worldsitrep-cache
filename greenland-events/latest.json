@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "greenland",
-  "collectedAt": "2026-12-18T14:27:22.893Z",
+  "collectedAt": "2026-12-18T15:46:11.110Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 1
+      "count": 2
     },
     {
       "id": "gnews-greenland-us",
@@ -19,16 +19,16 @@
     {
       "id": "gnews-greenland-nuuk",
       "url": "https://news.google.com/rss/search?q=Greenland%20Nuuk%20government&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-greenland-nuuk request failed with HTTP 429"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "gnews-greenland-security",
       "url": "https://news.google.com/rss/search?q=Greenland%20Pituffik%20military&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-greenland-security request failed with HTTP 429"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "reliefweb",
@@ -38,7 +38,7 @@
       "note": "no single-country filter for this theatre"
     }
   ],
-  "count": 42,
+  "count": 44,
   "events": [
     {
       "id": "gdelt-1338604901",
@@ -105,6 +105,74 @@
         "goldstein": -10,
         "tone": -3.29,
         "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338707266",
+      "kind": "event",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "observedAt": "2026-12-18T14:45:00.000Z",
+      "description": "Coercion — Havana → Unspecified near Greenland. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 72,
+      "lng": -40,
+      "action": "Coercion (GDELT 173)",
+      "actor": "Havana",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Greenland",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.dailymail.com/sciencetech/article-16379647/Vikings-beat-Christopher-Columbus-Cuba.html",
+      "gdelt": {
+        "globalEventId": "1338707266",
+        "eventCode": "173",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -2.2,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338709229",
+      "kind": "event",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "observedAt": "2026-12-18T15:00:00.000Z",
+      "description": "Assault — Greenland → Ruler near Greenland. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "strike",
+      "lat": 72,
+      "lng": -40,
+      "action": "Assault (GDELT 186)",
+      "actor": "Greenland",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Assault"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Greenland",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.esquire.com/entertainment/movies/a64458705/avengers-doomsday-post-credits-scene-explained/",
+      "gdelt": {
+        "globalEventId": "1338709229",
+        "eventCode": "186",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -2.89,
+        "mentions": 2,
         "sources": 1
       }
     },

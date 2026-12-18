@@ -1,34 +1,34 @@
 {
   "schemaVersion": 1,
   "theatre": "sahel",
-  "collectedAt": "2026-12-18T14:27:22.893Z",
+  "collectedAt": "2026-12-18T15:46:11.110Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 52
+      "count": 0
     },
     {
       "id": "aa-mali",
       "url": "https://allafrica.com/tools/headlines/rdf/mali/headlines.rdf",
-      "status": "ok",
-      "count": 2,
-      "filtered": 6
+      "status": "failed",
+      "count": 0,
+      "error": "RSS aa-mali request failed: fetch failed"
     },
     {
       "id": "aa-burkina",
       "url": "https://allafrica.com/tools/headlines/rdf/burkinafaso/headlines.rdf",
-      "status": "ok",
-      "count": 3,
-      "filtered": 2
+      "status": "failed",
+      "count": 0,
+      "error": "RSS aa-burkina request failed: fetch failed"
     },
     {
       "id": "aa-niger",
       "url": "https://allafrica.com/tools/headlines/rdf/niger/headlines.rdf",
-      "status": "ok",
-      "count": 4,
-      "filtered": 4
+      "status": "failed",
+      "count": 0,
+      "error": "RSS aa-niger request failed: fetch failed"
     },
     {
       "id": "gnews-sahel",
@@ -40,16 +40,16 @@
     {
       "id": "rfi-africa",
       "url": "https://www.rfi.fr/en/africa/rss",
-      "status": "ok",
-      "count": 3,
-      "filtered": 27
+      "status": "failed",
+      "count": 0,
+      "error": "RSS rfi-africa request failed with HTTP 403"
     },
     {
       "id": "france24-africa",
       "url": "https://www.france24.com/en/africa/rss",
-      "status": "ok",
-      "count": 1,
-      "filtered": 29
+      "status": "failed",
+      "count": 0,
+      "error": "RSS france24-africa request failed with HTTP 403"
     },
     {
       "id": "bbc-africa",
@@ -90,7 +90,7 @@
       "id": "gnews-niger",
       "url": "https://news.google.com/rss/search?q=Niger%20Niamey%20AES%20junta&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "count": 46,
+      "count": 47,
       "filtered": 0
     },
     {
@@ -101,8 +101,46 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 226,
+  "count": 227,
   "events": [
+    {
+      "id": "news-14ttcq9",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T15:06:43.000Z",
+      "description": "Support and opposition for EU aid for Mali, Burkina Faso and Niger - DW.com (DW.com, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "DW.com",
+      "axis": "Other",
+      "tags": [
+        "DW.com",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "DW.com",
+      "source": "DW.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUEEtZldUTERfRGtiTHBpbkV6RVNJcjN6aHA2UXZTdUIzUS0wUS11Vnl1R2JFUVJtckRZZ05lemk4NkRubTJhOVEwWWRhLU9GeW13SDVmU2tqSVdPY1k1REVXT19EWUZQSjg0UTd5cnlNai1KdnJnblRoRzhscjBpNm1tbmEwQzFCeG1yUks4MXp0UdIBkgFBVV95cUxPY3RPdll0VUVYbmVOZlFnQ2JYOHl2Ym1memJoWjAyS3JWMmRyY3F2MW5kellHbTdBa3hwSUJXSDFpNUNOSHM2b2dONDBqbU5FNU53bHVsa0x4R050YkF2dXJSSkdfTDJWRTZldEZLMUtCU1lCUjZEWjY1RjBBdHRXWHZ1X21iX04zNEZPU2Q3U1pZdw?oc=5"
+    },
+    {
+      "id": "news-1bq9lqr",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T14:16:00.000Z",
+      "description": "Sahel Iran partnership: US warns 3 states of sanctions - DNE Africa (DNE Africa, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "DNE Africa",
+      "axis": "Other",
+      "tags": [
+        "DNE Africa",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "DNE Africa",
+      "source": "DNE Africa",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1UNHU1dUVoSGczaTR3UUh3VXJoZnN5My1oU05FWElFVzFfbEhkcVhJeDNNV3Y3WXpqT255eHdKMm5fZnRPUm1yZW9kQjJwR0VmSkEzOGUzT1dWYXRqRUstWjZHSHFBNVVvaGVtUDE4YzJqU1hy?oc=5"
+    },
     {
       "id": "news-1icnx1k",
       "kind": "news",
@@ -7512,29 +7550,6 @@
         "mentions": 2,
         "sources": 1
       }
-    },
-    {
-      "id": "news-16edd2h",
-      "kind": "news",
-      "date": "2026-12-15",
-      "isoDate": "2026-12-15T14:31:42.000Z",
-      "description": "Iran and Sahel states pledge to strengthen ties at Niamey meeting (Africanews, 2026-12-15. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Africanews",
-      "axis": "Other",
-      "tags": [
-        "Africanews",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Niamey",
-      "source": "Africanews",
-      "sourceUrl": "http://www.africanews.com/2026/12/14/iran-and-sahel-states-pledge-to-strengthen-ties-at-niamey-meeting/",
-      "lat": 13.51,
-      "lng": 2.11,
-      "coordsNote": "Headline gazetteer match: \"Niamey\" (city); verify via source article."
     }
   ]
 }

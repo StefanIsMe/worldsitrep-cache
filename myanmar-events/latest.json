@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "myanmar",
-  "collectedAt": "2026-12-18T14:27:22.893Z",
+  "collectedAt": "2026-12-18T15:46:11.110Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 0
+      "count": 4
     },
     {
       "id": "irrawaddy",
@@ -19,9 +19,9 @@
     {
       "id": "myanmar-now",
       "url": "https://myanmar-now.org/en/feed/",
-      "status": "ok",
-      "count": 10,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS myanmar-now request failed with HTTP 403"
     },
     {
       "id": "dvb",
@@ -66,8 +66,46 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 162,
+  "count": 165,
   "events": [
+    {
+      "id": "news-493mhs",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T15:45:58.000Z",
+      "description": "Rohingya seek justice and safe return home following landmark genocide ruling - ohchr (ohchr, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "ohchr",
+      "axis": "Other",
+      "tags": [
+        "ohchr",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "ohchr",
+      "source": "ohchr",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU0R6STY2eUh4b19zNHBxQ0xkcGNOYl81UHl0U3gyZkVYUHdtOEJha3liN0oxU2xCdUlDMml5czJLZWRSUG5vT3IzaDNNU1dhdGhUM1BpTmxLRkxwQ3Q2MjJ3NHNoT1lJT09kT3hVWkRDLXM1S2FQNENxZDZyLVowZFhESjVndkJSLXlZN0t2TkNXZHRCMHJQZ3FBajVENjNXOTNzZnppd2hXTVozb2pWUXloU1poeVZxaEE?oc=5"
+    },
+    {
+      "id": "news-100jr8j",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T15:37:45.000Z",
+      "description": "The Gambia v. Myanmar: the ICJ’s Finding on Discriminatory Nationality Law - EJIL: Talk! (EJIL: Talk!, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "EJIL: Talk!",
+      "axis": "Other",
+      "tags": [
+        "EJIL: Talk!",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "EJIL: Talk!",
+      "source": "EJIL: Talk!",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaXNDMExlNkVpOTl5dFRRcWxmOUhFa0FlLW9LTFAxRlBEM0RodEstd1E2OEZDS3B0RDZUby0xYzhGYklRS3ZhaTBTQ3NMeGJIako3c2NLTFBsVEhpb08zaTE3RXEtc3ZkSHJoMXY0a2phWG1VTzlCdzU5TmRPSllUT294c3pqbGJzTjB1V0hPd1lCbnVyZ3VSNVEwOFYxdw?oc=5"
+    },
     {
       "id": "news-1384dbb",
       "kind": "news",
@@ -900,6 +938,142 @@
         "goldstein": -9,
         "tone": -5.81,
         "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338705420",
+      "kind": "event",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "observedAt": "2026-12-18T14:30:00.000Z",
+      "description": "Fight — Village → Unspecified near Sagaing, Sagain, Myanmar. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 21.8667,
+      "lng": 95.9833,
+      "action": "Fight (GDELT 190)",
+      "actor": "Village",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sagaing, Sagain, Myanmar",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.bnionline.net/en/news/heavy-fighting-sagaing-region-displaces-thousands-forces-road-closures",
+      "gdelt": {
+        "globalEventId": "1338705420",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -4.85,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338705434",
+      "kind": "event",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "observedAt": "2026-12-18T14:30:00.000Z",
+      "description": "Fight — Village → Myanmar near Sagaing, Sagain, Myanmar. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 21.8667,
+      "lng": 95.9833,
+      "action": "Fight (GDELT 190)",
+      "actor": "Village",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sagaing, Sagain, Myanmar",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.bnionline.net/en/news/heavy-fighting-sagaing-region-displaces-thousands-forces-road-closures",
+      "gdelt": {
+        "globalEventId": "1338705434",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -4.85,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338705578",
+      "kind": "event",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "observedAt": "2026-12-18T14:30:00.000Z",
+      "description": "Fight — Myanmar junta → Village near Kalon, Sagain, Myanmar. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 23.95,
+      "lng": 96.2667,
+      "action": "Fight (GDELT 190)",
+      "actor": "Myanmar junta",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Kalon, Sagain, Myanmar",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.bnionline.net/en/news/heavy-fighting-sagaing-region-displaces-thousands-forces-road-closures",
+      "gdelt": {
+        "globalEventId": "1338705578",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -4.85,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338705579",
+      "kind": "event",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "observedAt": "2026-12-18T14:30:00.000Z",
+      "description": "Fight — Myanmar junta → Village near Sagaing, Sagain, Myanmar. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 21.8667,
+      "lng": 95.9833,
+      "action": "Fight (GDELT 190)",
+      "actor": "Myanmar junta",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sagaing, Sagain, Myanmar",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.bnionline.net/en/news/heavy-fighting-sagaing-region-displaces-thousands-forces-road-closures",
+      "gdelt": {
+        "globalEventId": "1338705579",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -4.85,
+        "mentions": 5,
         "sources": 1
       }
     },
@@ -3666,67 +3840,6 @@
       "lat": 19.53172,
       "lng": 93.99668,
       "coordsNote": "OSM geocode: matched \"Arakan\" → Rakhine, Myanmar; © OpenStreetMap contributors."
-    },
-    {
-      "id": "news-1lss8ct",
-      "kind": "news",
-      "date": "2026-12-15",
-      "isoDate": "2026-12-15T15:35:00.000Z",
-      "description": "Myanmar army chief urges Arakan Army to abandon armed struggle - New Age BD (New Age BD, 2026-12-15. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "New Age BD",
-      "axis": "Other",
-      "tags": [
-        "New Age BD",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "New Age BD",
-      "source": "New Age BD",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPT0RaQmxVZnEzSVN5b0tQbHdLZ1lqaFNab2NnXzlZYW5sUDlCMkJqSjVDRzZ2X0dJdnBwc0RoRG1oNktfRElGMmpDUDF5WkJnUWpiY0ppRXpDLVV0VGFtNUV0M1BUYUhHNjJDU3EwZldGWDRYNXVMckU3NHZieDUwRFFuaWVMaGl1SFJrS3pBWDgxbHR5ZUxzVkk2QmdOenVnTTR6Z3dWc0JYeFZ4QThR?oc=5"
-    },
-    {
-      "id": "news-1i7t0uh",
-      "kind": "news",
-      "date": "2026-12-15",
-      "isoDate": "2026-12-15T14:48:21.000Z",
-      "description": "Myanmar’s military offer negotiations while pursuing offensives - AsiaNews (AsiaNews, 2026-12-15. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "AsiaNews",
-      "axis": "Other",
-      "tags": [
-        "AsiaNews",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "AsiaNews",
-      "source": "AsiaNews",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWGRlUGJvUEpZT1JFQXVKVkNJTGlsTlZBUTRpcWMyYUc5c0lFXzVVTzlKMFVKT3hQNGZGb2tlWUtRQW4zSk5GT2dFdDdpRnZtczZLNjBfZ2hSVzF1ZHF4ZmxIdTNVNmhPZm9mcTUzV0dOSzBFYXRzQzZ5YnBubzNnTDcwSVFnRk9nTFhqSmFGbDlEeXlaT3lQbTlwQl9OZGprUG9LenNHLW5QTnRYb0Z2MGNTc2c?oc=5"
-    },
-    {
-      "id": "news-t6k9v2",
-      "kind": "news",
-      "date": "2026-12-15",
-      "isoDate": "2026-12-15T14:35:44.000Z",
-      "description": "Arakan Army launches offensive near Sittwe as junta defends positions with air support - Burma News International (Burma News International, 2026-12-15. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Burma News International",
-      "axis": "Other",
-      "tags": [
-        "Burma News International",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Sittwe",
-      "source": "Burma News International",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObWkyYVlUVFlSdGk1OTdtQmFUcDRFMHl1OFF4MFNsRnc3NVktRWlmOGJjZVdXZDZCdW1lRWFvMzdadklybTkyV1hiVFhiTE9FbEl5N2xPc3lhZFlTb3Q2Q0dCZmFjbVpWN2lzeGZYMmZteWhEQ3BZV2lLOWJVcWtNV1kzU3pBQnE5bnprZHFQbTVUdXR4QVhmWDZfaVhzR0NMQVZsdk9aYUhiNWVCT3dqQVlR?oc=5",
-      "lat": 20.15,
-      "lng": 92.9,
-      "coordsNote": "Headline gazetteer match: \"Sittwe\" (city); verify via source article."
     }
   ]
 }

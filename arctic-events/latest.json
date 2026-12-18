@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "arctic",
-  "collectedAt": "2026-12-18T14:27:22.893Z",
+  "collectedAt": "2026-12-18T15:46:11.110Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 60
+      "count": 11
     },
     {
       "id": "rci-arctic",
@@ -40,9 +40,9 @@
     {
       "id": "cryopolitics",
       "url": "https://www.cryopolitics.com/feed/",
-      "status": "ok",
-      "count": 3,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS cryopolitics request failed: fetch failed"
     },
     {
       "id": "gnews-svalbard",
@@ -73,8 +73,46 @@
       "note": "no single-country filter for this theatre"
     }
   ],
-  "count": 382,
+  "count": 391,
   "events": [
+    {
+      "id": "news-sum933",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T15:06:30.000Z",
+      "description": "EU repair ban turns Russia's 17 icebreaking tankers into an Arctic LNG chokepoint - CSIS - Yahoo (Yahoo, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Yahoo",
+      "axis": "Other",
+      "tags": [
+        "Yahoo",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Yahoo",
+      "source": "Yahoo",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQd05SdWo4UTZobkp3TER0QnJOeW5ROXVFVUoyOTNveC1nMEFwcXFYZFVFMjhSb0czU1cwdFVCd0hsclE4UmdZSGpPS0x5X0pnTm0yazRTLXk0Ri1BbGhONTJQNDExYVoxQWZSUjBUSmYxVkRDekp4VDlWd1JDYkFTMGpLU2s5UnhfMmw4aw?oc=5"
+    },
+    {
+      "id": "news-1ntoohn",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T15:00:18.000Z",
+      "description": "EU repair ban turns Russia’s 17 icebreaking tankers into an Arctic LNG chokepoint – CSIS - IntelliNews (IntelliNews, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "IntelliNews",
+      "axis": "Other",
+      "tags": [
+        "IntelliNews",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "IntelliNews",
+      "source": "IntelliNews",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdkJhZGdKQmhzaVB3VGFGSFc2OWJJeEJ2eU5NRlRlVDEwS2RKbFlObW5MM1hUdkVSby1lb3JNVk43Z3hJdGJ0Q2p5U2xPRXZLSjlxNTlGelItNXB2cFFjYVBMczNFaXB1b3ozcnlZNnZXemRFZ3pPWEhqbjduaENxN3FKSlo4aTh1M1VERjRtUVhUTThsZklLVGVtSlZTQk9YaGpfTHR2aVZuUlhUR0ZfNUE3c1I?oc=5"
+    },
     {
       "id": "news-10zi5e7",
       "kind": "news",
@@ -2521,6 +2559,312 @@
         "goldstein": -10,
         "tone": -9.04,
         "mentions": 6,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338705236",
+      "kind": "event",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "observedAt": "2026-12-18T14:30:00.000Z",
+      "description": "Disapproval — Unspecified → Norway near Norway. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 62,
+      "lng": 10,
+      "action": "Disapproval (GDELT 110)",
+      "actor": "Unspecified",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Norway",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.caughtoffside.com/2026/12/18/arsenal-transfer-target-antonio-nusa-not-for-sale/",
+      "gdelt": {
+        "globalEventId": "1338705236",
+        "eventCode": "110",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": 2.2,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338705476",
+      "kind": "event",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "observedAt": "2026-12-18T14:30:00.000Z",
+      "description": "Threat — Helsinki → Russia near Helsinki, Eteläuomen Läi, Finland. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 60.1756,
+      "lng": 24.9342,
+      "action": "Threat (GDELT 130)",
+      "actor": "Helsinki",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Helsinki, Eteläuomen Läi, Finland",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://2paragraphs.com/2026/12/gop-congressman-calls-on-trump-to-fire-pentagons-colby-says-no-one-in-administration-has-done-more-damage-to-prospects-of-world-peace/",
+      "gdelt": {
+        "globalEventId": "1338705476",
+        "eventCode": "130",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -2.78,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338705477",
+      "kind": "event",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "observedAt": "2026-12-18T14:30:00.000Z",
+      "description": "Threat — Helsinki → Russia near Helsinki, Eteläuomen Läi, Finland. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 60.1756,
+      "lng": 24.9342,
+      "action": "Threat (GDELT 130)",
+      "actor": "Helsinki",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Helsinki, Eteläuomen Läi, Finland",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://2paragraphs.com/2026/12/gop-congressman-calls-on-trump-to-fire-pentagons-colby-says-no-one-in-administration-has-done-more-damage-to-prospects-of-world-peace/",
+      "gdelt": {
+        "globalEventId": "1338705477",
+        "eventCode": "130",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -2.78,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338705478",
+      "kind": "event",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "observedAt": "2026-12-18T14:30:00.000Z",
+      "description": "Disapproval — Finland → Ukrainian near Helsinki, Eteläuomen Läi, Finland. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 60.1756,
+      "lng": 24.9342,
+      "action": "Disapproval (GDELT 110)",
+      "actor": "Finland",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Helsinki, Eteläuomen Läi, Finland",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://2paragraphs.com/2026/12/gop-congressman-calls-on-trump-to-fire-pentagons-colby-says-no-one-in-administration-has-done-more-damage-to-prospects-of-world-peace/",
+      "gdelt": {
+        "globalEventId": "1338705478",
+        "eventCode": "110",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -2.78,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338705479",
+      "kind": "event",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "observedAt": "2026-12-18T14:30:00.000Z",
+      "description": "Disapproval — Finland → Ukrainian near Helsinki, Eteläuomen Läi, Finland. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 60.1756,
+      "lng": 24.9342,
+      "action": "Disapproval (GDELT 110)",
+      "actor": "Finland",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Helsinki, Eteläuomen Läi, Finland",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://2paragraphs.com/2026/12/gop-congressman-calls-on-trump-to-fire-pentagons-colby-says-no-one-in-administration-has-done-more-damage-to-prospects-of-world-peace/",
+      "gdelt": {
+        "globalEventId": "1338705479",
+        "eventCode": "110",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -2.78,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338705732",
+      "kind": "event",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "observedAt": "2026-12-18T14:30:00.000Z",
+      "description": "Disapproval — Jamaican → United Kingdom near Sweden. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 62,
+      "lng": 15,
+      "action": "Disapproval (GDELT 111)",
+      "actor": "Jamaican",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Sweden",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.vogue.com/article/the-paris-mens-and-haute-couture-calendars-are-here",
+      "gdelt": {
+        "globalEventId": "1338705732",
+        "eventCode": "111",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": 1.98,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338707266",
+      "kind": "event",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "observedAt": "2026-12-18T14:45:00.000Z",
+      "description": "Coercion — Havana → Unspecified near Greenland. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 72,
+      "lng": -40,
+      "action": "Coercion (GDELT 173)",
+      "actor": "Havana",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Greenland",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.dailymail.com/sciencetech/article-16379647/Vikings-beat-Christopher-Columbus-Cuba.html",
+      "gdelt": {
+        "globalEventId": "1338707266",
+        "eventCode": "173",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -2.2,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338707762",
+      "kind": "event",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "observedAt": "2026-12-18T14:45:00.000Z",
+      "description": "Disapproval — Sweden → Brazil near Sweden. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 62,
+      "lng": 15,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "Sweden",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Sweden",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.thelocal.se/20261218/swedish-dad-blames-immigration-system-as-pregnant-wife-is-hospitalised-in-brazil",
+      "gdelt": {
+        "globalEventId": "1338707762",
+        "eventCode": "112",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -2.42,
+        "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338709229",
+      "kind": "event",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "observedAt": "2026-12-18T15:00:00.000Z",
+      "description": "Assault — Greenland / Denmark → Ruler near Greenland. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "strike",
+      "lat": 72,
+      "lng": -40,
+      "action": "Assault (GDELT 186)",
+      "actor": "Greenland / Denmark",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Assault"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Greenland",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.esquire.com/entertainment/movies/a64458705/avengers-doomsday-post-credits-scene-explained/",
+      "gdelt": {
+        "globalEventId": "1338709229",
+        "eventCode": "186",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -2.89,
+        "mentions": 2,
         "sources": 1
       }
     },
@@ -12515,44 +12859,6 @@
       "lat": 72,
       "lng": -40,
       "coordsNote": "Headline gazetteer match: \"Greenland\" (region); verify via source article."
-    },
-    {
-      "id": "news-11ce9pp",
-      "kind": "news",
-      "date": "2026-12-15",
-      "isoDate": "2026-12-15T15:00:04.000Z",
-      "description": "Akureyri Poised to Become Iceland’s Arctic Meeting Point - Iceland Review (Iceland Review, 2026-12-15. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Iceland Review",
-      "axis": "Other",
-      "tags": [
-        "Iceland Review",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Iceland Review",
-      "source": "Iceland Review",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9oeG5vMWFNMU9YaldXczR3ZHVMcjdnTW85NTFfVERLd2lCTmYxaWlUd0YyclFidVZ1Rm5pY1FiVkh0ZGcyWW5PdkIyREt6ckYzT21BRVE0TFZOVGZmSW9xZHRRWVJIUlF6a2RoWDJCOUhjUy1GU3BpM2RfYWRwZw?oc=5"
-    },
-    {
-      "id": "news-rpr111",
-      "kind": "news",
-      "date": "2026-12-15",
-      "isoDate": "2026-12-15T14:50:23.000Z",
-      "description": "Russia plans a Digital Twin for the Trans-Arctic Transport Corridor - Arctic Portal (Arctic Portal, 2026-12-15. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Arctic Portal",
-      "axis": "Other",
-      "tags": [
-        "Arctic Portal",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Arctic Portal",
-      "source": "Arctic Portal",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUUh0WkFSUnR6QkFsZURwRUJXb1lpZGVTdmR3aV80SXJFUktISGV1aEw5RmpLZmtkaXpMLXh4OEhISnd6NVZpN1JDTU0wNm9qYmYxclRvclF1Slp5RjR4eERQZjRmVjB1eFFkMG9IUGdTQzhUdXZaeW42NFlveU1Kb1BsQzV5c182RGxaNGwwdVV0dEpqYTROREdLRlgzN2pSZ0x3WDhNTFdELW5LMjljbERWQ1Q?oc=5"
     }
   ]
 }
