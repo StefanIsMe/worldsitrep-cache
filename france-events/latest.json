@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "france",
-  "collectedAt": "2026-12-18T12:15:50.233Z",
+  "collectedAt": "2026-12-18T13:45:36.618Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 93
+      "count": 97
     },
     {
       "id": "gnews-france-protests",
@@ -26,23 +26,23 @@
     {
       "id": "france24-en",
       "url": "https://www.france24.com/en/rss",
-      "status": "ok",
+      "status": "failed",
       "count": 0,
-      "filtered": 24
+      "error": "RSS france24-en request failed with HTTP 403"
     },
     {
       "id": "bbc-france",
       "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
       "status": "ok",
       "count": 0,
-      "filtered": 21
+      "filtered": 22
     },
     {
       "id": "rfi-en",
       "url": "https://www.rfi.fr/en/rss",
-      "status": "ok",
+      "status": "failed",
       "count": 0,
-      "filtered": 22
+      "error": "RSS rfi-en request failed with HTTP 403"
     },
     {
       "id": "reliefweb",
@@ -52,8 +52,27 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 714,
+  "count": 719,
   "events": [
+    {
+      "id": "news-15wkwd6",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T13:37:17.000Z",
+      "description": "Interview: Marine Atlan on ‘La Gradiva’ and Capturing the Turbulence of Today’s Teenagers - Slant Magazine (Slant Magazine, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Slant Magazine",
+      "axis": "Other",
+      "tags": [
+        "Slant Magazine",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Slant Magazine",
+      "source": "Slant Magazine",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5EdGM3RFlNSjJ0MkxfaFpHSUtHQ3M0V3N3NUpCM1A1Zk05MUNoRVlEVndJVTg5UjF3U25tMGlQdFBkWEVjTGdxRzNnYzdMNVNVby14NW9fYnJKRmJyWHo4alNuNTRVSVRmQ2tRRGRaQ3BFS2Z0UWtZcQ?oc=5"
+    },
     {
       "id": "news-1wklspz",
       "kind": "news",
@@ -4169,6 +4188,142 @@
         "goldstein": -2,
         "tone": -3.48,
         "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338687969",
+      "kind": "event",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "observedAt": "2026-12-18T12:30:00.000Z",
+      "description": "Protest — School → Unspecified near France. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 46,
+      "lng": 2,
+      "action": "Protest (GDELT 145)",
+      "actor": "School",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Protest"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.americanthinker.com/articles/2026/12/western-nations-are-headed-for-civil-war/",
+      "gdelt": {
+        "globalEventId": "1338687969",
+        "eventCode": "145",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -7.5,
+        "tone": -5.7,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338687971",
+      "kind": "event",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "observedAt": "2026-12-18T12:30:00.000Z",
+      "description": "Coercion — School → Unspecified near France. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 46,
+      "lng": 2,
+      "action": "Coercion (GDELT 1712)",
+      "actor": "School",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.americanthinker.com/articles/2026/12/western-nations-are-headed-for-civil-war/",
+      "gdelt": {
+        "globalEventId": "1338687971",
+        "eventCode": "1712",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -9.2,
+        "tone": -5.7,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338690228",
+      "kind": "event",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "observedAt": "2026-12-18T12:45:00.000Z",
+      "description": "Disapproval — Versailles → Unspecified near Versailles, Îe-de-France, France. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 48.8036,
+      "lng": 2.13424,
+      "action": "Disapproval (GDELT 110)",
+      "actor": "Versailles",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Versailles, Îe-de-France, France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://punchng.com/france-passes-law-abolishing-conjugal-duty-ends-refusal-of-sex-as-divorce-grounds/",
+      "gdelt": {
+        "globalEventId": "1338690228",
+        "eventCode": "110",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -1.72,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338692443",
+      "kind": "event",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "observedAt": "2026-12-18T13:00:00.000Z",
+      "description": "Protest — United Kingdom → Unspecified near France. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 46,
+      "lng": 2,
+      "action": "Protest (GDELT 141)",
+      "actor": "United Kingdom",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Protest"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://sips.sommelierindia.com/english-sparkling-wine-comes-into-its-own/",
+      "gdelt": {
+        "globalEventId": "1338692443",
+        "eventCode": "141",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -6.5,
+        "tone": 6.92,
+        "mentions": 8,
         "sources": 1
       }
     },

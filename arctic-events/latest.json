@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "arctic",
-  "collectedAt": "2026-12-18T12:15:50.233Z",
+  "collectedAt": "2026-12-18T13:45:36.618Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 42
+      "count": 55
     },
     {
       "id": "rci-arctic",
@@ -40,9 +40,9 @@
     {
       "id": "cryopolitics",
       "url": "https://www.cryopolitics.com/feed/",
-      "status": "ok",
-      "count": 3,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS cryopolitics request failed: fetch failed"
     },
     {
       "id": "gnews-svalbard",
@@ -54,9 +54,9 @@
     {
       "id": "gnews-greenland",
       "url": "https://news.google.com/rss/search?q=Greenland%20Nuuk%20Arctic%20military&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-greenland request failed with HTTP 429"
+      "status": "ok",
+      "count": 47,
+      "filtered": 0
     },
     {
       "id": "gnews-nsr",
@@ -73,8 +73,50 @@
       "note": "no single-country filter for this theatre"
     }
   ],
-  "count": 364,
+  "count": 378,
   "events": [
+    {
+      "id": "news-10zi5e7",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T13:25:59.000Z",
+      "description": "Greenland the unlikely venue for rebuild of transatlantic trust - Arab News (Arab News, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Arab News",
+      "axis": "Other",
+      "tags": [
+        "Arab News",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Greenland",
+      "source": "Arab News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWDdQN09SWDBJS2JvLU4tZGNJZ3VxMjNjaEZZMHEzNXotd3hMMllMRDQ2NWJJbjBBZjJpUmx0MnZzZmZfdWo5YjNCWGp3UC1TMG9IbGx3dE5vNm44RHJMSUl0WW1tR0F4Rlk4T0FVdFQ4a1pOZDJKQXFpZTg0TDY3TEVlbENVZnQzQkI1UGpENnhqWG5SSFc2NlRjckN0UkFIckdaTTlnTQ?oc=5",
+      "lat": 72,
+      "lng": -40,
+      "coordsNote": "Headline gazetteer match: \"Greenland\" (region); verify via source article."
+    },
+    {
+      "id": "news-1iiww7",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T12:19:03.000Z",
+      "description": "Kazakhstan Weighs Trade Routes Through the Caucasus and the Arctic - The Times Of Central Asia (The Times Of Central Asia, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Times Of Central Asia",
+      "axis": "Other",
+      "tags": [
+        "The Times Of Central Asia",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Times Of Central Asia",
+      "source": "The Times Of Central Asia",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FSUEyel9xdEtqdDJidXlfUV92dzdSZ3Y0OXpRX01JaDlXdDhPUWFWZ1d1UWxJOWdXSGpZbk0zV3FuTHNDTjRhbHdpRzRiWWRhTFJzeU5aeWE2YV9ZdnRHVkJ1MUxfVnQwam9ORg?oc=5"
+    },
     {
       "id": "news-6m6hg2",
       "kind": "news",
@@ -1565,6 +1607,74 @@
       }
     },
     {
+      "id": "gdelt-1338679349",
+      "kind": "event",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "observedAt": "2026-12-18T11:30:00.000Z",
+      "description": "Threat — Afghanistan → Russia near Petersburg, Sankt-Peterburg, Russia. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 59.8944,
+      "lng": 30.2642,
+      "action": "Threat (GDELT 130)",
+      "actor": "Afghanistan",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Petersburg, Sankt-Peterburg, Russia",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.themoscowtimes.com/2026/12/18/russian-regions-slash-benefits-for-war-veterans-and-families-of-fallen-soldiers-a812563",
+      "gdelt": {
+        "globalEventId": "1338679349",
+        "eventCode": "130",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -3.85,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338679575",
+      "kind": "event",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "observedAt": "2026-12-18T11:30:00.000Z",
+      "description": "Disapproval — Leipzig → Norwegian near Norway. Machine-coded by GDELT 2.1 (6 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 62,
+      "lng": 10,
+      "action": "Disapproval (GDELT 110)",
+      "actor": "Leipzig",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Norway",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://thehardtackle.com/transfer-news/2026/12/18/antonio-nusa-reaches-agreement-in-principle-to-join-arsenal/",
+      "gdelt": {
+        "globalEventId": "1338679575",
+        "eventCode": "110",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": 2.01,
+        "mentions": 6,
+        "sources": 1
+      }
+    },
+    {
       "id": "gdelt-1338681925",
       "kind": "event",
       "date": "2026-12-18",
@@ -1900,6 +2010,380 @@
         "quadClass": 3,
         "goldstein": -5,
         "tone": 1.14,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338689901",
+      "kind": "event",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "observedAt": "2026-12-18T12:45:00.000Z",
+      "description": "Fight — Unspecified → Latvia near Petersburg, Sankt-Peterburg, Russia. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 59.8944,
+      "lng": 30.2642,
+      "action": "Fight (GDELT 193)",
+      "actor": "Unspecified",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Petersburg, Sankt-Peterburg, Russia",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://cimsec.org/watchers-in-the-mist/",
+      "gdelt": {
+        "globalEventId": "1338689901",
+        "eventCode": "193",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -3.88,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338690215",
+      "kind": "event",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "observedAt": "2026-12-18T12:45:00.000Z",
+      "description": "Coercion — Finland → Unspecified near Helsinki, Eteläuomen Läi, Finland. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 60.1756,
+      "lng": 24.9342,
+      "action": "Coercion (GDELT 172)",
+      "actor": "Finland",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Helsinki, Eteläuomen Läi, Finland",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://yle.fi/a/74-20263151",
+      "gdelt": {
+        "globalEventId": "1338690215",
+        "eventCode": "172",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -3.23,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338690217",
+      "kind": "event",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "observedAt": "2026-12-18T12:45:00.000Z",
+      "description": "Assault — Helsinki → Finland near Helsinki, Eteläuomen Läi, Finland. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "strike",
+      "lat": 60.1756,
+      "lng": 24.9342,
+      "action": "Assault (GDELT 180)",
+      "actor": "Helsinki",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Assault"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Helsinki, Eteläuomen Läi, Finland",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://yle.fi/a/74-20263151",
+      "gdelt": {
+        "globalEventId": "1338690217",
+        "eventCode": "180",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -9,
+        "tone": -3.23,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338690223",
+      "kind": "event",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "observedAt": "2026-12-18T12:45:00.000Z",
+      "description": "Assault — Helsinki → Unspecified near Helsinki, Eteläuomen Läi, Finland. Machine-coded by GDELT 2.1 (6 mentions, 1 source); open the source article for details.",
+      "type": "strike",
+      "lat": 60.1756,
+      "lng": 24.9342,
+      "action": "Assault (GDELT 180)",
+      "actor": "Helsinki",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Assault"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Helsinki, Eteläuomen Läi, Finland",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://yle.fi/a/74-20263151",
+      "gdelt": {
+        "globalEventId": "1338690223",
+        "eventCode": "180",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -9,
+        "tone": -3.23,
+        "mentions": 6,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338690647",
+      "kind": "event",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "observedAt": "2026-12-18T12:45:00.000Z",
+      "description": "Reduced relations — Parliament → Unspecified near Helsinki, Eteläuomen Läi, Finland. Machine-coded by GDELT 2.1 (6 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 60.1756,
+      "lng": 24.9342,
+      "action": "Reduced relations (GDELT 160)",
+      "actor": "Parliament",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Reduced relations"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Helsinki, Eteläuomen Läi, Finland",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://yle.fi/a/74-20263151",
+      "gdelt": {
+        "globalEventId": "1338690647",
+        "eventCode": "160",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -4,
+        "tone": -3.23,
+        "mentions": 6,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338690653",
+      "kind": "event",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "observedAt": "2026-12-18T12:45:00.000Z",
+      "description": "Reduced relations — Parliament → Finland near Helsinki, Eteläuomen Läi, Finland. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 60.1756,
+      "lng": 24.9342,
+      "action": "Reduced relations (GDELT 160)",
+      "actor": "Parliament",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Reduced relations"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Helsinki, Eteläuomen Läi, Finland",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://yle.fi/a/74-20263151",
+      "gdelt": {
+        "globalEventId": "1338690653",
+        "eventCode": "160",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -4,
+        "tone": -3.23,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338690670",
+      "kind": "event",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "observedAt": "2026-12-18T12:45:00.000Z",
+      "description": "Fight — Latvian → Russia near Petersburg, Sankt-Peterburg, Russia. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 59.8944,
+      "lng": 30.2642,
+      "action": "Fight (GDELT 193)",
+      "actor": "Latvian",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Petersburg, Sankt-Peterburg, Russia",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://cimsec.org/watchers-in-the-mist/",
+      "gdelt": {
+        "globalEventId": "1338690670",
+        "eventCode": "193",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -3.88,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338690679",
+      "kind": "event",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "observedAt": "2026-12-18T12:45:00.000Z",
+      "description": "Fight — Latvia → Unspecified near Petersburg, Sankt-Peterburg, Russia. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 59.8944,
+      "lng": 30.2642,
+      "action": "Fight (GDELT 193)",
+      "actor": "Latvia",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Petersburg, Sankt-Peterburg, Russia",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://cimsec.org/watchers-in-the-mist/",
+      "gdelt": {
+        "globalEventId": "1338690679",
+        "eventCode": "193",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -3.88,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338690812",
+      "kind": "event",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "observedAt": "2026-12-18T12:45:00.000Z",
+      "description": "Disapproval — The Opposition → Finland near Antti, Southwest Finland, Finland. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 60.4858,
+      "lng": 21.8067,
+      "action": "Disapproval (GDELT 111)",
+      "actor": "The Opposition",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Antti, Southwest Finland, Finland",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://yle.fi/a/74-20263065",
+      "gdelt": {
+        "globalEventId": "1338690812",
+        "eventCode": "111",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": 0,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338690870",
+      "kind": "event",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "observedAt": "2026-12-18T12:45:00.000Z",
+      "description": "Fight — Russia → Latvian near Petersburg, Sankt-Peterburg, Russia. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 59.8944,
+      "lng": 30.2642,
+      "action": "Fight (GDELT 193)",
+      "actor": "Russia",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Petersburg, Sankt-Peterburg, Russia",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://cimsec.org/watchers-in-the-mist/",
+      "gdelt": {
+        "globalEventId": "1338690870",
+        "eventCode": "193",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -3.88,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338692449",
+      "kind": "event",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "observedAt": "2026-12-18T13:00:00.000Z",
+      "description": "Coercion — United Kingdom → Student near Whitehall, Orkney Islands, United Kingdom. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 59.15,
+      "lng": -2.61667,
+      "action": "Coercion (GDELT 172)",
+      "actor": "United Kingdom",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Whitehall, Orkney Islands, United Kingdom",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://thepienews.com/the-home-office-has-lost-its-rag-on-compliance/",
+      "gdelt": {
+        "globalEventId": "1338692449",
+        "eventCode": "172",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -2.08,
         "mentions": 10,
         "sources": 1
       }
@@ -11933,25 +12417,6 @@
       "locationStr": "Arctic Portal",
       "source": "Arctic Portal",
       "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUUh0WkFSUnR6QkFsZURwRUJXb1lpZGVTdmR3aV80SXJFUktISGV1aEw5RmpLZmtkaXpMLXh4OEhISnd6NVZpN1JDTU0wNm9qYmYxclRvclF1Slp5RjR4eERQZjRmVjB1eFFkMG9IUGdTQzhUdXZaeW42NFlveU1Kb1BsQzV5c182RGxaNGwwdVV0dEpqYTROREdLRlgzN2pSZ0x3WDhNTFdELW5LMjljbERWQ1Q?oc=5"
-    },
-    {
-      "id": "news-cuviu6",
-      "kind": "news",
-      "date": "2026-12-15",
-      "isoDate": "2026-12-15T12:29:10.000Z",
-      "description": "Russian Nuclear Icebreaker Sibir Leaves Pevek To Reach 4 Cargo Ships Stuck In Arctic Sea Ice - Marine Insight (Marine Insight, 2026-12-15. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Marine Insight",
-      "axis": "Other",
-      "tags": [
-        "Marine Insight",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Marine Insight",
-      "source": "Marine Insight",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8yd25qZHNsREtOUzRwNmtyWl9JMEJhcF9Ob1VaYk5yVnlvcDJYRFpOUFNHY0s3YXpiZGJoQzYtNk4ydGkyVy02bk01ZlRMNlVUc3l0Y0xRdnpfeHBPamFZOXgzZVZvcTdTWVI2bGlmby16MzUw?oc=5"
     }
   ]
 }

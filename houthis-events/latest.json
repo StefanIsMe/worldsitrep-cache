@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "houthis",
-  "collectedAt": "2026-12-18T12:15:50.233Z",
+  "collectedAt": "2026-12-18T13:45:36.618Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 17
+      "count": 22
     },
     {
       "id": "gcaptain",
@@ -40,23 +40,23 @@
     {
       "id": "splash247",
       "url": "https://splash247.com/feed/",
-      "status": "ok",
-      "count": 2,
-      "filtered": 8
+      "status": "failed",
+      "count": 0,
+      "error": "RSS splash247 request failed with HTTP 415"
     },
     {
       "id": "loadstar",
       "url": "https://theloadstar.com/feed/",
       "status": "ok",
-      "count": 0,
-      "filtered": 10
+      "count": 1,
+      "filtered": 9
     },
     {
       "id": "france24-me",
       "url": "https://www.france24.com/en/middle-east/rss",
-      "status": "ok",
-      "count": 4,
-      "filtered": 26
+      "status": "failed",
+      "count": 0,
+      "error": "RSS france24-me request failed with HTTP 403"
     },
     {
       "id": "gnews-hodeidah",
@@ -80,8 +80,27 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 313,
+  "count": 319,
   "events": [
+    {
+      "id": "news-1tszwgp",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T12:47:05.000Z",
+      "description": "EU hits Russia with more trade sanctions, but hauliers have concerns (The Loadstar, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Loadstar",
+      "axis": "Other",
+      "tags": [
+        "The Loadstar",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Loadstar",
+      "source": "The Loadstar",
+      "sourceUrl": "https://theloadstar.com/eu-hits-russia-with-more-trade-sanctions-but-hauliers-have-concerns/"
+    },
     {
       "id": "news-1u63i3f",
       "kind": "news",
@@ -908,6 +927,40 @@
       }
     },
     {
+      "id": "gdelt-1338679695",
+      "kind": "event",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "observedAt": "2026-12-18T11:30:00.000Z",
+      "description": "Threat — President → Unspecified near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (6 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Threat (GDELT 138)",
+      "actor": "President",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.newsweek.com/how-countries-donald-trump-has-bombed-are-celebrating-christmas-12804620",
+      "gdelt": {
+        "globalEventId": "1338679695",
+        "eventCode": "138",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -7,
+        "tone": -2.91,
+        "mentions": 6,
+        "sources": 1
+      }
+    },
+    {
       "id": "gdelt-1338681545",
       "kind": "event",
       "date": "2026-12-18",
@@ -972,6 +1025,142 @@
         "goldstein": -2,
         "tone": -1.7,
         "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338687864",
+      "kind": "event",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "observedAt": "2026-12-18T12:30:00.000Z",
+      "description": "Disapproval — Missionaries Of Charity → Terrorist near Yemen. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Disapproval (GDELT 111)",
+      "actor": "Missionaries Of Charity",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.catholicculture.org/news/headlines/index.cfm?storyid=71575",
+      "gdelt": {
+        "globalEventId": "1338687864",
+        "eventCode": "111",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -6.56,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338688549",
+      "kind": "event",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "observedAt": "2026-12-18T12:30:00.000Z",
+      "description": "Fight — Extremist → Missionaries Of Charity near Yemen. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Fight (GDELT 190)",
+      "actor": "Extremist",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.catholicculture.org/news/headlines/index.cfm?storyid=71575",
+      "gdelt": {
+        "globalEventId": "1338688549",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -6.56,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338688600",
+      "kind": "event",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "observedAt": "2026-12-18T12:30:00.000Z",
+      "description": "Fight — Terrorist → Missionaries Of Charity near Yemen. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Fight (GDELT 190)",
+      "actor": "Terrorist",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.catholicculture.org/news/headlines/index.cfm?storyid=71575",
+      "gdelt": {
+        "globalEventId": "1338688600",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -6.56,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338692018",
+      "kind": "event",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "observedAt": "2026-12-18T13:00:00.000Z",
+      "description": "Threat — Unspecified → Civilian near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Threat (GDELT 138)",
+      "actor": "Unspecified",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.prokerala.com/news/articles/a1850693.html",
+      "gdelt": {
+        "globalEventId": "1338692018",
+        "eventCode": "138",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -7,
+        "tone": -5.14,
+        "mentions": 8,
         "sources": 1
       }
     },
