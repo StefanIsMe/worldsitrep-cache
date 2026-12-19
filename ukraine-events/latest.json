@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "ukraine",
-  "collectedAt": "2026-12-19T04:46:35.426Z",
+  "collectedAt": "2026-12-19T05:46:53.318Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 9
+      "count": 8
     },
     {
       "id": "kyiv-independent",
@@ -37,13 +37,13 @@
       "id": "kyiv-post",
       "url": "https://www.kyivpost.com/feed",
       "status": "ok",
-      "count": 45
+      "count": 46
     },
     {
       "id": "ukrinform-en",
       "url": "https://www.ukrinform.net/rss/block-lastnews",
       "status": "ok",
-      "count": 26
+      "count": 27
     },
     {
       "id": "interfax-ukraine",
@@ -99,27 +99,69 @@
   "count": 1500,
   "events": [
     {
-      "id": "news-1s2u6y6",
+      "id": "news-qz84f9",
       "kind": "news",
       "date": "2026-12-19",
-      "isoDate": "2026-12-19T04:37:42.000Z",
-      "description": "Ukraine war latest: Kyiv 'strikes Crimea bridge' described as Putin's 'pride and joy' - Sky News (Sky News, 2026-12-19. Headline + link only.)",
+      "isoDate": "2026-12-19T05:25:00.000Z",
+      "description": "Russian attack on Dnipro causes casualties and damages college building (Ukrinform, 2026-12-19. Headline + link only.)",
       "type": "other",
       "action": "News report",
-      "actor": "Sky News",
+      "actor": "Ukrinform",
       "axis": "Other",
       "tags": [
-        "Sky News",
+        "Ukrinform",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Dnipro",
+      "source": "Ukrinform",
+      "sourceUrl": "https://www.ukrinform.net/rubric-ato/4196902-russian-attack-on-dnipro-causes-casualties-and-damages-college-building.html",
+      "lat": 48.46,
+      "lng": 35.05,
+      "coordsNote": "Headline gazetteer match: \"Dnipro\" (city); verify via source article."
+    },
+    {
+      "id": "news-i1w1sa",
+      "kind": "news",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T05:13:33.000Z",
+      "description": "Ukraine strikes Russian bridge to Crimea, Russia says - BBC (BBC, 2026-12-19. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "BBC",
+      "axis": "Other",
+      "tags": [
+        "BBC",
         "headline",
         "headline-geocoded"
       ],
       "coordsTier": "approximate",
       "locationStr": "Crimea",
-      "source": "Sky News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZVdIa0pZYjV2bldOZHFGNmJnRGhqQlpGeHdIZmFhMHJPQVhyUjRKcHhLVlk4TVJfMFowdTZNVjU4ZllGWG03WjdLV2l6LXdtU0ZqaUwzTnR0Ul9FbWdHYTdMcTluY0FreXlFSkF6VUMwcHd3UGxLZEUyd1lYaVVxRkxTSXRqZkhvTjdDakIybXZsVUF3M3A0bnZDamJfaURXNjJ6Qg?oc=5",
+      "source": "BBC",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zTGhqQndydTNTVzlvUGVTbndfbEh5WE1CVWNUNU82NkZHUG5GOTRpQUIzVWtwTjJEWHp4RlhzSF9UbExQd1dDVDdKNGFXN2VwODY1RnlFaFg0Qm8?oc=5",
       "lat": 45.3,
       "lng": 34.4,
       "coordsNote": "Headline gazetteer match: \"Crimea\" (region); verify via source article."
+    },
+    {
+      "id": "news-1rye3om",
+      "kind": "news",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T04:53:56.000Z",
+      "description": "Russian losses in the war with Ukraine. Mediazona count, updated - Mediazona (Mediazona, 2026-12-19. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Mediazona",
+      "axis": "Other",
+      "tags": [
+        "Mediazona",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Mediazona",
+      "source": "Mediazona",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9POGxIWGd0V1JjX1NkbjhRT0ZsRHVmOXhHNjh6d2dQbzViOFhnMEY4N1hHcHAwdWpYb0ktQnVMUS1TUmo0SkdlZF9keUp1aEVTQnpnV1lXa0ZBZDIzdHp0aTR1Y3Z0QS1xdUQw?oc=5"
     },
     {
       "id": "news-wbdytc",
@@ -158,6 +200,25 @@
       "locationStr": "The Independent",
       "source": "The Independent",
       "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQmVkbjhPWUZNUHlkM1VXZlZSNm9TMUc3TTBqQnYxc1pUTHVmMGR2T25rSnBFRzJ2R1dKbjFWX3dvY0tMM2NldkUzY1lIcDF6LU0tbE9uVGs1YWxIcC12bnQxRjltZ3hocm1SMVJPMFZoNzdZblYzNUE0LWh0ZVNxWnM0NnRKT0ZIUWsxd2w0VkRBeVNRTWNHZGZZa2J2Vi1DWDhMYjhFeXZud0pWcnlMMlU5UXFDOHB2MlhWcA?oc=5"
+    },
+    {
+      "id": "news-1gy6680",
+      "kind": "news",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T04:16:27.000Z",
+      "description": "Drones, Sabotage and Grain – Russia’s Black Sea War at NATO’s Doorstep (Kyiv Post, 2026-12-19. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Kyiv Post",
+      "axis": "Other",
+      "tags": [
+        "Kyiv Post",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Kyiv Post",
+      "source": "Kyiv Post",
+      "sourceUrl": "https://www.kyivpost.com/analysis/93423"
     },
     {
       "id": "news-1h0h15p",
@@ -322,25 +383,6 @@
       "lat": 47.84,
       "lng": 35.14,
       "coordsNote": "Headline gazetteer match: \"Zaporizhzhia\" (city); verify via source article."
-    },
-    {
-      "id": "news-1rye3om",
-      "kind": "news",
-      "date": "2026-12-19",
-      "isoDate": "2026-12-19T00:33:21.000Z",
-      "description": "Russian losses in the war with Ukraine. Mediazona count, updated - Mediazona (Mediazona, 2026-12-19. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Mediazona",
-      "axis": "Other",
-      "tags": [
-        "Mediazona",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Mediazona",
-      "source": "Mediazona",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9POGxIWGd0V1JjX1NkbjhRT0ZsRHVmOXhHNjh6d2dQbzViOFhnMEY4N1hHcHAwdWpYb0ktQnVMUS1TUmo0SkdlZF9keUp1aEVTQnpnV1lXa0ZBZDIzdHp0aTR1Y3Z0QS1xdUQw?oc=5"
     },
     {
       "id": "news-xbrzjy",
@@ -2255,6 +2297,176 @@
       }
     },
     {
+      "id": "gdelt-1338804199",
+      "kind": "event",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T00:00:00.000Z",
+      "observedAt": "2026-12-19T05:15:00.000Z",
+      "description": "Rejection — United Kingdom → Unspecified near Kiev, Ukraine (general), Ukraine. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 50.4333,
+      "lng": 30.5167,
+      "action": "Rejection (GDELT 120)",
+      "actor": "United Kingdom",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Rejection"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Kiev, Ukraine (general), Ukraine",
+      "source": "GDELT 2.1",
+      "sourceUrl": "http://www.britainnews.net/news/279512390/zelensky-top-rival-resigns-as-uk-ambassador",
+      "gdelt": {
+        "globalEventId": "1338804199",
+        "eventCode": "120",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4,
+        "tone": -3.41,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338805107",
+      "kind": "event",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T00:00:00.000Z",
+      "observedAt": "2026-12-19T05:30:00.000Z",
+      "description": "Disapproval — European → Russian forces near Kyiv, Kyyiv, Misto, Ukraine. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 50.4333,
+      "lng": 30.5167,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "European",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Kyiv, Kyyiv, Misto, Ukraine",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
+      "gdelt": {
+        "globalEventId": "1338805107",
+        "eventCode": "112",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -5.68,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338805454",
+      "kind": "event",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T00:00:00.000Z",
+      "observedAt": "2026-12-19T05:30:00.000Z",
+      "description": "Demand — Russian forces → Ukraine near Kyiv, Kyyiv, Misto, Ukraine. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 50.4333,
+      "lng": 30.5167,
+      "action": "Demand (GDELT 100)",
+      "actor": "Russian forces",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Demand"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Kyiv, Kyyiv, Misto, Ukraine",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.nzherald.co.nz/world/russia-accuses-ukraine-of-fresh-drone-attack-on-crimea-bridge/JA36XVNBIFCDBOJJASPZMZ2W3M/",
+      "gdelt": {
+        "globalEventId": "1338805454",
+        "eventCode": "100",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -5,
+        "tone": -4.68,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338805455",
+      "kind": "event",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T00:00:00.000Z",
+      "observedAt": "2026-12-19T05:30:00.000Z",
+      "description": "Demand — Russian forces → Ukraine near Kyiv, Kyyiv, Misto, Ukraine. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 50.4333,
+      "lng": 30.5167,
+      "action": "Demand (GDELT 100)",
+      "actor": "Russian forces",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Demand"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Kyiv, Kyyiv, Misto, Ukraine",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.nzherald.co.nz/world/russia-accuses-ukraine-of-fresh-drone-attack-on-crimea-bridge/JA36XVNBIFCDBOJJASPZMZ2W3M/",
+      "gdelt": {
+        "globalEventId": "1338805455",
+        "eventCode": "100",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -5,
+        "tone": -4.68,
+        "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338805487",
+      "kind": "event",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T00:00:00.000Z",
+      "observedAt": "2026-12-19T05:30:00.000Z",
+      "description": "Disapproval — Ukraine → Russian forces near Kyiv, Kyyiv, Misto, Ukraine. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 50.4333,
+      "lng": 30.5167,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "Ukraine",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Kyiv, Kyyiv, Misto, Ukraine",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.nzherald.co.nz/world/russia-accuses-ukraine-of-fresh-drone-attack-on-crimea-bridge/JA36XVNBIFCDBOJJASPZMZ2W3M/",
+      "gdelt": {
+        "globalEventId": "1338805487",
+        "eventCode": "112",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -4.68,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
       "id": "news-1xek2w7",
       "kind": "news",
       "date": "2026-12-18",
@@ -2396,6 +2608,52 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0MVktNWlHaWhQWksxSndJSEE1N1YzanZoSzlOVkhGeTdraXRLSFNUMzF5TDlQaHp4LUVOTUZTQklMUklSYW1adHZxa3otTHpSdXA3QUNXZFFxZEc2NXlrejJZNEhHZjJuM2VNdzhEVmpZWWpZdWtxczd3QTlzak0?oc=5"
     },
     {
+      "id": "news-5dligv",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T22:36:00.000Z",
+      "description": "Parts of Lutsk left without electricity following Russian attack (Ukrainska Pravda, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Ukrainska Pravda",
+      "axis": "Other",
+      "tags": [
+        "Ukrainska Pravda",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Lutsk",
+      "source": "Ukrainska Pravda",
+      "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/19/8068457/",
+      "lat": 50.75,
+      "lng": 25.34,
+      "coordsNote": "Headline gazetteer match: \"Lutsk\" (city); verify via source article."
+    },
+    {
+      "id": "news-5dlify",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T22:27:00.000Z",
+      "description": "Russian forces strike Zaporizhzhia, killing one person and injuring three – photo (Ukrainska Pravda, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Ukrainska Pravda",
+      "axis": "Other",
+      "tags": [
+        "Ukrainska Pravda",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Zaporizhzhia",
+      "source": "Ukrainska Pravda",
+      "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/19/8068456/",
+      "lat": 47.84,
+      "lng": 35.14,
+      "coordsNote": "Headline gazetteer match: \"Zaporizhzhia\" (city); verify via source article."
+    },
+    {
       "id": "news-fdn37g",
       "kind": "news",
       "date": "2026-12-18",
@@ -2437,29 +2695,6 @@
       "locationStr": "Crimea",
       "source": "UNITED24 Media",
       "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUmFsM0UwRjFIZXRhU1JRV3ZkSkVrRHI2bWIwRG1TVHlVTVg3WUtNOXdaTTR5Y1ZRdkpSbXZBdlc5X0xlSkR2c0lzVzQtVWhiSUJTekl0WFgtX2pGU0hCRTNvQ1MwOUJOMkhWYWJpZVhfeXVTLUp4a3FKZ0tTdk5tTzRFU3F2S1EyRjJvd0RzLTBJVmphWDZrTG8xdjBXUWhWWlV6eFYxZU5HQXlOU2pSN0lmbk9KMWY4eTJiMUtRTGNjcXQ4R1N6a0VCWE5kZktE?oc=5",
-      "lat": 45.3,
-      "lng": 34.4,
-      "coordsNote": "Headline gazetteer match: \"Crimea\" (region); verify via source article."
-    },
-    {
-      "id": "news-i1w1sa",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T21:45:15.000Z",
-      "description": "Ukraine strikes Russian bridge to Crimea, Russia says - BBC (BBC, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "BBC",
-      "axis": "Other",
-      "tags": [
-        "BBC",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Crimea",
-      "source": "BBC",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zTGhqQndydTNTVzlvUGVTbndfbEh5WE1CVWNUNU82NkZHUG5GOTRpQUIzVWtwTjJEWHp4RlhzSF9UbExQd1dDVDdKNGFXN2VwODY1RnlFaFg0Qm8?oc=5",
       "lat": 45.3,
       "lng": 34.4,
       "coordsNote": "Headline gazetteer match: \"Crimea\" (region); verify via source article."
@@ -2524,6 +2759,29 @@
       "locationStr": "DW.com",
       "source": "DW.com",
       "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNXZnU2FxV0dBQUR6MDZiZmxqQ2owZEpWMDNoWWR2S1VkNm1WOEtaVFVZUWdTWFJwRU9aY1BMOXpEbmRGckd5c1ozZWJ6N0sycmI1RFozQzJ1UWwwMmthRzhPS0VzY29vMndMaVVLRW5iZ3YtZWh5dGxKaURDendaVTd4SE9majhIWEhtb1NNOHIzZzDSAZMBQVVfeXFMTmdIRnFaYUdZdUNyVmp3VXhGcmlRYjhUWW1Vc3ZXMDk1V3IwWnpRVVpIVVloNEtWWi1zOXlLUGZVWFI2U1N0YW1hRnJDY0dMZDRnV3ZrbDJGOHMzVzZmUkVxSDVoZ1E1b2RuLWljb0lLRHREblRSeXBnYVcwUjVLN3FBLTc2MFF3clNCMzVKVGxLT2xV?oc=5"
+    },
+    {
+      "id": "news-498ahm",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T21:28:00.000Z",
+      "description": "Drones attack Ilsky oil refinery in Russia's Krasnodar Krai – videos (Ukrainska Pravda, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Ukrainska Pravda",
+      "axis": "Other",
+      "tags": [
+        "Ukrainska Pravda",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Krasnodar",
+      "source": "Ukrainska Pravda",
+      "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/18/8068453/",
+      "lat": 45.04,
+      "lng": 38.98,
+      "coordsNote": "Headline gazetteer match: \"Krasnodar\" (city); verify via source article."
     },
     {
       "id": "news-7t7c8",
@@ -2760,6 +3018,29 @@
       "locationStr": "Ukrinform",
       "source": "Ukrinform",
       "sourceUrl": "https://www.ukrinform.net/rubric-polytics/4196873-presidents-office-denies-zaluzhnyi-has-submitted-resignation-as-ukraines-ambassador-to-uk.html"
+    },
+    {
+      "id": "news-4989sv",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T20:10:00.000Z",
+      "description": "Russia attacks residential buildings in Zhytomyr, injuring four people – photos (Ukrainska Pravda, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Ukrainska Pravda",
+      "axis": "Other",
+      "tags": [
+        "Ukrainska Pravda",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Zhytomyr",
+      "source": "Ukrainska Pravda",
+      "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/18/8068449/",
+      "lat": 50.25,
+      "lng": 28.66,
+      "coordsNote": "Headline gazetteer match: \"Zhytomyr\" (city); verify via source article."
     },
     {
       "id": "news-1ite24f",
@@ -25413,6 +25694,29 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNX3kySHpTUExXdHF4WHlOWnJXUnJ3dGZfSnBiMHlydmZSaHh4R21UMzhZdmt0MGo4Q1hxaWdtUjBfT295MFpuSlFjLTYxRVc4dkNUUkRxZm1Ib20tSzJEREJ3SWU3SlJyTG11Mmg0ZHJ1elpQX2pRV0RRdEMyNTIxYjFNdXRRWUVMaGFXUVQ2ejF3aGhq?oc=5"
     },
     {
+      "id": "news-1s2u6y6",
+      "kind": "news",
+      "date": "2026-12-17",
+      "isoDate": "2026-12-17T15:06:03.000Z",
+      "description": "Ukraine war latest: Kyiv 'strikes Crimea bridge' described as Putin's 'pride and joy' - Sky News (Sky News, 2026-12-17. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Sky News",
+      "axis": "Other",
+      "tags": [
+        "Sky News",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Crimea",
+      "source": "Sky News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZVdIa0pZYjV2bldOZHFGNmJnRGhqQlpGeHdIZmFhMHJPQVhyUjRKcHhLVlk4TVJfMFowdTZNVjU4ZllGWG03WjdLV2l6LXdtU0ZqaUwzTnR0Ul9FbWdHYTdMcTluY0FreXlFSkF6VUMwcHd3UGxLZEUyd1lYaVVxRkxTSXRqZkhvTjdDakIybXZsVUF3M3A0bnZDamJfaURXNjJ6Qg?oc=5",
+      "lat": 45.3,
+      "lng": 34.4,
+      "coordsNote": "Headline gazetteer match: \"Crimea\" (region); verify via source article."
+    },
+    {
       "id": "news-2fpfcz",
       "kind": "news",
       "date": "2026-12-17",
@@ -41232,380 +41536,6 @@
         "goldstein": -10,
         "tone": -6.25,
         "mentions": 5,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1338558079",
-      "kind": "event",
-      "date": "2026-12-17",
-      "isoDate": "2026-12-17T00:00:00.000Z",
-      "observedAt": "2026-12-17T18:00:00.000Z",
-      "description": "Fight — Manufacturer → Ukraine near Luhansk, Luhans'ka Oblast', Ukraine. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
-      "type": "combat",
-      "lat": 48.567,
-      "lng": 39.3171,
-      "action": "Fight (GDELT 190)",
-      "actor": "Manufacturer",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Fight"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
-      "locationStr": "Luhansk, Luhans'ka Oblast', Ukraine",
-      "source": "GDELT 2.1",
-      "sourceUrl": "http://www.strategypage.com/htmw/htlead/articles/20261217090131.aspx",
-      "gdelt": {
-        "globalEventId": "1338558079",
-        "eventCode": "190",
-        "geoType": 4,
-        "quadClass": 4,
-        "goldstein": -10,
-        "tone": -6.25,
-        "mentions": 10,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1338558349",
-      "kind": "event",
-      "date": "2026-12-17",
-      "isoDate": "2026-12-17T00:00:00.000Z",
-      "observedAt": "2026-12-17T18:00:00.000Z",
-      "description": "Disapproval — United Kingdom → Russian forces near Donbas, Ukraine (general), Ukraine. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
-      "type": "other",
-      "lat": 48.5,
-      "lng": 38.5,
-      "action": "Disapproval (GDELT 110)",
-      "actor": "United Kingdom",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Disapproval"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
-      "locationStr": "Donbas, Ukraine (general), Ukraine",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://www.taipeitimes.com/News/editorials/archives/2026/12/18/2003869663",
-      "gdelt": {
-        "globalEventId": "1338558349",
-        "eventCode": "110",
-        "geoType": 4,
-        "quadClass": 3,
-        "goldstein": -2,
-        "tone": -5.93,
-        "mentions": 2,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1338558760",
-      "kind": "event",
-      "date": "2026-12-17",
-      "isoDate": "2026-12-17T00:00:00.000Z",
-      "observedAt": "2026-12-17T18:00:00.000Z",
-      "description": "Fight — Military Authorities → Unspecified near Luhansk, Luhans'ka Oblast', Ukraine. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
-      "type": "combat",
-      "lat": 48.567,
-      "lng": 39.3171,
-      "action": "Fight (GDELT 195)",
-      "actor": "Military Authorities",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Fight"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
-      "locationStr": "Luhansk, Luhans'ka Oblast', Ukraine",
-      "source": "GDELT 2.1",
-      "sourceUrl": "http://www.strategypage.com/htmw/htlead/articles/20261217090131.aspx",
-      "gdelt": {
-        "globalEventId": "1338558760",
-        "eventCode": "195",
-        "geoType": 4,
-        "quadClass": 4,
-        "goldstein": -10,
-        "tone": -6.25,
-        "mentions": 10,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1338559007",
-      "kind": "event",
-      "date": "2026-12-17",
-      "isoDate": "2026-12-17T00:00:00.000Z",
-      "observedAt": "2026-12-17T18:00:00.000Z",
-      "description": "Demand — Ukraine → Unspecified near Ukraine. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
-      "type": "other",
-      "lat": 49,
-      "lng": 32,
-      "action": "Demand (GDELT 100)",
-      "actor": "Ukraine",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Demand"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
-      "locationStr": "Ukraine",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://www.voanews.com/a/un-inquiry-finds-russia-committed-crimes-against-humanity-by-russifying-ukrainian-children/8237156.html",
-      "gdelt": {
-        "globalEventId": "1338559007",
-        "eventCode": "100",
-        "geoType": 1,
-        "quadClass": 3,
-        "goldstein": -5,
-        "tone": -2.48,
-        "mentions": 2,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1338560577",
-      "kind": "event",
-      "date": "2026-12-17",
-      "isoDate": "2026-12-17T00:00:00.000Z",
-      "observedAt": "2026-12-17T18:15:00.000Z",
-      "description": "Coercion — Hunter → Unspecified near Ukraine. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
-      "type": "other",
-      "lat": 49,
-      "lng": 32,
-      "action": "Coercion (GDELT 173)",
-      "actor": "Hunter",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Coercion"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
-      "locationStr": "Ukraine",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://thefederalist.com/2026/12/17/new-documents-show-biden-putting-our-national-security-at-risk/",
-      "gdelt": {
-        "globalEventId": "1338560577",
-        "eventCode": "173",
-        "geoType": 1,
-        "quadClass": 4,
-        "goldstein": -5,
-        "tone": -1.72,
-        "mentions": 1,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1338560578",
-      "kind": "event",
-      "date": "2026-12-17",
-      "isoDate": "2026-12-17T00:00:00.000Z",
-      "observedAt": "2026-12-17T18:15:00.000Z",
-      "description": "Coercion — Hunter → Unspecified near Ukraine. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
-      "type": "other",
-      "lat": 49,
-      "lng": 32,
-      "action": "Coercion (GDELT 173)",
-      "actor": "Hunter",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Coercion"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
-      "locationStr": "Ukraine",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://thefederalist.com/2026/12/17/new-documents-show-biden-putting-our-national-security-at-risk/",
-      "gdelt": {
-        "globalEventId": "1338560578",
-        "eventCode": "173",
-        "geoType": 1,
-        "quadClass": 4,
-        "goldstein": -5,
-        "tone": -1.72,
-        "mentions": 2,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1338560944",
-      "kind": "event",
-      "date": "2026-12-17",
-      "isoDate": "2026-12-17T00:00:00.000Z",
-      "observedAt": "2026-12-17T18:15:00.000Z",
-      "description": "Demand — President → Ukraine near Kyiv, Kyyiv, Misto, Ukraine. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
-      "type": "other",
-      "lat": 50.4333,
-      "lng": 30.5167,
-      "action": "Demand (GDELT 100)",
-      "actor": "President",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Demand"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
-      "locationStr": "Kyiv, Kyyiv, Misto, Ukraine",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://www.lbc.co.uk/article/trump-people-person-burnham-5Hjdpcw_2/",
-      "gdelt": {
-        "globalEventId": "1338560944",
-        "eventCode": "100",
-        "geoType": 4,
-        "quadClass": 3,
-        "goldstein": -5,
-        "tone": -2.56,
-        "mentions": 2,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1338561504",
-      "kind": "event",
-      "date": "2026-12-17",
-      "isoDate": "2026-12-17T00:00:00.000Z",
-      "observedAt": "2026-12-17T18:15:00.000Z",
-      "description": "Threat — Russian forces → Tanker near Ukraine. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
-      "type": "other",
-      "lat": 49,
-      "lng": 32,
-      "action": "Threat (GDELT 130)",
-      "actor": "Russian forces",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Threat"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
-      "locationStr": "Ukraine",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://econotimes.com/CSIS-Calls-for-Tougher-Russian-Arctic-LNG-Sanctions-and-Icebreaker-Repair-Curbs-1787751",
-      "gdelt": {
-        "globalEventId": "1338561504",
-        "eventCode": "130",
-        "geoType": 1,
-        "quadClass": 3,
-        "goldstein": -4.4,
-        "tone": -3.35,
-        "mentions": 1,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1338561505",
-      "kind": "event",
-      "date": "2026-12-17",
-      "isoDate": "2026-12-17T00:00:00.000Z",
-      "observedAt": "2026-12-17T18:15:00.000Z",
-      "description": "Threat — Russian forces → Tanker near Ukraine. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
-      "type": "other",
-      "lat": 49,
-      "lng": 32,
-      "action": "Threat (GDELT 130)",
-      "actor": "Russian forces",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Threat"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
-      "locationStr": "Ukraine",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://econotimes.com/CSIS-Calls-for-Tougher-Russian-Arctic-LNG-Sanctions-and-Icebreaker-Repair-Curbs-1787751",
-      "gdelt": {
-        "globalEventId": "1338561505",
-        "eventCode": "130",
-        "geoType": 1,
-        "quadClass": 3,
-        "goldstein": -4.4,
-        "tone": -3.35,
-        "mentions": 4,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1338561628",
-      "kind": "event",
-      "date": "2026-12-17",
-      "isoDate": "2026-12-17T00:00:00.000Z",
-      "observedAt": "2026-12-17T18:15:00.000Z",
-      "description": "Coercion — Ukraine → Hunter near Ukraine. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
-      "type": "other",
-      "lat": 49,
-      "lng": 32,
-      "action": "Coercion (GDELT 173)",
-      "actor": "Ukraine",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Coercion"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
-      "locationStr": "Ukraine",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://thefederalist.com/2026/12/17/new-documents-show-biden-putting-our-national-security-at-risk/",
-      "gdelt": {
-        "globalEventId": "1338561628",
-        "eventCode": "173",
-        "geoType": 1,
-        "quadClass": 4,
-        "goldstein": -5,
-        "tone": -1.72,
-        "mentions": 1,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1338561632",
-      "kind": "event",
-      "date": "2026-12-17",
-      "isoDate": "2026-12-17T00:00:00.000Z",
-      "observedAt": "2026-12-17T18:15:00.000Z",
-      "description": "Disapproval — Ukraine → Russian forces near Kyiv, Kyyiv, Misto, Ukraine. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
-      "type": "other",
-      "lat": 50.4333,
-      "lng": 30.5167,
-      "action": "Disapproval (GDELT 112)",
-      "actor": "Ukraine",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Disapproval"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
-      "locationStr": "Kyiv, Kyyiv, Misto, Ukraine",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://albeu.com/english/zelensky-accuses-trump-of-siding-with-putin-he-cannot-mediate-peace/1144812/",
-      "gdelt": {
-        "globalEventId": "1338561632",
-        "eventCode": "112",
-        "geoType": 4,
-        "quadClass": 3,
-        "goldstein": -2,
-        "tone": -2.57,
-        "mentions": 2,
         "sources": 1
       }
     }
