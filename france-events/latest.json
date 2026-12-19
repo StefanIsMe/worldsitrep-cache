@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "france",
-  "collectedAt": "2026-12-19T07:46:43.430Z",
+  "collectedAt": "2026-12-19T08:42:05.892Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 22
+      "count": 2
     },
     {
       "id": "gnews-france-protests",
@@ -19,16 +19,16 @@
     {
       "id": "gnews-lycees",
       "url": "https://news.google.com/rss/search?q=France%20lyc%C3%A9es%20blockades&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 39,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-lycees request failed with HTTP 429"
     },
     {
       "id": "france24-en",
       "url": "https://www.france24.com/en/rss",
       "status": "ok",
-      "count": 0,
-      "filtered": 24
+      "count": 1,
+      "filtered": 23
     },
     {
       "id": "bbc-france",
@@ -42,7 +42,7 @@
       "url": "https://www.rfi.fr/en/rss",
       "status": "ok",
       "count": 1,
-      "filtered": 20
+      "filtered": 21
     },
     {
       "id": "reliefweb",
@@ -52,8 +52,65 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 647,
+  "count": 652,
   "events": [
+    {
+      "id": "news-1wog9l",
+      "kind": "news",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T08:32:07.000Z",
+      "description": "'Music can bring joy to the struggle': The Paris orchestra powering France’s student protests (France 24 English, 2026-12-19. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "France 24 English",
+      "axis": "Other",
+      "tags": [
+        "France 24 English",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "France 24 English",
+      "source": "France 24 English",
+      "sourceUrl": "https://www.france24.com/en/france/20261219-music-can-bring-joy-to-the-struggle-the-paris-orchestra-powering-france-s-student-protests"
+    },
+    {
+      "id": "news-afe0kb",
+      "kind": "news",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T08:32:07.000Z",
+      "description": "'Music can bring joy to the struggle': The Paris orchestra powering France’s student protests - France 24 (France 24, 2026-12-19. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "France 24",
+      "axis": "Other",
+      "tags": [
+        "France 24",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "France 24",
+      "source": "France 24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVmdndzJwUVR6MzJ0MWw1ajVnSnN1SG44NGRVOHItMWlWcHJRTlJXN3RFV2lfeWZjQkVBaklfWUdwak9uUGRZU3ZPR3ZwWUNxaVdweVE2ZG9XNzZqTlFYUGJPN2NNZ2sxeEQ5eEJ3MW9PNlVFX3h6S0ZmaUt0Z0lXaDlvSUtlWWRnRjR2YXpUNlhkWEUyOEJWNi1wTHI2NTZaT0FCTl9Oakw3OWs4cTU3Y1pWWDYwc1ZSVG9YWTVTWkJ0bVpiUFpVZmIxY2Z0NGM?oc=5"
+    },
+    {
+      "id": "news-848k74",
+      "kind": "news",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T08:25:57.000Z",
+      "description": "France tightens security in crackdown on final pre-Christmas protests - RFI (RFI, 2026-12-19. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "RFI",
+      "axis": "Other",
+      "tags": [
+        "RFI",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "RFI",
+      "source": "RFI",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR0R2LXNySWJkUjdDRmptXy1FWjQ3cFg3RXlIU3hDcWlRRXA2Y2VDaExiYWpOUGlwOVBWZ3ZNWFpxV3E0Z2ZQYzhQRHJnT3hMS2dTd1QyMHNGTzFJd05yTVotTGF4RHNYS2V2VzJDWC1pdlNZYzQ3bE9fVWVvOVF4eGxoTFRLNlVTNzR2b0VITDN5aUgyQ1VTTUttX0Y4ZDNvY3dDdzVlSDByN2s?oc=5"
+    },
     {
       "id": "gdelt-1338776833",
       "kind": "event",
@@ -2431,6 +2488,74 @@
         "goldstein": -2,
         "tone": -0.71,
         "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338815183",
+      "kind": "event",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T00:00:00.000Z",
+      "observedAt": "2026-12-19T07:45:00.000Z",
+      "description": "Rejection — Ireland → Unspecified near France. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 46,
+      "lng": 2,
+      "action": "Rejection (GDELT 120)",
+      "actor": "Ireland",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Rejection"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.hurriyetdailynews.com/turkiye-warns-of-european-job-losses-as-made-in-eu-talks-stall-230756",
+      "gdelt": {
+        "globalEventId": "1338815183",
+        "eventCode": "120",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -4,
+        "tone": -1.81,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338815185",
+      "kind": "event",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T00:00:00.000Z",
+      "observedAt": "2026-12-19T07:45:00.000Z",
+      "description": "Rejection — Ireland → Unspecified near France. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 46,
+      "lng": 2,
+      "action": "Rejection (GDELT 127)",
+      "actor": "Ireland",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Rejection"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.hurriyetdailynews.com/turkiye-warns-of-european-job-losses-as-made-in-eu-talks-stall-230756",
+      "gdelt": {
+        "globalEventId": "1338815185",
+        "eventCode": "127",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -5,
+        "tone": -1.81,
+        "mentions": 4,
         "sources": 1
       }
     },

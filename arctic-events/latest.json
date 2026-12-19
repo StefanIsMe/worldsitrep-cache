@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "arctic",
-  "collectedAt": "2026-12-19T07:46:43.430Z",
+  "collectedAt": "2026-12-19T08:42:05.892Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 4
+      "count": 1
     },
     {
       "id": "rci-arctic",
@@ -40,9 +40,9 @@
     {
       "id": "cryopolitics",
       "url": "https://www.cryopolitics.com/feed/",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS cryopolitics request failed: fetch failed"
+      "status": "ok",
+      "count": 3,
+      "filtered": 0
     },
     {
       "id": "gnews-svalbard",
@@ -413,6 +413,40 @@
         "tone": -4.49,
         "mentions": 16,
         "sources": 2
+      }
+    },
+    {
+      "id": "gdelt-1338813643",
+      "kind": "event",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T00:00:00.000Z",
+      "observedAt": "2026-12-19T07:30:00.000Z",
+      "description": "Fight — Finnish → Unspecified near Finland. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 64,
+      "lng": 26,
+      "action": "Fight (GDELT 192)",
+      "actor": "Finnish",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Finland",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://news.tuoitre.vn/the-bridges-linking-ho-chi-minh-citys-downtown-to-its-next-center-103261219092626982.htm",
+      "gdelt": {
+        "globalEventId": "1338813643",
+        "eventCode": "192",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -9.5,
+        "tone": 0,
+        "mentions": 8,
+        "sources": 1
       }
     },
     {
@@ -10550,29 +10584,6 @@
       "locationStr": "Greenland",
       "source": "gCaptain",
       "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbVV3c1k4UkRPT3ZsU2JWYktGWW5QcGlYYlEzNFlSbU1jbDdvd2Vma05WWGNFY3BMUE5WdTlDelUzUGxmNXozTHY1S1dQZWFJUF9ndWdxZGlBM0h3ZUx3blVhZHNWRlp5M2lIVTFabEJONDFOTHJqeC1CNmZzVzhKd0hVaEZLZHM2RGhDMzByWlZtN3BSdWQzSVVzcDdYdmhFN3ZVWDlfWm9mVC1rM0dZ?oc=5",
-      "lat": 72,
-      "lng": -40,
-      "coordsNote": "Headline gazetteer match: \"Greenland\" (region); verify via source article."
-    },
-    {
-      "id": "news-c8mvsm",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T07:49:53.000Z",
-      "description": "The Greenland Agreement: A neo-colonialist diktat - International Viewpoint (International Viewpoint, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "International Viewpoint",
-      "axis": "Other",
-      "tags": [
-        "International Viewpoint",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Greenland",
-      "source": "International Viewpoint",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZVlKMXFQaHozY3EwVXpWYmc4dHF0UmpTRGQ5YUx0VTdmZHNHMzNTcVIzSXlCWFRqaVk3VUNoaWdoQ204UEIzdHJRU1gyTGxhdDZwbTg0SU9WeThNNXVGSXc0Njl5d19ZQzZSNVByUTEyR2prLXEtaHlYb1J4Q0JlUWNMU2NreVVUbm1J?oc=5",
       "lat": 72,
       "lng": -40,
       "coordsNote": "Headline gazetteer match: \"Greenland\" (region); verify via source article."
