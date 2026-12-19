@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "houthis",
-  "collectedAt": "2026-12-19T17:18:22.234Z",
+  "collectedAt": "2026-12-19T18:47:50.567Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 9
+      "count": 14
     },
     {
       "id": "gcaptain",
@@ -61,9 +61,9 @@
     {
       "id": "gnews-hodeidah",
       "url": "https://news.google.com/rss/search?q=Hodeidah%20Sanaa%20airstrike%20Houthi&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-hodeidah request failed with HTTP 429"
     },
     {
       "id": "gnews-mandeb",
@@ -80,8 +80,65 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 356,
+  "count": 370,
   "events": [
+    {
+      "id": "news-kjdzuv",
+      "kind": "news",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T17:54:06.000Z",
+      "description": "Romanian president blames Russia for Black Sea drone strikes, warns of wider war against Europe - Fox News (Fox News, 2026-12-19. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Fox News",
+      "axis": "Other",
+      "tags": [
+        "Fox News",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Fox News",
+      "source": "Fox News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVm5oVzRjaElEaUFmcWo1ZVhJWWhrVmcyYklDaDNnS1ExNmdLVWd4TDVxVFNNMVI0aVc3UGVQOXFPT0R6YnNQR2RxRUFtbk9CVU9jbTNYSC1nZHRRR1ExcWJJTGhqcG1ET3ltWDRTb3ltTDBLTmNoTDRNWl94R3N2bnA2LTlfRzNGRGtJV05iMVV2Wk5RWUtLVXYxSHU0WUlvdjhwZE5IcHNUT2FGRHfSAbMBQVVfeXFMTzBRTTVBZWJQOUdzdmZDUDFwUWEtY3NBWUxwaHhsaFFXV0ZOU2xidnVIU2dSQ3lKTXJSaWRQQmROYlh4SlAwc1FIN1QySUMxRTc4bjhTb05JYkx4bm8tWFp6NEk5cHp6OHV4b1RyMWxxbnNrMDFPSzRNWExlOGI1WnNua292YUZnMlFrMzQ5WTNhajM4bm9pSFN1SmkweHNuc2NhLWJzVGRqcUFjRHFmWmN0SU0?oc=5"
+    },
+    {
+      "id": "news-1y6gnoi",
+      "kind": "news",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T17:52:24.000Z",
+      "description": "Romanian president blames Russia for drone attacks against 3 ships in Black Sea - ABC News - Breaking News, Latest News and Videos (ABC News - Breaking News, Latest News and Videos, 2026-12-19. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "ABC News - Breaking News, Latest News and Videos",
+      "axis": "Other",
+      "tags": [
+        "ABC News - Breaking News, Latest News and Videos",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "ABC News - Breaking News, Latest News and Videos",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQanFaWUMzR0lJd1ZRVEZnMVlTZWMzajNtSnBWT3Z5NWo2YURzTHU5c1hvMzVwNFpEMVljZmNwOXN1WHU2TjljY19EYm50UmFXZHlXbU12b2RsMk1aNW9XN2xpWTcwdElJUW1mUEJUeVBIalJ2VUVnQWlKLTFJVnNycUFseFBBZV9xbWZIaDBvWDZRSFR0Nk9TSjNxSUNSOF9hMXJwczRSVzY1OXpj0gGyAUFVX3lxTFBKNDZvS1dHOHJwWDAta1lyNkdlOXpDZzlueDZyMmhKNXFGWU51OWhYZ1dtM1VDdWJoMnFlcFQwUDFBdjN5MGpRa3A0anc4QVd2NlJaNVM2ZkNId0RDRHBoNEZnVmhVdEw3WGF0UG5ONEJ2QWhlNm5OQmphTFptbG5iRUl3Si15Tmtld0VHanhxcy1UYlVHelp3eEdTUC1lZmdXOFNWR1JzbjA0Z0hMR3FpV2c?oc=5"
+    },
+    {
+      "id": "news-1tcztqh",
+      "kind": "news",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T17:22:40.000Z",
+      "description": "Romania accuses Russia of attacking three cargo ships in Nato country's waters - BBC (BBC, 2026-12-19. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "BBC",
+      "axis": "Other",
+      "tags": [
+        "BBC",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "BBC",
+      "source": "BBC",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zczZneGhNSTU2V2NIeGFVdFFCOEtQaUlhUmlLVEpvUXdIenV1STZqYzNUdFNEd3dpNVo1WnVRLVdGWWt6LU1EU3RsajhRamF6UXNnTEpLSWRoRUk?oc=5"
+    },
     {
       "id": "news-1102wex",
       "kind": "news",
@@ -403,18 +460,18 @@
       "kind": "news",
       "date": "2026-12-19",
       "isoDate": "2026-12-19T10:00:12.000Z",
-      "description": "Houthis Get Weapon Parts Via Djibouti on US Military’s Doorstep - Bloomberg (Bloomberg, 2026-12-19. Headline + link only.)",
+      "description": "Houthis Get Weapon Parts Via Djibouti on US Military’s Doorstep - Bloomberg.com (Bloomberg.com, 2026-12-19. Headline + link only.)",
       "type": "other",
       "action": "News report",
-      "actor": "Bloomberg",
+      "actor": "Bloomberg.com",
       "axis": "Other",
       "tags": [
-        "Bloomberg",
+        "Bloomberg.com",
         "headline"
       ],
       "coordsTier": "unplaced",
-      "locationStr": "Bloomberg",
-      "source": "Bloomberg",
+      "locationStr": "Bloomberg.com",
+      "source": "Bloomberg.com",
       "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLWM5Y0xUYWVzZFAwbnpjYXAwUHJSMXcwZWx0Z21MOG9FUnZxUVdVOEJCbnRqcjNCYm9PYk5UcGJxMHJwZkNNS3N4ZG9ydDFHQlNTT2FPVl96Nml3eGxwS1Myb3VTQUhKcERla19UT2RuUEZjQXpkZEVxSkhLOEJoVW8zRWV1VmxkdXBWSkhSRGtqR3FzMVIwUzhNY1UwSEg5RGRrRHVFdGR5ZXR3WUN0eGdHMzk?oc=5"
     },
     {
@@ -3041,6 +3098,482 @@
       }
     },
     {
+      "id": "gdelt-1338868118",
+      "kind": "event",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T00:00:00.000Z",
+      "observedAt": "2026-12-19T18:00:00.000Z",
+      "description": "Fight — Armed Forces → Unspecified near Al-Usaylah, ?ajjah, Yemen. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 16.4072,
+      "lng": 43.0239,
+      "action": "Fight (GDELT 190)",
+      "actor": "Armed Forces",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Al-Usaylah, ?ajjah, Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://news.az/news/houthis-claim-strikes-on-military-facilities-and-power-plants-in-saudi-arabia",
+      "gdelt": {
+        "globalEventId": "1338868118",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -5.05,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338868122",
+      "kind": "event",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T00:00:00.000Z",
+      "observedAt": "2026-12-19T18:00:00.000Z",
+      "description": "Fight — Armed Forces → Saudi Arabia near Sabya, ?ajjah, Yemen. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 16.1858,
+      "lng": 43.101,
+      "action": "Fight (GDELT 190)",
+      "actor": "Armed Forces",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sabya, ?ajjah, Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://news.az/news/houthis-claim-strikes-on-military-facilities-and-power-plants-in-saudi-arabia",
+      "gdelt": {
+        "globalEventId": "1338868122",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -5.05,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338868123",
+      "kind": "event",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T00:00:00.000Z",
+      "observedAt": "2026-12-19T18:00:00.000Z",
+      "description": "Fight — Armed Forces → Saudi Arabia near Sabya, ?ajjah, Yemen. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 16.1858,
+      "lng": 43.101,
+      "action": "Fight (GDELT 190)",
+      "actor": "Armed Forces",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sabya, ?ajjah, Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://news.az/news/houthis-claim-strikes-on-military-facilities-and-power-plants-in-saudi-arabia",
+      "gdelt": {
+        "globalEventId": "1338868123",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -5.05,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338868124",
+      "kind": "event",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T00:00:00.000Z",
+      "observedAt": "2026-12-19T18:00:00.000Z",
+      "description": "Fight — Armed Forces → Yemen near Al-Usaylah, ?ajjah, Yemen. Machine-coded by GDELT 2.1 (6 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 16.4072,
+      "lng": 43.0239,
+      "action": "Fight (GDELT 190)",
+      "actor": "Armed Forces",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Al-Usaylah, ?ajjah, Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://news.az/news/houthis-claim-strikes-on-military-facilities-and-power-plants-in-saudi-arabia",
+      "gdelt": {
+        "globalEventId": "1338868124",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -5.05,
+        "mentions": 6,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338868125",
+      "kind": "event",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T00:00:00.000Z",
+      "observedAt": "2026-12-19T18:00:00.000Z",
+      "description": "Fight — Armed Forces → Yemen near Al-Usaylah, ?ajjah, Yemen. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 16.4072,
+      "lng": 43.0239,
+      "action": "Fight (GDELT 190)",
+      "actor": "Armed Forces",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Al-Usaylah, ?ajjah, Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://news.az/news/houthis-claim-strikes-on-military-facilities-and-power-plants-in-saudi-arabia",
+      "gdelt": {
+        "globalEventId": "1338868125",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -5.05,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338871563",
+      "kind": "event",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T00:00:00.000Z",
+      "observedAt": "2026-12-19T18:45:00.000Z",
+      "description": "Threat — Military → Saudi Arabia near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Threat (GDELT 130)",
+      "actor": "Military",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.presstv.co.uk/Detail/2026/12/19/783573/yemeni-armed-forces-pound-3-power-stations-in-saudi-arabias-jizan-region",
+      "gdelt": {
+        "globalEventId": "1338871563",
+        "eventCode": "130",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -6.59,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338871569",
+      "kind": "event",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T00:00:00.000Z",
+      "observedAt": "2026-12-19T18:45:00.000Z",
+      "description": "Threat — Brigadier General → Yemen near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Threat (GDELT 130)",
+      "actor": "Brigadier General",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.presstv.co.uk/Detail/2026/12/19/783573/yemeni-armed-forces-pound-3-power-stations-in-saudi-arabias-jizan-region",
+      "gdelt": {
+        "globalEventId": "1338871569",
+        "eventCode": "130",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -6.59,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338871641",
+      "kind": "event",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T00:00:00.000Z",
+      "observedAt": "2026-12-19T18:45:00.000Z",
+      "description": "Fight — Saudi Arabia → Yemen near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Fight (GDELT 190)",
+      "actor": "Saudi Arabia",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.presstv.co.uk/Detail/2026/12/19/783573/yemeni-armed-forces-pound-3-power-stations-in-saudi-arabias-jizan-region",
+      "gdelt": {
+        "globalEventId": "1338871641",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -6.59,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338871798",
+      "kind": "event",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T00:00:00.000Z",
+      "observedAt": "2026-12-19T18:45:00.000Z",
+      "description": "Threat — Yemen → Aqaba near Sabya, ?ajjah, Yemen. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 16.1858,
+      "lng": 43.101,
+      "action": "Threat (GDELT 130)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sabya, ?ajjah, Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.presstv.co.uk/Detail/2026/12/19/783573/yemeni-armed-forces-pound-3-power-stations-in-saudi-arabias-jizan-region",
+      "gdelt": {
+        "globalEventId": "1338871798",
+        "eventCode": "130",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -6.59,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338871799",
+      "kind": "event",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T00:00:00.000Z",
+      "observedAt": "2026-12-19T18:45:00.000Z",
+      "description": "Threat — Yemen → Aqaba near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Threat (GDELT 130)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.presstv.co.uk/Detail/2026/12/19/783573/yemeni-armed-forces-pound-3-power-stations-in-saudi-arabias-jizan-region",
+      "gdelt": {
+        "globalEventId": "1338871799",
+        "eventCode": "130",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -6.59,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338871800",
+      "kind": "event",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T00:00:00.000Z",
+      "observedAt": "2026-12-19T18:45:00.000Z",
+      "description": "Threat — Yemen → Aqaba near Sabya, ?ajjah, Yemen. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 16.1858,
+      "lng": 43.101,
+      "action": "Threat (GDELT 130)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sabya, ?ajjah, Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.presstv.co.uk/Detail/2026/12/19/783573/yemeni-armed-forces-pound-3-power-stations-in-saudi-arabias-jizan-region",
+      "gdelt": {
+        "globalEventId": "1338871800",
+        "eventCode": "130",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -6.59,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338871801",
+      "kind": "event",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T00:00:00.000Z",
+      "observedAt": "2026-12-19T18:45:00.000Z",
+      "description": "Fight — Yemen → Saudi Arabia near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Fight (GDELT 190)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.presstv.co.uk/Detail/2026/12/19/783573/yemeni-armed-forces-pound-3-power-stations-in-saudi-arabias-jizan-region",
+      "gdelt": {
+        "globalEventId": "1338871801",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -6.59,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338871803",
+      "kind": "event",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T00:00:00.000Z",
+      "observedAt": "2026-12-19T18:45:00.000Z",
+      "description": "Threat — Yemen → Saudi Arabia near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Threat (GDELT 130)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.presstv.co.uk/Detail/2026/12/19/783573/yemeni-armed-forces-pound-3-power-stations-in-saudi-arabias-jizan-region",
+      "gdelt": {
+        "globalEventId": "1338871803",
+        "eventCode": "130",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -6.59,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338871805",
+      "kind": "event",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T00:00:00.000Z",
+      "observedAt": "2026-12-19T18:45:00.000Z",
+      "description": "Threat — Yemen → Saudi Arabia near Sabya, ?ajjah, Yemen. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 16.1858,
+      "lng": 43.101,
+      "action": "Threat (GDELT 130)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sabya, ?ajjah, Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.presstv.co.uk/Detail/2026/12/19/783573/yemeni-armed-forces-pound-3-power-stations-in-saudi-arabias-jizan-region",
+      "gdelt": {
+        "globalEventId": "1338871805",
+        "eventCode": "130",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -6.59,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
       "id": "news-i8rmjm",
       "kind": "news",
       "date": "2026-12-18",
@@ -3332,6 +3865,25 @@
       "locationStr": "The Independent",
       "source": "The Independent",
       "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNkV3Y0tkZm9BYmtra2VQY2RaQUZHZVhOQUVuMWhEcVlNN3YxWTRMZ2NXalQ2MV9jTmdkUENleUExa1B4VWI5NV8tcTVPNkNtbWV4S0pRTHNZZ0lZYmRoTnUyZ054UnRZRkw4cFBIcTR6VFdjbXphbE5tbHlMZWcwTERKbXQxSWhaWjhsbzI2ZEVKb01OTExUSGxKM3BFaDZHcUJQcV9YSQ?oc=5"
+    },
+    {
+      "id": "news-1dgzkk8",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T17:33:43.000Z",
+      "description": "Eight nations call for end to attacks on commercial shipping after talks in Berlin - Reuters (Reuters, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Reuters",
+      "axis": "Other",
+      "tags": [
+        "Reuters",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Reuters",
+      "source": "Reuters",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd0tkWDgwcWFjV29qMDIyclZCM0RhQWt4MEZuV2lRZGxrOUp5YmlwYndPVWswaV9lUGl3Njc2U3NCTUZENTVvdXdad1FkQzYtZ1BITWhuLUZHd01FOWx6VFZTQ1BxYjkxSVlQazA4VERORExLNE01T0t6M0NhSnVCcUtVQ0I4a1BVYW5KS2tZSFNRWElreGhKRnoyeU1tV21RTjlhWDRR?oc=5"
     },
     {
       "id": "news-quvgkv",
@@ -3901,25 +4453,6 @@
       "locationStr": "The Times of India",
       "source": "The Times of India",
       "sourceUrl": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQUGg2SVhzWTYtVXNWMWdIWnhZZW1HNWthUWRST1Y1TmFURVBkbEhjT3JjTTNpUE1wMF9nUVZuSGx1Wk1MUlVKV1E0Znlsbkdya0VLdnV3RTJlSHhscGdrNUxiMHJWcDUzWWRtQ1dneWllNE5VVk1rMEJXYkZTbS1IS3hzQ0YxSnc1am5Qb3NsNnJFdjhMQlhZbXJYVzdSUEw2OWpaYmhzd1ZjejY2bUs1cFJpYVp5UFEyNldjc3V0cU5DWHExMnhCWXBVZmE0Sl82OGdGMVVnMUVRNmRFNHlmNkt4V3ZaMllLdFpqaGRrckzSAfYBQVVfeXFMUDF3dXNmR1RGYkU5UHRPTGZFLWNJLVktM01rcTdaVXJMaC1LQzl1Si1meGlySmpmeUtnbnhISDdER18zcGZJNzVYeDNUMEVRcG0yY2JSbDQyTXpEd2c2QlFqVFBNZFRtOXltRlFRTENBMDlFdnRNUEstejR6ZVV3VEh6YXUxZHFsNEs0XzlQamVSVDVSaUZJQ1N5Vzk5Rl83RzFWZmxJX0tEYlRTSEFVM25PaUh3aTlVeTg3REdwUUVWSGE1V2FTX1VZbVlHZ1drejgwTGg2a3ZjWjR0Vkd4Ml9Ma0JxdmJRVHlRc2RpSXV1U3pXNTVR?oc=5"
-    },
-    {
-      "id": "news-1dgzkk8",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T00:04:00.000Z",
-      "description": "Eight nations call for end to attacks on commercial shipping after talks in Berlin - Reuters (Reuters, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Reuters",
-      "axis": "Other",
-      "tags": [
-        "Reuters",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Reuters",
-      "source": "Reuters",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd0tkWDgwcWFjV29qMDIyclZCM0RhQWt4MEZuV2lRZGxrOUp5YmlwYndPVWswaV9lUGl3Njc2U3NCTUZENTVvdXdad1FkQzYtZ1BITWhuLUZHd01FOWx6VFZTQ1BxYjkxSVlQazA4VERORExLNE01T0t6M0NhSnVCcUtVQ0I4a1BVYW5KS2tZSFNRWElreGhKRnoyeU1tV21RTjlhWDRR?oc=5"
     },
     {
       "id": "gdelt-1338605055",
@@ -10445,63 +10978,6 @@
       "lat": 13,
       "lng": 47.5,
       "coordsNote": "Headline gazetteer match: \"Gulf of Aden\" (region); verify via source article."
-    },
-    {
-      "id": "news-b3e16c",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T18:35:49.000Z",
-      "description": "Tankers Struck Off Iraq and Near Hormuz as Iran Accelerates Attacks - The Maritime Executive (The Maritime Executive, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Maritime Executive",
-      "axis": "Other",
-      "tags": [
-        "The Maritime Executive",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Maritime Executive",
-      "source": "The Maritime Executive",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRk9RRWs1SjlRbktIdUo1Nk5TcTIxRDV5ZFprMERXYkNISjBwTHZnbFBDUEtmdUFybUlwV0M3Zk1WNTRPdF91TjZXRVBWV1RMbERhUTRUbWRORTVSc3p4VUlpeTNHT2Zfa2JxNnEydGhVNU9xUW9JTlZvRDd1OW5UZzhMRGVMMHBRV3NlVGVlXzJXcUk1QkhPY2tGSktRNl9mTUlxaVViN2F6Zw?oc=5"
-    },
-    {
-      "id": "news-1i9snkl",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T17:29:11.000Z",
-      "description": "Tanker Sinks After Attack Off Djibouti, Multiple Casualties Reported (gCaptain, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "gCaptain",
-      "axis": "Other",
-      "tags": [
-        "gCaptain",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "gCaptain",
-      "source": "gCaptain",
-      "sourceUrl": "https://gcaptain.com/tanker-sinks-after-attack-off-djibouti-multiple-casualties-reported/"
-    },
-    {
-      "id": "news-uicp2j",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T17:29:11.000Z",
-      "description": "Tanker Sinks After Attack Off Djibouti, Multiple Casualties Reported - gCaptain (gCaptain, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "gCaptain",
-      "axis": "Other",
-      "tags": [
-        "gCaptain",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "gCaptain",
-      "source": "gCaptain",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUGRqRlQ4YTJrS3lLTGY4UDloVmNXMHA5OGxMT250SHFhUC1YanFGUC03RGFWRHBZNF9mNklTekp0Zmh5akMyakhBRm9EcFZSNkxIMDF0cWhXUjVIVHZ4ZWh4QkIwYVJNemFSYTM2NGpYeUZ5MkdmTTdrZnBJTnJMa1gtblF3UTZlYzlvT1J5U1NuREU?oc=5"
     }
   ]
 }
