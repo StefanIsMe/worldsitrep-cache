@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "myanmar",
-  "collectedAt": "2026-12-18T23:10:14.184Z",
+  "collectedAt": "2026-12-19T00:17:08.758Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -40,23 +40,23 @@
     {
       "id": "gnews-myanmar",
       "url": "https://news.google.com/rss/search?q=Myanmar&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-myanmar request failed with HTTP 503"
     },
     {
       "id": "gnews-war",
       "url": "https://news.google.com/rss/search?q=Myanmar%20civil%20war&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-war request failed with HTTP 503"
     },
     {
       "id": "gnews-rakhine",
       "url": "https://news.google.com/rss/search?q=Rakhine%20Arakan%20Army&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-rakhine request failed with HTTP 503"
     },
     {
       "id": "reliefweb",
@@ -66,8 +66,27 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 159,
+  "count": 154,
   "events": [
+    {
+      "id": "news-juv3pa",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T23:33:00.000Z",
+      "description": "The freedom to move and the right to belong (DVB English, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "DVB English",
+      "axis": "Other",
+      "tags": [
+        "DVB English",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "DVB English",
+      "source": "DVB English",
+      "sourceUrl": "https://english.dvb.no/the-freedom-to-move-and-the-right-to-belong/"
+    },
     {
       "id": "news-1uy0dc2",
       "kind": "news",
@@ -3607,180 +3626,6 @@
       "locationStr": "fulcrum.sg",
       "source": "fulcrum.sg",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdWlXNWI0dXhOY00yNU85ZlZtQXd5eTlJbHVRVWd6MnNETzdfZHhXSy1yVEFid01XWEVxYjNaNndhMGd1aC1EZ2dkeGJFLUUzUC1BMy1xOUxtcmF5bURURU9NMi1lUlN3TEhZMERHcnhWcDB5MzdJSkpjeDcyemp0eTN6U1U3OUJKcjdoNVY2N0RtSDlMRkVRMnkxelh6LWtnLTBLY19na2x5ejBsN3lDdnFGRGJzQmd1NlE?oc=5"
-    },
-    {
-      "id": "news-4zklhc",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T00:11:33.000Z",
-      "description": "1,450 Myanmar nationals arrive from Malaysia in 2nd sea-based repatriation despite safety concerns - New Castle News (New Castle News, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "New Castle News",
-      "axis": "Other",
-      "tags": [
-        "New Castle News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "New Castle News",
-      "source": "New Castle News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOOTgwM2R2UUFCRFlubWFRc2VibmVRaDllT3BNcG9DVzQ4VlEwQ0l1MzRFUEZDUV8wUXN2V3pSNXE3aWJvUlcydlZ6NUpxb3MtVTMwcElFNDdwNlVIdXpQZ1NCNDFEc2ZSRXFjRVZ1R1dYZlFmaEF0ZVFNT1NuVEY5WVQwbDRnNXgxWjFJN01lNzgyQTJLY0hpQ0dlaUZfaEJpbTV0b2ZlMHhWZEc0NUxPYklGZHJ3ZHliVUJ2ZV9vTno0WjdXTmN2TmJkSHhacnlodlBRUlNmbUpTR1hyN0VpNjJ0YkZZTHZndFkzRS1wZ29OemVUa0lURmFaX19KNXdFcF9uT0FzbV9fTEtxZEQ5ZUdURE1RS0hURm1n?oc=5"
-    },
-    {
-      "id": "gdelt-1338326686",
-      "kind": "event",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T00:00:00.000Z",
-      "observedAt": "2026-12-16T13:30:00.000Z",
-      "description": "Disapproval — Newspaper → Unspecified near Myanmar. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
-      "type": "other",
-      "lat": 22,
-      "lng": 98,
-      "action": "Disapproval (GDELT 112)",
-      "actor": "Newspaper",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Disapproval"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
-      "locationStr": "Myanmar",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://www.lrb.co.uk/the-paper/v48/n23/neal-ascherson/why-pick-on-me",
-      "gdelt": {
-        "globalEventId": "1338326686",
-        "eventCode": "112",
-        "geoType": 1,
-        "quadClass": 3,
-        "goldstein": -2,
-        "tone": -4.46,
-        "mentions": 1,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1338326693",
-      "kind": "event",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T00:00:00.000Z",
-      "observedAt": "2026-12-16T13:30:00.000Z",
-      "description": "Disapproval — Newspaper → United Kingdom near Myanmar. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
-      "type": "other",
-      "lat": 22,
-      "lng": 98,
-      "action": "Disapproval (GDELT 112)",
-      "actor": "Newspaper",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Disapproval"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
-      "locationStr": "Myanmar",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://www.lrb.co.uk/the-paper/v48/n23/neal-ascherson/why-pick-on-me",
-      "gdelt": {
-        "globalEventId": "1338326693",
-        "eventCode": "112",
-        "geoType": 1,
-        "quadClass": 3,
-        "goldstein": -2,
-        "tone": -4.46,
-        "mentions": 1,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1338373479",
-      "kind": "event",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T00:00:00.000Z",
-      "observedAt": "2026-12-16T18:30:00.000Z",
-      "description": "Coercion — China → United States near Myanmar. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
-      "type": "other",
-      "lat": 22,
-      "lng": 98,
-      "action": "Coercion (GDELT 173)",
-      "actor": "China",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Coercion"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
-      "locationStr": "Myanmar",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://www.voanews.com/a/bipartisan-house-bill-would-sanction-those-responsible-for-wrongful-detention-of-americans-in-china-20261216/8236723.html",
-      "gdelt": {
-        "globalEventId": "1338373479",
-        "eventCode": "173",
-        "geoType": 1,
-        "quadClass": 4,
-        "goldstein": -5,
-        "tone": -5.86,
-        "mentions": 2,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1338409856",
-      "kind": "event",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T00:00:00.000Z",
-      "observedAt": "2026-12-16T23:15:00.000Z",
-      "description": "Assault — Myanmar → Unspecified near Yangon, Yangon, Myanmar. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
-      "type": "strike",
-      "lat": 16.8053,
-      "lng": 96.1561,
-      "action": "Assault (GDELT 181)",
-      "actor": "Myanmar",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Assault"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
-      "locationStr": "Yangon, Yangon, Myanmar",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://www.indcatholicnews.com/news/56533",
-      "gdelt": {
-        "globalEventId": "1338409856",
-        "eventCode": "181",
-        "geoType": 4,
-        "quadClass": 4,
-        "goldstein": -9,
-        "tone": -9.02,
-        "mentions": 5,
-        "sources": 1
-      }
-    },
-    {
-      "id": "news-1o05tbe",
-      "kind": "news",
-      "date": "2026-12-15",
-      "isoDate": "2026-12-15T23:39:40.000Z",
-      "description": "US Charges Chinese National With Supplying Network Services to Myanmar Crypto Scam Ring - bloomingbit (bloomingbit, 2026-12-15. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "bloomingbit",
-      "axis": "Other",
-      "tags": [
-        "bloomingbit",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "bloomingbit",
-      "source": "bloomingbit",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5sVmpzMGxIXzl6bmEzazlpbHF2WFIwQ1lYUWY0UUJndWtNM05jcGdLZUY0NThyeFp2a3Zna0Q1cjVCUmgyMExUVGc3aDJLR2pCLWZOcg?oc=5"
     }
   ]
 }

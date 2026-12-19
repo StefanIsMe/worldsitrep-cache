@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "us-election",
-  "collectedAt": "2026-12-18T23:10:14.184Z",
+  "collectedAt": "2026-12-19T00:17:08.758Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -26,16 +26,16 @@
     {
       "id": "gnews-election",
       "url": "https://news.google.com/rss/search?q=US%20election%20Trump%202028&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 41,
-      "filtered": 9
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-election request failed with HTTP 503"
     },
     {
       "id": "gnews-policy",
       "url": "https://news.google.com/rss/search?q=Trump%20tariffs%20executive%20order&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-policy request failed with HTTP 503"
     },
     {
       "id": "thehill",
@@ -55,8 +55,8 @@
       "id": "pbs-politics",
       "url": "https://www.pbs.org/newshour/feeds/rss/politics",
       "status": "ok",
-      "count": 16,
-      "filtered": 4
+      "count": 17,
+      "filtered": 3
     },
     {
       "id": "rollcall-congress",
@@ -75,23 +75,23 @@
     {
       "id": "gnews-protest",
       "url": "https://news.google.com/rss/search?q=Trump%20protest%20National%20Guard%20deployment&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 49,
-      "filtered": 1
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-protest request failed with HTTP 503"
     },
     {
       "id": "gnews-courts",
       "url": "https://news.google.com/rss/search?q=federal%20judge%20blocks%20executive%20order%20ruling&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 49,
-      "filtered": 1
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-courts request failed with HTTP 503"
     },
     {
       "id": "gnews-midterms",
       "url": "https://news.google.com/rss/search?q=US%20midterm%20elections%202026%20polls&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-midterms request failed with HTTP 503"
     },
     {
       "id": "reliefweb",
@@ -101,8 +101,103 @@
       "note": "no single-country filter for this theatre"
     }
   ],
-  "count": 386,
+  "count": 380,
   "events": [
+    {
+      "id": "news-9up661",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T23:47:40.000Z",
+      "description": "Rep. Cory Mills referred to DOJ over cash payments, alleged misconduct (NPR, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "NPR",
+      "axis": "Other",
+      "tags": [
+        "NPR",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "NPR",
+      "source": "NPR",
+      "sourceUrl": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash"
+    },
+    {
+      "id": "news-rv1t9w",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T23:42:52.000Z",
+      "description": "As Trump administration rhetoric against Cuba rises, how likely is the U.S. to invade? (PBS NewsHour, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "PBS NewsHour",
+      "axis": "Other",
+      "tags": [
+        "PBS NewsHour",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "PBS NewsHour",
+      "source": "PBS NewsHour",
+      "sourceUrl": "https://www.pbs.org/newshour/politics/as-trump-administration-rhetoric-against-cuba-rises-how-likely-is-the-u-s-to-invade"
+    },
+    {
+      "id": "news-3om6az",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T23:35:14.000Z",
+      "description": "Brooks and Capehart the political consequences of Trump's Epstein files veto (PBS NewsHour, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "PBS NewsHour",
+      "axis": "Other",
+      "tags": [
+        "PBS NewsHour",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "PBS NewsHour",
+      "source": "PBS NewsHour",
+      "sourceUrl": "https://www.pbs.org/newshour/show/brooks-and-capehart-the-political-consequences-of-trumps-epstein-files-veto"
+    },
+    {
+      "id": "news-13ipcnv",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T23:23:13.000Z",
+      "description": "Oklahoma attorney general sues Blanche over Epstein files&#8217; release (The Hill, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/homenews/state-watch/6292203-oklahoma-sues-blanche-epstein-files/"
+    },
+    {
+      "id": "news-njrta1",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T23:07:39.000Z",
+      "description": "The Nvidia scandal is coming for the Trump administration (NPR, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "NPR",
+      "axis": "Other",
+      "tags": [
+        "NPR",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "NPR",
+      "source": "NPR",
+      "sourceUrl": "https://www.npr.org/2026/12/18/nx-s1-6078571/the-nvidia-scandal-is-coming-for-the-trump-administration"
+    },
     {
       "id": "news-1hh36i9",
       "kind": "news",
@@ -7295,215 +7390,6 @@
       "locationStr": "The Hill",
       "source": "The Hill",
       "sourceUrl": "https://thehill.com/homenews/administration/6283582-g20-trump-russia-ukraine-zelensky/"
-    },
-    {
-      "id": "news-15ydk67",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T00:10:43.000Z",
-      "description": "Shapiro opts Pennsylvania into Trump-backed federal scholarship program (The Hill, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/homenews/state-watch/6283609-shapiro-pennsylvania-school-tax-credit/"
-    },
-    {
-      "id": "news-19zbm9f",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T00:07:55.000Z",
-      "description": "WATCH: 'I'm not a corrupt person,' Trump says after not letting a reporter finish her question (PBS NewsHour, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "PBS NewsHour",
-      "axis": "Other",
-      "tags": [
-        "PBS NewsHour",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "PBS NewsHour",
-      "source": "PBS NewsHour",
-      "sourceUrl": "https://www.pbs.org/newshour/politics/watch-im-not-a-corrupt-person-trump-says-after-not-letting-a-reporter-finish-her-question"
-    },
-    {
-      "id": "news-1bi7w33",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T00:05:03.000Z",
-      "description": "These 4 Republicans tanked defense policy bill on House floor (The Hill, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/homenews/house/6283591-house-gop-blocks-ndaa/"
-    },
-    {
-      "id": "news-1813xqh",
-      "kind": "news",
-      "date": "2026-12-15",
-      "isoDate": "2026-12-15T23:57:12.000Z",
-      "description": "Supreme Court refuses Washington wrestler&#8217;s emergency request over state&#8217;s transgender athletes policy (The Hill, 2026-12-15. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/regulation/court-battles/6283588-washington-transgender-athlete-ruling/"
-    },
-    {
-      "id": "news-1po6w4h",
-      "kind": "news",
-      "date": "2026-12-15",
-      "isoDate": "2026-12-15T23:56:36.000Z",
-      "description": "Trump completes first step of rollback of Biden-era cross-state smog pollution regs (The Hill, 2026-12-15. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/policy/energy-environment/6283587-trump-epa-biden-smog-pollution-regs/"
-    },
-    {
-      "id": "news-1p7epmt",
-      "kind": "news",
-      "date": "2026-12-15",
-      "isoDate": "2026-12-15T23:52:51.000Z",
-      "description": "Victims’ families, pilots call for quick vote on air safety bill (Politico, 2026-12-15. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Politico",
-      "axis": "Other",
-      "tags": [
-        "Politico",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Politico",
-      "source": "Politico",
-      "sourceUrl": "https://www.politico.com/live-updates/2026/12/15/congress/rotor-stand-alone-house-groups-01213030"
-    },
-    {
-      "id": "news-ep8v67",
-      "kind": "news",
-      "date": "2026-12-15",
-      "isoDate": "2026-12-15T23:50:58.000Z",
-      "description": "Mike Johnson’s fitting farewell: 1 more chaotic day on the House floor (Politico, 2026-12-15. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Politico",
-      "axis": "Other",
-      "tags": [
-        "Politico",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Politico",
-      "source": "Politico",
-      "sourceUrl": "https://www.politico.com/news/2026/12/15/mike-johnson-house-farewell-chaos-01213268"
-    },
-    {
-      "id": "news-z3uwtf",
-      "kind": "news",
-      "date": "2026-12-15",
-      "isoDate": "2026-12-15T23:50:45.000Z",
-      "description": "What Trump's treatment of Russia at G20 signals to the world (PBS NewsHour, 2026-12-15. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "PBS NewsHour",
-      "axis": "Other",
-      "tags": [
-        "PBS NewsHour",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "PBS NewsHour",
-      "source": "PBS NewsHour",
-      "sourceUrl": "https://www.pbs.org/newshour/show/what-trumps-treatment-of-russia-at-g20-signals-to-the-world"
-    },
-    {
-      "id": "news-116vcx6",
-      "kind": "news",
-      "date": "2026-12-15",
-      "isoDate": "2026-12-15T23:44:17.000Z",
-      "description": "Trump says Putin wants to make a deal, Zelensky doesn&#8217;t (The Hill, 2026-12-15. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/homenews/administration/6283548-trump-putin-deal-zelensky/"
-    },
-    {
-      "id": "news-ykaipd",
-      "kind": "news",
-      "date": "2026-12-15",
-      "isoDate": "2026-12-15T23:33:09.000Z",
-      "description": "WATCH: Trump says he'll discuss AI 'guardrails' with Xi after G20 (PBS NewsHour, 2026-12-15. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "PBS NewsHour",
-      "axis": "Other",
-      "tags": [
-        "PBS NewsHour",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "PBS NewsHour",
-      "source": "PBS NewsHour",
-      "sourceUrl": "https://www.pbs.org/newshour/politics/watch-trump-says-hell-discuss-ai-guardrails-with-xi-after-g20"
-    },
-    {
-      "id": "news-dez80m",
-      "kind": "news",
-      "date": "2026-12-15",
-      "isoDate": "2026-12-15T23:28:09.000Z",
-      "description": "Live updates: Trump wraps G20 with press conference; House pulls FISA vote, advances college sports bill, tanks NDAA (The Hill, 2026-12-15. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/homenews/administration/6280536-live-updates-trump-g20-house-senate/"
     }
   ]
 }
