@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "taiwan",
-  "collectedAt": "2026-12-19T00:17:08.758Z",
+  "collectedAt": "2026-12-19T01:46:15.783Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 9
+      "count": 2
     },
     {
       "id": "taipei-times",
@@ -19,16 +19,16 @@
     {
       "id": "gnews-strait",
       "url": "https://news.google.com/rss/search?q=Taiwan%20Strait%20China%20PLA&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-strait request failed with HTTP 503"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "gnews-defense",
       "url": "https://news.google.com/rss/search?q=Taiwan%20PLA%20military%20drills&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-defense request failed with HTTP 503"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "scmp-china",
@@ -41,7 +41,7 @@
       "id": "dw-asia",
       "url": "https://rss.dw.com/rdf/rss-en-asia",
       "status": "ok",
-      "count": 4,
+      "count": 5,
       "filtered": 11
     },
     {
@@ -54,23 +54,23 @@
     {
       "id": "gnews-arms",
       "url": "https://news.google.com/rss/search?q=Taiwan%20US%20arms%20sale&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-arms request failed with HTTP 503"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "gnews-kinmen",
       "url": "https://news.google.com/rss/search?q=Kinmen%20Matsu%20Taiwan%20coast%20guard&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-kinmen request failed with HTTP 503"
+      "status": "ok",
+      "count": 48,
+      "filtered": 0
     },
     {
       "id": "gnews-hankuang",
       "url": "https://news.google.com/rss/search?q=Taiwan%20Han%20Kuang%20military%20drills&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-hankuang request failed with HTTP 503"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "reliefweb",
@@ -80,8 +80,27 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 272,
+  "count": 274,
   "events": [
+    {
+      "id": "news-1ebyryy",
+      "kind": "news",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T00:08:00.000Z",
+      "description": "Trump calls Taiwan-made chips 'made in China' (DW, 2026-12-19. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "DW",
+      "axis": "Other",
+      "tags": [
+        "DW",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "DW",
+      "source": "DW",
+      "sourceUrl": "https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398?maca=en-rss-en-asia-5133-rdf"
+    },
     {
       "id": "news-15q8gz",
       "kind": "news",
@@ -166,6 +185,74 @@
         "goldstein": -2,
         "tone": -0.66,
         "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338782970",
+      "kind": "event",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T00:00:00.000Z",
+      "observedAt": "2026-12-19T00:45:00.000Z",
+      "description": "Coercion — Prosecutor → Unspecified near Taipei, T'ai-pei, Taiwan. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 25.0478,
+      "lng": 121.532,
+      "action": "Coercion (GDELT 173)",
+      "actor": "Prosecutor",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Taipei, T'ai-pei, Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.sandiegouniontribune.com/2026/12/18/foxconn-taiwan-probe-china-chips/",
+      "gdelt": {
+        "globalEventId": "1338782970",
+        "eventCode": "173",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -3.35,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338783315",
+      "kind": "event",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T00:00:00.000Z",
+      "observedAt": "2026-12-19T00:45:00.000Z",
+      "description": "Disapproval — Florida → China near Taipei, T'ai-pei, Taiwan. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 25.0478,
+      "lng": 121.532,
+      "action": "Disapproval (GDELT 110)",
+      "actor": "Florida",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Taipei, T'ai-pei, Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398",
+      "gdelt": {
+        "globalEventId": "1338783315",
+        "eventCode": "110",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": 0.44,
+        "mentions": 1,
         "sources": 1
       }
     },
@@ -324,6 +411,25 @@
       "locationStr": "Taipei Times",
       "source": "Taipei Times",
       "sourceUrl": "https://www.taipeitimes.com/News/front/archives/2026/12/19/2003869728"
+    },
+    {
+      "id": "news-6ke8lq",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T23:40:22.000Z",
+      "description": "US Congress bills fast-track Taiwan arms sales, tighten Chinese land buys - South China Morning Post (South China Morning Post, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "South China Morning Post",
+      "axis": "Other",
+      "tags": [
+        "South China Morning Post",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "South China Morning Post",
+      "source": "South China Morning Post",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxON0p1V1JzWDFwNlA5YVJoQ1JheG1zVk9GMXdVUlg0RGhJR0VmdE9YblozdzFGanJ0Z1ViaUx5bXAyVWNiVDBGdnlGYmdhbXp3Yk9aUHBuV1d1bE1wNldYSmlJbXMxbFYxdTFubDZValAtdThVb05ycUVvQmdGTlBlX2hGYVBQQTRVQXRLVW5wb0JkT0Zwa3lqWjBVWDBMdnFWMzdkb0J4SEJYelRMMjJvM1o1cjhxaHhxbXljLWxoQXFZM2llTTdFRlV6UFYyUy1Qb2NN0gHTAUFVX3lxTE93ekZkSnhoWFU0RUJtRDl5NkhaS1JTMUN3NDhiWnR3YlRqcklHUnRQdVl5VV9lTlhBWUhjT3pKMXN4cHhlVDhwQmEyVTRiQUZPOEt2STcxUkV6VmNlRW1aYjdLODdQcHhTVlI5elVrNFhuZmVSMzhaWUVSbHlPZnE3Wm1hcGtlazkxNmZ6ZmQ5eVJRUmNCaVo3NFYtcVA1RTBWenRZR29ENUhHNEE4d2xyZktnVjE1cENEV3lGVzFZSjNRSVk5TzlyLTNwRVhPQ21ndXM?oc=5"
     },
     {
       "id": "news-itcitq",
@@ -7568,44 +7674,6 @@
       "locationStr": "SCMP",
       "source": "SCMP",
       "sourceUrl": "https://www.scmp.com/news/china/diplomacy/article/3378238/ai-table-trump-and-xi-sit-down-private-dinner-g20-ends"
-    },
-    {
-      "id": "news-1j57p1s",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T01:30:07.000Z",
-      "description": "Trump tariffs merely rerouted US dependence on China (SCMP, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "SCMP",
-      "axis": "Other",
-      "tags": [
-        "SCMP",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "SCMP",
-      "source": "SCMP",
-      "sourceUrl": "https://www.scmp.com/opinion/asia-opinion/article/3377938/trump-tariffs-merely-rerouted-us-dependence-china"
-    },
-    {
-      "id": "news-vzajir",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T00:57:16.000Z",
-      "description": "North Korea’s Kim opens factory and shopping mall near Chinese border (Straits Times, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Straits Times",
-      "axis": "Other",
-      "tags": [
-        "Straits Times",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Straits Times",
-      "source": "Straits Times",
-      "sourceUrl": "https://www.straitstimes.com/asia/east-asia/north-koreas-kim-opens-factory-and-shopping-mall-near-chinese-border"
     }
   ]
 }

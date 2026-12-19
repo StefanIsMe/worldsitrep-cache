@@ -1,27 +1,27 @@
 {
   "schemaVersion": 1,
   "theatre": "france",
-  "collectedAt": "2026-12-19T00:17:08.758Z",
+  "collectedAt": "2026-12-19T01:46:15.783Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 33
+      "count": 3
     },
     {
       "id": "gnews-france-protests",
       "url": "https://news.google.com/rss/search?q=France%20student%20protests&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-france-protests request failed with HTTP 503"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "gnews-lycees",
       "url": "https://news.google.com/rss/search?q=France%20lyc%C3%A9es%20blockades&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-lycees request failed with HTTP 503"
+      "status": "ok",
+      "count": 39,
+      "filtered": 0
     },
     {
       "id": "france24-en",
@@ -52,7 +52,7 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 583,
+  "count": 586,
   "events": [
     {
       "id": "gdelt-1338776833",
@@ -259,6 +259,108 @@
       }
     },
     {
+      "id": "gdelt-1338780688",
+      "kind": "event",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T00:00:00.000Z",
+      "observedAt": "2026-12-19T00:30:00.000Z",
+      "description": "Threat — Unspecified → Authorities near Paris, France (general), France. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 48.8667,
+      "lng": 2.33333,
+      "action": "Threat (GDELT 130)",
+      "actor": "Unspecified",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Paris, France (general), France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.khaama.com/france-to-deploy-70000-police-officers-ahead-of-nationwide-protests/",
+      "gdelt": {
+        "globalEventId": "1338780688",
+        "eventCode": "130",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -4.56,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338781006",
+      "kind": "event",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T00:00:00.000Z",
+      "observedAt": "2026-12-19T00:30:00.000Z",
+      "description": "Protest — Intellectual → Unspecified near France. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 46,
+      "lng": 2,
+      "action": "Protest (GDELT 141)",
+      "actor": "Intellectual",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Protest"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.thehindu.com/news/national/tamil-nadu/ethical-responsibility-of-written-word-assumes-greater-significance-in-age-of-ai-and-competing-narratives-president-droupadi-murmu/article71831300.ece",
+      "gdelt": {
+        "globalEventId": "1338781006",
+        "eventCode": "141",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -6.5,
+        "tone": 2.46,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338781010",
+      "kind": "event",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T00:00:00.000Z",
+      "observedAt": "2026-12-19T00:30:00.000Z",
+      "description": "Protest — Intellectual → President near France. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 46,
+      "lng": 2,
+      "action": "Protest (GDELT 141)",
+      "actor": "Intellectual",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Protest"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.thehindu.com/news/national/tamil-nadu/ethical-responsibility-of-written-word-assumes-greater-significance-in-age-of-ai-and-competing-narratives-president-droupadi-murmu/article71831300.ece",
+      "gdelt": {
+        "globalEventId": "1338781010",
+        "eventCode": "141",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -6.5,
+        "tone": 2.46,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
       "id": "news-1bru618",
       "kind": "news",
       "date": "2026-12-18",
@@ -343,18 +445,18 @@
       "kind": "news",
       "date": "2026-12-18",
       "isoDate": "2026-12-18T10:38:04.000Z",
-      "description": "Video. Paris protesters hold mock funeral for France's university admissions system - Euronews (Euronews, 2026-12-18. Headline + link only.)",
+      "description": "Video. Paris protesters hold mock funeral for France's university admissions system - Euronews.com (Euronews.com, 2026-12-18. Headline + link only.)",
       "type": "other",
       "action": "News report",
-      "actor": "Euronews",
+      "actor": "Euronews.com",
       "axis": "Other",
       "tags": [
-        "Euronews",
+        "Euronews.com",
         "headline"
       ],
       "coordsTier": "unplaced",
-      "locationStr": "Euronews",
-      "source": "Euronews",
+      "locationStr": "Euronews.com",
+      "source": "Euronews.com",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaEpiVXBiSGFSRk45RXByMWsyQmNiQWxOSWdkT2hQaFVuVFMyMFVPeEYxNVN4eEthM3phRTB0Y0FDamE0NUh2d04zWWpKUmlqQm1ZV2pwTW40TS1VZUo3U0t5OVVWajNJbWx4RVhOOUNHY1N3a3RQTi1pYVp0TnpZQU9yeXVJYTRuMVlJcG82TXl1RFJWQWQ0Z0t6OWR1SjZOd1gzY25QMTc1Qko0UXJOY09fNXhTVUF1?oc=5"
     },
     {
