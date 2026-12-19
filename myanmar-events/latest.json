@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "myanmar",
-  "collectedAt": "2026-12-19T05:16:36.933Z",
+  "collectedAt": "2026-12-19T06:16:45.878Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -19,9 +19,9 @@
     {
       "id": "myanmar-now",
       "url": "https://myanmar-now.org/en/feed/",
-      "status": "ok",
-      "count": 10,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS myanmar-now request failed with HTTP 403"
     },
     {
       "id": "dvb",
@@ -66,8 +66,27 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 157,
+  "count": 155,
   "events": [
+    {
+      "id": "news-gv655e",
+      "kind": "news",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T04:12:00.000Z",
+      "description": "Thailand seeks China’s cooperation in probing five Myanmar mines - Nation Thailand (Nation Thailand, 2026-12-19. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Nation Thailand",
+      "axis": "Other",
+      "tags": [
+        "Nation Thailand",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Nation Thailand",
+      "source": "Nation Thailand",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFbkxUUHdNU3dqX1BqbzJHTkdRWmdzZ0VvYVpZbmYyTHYzMGg3THlBaU55WEI2WXBOTmxEcnQ5TE5mTUZ4NFdnVHRGZnJSdUZ3dk85cVI4cWFEY2ZTZEVHWWp3?oc=5"
+    },
     {
       "id": "news-zvznqr",
       "kind": "news",
@@ -3618,71 +3637,6 @@
       "lat": 20.15,
       "lng": 92.9,
       "coordsNote": "Headline gazetteer match: \"Sittwe\" (city); verify via source article."
-    },
-    {
-      "id": "news-11input",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T05:52:32.000Z",
-      "description": "US sanctions Laos-based internet provider supporting Myanmar scam compounds (Myanmar Now, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Myanmar Now",
-      "axis": "Other",
-      "tags": [
-        "Myanmar Now",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Myanmar Now",
-      "source": "Myanmar Now",
-      "sourceUrl": "https://myanmar-now.org/en/news/us-sanctions-laos-based-internet-provider-supporting-myanmar-scam-compounds/"
-    },
-    {
-      "id": "news-134j90i",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T05:51:59.000Z",
-      "description": "Jesuits and Buddhist monk rebuild homes in earthquake-hit Myanmar - Herald Malaysia Online (Herald Malaysia Online, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Herald Malaysia Online",
-      "axis": "Other",
-      "tags": [
-        "Herald Malaysia Online",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Myanmar",
-      "source": "Herald Malaysia Online",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdVJxMXVQT3lnVFFyUTFwNVFwYUJyTzlLRWxIaGtMeHRXVHRZM3pnRlNwdFlDLXdtOTR0cEpBblJCcTNBMlZGZEdYYU9peENFbDFYeG1sdGhIaTl2VWdlT0pQWERBa2R0WWQ3UW9Sc1JuWGw4YjNTWFVjNGpzUE4yRFVHaHR1cEdNbUs4aVVIaUZwenBPbFl5bGNWM05OQmlnZ09xQ21ScDFFZ3Flenc?oc=5",
-      "lat": 17.17505,
-      "lng": 95.99997,
-      "coordsNote": "OSM geocode: matched \"Myanmar\" → Myanmar; © OpenStreetMap contributors."
-    },
-    {
-      "id": "news-c4de3i",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T05:44:09.000Z",
-      "description": "Pro-regime armed groups meet in Karen State in bid to broker KNU ceasefire with military (DVB English, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "DVB English",
-      "axis": "Other",
-      "tags": [
-        "DVB English",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Karen State",
-      "source": "DVB English",
-      "sourceUrl": "https://english.dvb.no/pro-regime-karen-armed-groups-meet-in-karen-state-in-bid-to-broker-knu-ceasefire/",
-      "lat": 17.18631,
-      "lng": 97.74993,
-      "coordsNote": "OSM geocode: matched \"Karen State\" → Kayin State, Myanmar; © OpenStreetMap contributors."
     }
   ]
 }

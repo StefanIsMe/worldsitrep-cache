@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "houthis",
-  "collectedAt": "2026-12-19T05:16:36.933Z",
+  "collectedAt": "2026-12-19T06:16:45.878Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 2
+      "count": 6
     },
     {
       "id": "gcaptain",
@@ -40,9 +40,9 @@
     {
       "id": "splash247",
       "url": "https://splash247.com/feed/",
-      "status": "ok",
-      "count": 2,
-      "filtered": 8
+      "status": "failed",
+      "count": 0,
+      "error": "RSS splash247 request failed with HTTP 415"
     },
     {
       "id": "loadstar",
@@ -80,7 +80,7 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 314,
+  "count": 319,
   "events": [
     {
       "id": "news-bxae0h",
@@ -100,6 +100,25 @@
       "locationStr": "The Express Tribune",
       "source": "The Express Tribune",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUWxLM2kxRVc0d0hDWWhvaTBIMmhwNlllb0NWOG5DeXJaTlZKOW9GaGJzN0lyYkFWQ2tMdl81MzAxVG1FSXctSXRFMHJKYWtzOHl0VlUyWDJ2Z2JTWlc0Qkh0ZC1PMExxY2RSSWpFbXEtem5JUkRpSDhtYkVwN2ZLaFpnenhVclNWVVQ4UHZYQ25scUhtM3lTejB2UUVkZ2NBaFlRZ3RCeWxLXzA?oc=5"
+    },
+    {
+      "id": "news-10qthfl",
+      "kind": "news",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T03:57:28.000Z",
+      "description": "Middle East war: US tightens sanctions on Iran as Houthis target Saudi energy facilities - Gulf News (Gulf News, 2026-12-19. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Gulf News",
+      "axis": "Other",
+      "tags": [
+        "Gulf News",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Gulf News",
+      "source": "Gulf News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPc3pPR2R1bXRQWlljeHhubUNGUGRVU19DYXRSd0V0NFRNaFBaeTVPZ0xYaDJaV1Y0UWRFYzgxTTVOQzJkaFpfTVQyU0ZQZ1RtbEFBYTh5Q2lxLVdVWHJSQk9wbERsX1R4Z0dKVXdNREVzMzMxaTY5TVBGTUZpR0cxU0paYlBQQzVFVVVZV01zQlBEMC0wS1RlR1hyS3RpdWhPd3hreVU2RHBCNnozNUIzR3I4Q3JSTDF3QzFtVUctRlBkSkVSMlZSb0ZyWdIB3gFBVV95cUxNNVBMQjJPSVRGSF9VZWtuMVlpME0tUXdXTmpFZjVuNTBTZFFHOE5VSURIcGVqM0FFVXhyR1RhaUdUQlhzS1VWWGJXU2NFY19VMHluVmtqNEYtNklLVmRSaTB1N1FpSFdMM19JWFJXLUpTRjFxZlljYldWM0ZROHdINnUwUTl4YzBoRzhzQUZMaHdsbzhSZ1pnOXhPS3RlRnVsRFVQM1FqU3BOcnBVSDlLWFlFVHdnTTZyWk5Db2F5ZE9lb3ppd1phSnRXVlZGQ19Vdy1pR04wUW5FRDMzTVE?oc=5"
     },
     {
       "id": "news-1v5z9ii",
@@ -1231,6 +1250,142 @@
         "quadClass": 4,
         "goldstein": -9,
         "tone": -10.99,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338805424",
+      "kind": "event",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T00:00:00.000Z",
+      "observedAt": "2026-12-19T05:30:00.000Z",
+      "description": "Disapproval — Pakistani → Yemen near Yemen. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Disapproval (GDELT 110)",
+      "actor": "Pakistani",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://tribune.com.pk/story/2646300/reko-diq-probe-findings-to-be-shared-with-embassies",
+      "gdelt": {
+        "globalEventId": "1338805424",
+        "eventCode": "110",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -1.7,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338805426",
+      "kind": "event",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T00:00:00.000Z",
+      "observedAt": "2026-12-19T05:30:00.000Z",
+      "description": "Coercion — Pakistani → Yemen near Yemen. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Coercion (GDELT 173)",
+      "actor": "Pakistani",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://tribune.com.pk/story/2646300/reko-diq-probe-findings-to-be-shared-with-embassies",
+      "gdelt": {
+        "globalEventId": "1338805426",
+        "eventCode": "173",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -1.7,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338805427",
+      "kind": "event",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T00:00:00.000Z",
+      "observedAt": "2026-12-19T05:30:00.000Z",
+      "description": "Disapproval — Pakistani → Yemen near Yemen. Machine-coded by GDELT 2.1 (6 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Disapproval (GDELT 110)",
+      "actor": "Pakistani",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://tribune.com.pk/story/2646300/reko-diq-probe-findings-to-be-shared-with-embassies",
+      "gdelt": {
+        "globalEventId": "1338805427",
+        "eventCode": "110",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -1.7,
+        "mentions": 6,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338805429",
+      "kind": "event",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T00:00:00.000Z",
+      "observedAt": "2026-12-19T05:30:00.000Z",
+      "description": "Coercion — Pakistani → Yemen near Yemen. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Coercion (GDELT 173)",
+      "actor": "Pakistani",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://tribune.com.pk/story/2646300/reko-diq-probe-findings-to-be-shared-with-embassies",
+      "gdelt": {
+        "globalEventId": "1338805429",
+        "eventCode": "173",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -1.7,
         "mentions": 4,
         "sources": 1
       }
@@ -9022,6 +9177,29 @@
       "sourceUrl": "https://splash247.com/baltic-exchange-defeats-mercuria-in-landmark-tanker-index-battle/"
     },
     {
+      "id": "news-1eva93v",
+      "kind": "news",
+      "date": "2026-12-16",
+      "isoDate": "2026-12-16T08:24:50.000Z",
+      "description": "Saudi Arabia intercepts cruise missile launched by Yemen's Houthis towards Riyadh - The Business Standard (The Business Standard, 2026-12-16. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Business Standard",
+      "axis": "Other",
+      "tags": [
+        "The Business Standard",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Riyadh",
+      "source": "The Business Standard",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdHFTMm0xTURNWHhIa2YtVXlrQW9MQ1EzYU8tZERydEtHM1lEbFotZi0zck9fdEE1UnpZVzZiSFdibXhNeXRsR3U0UFVoQ1dNNkQ2cEhQTGxFY05mMDdTRlVXMWtSS0R6Unl1ck1yVllIelUtTy1VT2ZzQTEwQUgtMTBxaHd2OUtqVUNxQ1QxVTJIUDRkSmdpbHJ0VmQ0b24yc1BIV3NQS0ttcTYyWV83RFBXcTlaMlJCVHdVSXpqbw?oc=5",
+      "lat": 14.11962,
+      "lng": 46.93065,
+      "coordsNote": "OSM geocode: matched \"Riyadh\" → Ar Riyadh, Al Mahfad District, Abyan Governorate; © OpenStreetMap contributors."
+    },
+    {
       "id": "news-1f7vfq",
       "kind": "news",
       "date": "2026-12-16",
@@ -9062,25 +9240,6 @@
       "lat": 14.11962,
       "lng": 46.93065,
       "coordsNote": "OSM geocode: matched \"Riyadh\" → Ar Riyadh, Al Mahfad District, Abyan Governorate; © OpenStreetMap contributors."
-    },
-    {
-      "id": "news-1t64xp8",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T05:20:39.000Z",
-      "description": "Yemeni army says 313 Houthis 'neutralised' in 695 military operations - The Express Tribune (The Express Tribune, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Express Tribune",
-      "axis": "Other",
-      "tags": [
-        "The Express Tribune",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Express Tribune",
-      "source": "The Express Tribune",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOa0lRclhVaS1EZzR1M1FGZ1p6Ny1pNTRVYzNldm9PdGJ6VXh4VUVieFpnclJKUXd6aVJyWG5FeUFZeFJjblYxb3dHWVpBNmxDOXA3V0gyeDFHSW1iVGhLSzV4NU9mQ1pPQkJIRXg4aXljYktadkMxbVBfTXVxWmJjeHJic0RkMEpIRnhhYndkUmZIYVk3Vk4tWno3YUgybERXdG00Q2R5RdIBrwFBVV95cUxOeEpJSGhrZFM5aTA5LXZZVWF6ekk1eWJDeUtyQ2NoTWs3dlFJYlRxM3pycFFvajl2UXhUcUk1LW1GekNGX0ZZYWN3bTExZmN1MWtTU2ZiN1lyUk9ROEEzVWNEdEpHdUM3eTJ3aXpfMFdhUDFtQ1lYb2EzRmYtZlp6RVRkMEQ4bDBSbEVRZmVSRlBGVktIcnFFLVNCQnJ2ZEJJZTFzbFQ0ZkFWMkpxcmNR?oc=5"
     }
   ]
 }
