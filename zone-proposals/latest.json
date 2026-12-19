@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "theatreId": "ukraine",
-  "collectedAt": "2026-12-19T02:33:49.793Z",
+  "collectedAt": "2026-12-19T03:46:50.680Z",
   "windowDays": 7,
   "minEvents": 3,
   "source": "ukraine-events live wire (placed records only)",
-  "coarseGdeltDropped": 208,
-  "outsideTheatreDropped": 6,
+  "coarseGdeltDropped": 199,
+  "outsideTheatreDropped": 7,
   "proposals": [
     {
       "zoneId": "lib-kyiv",
@@ -15,14 +15,14 @@
         "lat": 50.6,
         "lng": 30.2
       },
-      "eventCount": 348,
+      "eventCount": 355,
       "kinds": {
-        "other": 248,
+        "other": 255,
         "combat": 89,
         "strike": 11
       },
       "tierCounts": {
-        "approximate": 348
+        "approximate": 355
       },
       "combatCount": 100,
       "newestIsoDate": "2026-12-19T00:00:00.000Z",
@@ -44,10 +44,10 @@
         }
       ],
       "centroid": {
-        "lat": 50.3723,
-        "lng": 29.9655
+        "lat": 50.3687,
+        "lng": 30.0145
       },
-      "radiusKm": 72
+      "radiusKm": 66.7
     },
     {
       "zoneId": "occ-luhansk",
@@ -132,20 +132,60 @@
       "radiusKm": 43.7
     },
     {
+      "zoneId": "occ-crimea",
+      "region": "Crimea",
+      "center": {
+        "lat": 45.3453,
+        "lng": 34.4997
+      },
+      "eventCount": 74,
+      "kinds": {
+        "other": 49,
+        "combat": 25
+      },
+      "tierCounts": {
+        "approximate": 74
+      },
+      "combatCount": 25,
+      "newestIsoDate": "2026-12-19T03:22:34.000Z",
+      "samples": [
+        {
+          "id": "news-1s2u6y6",
+          "isoDate": "2026-12-19T03:22:34.000Z",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZVdIa0pZYjV2bldOZHFGNmJnRGhqQlpGeHdIZmFhMHJPQVhyUjRKcHhLVlk4TVJfMFowdTZNVjU4ZllGWG03WjdLV2l6LXdtU0ZqaUwzTnR0Ul9FbWdHYTdMcTluY0FreXlFSkF6VUMwcHd3UGxLZEUyd1lYaVVxRkxTSXRqZkhvTjdDakIybXZsVUF3M3A0bnZDamJfaURXNjJ6Qg?oc=5"
+        },
+        {
+          "id": "gdelt-1338779413",
+          "isoDate": "2026-12-19T00:00:00.000Z",
+          "sourceUrl": "https://www.newsday.com/news/nation/russia-ukraine-war-crimea-kerch-bridge-v60323"
+        },
+        {
+          "id": "gdelt-1338779414",
+          "isoDate": "2026-12-19T00:00:00.000Z",
+          "sourceUrl": "https://www.newsday.com/news/nation/russia-ukraine-war-crimea-kerch-bridge-v60323"
+        }
+      ],
+      "centroid": {
+        "lat": 45.1667,
+        "lng": 34.327
+      },
+      "radiusKm": 30.3
+    },
+    {
       "zoneId": "occ-kharkiv",
       "region": "Kharkiv Oblast",
       "center": {
         "lat": 49.8,
         "lng": 37.6
       },
-      "eventCount": 76,
+      "eventCount": 73,
       "kinds": {
-        "other": 45,
+        "other": 42,
         "combat": 30,
         "strike": 1
       },
       "tierCounts": {
-        "approximate": 76
+        "approximate": 73
       },
       "combatCount": 31,
       "newestIsoDate": "2026-12-18T12:05:00.000Z",
@@ -167,50 +207,10 @@
         }
       ],
       "centroid": {
-        "lat": 49.9757,
-        "lng": 36.3595
+        "lat": 49.9755,
+        "lng": 36.3639
       },
-      "radiusKm": 20
-    },
-    {
-      "zoneId": "occ-crimea",
-      "region": "Crimea",
-      "center": {
-        "lat": 45.3453,
-        "lng": 34.4997
-      },
-      "eventCount": 73,
-      "kinds": {
-        "combat": 24,
-        "other": 49
-      },
-      "tierCounts": {
-        "approximate": 73
-      },
-      "combatCount": 24,
-      "newestIsoDate": "2026-12-19T00:00:00.000Z",
-      "samples": [
-        {
-          "id": "gdelt-1338779413",
-          "isoDate": "2026-12-19T00:00:00.000Z",
-          "sourceUrl": "https://www.newsday.com/news/nation/russia-ukraine-war-crimea-kerch-bridge-v60323"
-        },
-        {
-          "id": "gdelt-1338779414",
-          "isoDate": "2026-12-19T00:00:00.000Z",
-          "sourceUrl": "https://www.newsday.com/news/nation/russia-ukraine-war-crimea-kerch-bridge-v60323"
-        },
-        {
-          "id": "gdelt-1338783170",
-          "isoDate": "2026-12-19T00:00:00.000Z",
-          "sourceUrl": "https://www.theepochtimes.com/world/ukraine-attacks-crimean-bridge-say-russian-authorities-6138899"
-        }
-      ],
-      "centroid": {
-        "lat": 45.169,
-        "lng": 34.3315
-      },
-      "radiusKm": 30.2
+      "radiusKm": 20.7
     },
     {
       "zoneId": "occ-kherson",
@@ -219,18 +219,23 @@
         "lat": 46.6354,
         "lng": 32.6169
       },
-      "eventCount": 36,
+      "eventCount": 37,
       "kinds": {
+        "combat": 13,
         "other": 22,
-        "combat": 12,
         "strike": 2
       },
       "tierCounts": {
-        "approximate": 36
+        "approximate": 37
       },
-      "combatCount": 14,
-      "newestIsoDate": "2026-12-18T13:00:00.000Z",
+      "combatCount": 15,
+      "newestIsoDate": "2026-12-19T00:00:00.000Z",
       "samples": [
+        {
+          "id": "gdelt-1338793749",
+          "isoDate": "2026-12-19T00:00:00.000Z",
+          "sourceUrl": "https://hotair.com/john-s-2/2026/12/18/ukraine-hits-the-kerch-bridge-again-traffic-stopped-n3822068"
+        },
         {
           "id": "news-e2eu7l",
           "isoDate": "2026-12-18T13:00:00.000Z",
@@ -240,18 +245,13 @@
           "id": "news-c6s35x",
           "isoDate": "2026-12-18T10:41:06.000Z",
           "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNM3pZaU9jWURWVGVrS19XeHNqT2pRQ0lIaG40aFJwZllfMTYwUE5YZ1ZHdXREaTFzbk1rUERYdGNUYXdTUTFBTlg5WXNISWhtQVljM3FEMHVGdXdhNXJFQVVpSENGQjRCNGNvdHVGTTJtQldSTGdCV3VHTHZ4bS04ZzZUdy1Qb0hIdllISFZNdXUyVkRvOC1ZVzIyWm5tZFJzUlRrSmtLWHpNQlVpM1JLcU1XRmhiaWxQTVVQZkJ2X1RYb2ZMbWhFeQ?oc=5"
-        },
-        {
-          "id": "news-18hnzqi",
-          "isoDate": "2026-12-18T08:41:00.000Z",
-          "sourceUrl": "https://www.ukrinform.net/rubric-ato/4196608-russian-invaders-attack-mykolaiv-with-drones-leaving-residential-buildings-without-heating.html"
         }
       ],
       "centroid": {
-        "lat": 46.6427,
-        "lng": 32.4214
+        "lat": 46.6431,
+        "lng": 32.4267
       },
-      "radiusKm": 40.1
+      "radiusKm": 39.5
     },
     {
       "zoneId": "occ-donetsk",
