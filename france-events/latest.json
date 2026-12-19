@@ -1,26 +1,26 @@
 {
   "schemaVersion": 1,
   "theatre": "france",
-  "collectedAt": "2026-12-19T12:17:53.115Z",
+  "collectedAt": "2026-12-19T13:47:25.789Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 9
+      "count": 19
     },
     {
       "id": "gnews-france-protests",
       "url": "https://news.google.com/rss/search?q=France%20student%20protests&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-france-protests request failed with HTTP 429"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "gnews-lycees",
       "url": "https://news.google.com/rss/search?q=France%20lyc%C3%A9es%20blockades&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "count": 39,
+      "count": 38,
       "filtered": 0
     },
     {
@@ -52,8 +52,122 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 691,
+  "count": 716,
   "events": [
+    {
+      "id": "news-v7ob33",
+      "kind": "news",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T13:30:00.000Z",
+      "description": "France deploys police nationwide ahead of cost-of-living protests - Al Jazeera (Al Jazeera, 2026-12-19. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Al Jazeera",
+      "axis": "Other",
+      "tags": [
+        "Al Jazeera",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Al Jazeera",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONGg2YUF1YUhMLTZzWU1Zb05DdTdLZDU0NkJiYkl1NGxnbGVmcGxrb2R0V2FxaUpYelZMTG1jTTBtcFY2QmFoakFSbHpvNHRBcHZKckhxVlc4LUZtS29EYjNPMk1nRVZYQlhMNkpseVJjcVpkNkFMZnZYOF9iV1MyRWZ4RTZkeVRTMHd3REZTUzllY19sUzUyYTE1cVhVcUdhUVBFblh0WDAxNTTSAbABQVVfeXFMTWxsTndGU3o0enYwM0gyRGZyVmIwbURPR0FjMUktbXM1WTFrQzNRQk1LRzFTeDhnZTZKazhJOGl0TUlLdVNTUUxqMG15a2t2SkkxU251MGVUMmZ6RWJqa2wwZjhOVHBRYTBneFJRTVlhU2RESU9OTEMxTU02Vm9xNEVWaUlHV3NQakg0eHhrQUt6WFhjYTZnOXgwQ2lCaXRydGNTcHJ2N3I5eXZwT3BkaXk?oc=5"
+    },
+    {
+      "id": "news-1o07ld9",
+      "kind": "news",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T13:15:22.000Z",
+      "description": "France imposes restrictions, deploys 70,000 police ahead of more protests - The Globe and Mail (The Globe and Mail, 2026-12-19. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Globe and Mail",
+      "axis": "Other",
+      "tags": [
+        "The Globe and Mail",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Globe and Mail",
+      "source": "The Globe and Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUmxBU2tteHVzRTJRQ29mVUFMMTVWd2c1X0NhV0NZb3E1N3FqaGZCM2wwSEJOVlJoaU4ybXFzNmJpWWZoNlc5clVGYk9kSlNIMXV3ZXVUcm9jaEJTblBzOFdoZC1JTzhuVE1Yb01lTmt4ZTh1NkU4S3ZuMG5UbVVBT1ZvMU44bWFLcVNLMHRnY0FOSEFMQ3VrQmlLYw?oc=5"
+    },
+    {
+      "id": "news-wvy9ob",
+      "kind": "news",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T13:01:40.000Z",
+      "description": "France deploys 70,000 police and imposes restrictions ahead of cost of living protests - ABC News - Breaking News, Latest News and Videos (ABC News - Breaking News, Latest News and Videos, 2026-12-19. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "ABC News - Breaking News, Latest News and Videos",
+      "axis": "Other",
+      "tags": [
+        "ABC News - Breaking News, Latest News and Videos",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "ABC News - Breaking News, Latest News and Videos",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMnlBMUY2ZVF5S0JNZWRwNXpBQllXQkpyZmJIMTRlOXpVOHhQUzRNQWMtUlgtdHRnQUlKbXo1eC1tcHh4d0twY0JGdHVHWmZUQV84Tm8wMmlxWEpIYjI3NHpRNFFXTGx0blJnNGFfYkEyZ0RzT3Vvck9pU3JzUVBwSGNvZGNvQzYtMzd0VGJnX3VicVBpREppV2RQY0FnNGJ4ZFV6dXFIWi14Mm1FQnNVQmE1c9IBuAFBVV95cUxQQV91c2E5TG1OMVRsRjVkRXZMNlF1bVF3VWRHTEdUMDhuNFNqTUZGN1dzU1k1V0NRVFp4T1I2aUpsZVVsZVVLRHNRY1Jwc21lTWRlUFpvZGxETW5EUXVxemhSLW84NlRfS3ZLSUN4Umkxak1UbUVQS1FUVmZBb09FNjZ4VEF3TmE1WXR6RkRaSGpqcDg0ZmU4TFJDWThhUGY3ejZXMWVFdEJUWHhacjhQOVhFSFpsckY5?oc=5"
+    },
+    {
+      "id": "news-jlndwy",
+      "kind": "news",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T12:18:07.000Z",
+      "description": "With protests planned on the last shopping weekend before Christmas, France is deploying 70,000 officers - DW.com (DW.com, 2026-12-19. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "DW.com",
+      "axis": "Other",
+      "tags": [
+        "DW.com",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "DW.com",
+      "source": "DW.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6eU15aWN5VHI0MFFsWF9zN2JEV3R0cWRxRGt1MURhTGxGNkdOcDkzT20tX0J1TkJ0ME5GRzdlQThLb1ZEVUNGQl84bnNtUW11RlF4ZXoxb3lfT1Y2TG13bnRyM1NkeXlLUHNjNjZ30gFuQVVfeXFMTzVlcTNTRnVxQS1kRFpJQnBJMy0tZkJDa1N0LWFyUTEzQ0dYSGsxZmVtRXlmVzlYRFFBaHZsNFp2a2YyMmYyQi1nc0JjbTlITEhiTlA0WHlEeWJ4STlsZERhOXpGay1JZzdZYVE5UWc?oc=5"
+    },
+    {
+      "id": "news-1qh0ntb",
+      "kind": "news",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T11:57:02.000Z",
+      "description": "France mobilizes 70,000 police and gendarmes to confront protests and unrest - صوت الإمارات (صوت الإمارات, 2026-12-19. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "صوت الإمارات",
+      "axis": "Other",
+      "tags": [
+        "صوت الإمارات",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "صوت الإمارات",
+      "source": "صوت الإمارات",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcnBtVlctc2JaSkJyZnBxQXhQSlBOVDd4VElpcXpJOWdZOGkzNl9tWTNCOG1MSnhtZkppVlUxbzQ1R1FrTTJNcS1hTlA5WlkySmpTaUY4UXN0OEZUSnVQZUkyUVJwVzVBb0ROanB4SzctMmpBLW83akxJWWtlQjNLa0p1eUhwTHBwdWJwckt5MnY3TnpET1FhSlA0bUxuVUdGbzBqdlY1alREWFlCejFhOHJoak91VlV3RmdzNS0zUE9vbjFUVXlTNEZEVQ?oc=5"
+    },
+    {
+      "id": "news-4q7ydp",
+      "kind": "news",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T11:46:07.000Z",
+      "description": "France deploys 70,000 security personnel ahead of nationwide protests - Vanguard News (Vanguard News, 2026-12-19. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Vanguard News",
+      "axis": "Other",
+      "tags": [
+        "Vanguard News",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Vanguard News",
+      "source": "Vanguard News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRXoySWhlckRVdGVnUWEzV3RoRTBWTGNadEtWb2psS1RWLWFKa3FCSjY3X2h2MFRKYTk1TTNGeUxZNG5YbXhpMTEwQjU2T1dyY0EwOUVOaG9KdjlzSFF5YUR4Mkg4eEJCM201NF9VLTIwOERicDAtMzI2S2NMWHc1R094cEZmWDFOTF9TR0lYZktOeXBNbmVIVWluZTlmNmIzMkxTWXFfN3nSAa4BQVVfeXFMT053UldNNi05WkZJbXF2d05zOEtQVXd6Q0RKci1kWFFFVjBnQnZaNFduOThzRTdJcFE4XzFWWS1wUldwSEt1LWh1UUtCV0VVVGc0Zy1UQ1laU3RmaHdPaGEySGNMeVYtZHNsdGtDOE5pOEs0NEdSS1kyakc2bmlVRG44UlFzVjdYT2ZqTUVFU3V1Y19pTmtRaGtZMDNiSTd2U0xhVDVXQWJFZUxQTG93?oc=5"
+    },
     {
       "id": "news-ldkac3",
       "kind": "news",
@@ -72,6 +186,25 @@
       "locationStr": "France 24",
       "source": "France 24",
       "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWDd1ZUdHdktmX3FsNWpwN0VLUEdMaWFwYUZkSFRQdTkwdnJaaXVaNGcyMWdsb2U3LWg0WjJlOHhVUEMtVjFLak8xMDdtNDRaS3c2Q3MwTWlqZFJlNm1XMDVKMWZUQk41WkJkWW45Uk5pMzRhdlY3YXBibS1HOEZ4VWNNNHhnMUo2VWxUck9nQ1FoWHZOV0E?oc=5"
+    },
+    {
+      "id": "news-37qh7",
+      "kind": "news",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T09:47:34.000Z",
+      "description": "France faces a new day of protests amid Christmas shopping rush - France 24 (France 24, 2026-12-19. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "France 24",
+      "axis": "Other",
+      "tags": [
+        "France 24",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "France 24",
+      "source": "France 24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVXBEdzlucGtURUctUDVhdzltZTFkQTBGaTQ1YTEzdEs0Sm0tcW1ueWpTYUtock5XZDBnendKZDRsUnBzWDdpaTF3cTZERHEycEJ6UmdmRi1mNnAzS3dGVGZteVJ2aGxHSWNJZE9iVGg2R0JCUUhka0FGSmhZeHJtQ3gyWjRjOGJYS1RYMHhCODhoOWMzeVE?oc=5"
     },
     {
       "id": "news-hk9l8c",
@@ -154,7 +287,7 @@
       "kind": "news",
       "date": "2026-12-19",
       "isoDate": "2026-12-19T07:29:50.000Z",
-      "description": "Live: France deploys 70,000 police officers amid fears of repeat of October 17 unrest - France 24 (France 24, 2026-12-19. Headline + link only.)",
+      "description": "Live: New protests get under way across France amid fears of a repeat of October unrest - France 24 (France 24, 2026-12-19. Headline + link only.)",
       "type": "other",
       "action": "News report",
       "actor": "France 24",
@@ -3872,6 +4005,652 @@
         "tone": -2.1,
         "mentions": 5,
         "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338840491",
+      "kind": "event",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T00:00:00.000Z",
+      "observedAt": "2026-12-19T12:45:00.000Z",
+      "description": "Coercion — France → Unspecified near Paris, France (general), France. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 48.8667,
+      "lng": 2.33333,
+      "action": "Coercion (GDELT 174)",
+      "actor": "France",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Paris, France (general), France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.echolive.ie/corknews/arid-41952466.html",
+      "gdelt": {
+        "globalEventId": "1338840491",
+        "eventCode": "174",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -2.28,
+        "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338840498",
+      "kind": "event",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T00:00:00.000Z",
+      "observedAt": "2026-12-19T12:45:00.000Z",
+      "description": "Coercion — French → Riviera near French Riviera, France (general), France. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 43.5599,
+      "lng": 7.13672,
+      "action": "Coercion (GDELT 172)",
+      "actor": "French",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "French Riviera, France (general), France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://lasvegassun.com/news/2026/dec/19/rise-to-celebrate-rebranded-strip-dispensary-satur/",
+      "gdelt": {
+        "globalEventId": "1338840498",
+        "eventCode": "172",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": 2.49,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338840502",
+      "kind": "event",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T00:00:00.000Z",
+      "observedAt": "2026-12-19T12:45:00.000Z",
+      "description": "Coercion — France → Morocco near French Riviera, France (general), France. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 43.5599,
+      "lng": 7.13672,
+      "action": "Coercion (GDELT 172)",
+      "actor": "France",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "French Riviera, France (general), France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://lasvegassun.com/news/2026/dec/19/rise-to-celebrate-rebranded-strip-dispensary-satur/",
+      "gdelt": {
+        "globalEventId": "1338840502",
+        "eventCode": "172",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": 2.49,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338840539",
+      "kind": "event",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T00:00:00.000Z",
+      "observedAt": "2026-12-19T12:45:00.000Z",
+      "description": "Force posture — Government → Unspecified near Paris, France (general), France. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 48.8667,
+      "lng": 2.33333,
+      "action": "Force posture (GDELT 153)",
+      "actor": "Government",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Force posture"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Paris, France (general), France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.thenews.com.pk/latest/1428285-frances-christmas-shopping-season-faces-a-new-security-challenge",
+      "gdelt": {
+        "globalEventId": "1338840539",
+        "eventCode": "153",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -7.2,
+        "tone": -10.73,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338840546",
+      "kind": "event",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T00:00:00.000Z",
+      "observedAt": "2026-12-19T12:45:00.000Z",
+      "description": "Force posture — Government → Security forces near Paris, France (general), France. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 48.8667,
+      "lng": 2.33333,
+      "action": "Force posture (GDELT 153)",
+      "actor": "Government",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Force posture"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Paris, France (general), France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.thenews.com.pk/latest/1428285-frances-christmas-shopping-season-faces-a-new-security-challenge",
+      "gdelt": {
+        "globalEventId": "1338840546",
+        "eventCode": "153",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -7.2,
+        "tone": -10.73,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338841498",
+      "kind": "event",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T00:00:00.000Z",
+      "observedAt": "2026-12-19T13:00:00.000Z",
+      "description": "Disapproval — Companies → French near Paris, France (general), France. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 48.8667,
+      "lng": 2.33333,
+      "action": "Disapproval (GDELT 114)",
+      "actor": "Companies",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Paris, France (general), France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.aol.co.uk/articles/historic-paris-department-store-bhv-121748000.html",
+      "gdelt": {
+        "globalEventId": "1338841498",
+        "eventCode": "114",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -4.56,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338841655",
+      "kind": "event",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T00:00:00.000Z",
+      "observedAt": "2026-12-19T13:00:00.000Z",
+      "description": "Rejection — French → Unspecified near Paris, France (general), France. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 48.8667,
+      "lng": 2.33333,
+      "action": "Rejection (GDELT 128)",
+      "actor": "French",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Rejection"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Paris, France (general), France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.aol.co.uk/articles/historic-paris-department-store-bhv-121748000.html",
+      "gdelt": {
+        "globalEventId": "1338841655",
+        "eventCode": "128",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -5,
+        "tone": -4.56,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338841656",
+      "kind": "event",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T00:00:00.000Z",
+      "observedAt": "2026-12-19T13:00:00.000Z",
+      "description": "Force posture — France → Unspecified near Paris, France (general), France. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 48.8667,
+      "lng": 2.33333,
+      "action": "Force posture (GDELT 153)",
+      "actor": "France",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Force posture"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Paris, France (general), France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.wsls.com/news/world/2026/12/19/france-deploys-70000-police-and-imposes-restrictions-ahead-of-cost-of-living-protests/",
+      "gdelt": {
+        "globalEventId": "1338841656",
+        "eventCode": "153",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -7.2,
+        "tone": -7.94,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338841660",
+      "kind": "event",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T00:00:00.000Z",
+      "observedAt": "2026-12-19T13:00:00.000Z",
+      "description": "Demand — France → Media near France. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 46,
+      "lng": 2,
+      "action": "Demand (GDELT 100)",
+      "actor": "France",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Demand"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.newvision.co.ug/category/science/france-wants-to-enforce-social-media-ban-for-NV_246044_122026",
+      "gdelt": {
+        "globalEventId": "1338841660",
+        "eventCode": "100",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -5,
+        "tone": -3.45,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338841661",
+      "kind": "event",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T00:00:00.000Z",
+      "observedAt": "2026-12-19T13:00:00.000Z",
+      "description": "Coercion — France → Media near France. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 46,
+      "lng": 2,
+      "action": "Coercion (GDELT 172)",
+      "actor": "France",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.newvision.co.ug/category/science/france-wants-to-enforce-social-media-ban-for-NV_246044_122026",
+      "gdelt": {
+        "globalEventId": "1338841661",
+        "eventCode": "172",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -3.45,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338841663",
+      "kind": "event",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T00:00:00.000Z",
+      "observedAt": "2026-12-19T13:00:00.000Z",
+      "description": "Fight — France → France near France. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 46,
+      "lng": 2,
+      "action": "Fight (GDELT 190)",
+      "actor": "France",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.newvision.co.ug/category/science/france-wants-to-enforce-social-media-ban-for-NV_246044_122026",
+      "gdelt": {
+        "globalEventId": "1338841663",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -3.45,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338841723",
+      "kind": "event",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T00:00:00.000Z",
+      "observedAt": "2026-12-19T13:00:00.000Z",
+      "description": "Protest — Interior Minist → Unspecified near Paris, France (general), France. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 48.8667,
+      "lng": 2.33333,
+      "action": "Protest (GDELT 145)",
+      "actor": "Interior Minist",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Protest"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Paris, France (general), France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.wsls.com/news/world/2026/12/19/france-deploys-70000-police-and-imposes-restrictions-ahead-of-cost-of-living-protests/",
+      "gdelt": {
+        "globalEventId": "1338841723",
+        "eventCode": "145",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -7.5,
+        "tone": -7.94,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338841829",
+      "kind": "event",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T00:00:00.000Z",
+      "observedAt": "2026-12-19T13:00:00.000Z",
+      "description": "Protest — Employee → Unspecified near Paris, France (general), France. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 48.8667,
+      "lng": 2.33333,
+      "action": "Protest (GDELT 141)",
+      "actor": "Employee",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Protest"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Paris, France (general), France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.aol.co.uk/articles/historic-paris-department-store-bhv-121748000.html",
+      "gdelt": {
+        "globalEventId": "1338841829",
+        "eventCode": "141",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -6.5,
+        "tone": -4.56,
+        "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338841917",
+      "kind": "event",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T00:00:00.000Z",
+      "observedAt": "2026-12-19T13:00:00.000Z",
+      "description": "Rejection — Activist → Unspecified near Paris, France (general), France. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 48.8667,
+      "lng": 2.33333,
+      "action": "Rejection (GDELT 120)",
+      "actor": "Activist",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Rejection"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Paris, France (general), France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.wsls.com/news/world/2026/12/19/france-deploys-70000-police-and-imposes-restrictions-ahead-of-cost-of-living-protests/",
+      "gdelt": {
+        "globalEventId": "1338841917",
+        "eventCode": "120",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4,
+        "tone": -7.94,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338844155",
+      "kind": "event",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T00:00:00.000Z",
+      "observedAt": "2026-12-19T13:30:00.000Z",
+      "description": "Fight — Unspecified → France near Molsheim, Alsace, France. Machine-coded by GDELT 2.1 (6 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 48.5415,
+      "lng": 7.4923,
+      "action": "Fight (GDELT 190)",
+      "actor": "Unspecified",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Molsheim, Alsace, France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.kyivpost.com/post/93460",
+      "gdelt": {
+        "globalEventId": "1338844155",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -6.05,
+        "mentions": 6,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338844332",
+      "kind": "event",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T00:00:00.000Z",
+      "observedAt": "2026-12-19T13:30:00.000Z",
+      "description": "Force posture — Security forces → Authorities near Paris, France (general), France. Machine-coded by GDELT 2.1 (24 mentions, 8 sources); open the source article for details.",
+      "type": "other",
+      "lat": 48.8667,
+      "lng": 2.33333,
+      "action": "Force posture (GDELT 153)",
+      "actor": "Security forces",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Force posture"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Paris, France (general), France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.hertsad.co.uk/news/national/26832384.france-deploys-70-000-police-officers-ahead-protests-cost-living/",
+      "gdelt": {
+        "globalEventId": "1338844332",
+        "eventCode": "153",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -7.2,
+        "tone": -7.66,
+        "mentions": 24,
+        "sources": 8
+      }
+    },
+    {
+      "id": "gdelt-1338844393",
+      "kind": "event",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T00:00:00.000Z",
+      "observedAt": "2026-12-19T13:30:00.000Z",
+      "description": "Protest — France → Security forces near Paris, France (general), France. Machine-coded by GDELT 2.1 (40 mentions, 8 sources); open the source article for details.",
+      "type": "other",
+      "lat": 48.8667,
+      "lng": 2.33333,
+      "action": "Protest (GDELT 141)",
+      "actor": "France",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Protest"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Paris, France (general), France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.hertsad.co.uk/news/national/26832384.france-deploys-70-000-police-officers-ahead-protests-cost-living/",
+      "gdelt": {
+        "globalEventId": "1338844393",
+        "eventCode": "141",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -6.5,
+        "tone": -7.66,
+        "mentions": 40,
+        "sources": 8
+      }
+    },
+    {
+      "id": "gdelt-1338844394",
+      "kind": "event",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T00:00:00.000Z",
+      "observedAt": "2026-12-19T13:30:00.000Z",
+      "description": "Assault — France → French near Molsheim, Alsace, France. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "strike",
+      "lat": 48.5415,
+      "lng": 7.4923,
+      "action": "Assault (GDELT 182)",
+      "actor": "France",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Assault"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Molsheim, Alsace, France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://english.news.cn/europe/20261219/19ed2af2fdff4f4b84ad513a2568f360/c.html",
+      "gdelt": {
+        "globalEventId": "1338844394",
+        "eventCode": "182",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -9.5,
+        "tone": -3.14,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338844458",
+      "kind": "event",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T00:00:00.000Z",
+      "observedAt": "2026-12-19T13:30:00.000Z",
+      "description": "Protest — Interior Minist → France near Paris, France (general), France. Machine-coded by GDELT 2.1 (8 mentions, 8 sources); open the source article for details.",
+      "type": "other",
+      "lat": 48.8667,
+      "lng": 2.33333,
+      "action": "Protest (GDELT 145)",
+      "actor": "Interior Minist",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Protest"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Paris, France (general), France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.hertsad.co.uk/news/national/26832384.france-deploys-70-000-police-officers-ahead-protests-cost-living/",
+      "gdelt": {
+        "globalEventId": "1338844458",
+        "eventCode": "145",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -7.5,
+        "tone": -7.66,
+        "mentions": 8,
+        "sources": 8
       }
     },
     {
@@ -23307,25 +24086,6 @@
       "locationStr": "Northeastern Global News",
       "source": "Northeastern Global News",
       "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWEJvbmZXbDBzWUh3SXR2eTV2QUVQNzBOLWdHci1YT1F5d0lFQzhkVG5HYTc3WG9Lb09MUkZyaG1KdU9xbmstSHRQVVhSUXdrTEFoX0JIeFk0U1oyOWlwUWdoQlJ3YUFtTVZjcnlkTTVjck9SUHpaRDM2U2ExYVhBajY4bzJGUQ?oc=5"
-    },
-    {
-      "id": "news-z0jyhv",
-      "kind": "news",
-      "date": "2026-12-16",
-      "isoDate": "2026-12-16T13:16:23.000Z",
-      "description": "CGT union weighs up whether to mobilise, as Paris prepares for Saturday protests - RFI (RFI, 2026-12-16. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "RFI",
-      "axis": "Other",
-      "tags": [
-        "RFI",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "RFI",
-      "source": "RFI",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWUZTVWF4ZEZNUEdTZ09KbTh6SDd3VWhQQzhsbzFwOHEwN3F5Zk9YaHdCREUtWGpTV3BDa0laN08xYjNtdXRiaFVnVEpHQjJTaVhTb2R2S3FLVUxtazRHQjUtZG1BYmhBaUYwUVJjd0ZudVNZazBUTWJ5dTRCLUxNdDh5WUl3RzVaUDMyX3A4TkxBMC1xZDJlR1M4UEs0eDdHMnFiYzUxQ3FfWDllLW1DaWE2NC1FZEFY?oc=5"
     }
   ]
 }
