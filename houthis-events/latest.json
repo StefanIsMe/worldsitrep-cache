@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "houthis",
-  "collectedAt": "2026-12-20T09:49:21.406Z",
+  "collectedAt": "2026-12-20T10:49:38.384Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 21
+      "count": 10
     },
     {
       "id": "gcaptain",
@@ -40,9 +40,9 @@
     {
       "id": "splash247",
       "url": "https://splash247.com/feed/",
-      "status": "ok",
-      "count": 2,
-      "filtered": 8
+      "status": "failed",
+      "count": 0,
+      "error": "RSS splash247 request failed with HTTP 415"
     },
     {
       "id": "loadstar",
@@ -55,8 +55,8 @@
       "id": "france24-me",
       "url": "https://www.france24.com/en/middle-east/rss",
       "status": "ok",
-      "count": 6,
-      "filtered": 24
+      "count": 4,
+      "filtered": 26
     },
     {
       "id": "gnews-hodeidah",
@@ -80,13 +80,55 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 352,
+  "count": 361,
   "events": [
+    {
+      "id": "news-nscagr",
+      "kind": "news",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T10:26:57.000Z",
+      "description": "Houthi drone strikes Saudi gas facility in Jeddah as Red Sea tensions escalate - Türkiye Today (Türkiye Today, 2026-12-20. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Türkiye Today",
+      "axis": "Other",
+      "tags": [
+        "Türkiye Today",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Red Sea",
+      "source": "Türkiye Today",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMlh4d0kxbmItdlp6cXNkZk1aSUJfclUxOTNpU2ZpRldac1hfZDVUaWFYVVNMUzVOVFhreV9zNUswMDdHQ0FLVFRuWkdFdnphclo0bkxZVzJzVDZEM196NmNFYnRjeHNvNEdYNERWLThKTDJBel9mMldjT18tRV9XZktlNmxsdzFXQzRSVlJtRno2MHkyTTlBMnJ1X0J4c1NSa2d1aHB0VnY4VXdtZWxMQ3ZtZW4ydllqMnMzTkhVcw?oc=5",
+      "lat": 15.5,
+      "lng": 41.5,
+      "coordsNote": "Headline gazetteer match: \"Red Sea\" (region); verify via source article."
+    },
+    {
+      "id": "news-3dzi0d",
+      "kind": "news",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T10:21:45.000Z",
+      "description": "Saudi-Led Coalition Says Houthi Drone Hit Jeddah Gas Facility: 5 outlets compared - NewsCord (NewsCord, 2026-12-20. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "NewsCord",
+      "axis": "Other",
+      "tags": [
+        "NewsCord",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "NewsCord",
+      "source": "NewsCord",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQVlUVTZhLVprb2E1Q3RhYUU1NzRUZFNKaDlZOVBrU3VlTkVZUWxYN2VJbjVqaTVzRk1TSkhXMlNSNHJoSkItS0Z0VjV3YndQYzVHZFZfM2tfSVMzbGw1ZG55VlVxTDhpa1licEdET25nWXJTY3dCeXlIVWhHOUw5eUd1dEFjYTF2TktlcG5uYUJ6el9ua3ZhODR6c2wwWHNkSWw5dmZ5aE5tcUkwWGs0TEF3Z3JraTh6TmZJVE1VT0owSzI4NXcyNG16ZFJzQ3h3?oc=5"
+    },
     {
       "id": "news-xaddfj",
       "kind": "news",
       "date": "2026-12-20",
-      "isoDate": "2026-12-20T09:33:45.000Z",
+      "isoDate": "2026-12-20T09:41:47.000Z",
       "description": "Saudi-led coalition says Houthi drone hits Jeddah gas facility - Al Jazeera (Al Jazeera, 2026-12-20. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -1829,6 +1871,346 @@
       }
     },
     {
+      "id": "gdelt-1338927801",
+      "kind": "event",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T00:00:00.000Z",
+      "observedAt": "2026-12-20T10:15:00.000Z",
+      "description": "Threat — Unspecified → Saudi Arabia near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Threat (GDELT 130)",
+      "actor": "Unspecified",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.euronews.com/2026/12/20/saudi-strikes-kill-10-in-sanaa-yemens-houthis-say",
+      "gdelt": {
+        "globalEventId": "1338927801",
+        "eventCode": "130",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -4.53,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338927808",
+      "kind": "event",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T00:00:00.000Z",
+      "observedAt": "2026-12-20T10:15:00.000Z",
+      "description": "Fight — Unspecified → Yemen near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (7 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Fight (GDELT 190)",
+      "actor": "Unspecified",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://theindianawaaz.com/houthis-threaten-to-target-saudi-ports-after-strikes-on-yemens-ras-isa-port/",
+      "gdelt": {
+        "globalEventId": "1338927808",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -6.61,
+        "mentions": 7,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338928006",
+      "kind": "event",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T00:00:00.000Z",
+      "observedAt": "2026-12-20T10:15:00.000Z",
+      "description": "Fight — Authorities → Unspecified near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Fight (GDELT 190)",
+      "actor": "Authorities",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.euronews.com/2026/12/20/saudi-strikes-kill-10-in-sanaa-yemens-houthis-say",
+      "gdelt": {
+        "globalEventId": "1338928006",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -4.53,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338928046",
+      "kind": "event",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T00:00:00.000Z",
+      "observedAt": "2026-12-20T10:15:00.000Z",
+      "description": "Disapproval — Authorities → Saudi Arabia near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "Authorities",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.euronews.com/2026/12/20/saudi-strikes-kill-10-in-sanaa-yemens-houthis-say",
+      "gdelt": {
+        "globalEventId": "1338928046",
+        "eventCode": "112",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -4.53,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338928284",
+      "kind": "event",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T00:00:00.000Z",
+      "observedAt": "2026-12-20T10:15:00.000Z",
+      "description": "Fight — Saudi Arabia → Jeddah near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Fight (GDELT 190)",
+      "actor": "Saudi Arabia",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://theindianawaaz.com/houthis-threaten-to-target-saudi-ports-after-strikes-on-yemens-ras-isa-port/",
+      "gdelt": {
+        "globalEventId": "1338928284",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -6.61,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338928288",
+      "kind": "event",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T00:00:00.000Z",
+      "observedAt": "2026-12-20T10:15:00.000Z",
+      "description": "Fight — Saudi Arabia → Jeddah near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (6 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Fight (GDELT 190)",
+      "actor": "Saudi Arabia",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://theindianawaaz.com/houthis-threaten-to-target-saudi-ports-after-strikes-on-yemens-ras-isa-port/",
+      "gdelt": {
+        "globalEventId": "1338928288",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -6.61,
+        "mentions": 6,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338928375",
+      "kind": "event",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T00:00:00.000Z",
+      "observedAt": "2026-12-20T10:15:00.000Z",
+      "description": "Fight — Yemen → Producer near Yemen. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Fight (GDELT 192)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://bdnews24.com/world/middle-east/1u26ynglsj",
+      "gdelt": {
+        "globalEventId": "1338928375",
+        "eventCode": "192",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -9.5,
+        "tone": -5.18,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338928379",
+      "kind": "event",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T00:00:00.000Z",
+      "observedAt": "2026-12-20T10:15:00.000Z",
+      "description": "Fight — Yemen → Unspecified near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (7 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Fight (GDELT 190)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://theindianawaaz.com/houthis-threaten-to-target-saudi-ports-after-strikes-on-yemens-ras-isa-port/",
+      "gdelt": {
+        "globalEventId": "1338928379",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -6.61,
+        "mentions": 7,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338929209",
+      "kind": "event",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T00:00:00.000Z",
+      "observedAt": "2026-12-20T10:30:00.000Z",
+      "description": "Fight — Yemen → Population near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Fight (GDELT 192)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.aljazeera.com/features/2026/12/20/war-and-poverty-put-pregnant-womens-lives-at-risk-in-yemen",
+      "gdelt": {
+        "globalEventId": "1338929209",
+        "eventCode": "192",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -9.5,
+        "tone": -6.15,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338930060",
+      "kind": "event",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T00:00:00.000Z",
+      "observedAt": "2026-12-20T10:45:00.000Z",
+      "description": "Disapproval — Company → Jeddah near Yemen. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Disapproval (GDELT 111)",
+      "actor": "Company",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://english.news.cn/20261220/a0cc5d3ee6d549eb894d0e52ec4e5a3e/c.html",
+      "gdelt": {
+        "globalEventId": "1338930060",
+        "eventCode": "111",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -7.39,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
       "id": "news-1lsfelv",
       "kind": "news",
       "date": "2026-12-19",
@@ -2721,18 +3103,18 @@
       "kind": "news",
       "date": "2026-12-19",
       "isoDate": "2026-12-19T10:00:12.000Z",
-      "description": "Houthis Get Weapon Parts Via Djibouti on US Military’s Doorstep - Bloomberg.com (Bloomberg.com, 2026-12-19. Headline + link only.)",
+      "description": "Houthis Get Weapon Parts Via Djibouti on US Military’s Doorstep - Bloomberg (Bloomberg, 2026-12-19. Headline + link only.)",
       "type": "other",
       "action": "News report",
-      "actor": "Bloomberg.com",
+      "actor": "Bloomberg",
       "axis": "Other",
       "tags": [
-        "Bloomberg.com",
+        "Bloomberg",
         "headline"
       ],
       "coordsTier": "unplaced",
-      "locationStr": "Bloomberg.com",
-      "source": "Bloomberg.com",
+      "locationStr": "Bloomberg",
+      "source": "Bloomberg",
       "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLWM5Y0xUYWVzZFAwbnpjYXAwUHJSMXcwZWx0Z21MOG9FUnZxUVdVOEJCbnRqcjNCYm9PYk5UcGJxMHJwZkNNS3N4ZG9ydDFHQlNTT2FPVl96Nml3eGxwS1Myb3VTQUhKcERla19UT2RuUEZjQXpkZEVxSkhLOEJoVW8zRWV1VmxkdXBWSkhSRGtqR3FzMVIwUzhNY1UwSEg5RGRrRHVFdGR5ZXR3WUN0eGdHMzk?oc=5"
     },
     {
@@ -9882,19 +10264,19 @@
       "kind": "news",
       "date": "2026-12-17",
       "isoDate": "2026-12-17T12:36:24.000Z",
-      "description": "China and Houthis Traded Red Sea Safe Passage for Arms Parts - Bloomberg.com (Bloomberg.com, 2026-12-17. Headline + link only.)",
+      "description": "China and Houthis Traded Red Sea Safe Passage for Arms Parts - Bloomberg (Bloomberg, 2026-12-17. Headline + link only.)",
       "type": "other",
       "action": "News report",
-      "actor": "Bloomberg.com",
+      "actor": "Bloomberg",
       "axis": "Other",
       "tags": [
-        "Bloomberg.com",
+        "Bloomberg",
         "headline",
         "headline-geocoded"
       ],
       "coordsTier": "approximate",
       "locationStr": "Red Sea",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQXzVZMHU4Ni1LUlZacHlBczV1ck1KblA2aDhiUTdyWHhKamNLUHgtMWY5VlVKZ0lWNS1mOUZPZVk4dUR0d3ZVYVg0OUZFcHJkdWlVbEFHWDBCenE3OEtWLU94SnRldDlkUUVaTWU1MmRWeGRERlhPam5NYmFwR1BaaUZvSW5Rd3prOXJrVWN5OXcxNWkyZ3hGM3hLM2hqbUZ2MTFJY2F5X2V4NS0xazNVNg?oc=5",
       "lat": 15.5,
       "lng": 41.5,
@@ -10002,63 +10384,6 @@
       "lat": 13,
       "lng": 47.5,
       "coordsNote": "Headline gazetteer match: \"Gulf of Aden\" (region); verify via source article."
-    },
-    {
-      "id": "news-167uvzz",
-      "kind": "news",
-      "date": "2026-12-17",
-      "isoDate": "2026-12-17T10:46:22.000Z",
-      "description": "Saudi Arabia intercepts 2 ballistic missiles fired by Houthi rebels, and other Mideast news - FOX 2 (FOX 2, 2026-12-17. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "FOX 2",
-      "axis": "Other",
-      "tags": [
-        "FOX 2",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "FOX 2",
-      "source": "FOX 2",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdFhITnBuSTFZNTg2S2FSQ1F2RmhEQzU2Rk9acE5rTWlEYmhDS25ZLWo1VUxhRkREZjFrc244cDJ1QnRKQm9lRmxwYUhvR09WQ2ROYl94VGZVVzFGRDlURDdBT3N3ZWpjeEpJclhJSzFBTzZ1eVEtODhfQ0R5OFlqX0g1SGVaMG9KeG5MMTBMUHZ2bmdOS3Vkb0RPSHZPOHNnS2xNa1FtVUM1WElFckd4M19oelNsSkZFLUViTEtMaTVqZnhlbHlOV2FqT1RNVDl4UmtJUHhMeV9pcUJBbEFRcS1OSEpWUTZ3LTVZ0gHwAUFVX3lxTE80N1NTQ3ItbUR5YU5GX2FjSU1Ob08tb2Qyel9INmNfR1FIMkx0U0xVU2xwMmRrVkxUNTQzWWg0WnltMFAtb2h0dXV2TWZmSUc3TFFQQlAzX1Z2NEhHNXdmbWxoSGR6ZWI3a1BXTnRPUXpCcEJocy1Kck5tTWI4N3FSTUxKQkxNOWFDS2loMEFha1ZCYy0tbmw2OVFrS2FsOWpjTWFLNUdrQS1sRkMzTVFWYzYxZ2xjTlhzdGhidW5ZdE9LR3JkNmdOZXpYLVRVS2FLS3VhVFhhcUdHYVY3amYyel9Fak1hRFBVdVlaOWNsRg?oc=5"
-    },
-    {
-      "id": "news-1minz9j",
-      "kind": "news",
-      "date": "2026-12-17",
-      "isoDate": "2026-12-17T10:46:22.000Z",
-      "description": "Israel advances approval for more settler homes in the West Bank, and other Mideast news - WGNO (WGNO, 2026-12-17. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "WGNO",
-      "axis": "Other",
-      "tags": [
-        "WGNO",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "WGNO",
-      "source": "WGNO",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQOE1URXozWVRDQTU0SS1ka09KX1hYOTVaLWp0Tk44X0dfSmJMbDZGRDhFX211aWVoRXliR2tCY0lXY3hsaElya1U1eUxLU3dkSlM1YWVoYXdfZE1iTENyLXdkdDh6ZU9FeGFBQUNBb3lER3NZbGppMzJiM0VDN3BUZmd2OVNacWVPLVB0aHhRUXAwdjVlVkJ6NVY4c2lJYXMzT29waHpmcXJFdGdRVlhxWXhhX0ZiVnFDWTk3WVVYOS1FakpoU3YzNzhoYWM2bi10RU5VMDdudm85d9IB3wFBVV95cUxOOFNKUnNSMm1GNUJiZUI4WGtTc0RTZ2tHaGNpN0F3SWNucFQyLWJnV2lmTHFFbEhDbEFEeFBCMk15dDdXbzI1QjhlTFcyRjRtdUwybGlTNTVhZ0VCajZpMTVBcC1UVHBpUDJaRWptWTBQeWUzZ0JXVW1XR09QZ0NwQ042Ujd0aG5lYk9ISDNGb19wa1BoUTlJMlhpLS1aWC1NZXdWSEIxYU5rZFQxWHBFQjB0eTRReC02UmtLLTQwanZQRE14cWlMejVtWE5zQnM4V2l6SjJtMmMxWjQ3aXpz?oc=5"
-    },
-    {
-      "id": "news-5fhc2x",
-      "kind": "news",
-      "date": "2026-12-17",
-      "isoDate": "2026-12-17T10:40:00.000Z",
-      "description": "Nordic American Tankers pockets more than $100m for 16-year-old suezmax (Splash247, 2026-12-17. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Splash247",
-      "axis": "Other",
-      "tags": [
-        "Splash247",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Splash247",
-      "source": "Splash247",
-      "sourceUrl": "https://splash247.com/nordic-american-tankers-pockets-more-than-100m-for-16-year-old-suezmax/"
     }
   ]
 }
