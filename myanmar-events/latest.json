@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "myanmar",
-  "collectedAt": "2026-12-20T21:20:28.843Z",
+  "collectedAt": "2026-12-20T21:58:13.355Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -47,16 +47,16 @@
     {
       "id": "gnews-war",
       "url": "https://news.google.com/rss/search?q=Myanmar%20civil%20war&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-war request failed with HTTP 429"
     },
     {
       "id": "gnews-rakhine",
       "url": "https://news.google.com/rss/search?q=Rakhine%20Arakan%20Army&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-rakhine request failed with HTTP 429"
     },
     {
       "id": "reliefweb",
@@ -66,7 +66,7 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 100,
+  "count": 101,
   "events": [
     {
       "id": "news-162axcd",
@@ -105,6 +105,25 @@
       "locationStr": "The Straits Times",
       "source": "The Straits Times",
       "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYW04ejl3LUpfaE9VWmp6Qjg5QlNHRlJiYkJNUVd5NGFSTG9kMS1fQnVzYVJlRGVITG9yazZZVWpidnN4WFRJWWcyZ3pMUHUtZ2lTUGNvWjY0OXhwNUFCTUdLSW44NTFVMkhqQVJmTFZDT1UyZjNlMjM2bk1aU0xWQVRKaS1KdGxPRGpTQnFoTnI5RWJvTEM5MXVkV0xfcmpBWG5UMXpWelduNHBoa0xhUEtGSzhudw?oc=5"
+    },
+    {
+      "id": "news-3ywtcm",
+      "kind": "news",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T20:12:48.000Z",
+      "description": "Earthquake of magnitude 3.7 strikes Myanmar - The Tribune (The Tribune, 2026-12-20. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Tribune",
+      "axis": "Other",
+      "tags": [
+        "The Tribune",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Tribune",
+      "source": "The Tribune",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQS3JuMlpHaDUwMkh3MlQ0WjlkVGZMdzJCUTJQUXpVUEpvU2RrSnhGOUVoSUtFczZybHZNcHR0a2dsbUNCOXgza2h0NDB6aEFfLVNzU1d4Sk5SSVdGZlM0ME9tZVJmQ0t0OW1lbTBhbmNqN3I0WDVramtsMlJTejZBOUlfVWJvb0lXN0pjNkFvWdIBkwFBVV95cUxPdWdtdU15R0pCdHdiejYtcTJvdG4tTWlnNG9YNWlzZEZia0tERE9MUGEzVlp1cHlMWTVrWmU3WllFVERrb0x2aFR3TEhDLUxycENVV3lkMmFwejlNVzA4Qm5heUc1RTNjNkJnbmJQc1psbjFORnpERkZ3Y2VpSmNsR2xwaXd1UTJVQ0RZZktiMEZoaFU?oc=5"
     },
     {
       "id": "news-tbd6i8",
