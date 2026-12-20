@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "sahel",
-  "collectedAt": "2026-12-20T17:50:40.272Z",
+  "collectedAt": "2026-12-20T17:59:13.391Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 2
+      "count": 3
     },
     {
       "id": "aa-mali",
@@ -47,9 +47,9 @@
     {
       "id": "france24-africa",
       "url": "https://www.france24.com/en/africa/rss",
-      "status": "ok",
-      "count": 1,
-      "filtered": 29
+      "status": "failed",
+      "count": 0,
+      "error": "RSS france24-africa request failed with HTTP 403"
     },
     {
       "id": "bbc-africa",
@@ -101,7 +101,7 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 166,
+  "count": 167,
   "events": [
     {
       "id": "gdelt-1338896745",
@@ -1119,6 +1119,40 @@
         "quadClass": 4,
         "goldstein": -10,
         "tone": -6.89,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338964616",
+      "kind": "event",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T00:00:00.000Z",
+      "observedAt": "2026-12-20T17:45:00.000Z",
+      "description": "Rejection — Citizen → Unspecified near Niger. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 16,
+      "lng": 8,
+      "action": "Rejection (GDELT 120)",
+      "actor": "Citizen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Rejection"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Niger",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://leadership.ng/we-were-born-in-niger-but-now-they-say-we-are-not-citizens-displaced-nigerien-leader/",
+      "gdelt": {
+        "globalEventId": "1338964616",
+        "eventCode": "120",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -4,
+        "tone": -2.39,
         "mentions": 10,
         "sources": 1
       }

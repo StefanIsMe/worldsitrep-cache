@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "us-election",
-  "collectedAt": "2026-12-20T17:50:40.272Z",
+  "collectedAt": "2026-12-20T17:59:13.391Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -82,16 +82,16 @@
     {
       "id": "gnews-courts",
       "url": "https://news.google.com/rss/search?q=federal%20judge%20blocks%20executive%20order%20ruling&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 49,
-      "filtered": 1
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-courts request failed with HTTP 429"
     },
     {
       "id": "gnews-midterms",
       "url": "https://news.google.com/rss/search?q=US%20midterm%20elections%202026%20polls&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-midterms request failed with HTTP 429"
     },
     {
       "id": "reliefweb",
@@ -101,8 +101,27 @@
       "note": "no single-country filter for this theatre"
     }
   ],
-  "count": 289,
+  "count": 288,
   "events": [
+    {
+      "id": "news-1v96mqc",
+      "kind": "news",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T17:52:20.000Z",
+      "description": "Senate refuses to confirm Trump's pick to lead Government Accountability Office (PBS NewsHour, 2026-12-20. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "PBS NewsHour",
+      "axis": "Other",
+      "tags": [
+        "PBS NewsHour",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "PBS NewsHour",
+      "source": "PBS NewsHour",
+      "sourceUrl": "https://www.pbs.org/newshour/politics/senate-refuses-to-confirm-trumps-pick-to-lead-government-accountability-office"
+    },
     {
       "id": "news-1mfi0iu",
       "kind": "news",
@@ -5611,48 +5630,6 @@
       "locationStr": "Advocate.com",
       "source": "Advocate.com",
       "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQU0JwVVRfYXA1YXlXRnFQUXV3dzZ1QVZoTDFCQ3RhU05SYTZuQUU4ZHVXY3cxZm1ybWhrS1ZreC1nMGMtQlVOVkdvV1ZaZ0ExY3h0R2l4OWs2SmNLX05rZ29SajNDNEdYc05Ib3loN1Q2YzVRZXdIYjhtSFEwOUVkTHNvLWE?oc=5"
-    },
-    {
-      "id": "news-xsu0",
-      "kind": "news",
-      "date": "2026-12-17",
-      "isoDate": "2026-12-17T17:57:30.000Z",
-      "description": "Trump to meet Israel’s new prime minister next week in Florida (The Hill, 2026-12-17. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Florida",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/policy/international/6288367-trump-eisenkot-meeting-mar-a-lago/",
-      "lat": 27.75677,
-      "lng": -81.46398,
-      "coordsNote": "OSM geocode: matched \"Florida\" → Florida, United States; © OpenStreetMap contributors."
-    },
-    {
-      "id": "news-t4b2zq",
-      "kind": "news",
-      "date": "2026-12-17",
-      "isoDate": "2026-12-17T17:53:07.000Z",
-      "description": "Trump fires Tammy Bruce from her UN post (Axios, 2026-12-17. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Axios",
-      "axis": "Other",
-      "tags": [
-        "Axios",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Axios",
-      "source": "Axios",
-      "sourceUrl": "https://www.axios.com/2026/12/17/trump-fires-tammy-bruce-un"
     }
   ]
 }
