@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
   "theatre": "houthis",
-  "collectedAt": "2026-12-20T02:48:51.503Z",
+  "collectedAt": "2026-12-20T03:48:55.256Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 7
+      "count": 9
     },
     {
       "id": "gcaptain",
       "url": "https://gcaptain.com/feed/",
       "status": "ok",
-      "count": 4,
-      "filtered": 8
+      "count": 5,
+      "filtered": 7
     },
     {
       "id": "bbc-yemen",
@@ -80,8 +80,50 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 321,
+  "count": 324,
   "events": [
+    {
+      "id": "news-8kdapm",
+      "kind": "news",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T03:10:34.000Z",
+      "description": "Saudi Port Threat Puts Red Sea Shipping Costs in Focus - CEOWORLD magazine (CEOWORLD magazine, 2026-12-20. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "CEOWORLD magazine",
+      "axis": "Other",
+      "tags": [
+        "CEOWORLD magazine",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Red Sea",
+      "source": "CEOWORLD magazine",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOb0lBYXBocEFwYlhKZ05nVThraWZyTk53aF9WNVpkOEpickZ4dEN4YV9yQVRuUTFMLUNOdk01QXREZ1NpNXZBN3lKbTdiM0tNQ21NMkVhbzZQWXlBSFRvczRMaTBVelRzRVgtbzJVSW4zTEZianFOSDBnS0VrSUtDQnBzcXFKZnpnX09VMWZNRGo?oc=5",
+      "lat": 15.5,
+      "lng": 41.5,
+      "coordsNote": "Headline gazetteer match: \"Red Sea\" (region); verify via source article."
+    },
+    {
+      "id": "news-kknvke",
+      "kind": "news",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T02:39:09.000Z",
+      "description": "Yemen&#8217;s Houthis Threaten Saudi Ports After Ras Isa Operation (gCaptain, 2026-12-20. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "gCaptain",
+      "axis": "Other",
+      "tags": [
+        "gCaptain",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "gCaptain",
+      "source": "gCaptain",
+      "sourceUrl": "https://gcaptain.com/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation/"
+    },
     {
       "id": "news-tchkk1",
       "kind": "news",
@@ -798,6 +840,74 @@
       }
     },
     {
+      "id": "gdelt-1338903231",
+      "kind": "event",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T00:00:00.000Z",
+      "observedAt": "2026-12-20T03:30:00.000Z",
+      "description": "Rejection — Army → Yemen near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Rejection (GDELT 120)",
+      "actor": "Army",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Rejection"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://aa.com.tr/en/middle-east/yemen-s-army-says-402-houthis-neutralized-in-over-1-350-strikes-across-7-provinces/4164860",
+      "gdelt": {
+        "globalEventId": "1338903231",
+        "eventCode": "120",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4,
+        "tone": -3.56,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338903232",
+      "kind": "event",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T00:00:00.000Z",
+      "observedAt": "2026-12-20T03:30:00.000Z",
+      "description": "Threat — Army → Yemen near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Threat (GDELT 131)",
+      "actor": "Army",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://aa.com.tr/en/middle-east/yemen-s-army-says-402-houthis-neutralized-in-over-1-350-strikes-across-7-provinces/4164860",
+      "gdelt": {
+        "globalEventId": "1338903232",
+        "eventCode": "131",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -5.8,
+        "tone": -3.56,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
       "id": "news-1lsfelv",
       "kind": "news",
       "date": "2026-12-19",
@@ -1144,7 +1254,7 @@
       "id": "news-1v19yte",
       "kind": "news",
       "date": "2026-12-19",
-      "isoDate": "2026-12-19T17:50:26.000Z",
+      "isoDate": "2026-12-19T17:49:09.000Z",
       "description": "Romania accuses Russia of targeting ships in Black Sea drone attacks - DW.com (DW.com, 2026-12-19. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -1625,18 +1735,18 @@
       "kind": "news",
       "date": "2026-12-19",
       "isoDate": "2026-12-19T10:00:12.000Z",
-      "description": "Houthis Get Weapon Parts Via Djibouti on US Military’s Doorstep - Bloomberg (Bloomberg, 2026-12-19. Headline + link only.)",
+      "description": "Houthis Get Weapon Parts Via Djibouti on US Military’s Doorstep - Bloomberg.com (Bloomberg.com, 2026-12-19. Headline + link only.)",
       "type": "other",
       "action": "News report",
-      "actor": "Bloomberg",
+      "actor": "Bloomberg.com",
       "axis": "Other",
       "tags": [
-        "Bloomberg",
+        "Bloomberg.com",
         "headline"
       ],
       "coordsTier": "unplaced",
-      "locationStr": "Bloomberg",
-      "source": "Bloomberg",
+      "locationStr": "Bloomberg.com",
+      "source": "Bloomberg.com",
       "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLWM5Y0xUYWVzZFAwbnpjYXAwUHJSMXcwZWx0Z21MOG9FUnZxUVdVOEJCbnRqcjNCYm9PYk5UcGJxMHJwZkNNS3N4ZG9ydDFHQlNTT2FPVl96Nml3eGxwS1Myb3VTQUhKcERla19UT2RuUEZjQXpkZEVxSkhLOEJoVW8zRWV1VmxkdXBWSkhSRGtqR3FzMVIwUzhNY1UwSEg5RGRrRHVFdGR5ZXR3WUN0eGdHMzk?oc=5"
     },
     {
@@ -9100,25 +9210,6 @@
       "locationStr": "Al Jazeera",
       "source": "Al Jazeera",
       "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNS2R3YWtuTkFvNjEtQ0w3dHRSOW5rcGtSZEZ5Yl9DX0JyU2JheVVBYU1rVGhHcjVIVW5FRkhYTGhwRG9VZDBxdDNQMzRPVkxKc2dUVmFSSG5tamdvYmtHRkdUY1IyVUU4bEpJa1k1Z0wyNGFsREgyQXotOUh6ZEdMNC13M2Fkc3Y2aFM4SWZmeEVvQ0nSAZgBQVVfeXFMUEJwSDFROG14Q3NxelUxZ3gzMXRpT2tTdmdUM1M3VmxzeHVCOEJzbXJDYXFkbWxTZGpLTDBoVS1TMlJJR2R2NG4ybkhjUzA2THlXUXV3b0NXS2JxMkdrYVgtQlFEeVl3ajgwV3lPVWdMeXZ2STN5aWt5ZW9QRTdIeG02OWN3QnRnamJ4Q2lvWVBJeWtKdUhKNDI?oc=5"
-    },
-    {
-      "id": "news-z5ticx",
-      "kind": "news",
-      "date": "2026-12-17",
-      "isoDate": "2026-12-17T03:00:55.000Z",
-      "description": "ShipVet: AI, human judgement and the shadow fleet (Splash247, 2026-12-17. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Splash247",
-      "axis": "Other",
-      "tags": [
-        "Splash247",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Splash247",
-      "source": "Splash247",
-      "sourceUrl": "https://splash247.com/shipvet-ai-human-judgement-and-the-shadow-fleet/"
     }
   ]
 }
