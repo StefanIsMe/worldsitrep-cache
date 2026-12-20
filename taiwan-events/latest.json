@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "taiwan",
-  "collectedAt": "2026-12-20T05:19:11.660Z",
+  "collectedAt": "2026-12-20T06:49:01.967Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 9
+      "count": 10
     },
     {
       "id": "taipei-times",
@@ -34,8 +34,8 @@
       "id": "scmp-china",
       "url": "https://www.scmp.com/rss/4/feed",
       "status": "ok",
-      "count": 39,
-      "filtered": 11
+      "count": 38,
+      "filtered": 12
     },
     {
       "id": "dw-asia",
@@ -80,8 +80,27 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 271,
+  "count": 272,
   "events": [
+    {
+      "id": "news-ho55ib",
+      "kind": "news",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T06:00:10.000Z",
+      "description": "China widens science corruption net to civilian researchers. So who is next? (SCMP, 2026-12-20. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "SCMP",
+      "axis": "Other",
+      "tags": [
+        "SCMP",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "SCMP",
+      "source": "SCMP",
+      "sourceUrl": "https://www.scmp.com/news/china/politics/article/3378441/china-widens-science-corruption-net-civilian-researchers-so-who-next"
+    },
     {
       "id": "news-1ci7vh5",
       "kind": "news",
@@ -423,6 +442,40 @@
         "goldstein": -4.4,
         "tone": -1.58,
         "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338909215",
+      "kind": "event",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T00:00:00.000Z",
+      "observedAt": "2026-12-20T05:45:00.000Z",
+      "description": "Fight — Iranian → Jordan near Chang Guang, Taidong Xian, Taiwan. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 23.33,
+      "lng": 121.462,
+      "action": "Fight (GDELT 190)",
+      "actor": "Iranian",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Chang Guang, Taidong Xian, Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.eurasiareview.com/20122026-irans-war-in-space-previews-a-fight-over-taiwan-analysis/",
+      "gdelt": {
+        "globalEventId": "1338909215",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -3.15,
+        "mentions": 2,
         "sources": 1
       }
     },
@@ -7718,25 +7771,6 @@
       "locationStr": "Straits Times",
       "source": "Straits Times",
       "sourceUrl": "https://www.straitstimes.com/asia/ex-marine-accused-of-training-chinese-pilots-extradited-to-us-from-australia"
-    },
-    {
-      "id": "news-fyv9np",
-      "kind": "news",
-      "date": "2026-12-17",
-      "isoDate": "2026-12-17T05:30:07.000Z",
-      "description": "China seeks stability in North Korea after Kim Jong-il’s death in 2011 – SCMP archive (SCMP, 2026-12-17. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "SCMP",
-      "axis": "Other",
-      "tags": [
-        "SCMP",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "SCMP",
-      "source": "SCMP",
-      "sourceUrl": "https://www.scmp.com/news/china/diplomacy/article/3378261/china-seeks-stability-north-korea-after-kim-jong-ils-death-2011-scmp-archive"
     }
   ]
 }

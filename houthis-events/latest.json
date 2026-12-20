@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "houthis",
-  "collectedAt": "2026-12-20T05:19:11.660Z",
+  "collectedAt": "2026-12-20T06:49:01.967Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 5
+      "count": 10
     },
     {
       "id": "gcaptain",
@@ -40,9 +40,9 @@
     {
       "id": "splash247",
       "url": "https://splash247.com/feed/",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS splash247 request failed with HTTP 415"
+      "status": "ok",
+      "count": 2,
+      "filtered": 8
     },
     {
       "id": "loadstar",
@@ -80,7 +80,7 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 331,
+  "count": 335,
   "events": [
     {
       "id": "news-1t1z1v7",
@@ -254,6 +254,29 @@
       "locationStr": "Red Sea",
       "source": "The Defense Post",
       "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTWtkMS1EZXNRbHZpZnN2dXU3SWJXODc2ZGVZN2NQdWRYMXY1ZmRDYWN0eXAtZUIzT3REaVM5MzAyeEZHYUdrbHZDQVFNRjB3NnBWNGppR3NQck1sYUgxMmlXT29yNm9MQ3VBcW8zdEd1QmNuUEptYlF6ZGkxMFA4M3ItVzZGQWxaYTdPVHNlQWJUUF9IZndv?oc=5",
+      "lat": 15.5,
+      "lng": 41.5,
+      "coordsNote": "Headline gazetteer match: \"Red Sea\" (region); verify via source article."
+    },
+    {
+      "id": "news-ib14h3",
+      "kind": "news",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T00:57:00.000Z",
+      "description": "Houthis threaten to strike Saudi Red Sea ports as coalition downs cruise missile - Middle East Eye (Middle East Eye, 2026-12-20. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Middle East Eye",
+      "axis": "Other",
+      "tags": [
+        "Middle East Eye",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Red Sea",
+      "source": "Middle East Eye",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZ29qYmpDQklOSVhEV0JhczhsV0UwMTJjSHZuVjhCcEtGVkwxTzRHOHR6X2ktVmZoWnI5YXBEOU5KWUN4dE52VG1GM1Q4Y3hnMF91UEhEUWFiWS1jdHNCWGxTUlBTRmE2V255RXdYWGtRNDdJNTRCbzgzTTlWSzhtdGU0MGpQSXlydHEwWWs4N3JfR3Y4bmNvSEJKV0ctUjJ4LThvMks5WktFRjFQR2F3eVVYTUEtdnJyUUxHU3kwekE?oc=5",
       "lat": 15.5,
       "lng": 41.5,
       "coordsNote": "Headline gazetteer match: \"Red Sea\" (region); verify via source article."
@@ -1071,6 +1094,176 @@
         "goldstein": -4.4,
         "tone": -13.02,
         "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338909218",
+      "kind": "event",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T00:00:00.000Z",
+      "observedAt": "2026-12-20T05:45:00.000Z",
+      "description": "Fight — Iran → Naval near Yemen. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Fight (GDELT 191)",
+      "actor": "Iran",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.eurasiareview.com/20122026-task-force-iron-gate-reinforces-iranian-blockade/",
+      "gdelt": {
+        "globalEventId": "1338909218",
+        "eventCode": "191",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -9.5,
+        "tone": -3.46,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338909310",
+      "kind": "event",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T00:00:00.000Z",
+      "observedAt": "2026-12-20T05:45:00.000Z",
+      "description": "Disapproval — Military → Neighbourhood near Shabwah, Shabwah, Yemen. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 14.544,
+      "lng": 45.9097,
+      "action": "Disapproval (GDELT 1123)",
+      "actor": "Military",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Shabwah, Shabwah, Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.samaa.tv/2087362555-yemen-army-claims-402-houthis-killed-in-1-353-strikes-across-7-provinces",
+      "gdelt": {
+        "globalEventId": "1338909310",
+        "eventCode": "1123",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -5.25,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338912307",
+      "kind": "event",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T00:00:00.000Z",
+      "observedAt": "2026-12-20T06:30:00.000Z",
+      "description": "Fight — Spokesman → Fighter near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Fight (GDELT 190)",
+      "actor": "Spokesman",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.zerohedge.com/geopolitical/saudi-arabia-suffers-another-big-wave-houthi-strikes-energy-facilities",
+      "gdelt": {
+        "globalEventId": "1338912307",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -6.58,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338912308",
+      "kind": "event",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T00:00:00.000Z",
+      "observedAt": "2026-12-20T06:30:00.000Z",
+      "description": "Fight — Spokesman → Fighter near Shabwah, Shabwah, Yemen. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 14.544,
+      "lng": 45.9097,
+      "action": "Fight (GDELT 190)",
+      "actor": "Spokesman",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Shabwah, Shabwah, Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.zerohedge.com/geopolitical/saudi-arabia-suffers-another-big-wave-houthi-strikes-energy-facilities",
+      "gdelt": {
+        "globalEventId": "1338912308",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -6.58,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338912435",
+      "kind": "event",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T00:00:00.000Z",
+      "observedAt": "2026-12-20T06:30:00.000Z",
+      "description": "Fight — Yemen → Producer near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (3 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Fight (GDELT 192)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.zerohedge.com/geopolitical/saudi-arabia-suffers-another-big-wave-houthi-strikes-energy-facilities",
+      "gdelt": {
+        "globalEventId": "1338912435",
+        "eventCode": "192",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -9.5,
+        "tone": -6.58,
+        "mentions": 3,
         "sources": 1
       }
     },
@@ -5837,6 +6030,25 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZThGZDN5X2dfQm1rWjFfQVVWanJETm0zMkVMTnl0QTB5SHdCU0dGM0dKRl9BbDViLUlmblIxaGlfWFJXbXZUSUhhV0V0bDVnMVk2dVV3YnRDbXNtNy1tV2pCemJ5NnZXODlBaEpZOVAxZnlDWUhnUTNCejJpZzJLYjkwZ1MzN00ydFRaRTZIbWVnV2h3aHh6VTljenpxNExlMi04OTBrV3Y5T1lzUThVVzBmTmhwMzJ0YVdIa1lfNk9YMldmY2VzWk5DWEpDbVF4?oc=5"
     },
     {
+      "id": "news-1y8io86",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T19:25:06.000Z",
+      "description": "Oil Targeted in the Houthi Ports of Salif and Ras Isa - The Maritime Executive (The Maritime Executive, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Maritime Executive",
+      "axis": "Other",
+      "tags": [
+        "The Maritime Executive",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Maritime Executive",
+      "source": "The Maritime Executive",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWVB0SmFqMnRMT3FCTjU3X094Vzhja2IyQXpxSmdvbTI3cDVnYXJBZDFIVlNIYXllNGEtaEgweDZXT2FaTzNVVXN5a3ExREFFVi1Sd0FZM3pCcjc4NEhOM095WnlaaW9zUUg5aGxnT0ZSS1R3c1JGYm5NSEd3LWtGdU43UWw3RG15N3p2X01iSENpcFktLURv?oc=5"
+    },
+    {
       "id": "news-1717uuh",
       "kind": "news",
       "date": "2026-12-18",
@@ -9339,63 +9551,6 @@
       "locationStr": "KSAT",
       "source": "KSAT",
       "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNOURudUNfclpXQkVKQ1RNM21ldWd0S0NTaEk2QUlDR1lrU3dOMnVrUlZWOFpfc2s1VURQdkd2bHVoWEpRRHRfem95YThIbnB3TW90Wm02NDBHN1kyMjF2Yl9NM3AzWHMtUDNlQzBGdW92VjcwRFFmVFU1S08weXhNTUwxTWdHM2ROVVEzWUJMenlOWlBoaThrSHgtc2tSR091N21ObDR4X000a21SaXFiUElIeHZROWhWY3lPMzV2bl9lNS1GOFQ5R09uUHFHbGM?oc=5"
-    },
-    {
-      "id": "news-osrhkf",
-      "kind": "news",
-      "date": "2026-12-17",
-      "isoDate": "2026-12-17T06:10:31.000Z",
-      "description": "Middle East shipping crisis deepens with tanker sinking and missing crews - Splash247 (Splash247, 2026-12-17. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Splash247",
-      "axis": "Other",
-      "tags": [
-        "Splash247",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Splash247",
-      "source": "Splash247",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPblgtY0NSUGlRVUphd3JUNGFKb1htV1hxb0h4V2M3ZFB3TlQtRzFtTFdYNzNjVHdaTDFuT0FScDV0bmRaTGJ1S0RkSV9DNjRERWxRYTRFcy1XN3Q0aXotdVNHWGhZZVZTTHFSTGRxS3RtNzBzazBVZlZpa3BXUmdFSjFTSUZwZEp4QnRnWlBJdmtuVVNtYUY3czZsWnA?oc=5"
-    },
-    {
-      "id": "news-wnk9zl",
-      "kind": "news",
-      "date": "2026-12-17",
-      "isoDate": "2026-12-17T06:10:02.000Z",
-      "description": "Greek owner Andriaki reveals suezmax pair at Hengli (Splash247, 2026-12-17. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Splash247",
-      "axis": "Other",
-      "tags": [
-        "Splash247",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Splash247",
-      "source": "Splash247",
-      "sourceUrl": "https://splash247.com/greek-owner-andriaki-reveals-suezmax-pair-at-hengli/"
-    },
-    {
-      "id": "news-1wnmuop",
-      "kind": "news",
-      "date": "2026-12-17",
-      "isoDate": "2026-12-17T05:48:11.000Z",
-      "description": "Why are the Houthis targeting Yemen’s coastguard? - Al Jazeera (Al Jazeera, 2026-12-17. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Al Jazeera",
-      "axis": "Other",
-      "tags": [
-        "Al Jazeera",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Al Jazeera",
-      "source": "Al Jazeera",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNS2R3YWtuTkFvNjEtQ0w3dHRSOW5rcGtSZEZ5Yl9DX0JyU2JheVVBYU1rVGhHcjVIVW5FRkhYTGhwRG9VZDBxdDNQMzRPVkxKc2dUVmFSSG5tamdvYmtHRkdUY1IyVUU4bEpJa1k1Z0wyNGFsREgyQXotOUh6ZEdMNC13M2Fkc3Y2aFM4SWZmeEVvQ0nSAZgBQVVfeXFMUEJwSDFROG14Q3NxelUxZ3gzMXRpT2tTdmdUM1M3VmxzeHVCOEJzbXJDYXFkbWxTZGpLTDBoVS1TMlJJR2R2NG4ybkhjUzA2THlXUXV3b0NXS2JxMkdrYVgtQlFEeVl3ajgwV3lPVWdMeXZ2STN5aWt5ZW9QRTdIeG02OWN3QnRnamJ4Q2lvWVBJeWtKdUhKNDI?oc=5"
     }
   ]
 }
