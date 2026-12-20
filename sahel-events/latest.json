@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "sahel",
-  "collectedAt": "2026-12-20T12:19:26.329Z",
+  "collectedAt": "2026-12-20T13:22:29.710Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -82,16 +82,16 @@
     {
       "id": "gnews-burkina",
       "url": "https://news.google.com/rss/search?q=Burkina%20Faso%20junta%20attack&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-burkina request failed with HTTP 429"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "gnews-niger",
       "url": "https://news.google.com/rss/search?q=Niger%20Niamey%20AES%20junta&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-niger request failed with HTTP 429"
+      "status": "ok",
+      "count": 47,
+      "filtered": 0
     },
     {
       "id": "reliefweb",
@@ -101,7 +101,7 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 157,
+  "count": 159,
   "events": [
     {
       "id": "gdelt-1338896745",
@@ -779,6 +779,74 @@
         "quadClass": 4,
         "goldstein": -5,
         "tone": -5.13,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338941934",
+      "kind": "event",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T00:00:00.000Z",
+      "observedAt": "2026-12-20T13:00:00.000Z",
+      "description": "Protest — Niger → Unspecified near Kwara, Tahoua, Niger. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 14.1213,
+      "lng": 5.0281,
+      "action": "Protest (GDELT 141)",
+      "actor": "Niger",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Protest"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Kwara, Tahoua, Niger",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.opinionnigeria.com/apc-tinub-and-kano-boy-the-norths-tears-of-joy-by-sani-danaudi-mohammed/",
+      "gdelt": {
+        "globalEventId": "1338941934",
+        "eventCode": "141",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -6.5,
+        "tone": 2.52,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338941940",
+      "kind": "event",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T00:00:00.000Z",
+      "observedAt": "2026-12-20T13:00:00.000Z",
+      "description": "Protest — Niger → Governance near Kwara, Tahoua, Niger. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 14.1213,
+      "lng": 5.0281,
+      "action": "Protest (GDELT 141)",
+      "actor": "Niger",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Protest"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Kwara, Tahoua, Niger",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.opinionnigeria.com/apc-tinub-and-kano-boy-the-norths-tears-of-joy-by-sani-danaudi-mohammed/",
+      "gdelt": {
+        "globalEventId": "1338941940",
+        "eventCode": "141",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -6.5,
+        "tone": 2.52,
         "mentions": 1,
         "sources": 1
       }

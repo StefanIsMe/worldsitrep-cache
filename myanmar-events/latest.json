@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "myanmar",
-  "collectedAt": "2026-12-20T12:19:26.329Z",
+  "collectedAt": "2026-12-20T13:22:29.710Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -47,9 +47,9 @@
     {
       "id": "gnews-war",
       "url": "https://news.google.com/rss/search?q=Myanmar%20civil%20war&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-war request failed with HTTP 429"
     },
     {
       "id": "gnews-rakhine",
@@ -66,8 +66,50 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 99,
+  "count": 100,
   "events": [
+    {
+      "id": "news-1ibgsah",
+      "kind": "news",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T12:44:59.000Z",
+      "description": "Gunfire across Myanmar border sparks panic in Naikhongchhari - Daily Observer (Daily Observer, 2026-12-20. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Daily Observer",
+      "axis": "Other",
+      "tags": [
+        "Daily Observer",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Myanmar",
+      "source": "Daily Observer",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1KbGdQaHBUQ3Vzc2VCM3NoejNGck9QQnpvWVBTbEgyQ2dOdXp5Uk5FZUphbGNZYXFUZmN6WVVfMGN1TDBtTFlaR2lR?oc=5",
+      "lat": 17.17505,
+      "lng": 95.99997,
+      "coordsNote": "OSM geocode: matched \"Myanmar\" → Myanmar; © OpenStreetMap contributors."
+    },
+    {
+      "id": "news-5rswl",
+      "kind": "news",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T12:44:54.000Z",
+      "description": "Over 120 migrants from Myanmar, Bangladesh found on Thai island - Yahoo (Yahoo, 2026-12-20. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Yahoo",
+      "axis": "Other",
+      "tags": [
+        "Yahoo",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Yahoo",
+      "source": "Yahoo",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTkxudVh4YkZTNGppeFZ4ZWdyeHVhQzdwd2w4dWxmV0YwRmJ2NnJiLWh6RzFCYnJNMENHUDZDYWl2Wm9uT3RveTB0dk1OenhsTzI5Qk4wWjdRZ1pfZmlVbGRhMkNSckxzZEEwbnVwYUd3eHBpai00UkYwM0dyQ19WWnRfN1FhYjI5XzYyWVV1TEFfY2RWalFNZQ?oc=5"
+    },
     {
       "id": "news-av6x4s",
       "kind": "news",
@@ -86,6 +128,25 @@
       "locationStr": "South China Morning Post",
       "source": "South China Morning Post",
       "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRHcxR3l3Mm1RcDFuWmlSQzNCSVEtenZOYW50UjQtTDVMSTdBX2Q4em9TTDhMNHd5NE1ZVjdCZDItekJDSm5iWDlIb0xTQmtydkZpOFpjQVFSZWdTYU1VbkhUQWpySFpYZlVhOTI0N05PYXpHRGlaZnlwdWd1SFNrOWVmSGZ4VW1DRVZmUnpLUjNxUlBHbl9GcWZXQkRIc1ZLcWVxR0Zic29maXFxaVU5ZlpyRTNJX291d0h3TFVVUE9zZlFf0gHEAUFVX3lxTE8zdnd4Q2kxQ2gzeUQtcFFjd2N1VHc5SENVSVdDdmtBX1RMSjRBZnBGbXAwTHIzMkNTUU95dkVMa3VQenJ1Q20xMW51SGpvcHNBRS1YWl9WT2dYaW1tWmQtdmVwYmZtUlQ5S2tjQ0YxcnljQlpJUDZMWEUwb3R0M09wekdYZG9DRW4tVG00NjRPYkZMT0trZl9QWkI5X0lralgyY3piOE1iUndEZWdIOGdWdXN2VlhZeUpscjM5eFpITHhhSFQ?oc=5"
+    },
+    {
+      "id": "news-1aaosr9",
+      "kind": "news",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T11:10:48.000Z",
+      "description": "Over 120 migrants from Myanmar, Bangladesh found on Thai island - Arab News (Arab News, 2026-12-20. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Arab News",
+      "axis": "Other",
+      "tags": [
+        "Arab News",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Arab News",
+      "source": "Arab News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQc3JVN1NSZk9BWkNHRUl1RFExd2tlckVZWVJncEtXdXNZV2lrU0E2MmFGdE1kYkZURUdyWkFBRDdHZHV0aWZpSjlUWjlqOG83eElFWXc5Y0lQOEhDZkZnRVZTTTllUk5zNHpjblFocFMxOEVKZUpCVUpiUHR5ZlFwbmxPeXdLczZqc253eTN4c3FqcDUtMlp5Vi16UmFmb3dUaG9V?oc=5"
     },
     {
       "id": "news-a0calw",
@@ -206,19 +267,19 @@
       "kind": "news",
       "date": "2026-12-19",
       "isoDate": "2026-12-19T18:47:22.000Z",
-      "description": "Death Toll Reaches 2, with 5 Injured Following Paramotor Bombing Attack in Ramree - Narinjara (Narinjara, 2026-12-19. Headline + link only.)",
+      "description": "Death Toll Reaches 2, with 5 Injured Following Paramotor Bombing Attack in Ramree - Narinjara News (Narinjara News, 2026-12-19. Headline + link only.)",
       "type": "other",
       "action": "News report",
-      "actor": "Narinjara",
+      "actor": "Narinjara News",
       "axis": "Other",
       "tags": [
-        "Narinjara",
+        "Narinjara News",
         "headline",
         "headline-geocoded"
       ],
       "coordsTier": "approximate",
       "locationStr": "Ramree",
-      "source": "Narinjara",
+      "source": "Narinjara News",
       "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1tWmlnUlUzNEd6aXJfTW1oR0VJbm9aaWw0YUF6UjQ1bFdCWEJjamFYUUFjZWdWWmE3b3lYRWh5RTBrVnd1QXluOUx5Mnp0ZlJjNVpaMnlZUUFnWWtybFVTYi1pcFdlbU1XVHhqN1Zybw?oc=5",
       "lat": 19.12323,
       "lng": 93.84821,
@@ -1252,18 +1313,18 @@
       "kind": "news",
       "date": "2026-12-18",
       "isoDate": "2026-12-18T03:23:46.000Z",
-      "description": "Myanmar Regime Pledges Peace With All, Yet Arakan Army Remains Uninvited - Narinjara (Narinjara, 2026-12-18. Headline + link only.)",
+      "description": "Myanmar Regime Pledges Peace With All, Yet Arakan Army Remains Uninvited - Narinjara News (Narinjara News, 2026-12-18. Headline + link only.)",
       "type": "other",
       "action": "News report",
-      "actor": "Narinjara",
+      "actor": "Narinjara News",
       "axis": "Other",
       "tags": [
-        "Narinjara",
+        "Narinjara News",
         "headline"
       ],
       "coordsTier": "unplaced",
-      "locationStr": "Narinjara",
-      "source": "Narinjara",
+      "locationStr": "Narinjara News",
+      "source": "Narinjara News",
       "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBOSDl2RDFaMXFhbWJ0LUE3QzNvUDBFYWtKVDdVc192YTRZRVZmc2FDWUk0UVg5cDljczZMb09ZeXZJSUk3Uldhc0F0cXRlY1d3QU9EMndZZ1JwSDBweHJnRnMyazR4QTRKSTQ0T2gyNA?oc=5"
     },
     {
@@ -2198,44 +2259,6 @@
       "locationStr": "Burma News International",
       "source": "Burma News International",
       "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMXZEVU9VWkxGalkxVmNnMVZWU0w3dkpyZzdIN2ozTHhmOGN1QWJlSlY2SlVOb2RMRVQtWktVOFYtajVfR1NOQ3NsSi1DQWVpSG44eERYcU02RkdZZWs1cUpKVWNRdy1Za1hLa25idXBvbU81bnk1TFV3MUpPSlItZG13WkJEY2tiWHNzYjNleUw3UQ?oc=5"
-    },
-    {
-      "id": "news-1qm1hui",
-      "kind": "news",
-      "date": "2026-12-17",
-      "isoDate": "2026-12-17T13:16:43.000Z",
-      "description": "Philippine senators find Sara Duterte guilty of having unexplained wealth after impeachment trial (DVB English, 2026-12-17. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "DVB English",
-      "axis": "Other",
-      "tags": [
-        "DVB English",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "DVB English",
-      "source": "DVB English",
-      "sourceUrl": "https://english.dvb.no/philippine-senators-find-sara-duterte-guilty-of-having-unexplained-wealth-after-impeachment-trial/"
-    },
-    {
-      "id": "news-1vzou8k",
-      "kind": "news",
-      "date": "2026-12-17",
-      "isoDate": "2026-12-17T13:00:45.000Z",
-      "description": "Enforcement, jus cogens and the Veto: The Future of the ICJ’s Gambia v. Myanmar Judgement - Opinio Juris (Opinio Juris, 2026-12-17. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Opinio Juris",
-      "axis": "Other",
-      "tags": [
-        "Opinio Juris",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Opinio Juris",
-      "source": "Opinio Juris",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTUE0N1J0SlA2TWE4VHVScElvNl9fXzljWVVNMjJDOVVSYkg3MmhiZXN2M2J6YnNZWi02TmVtNEFnVGVHUXVrQnN4VEp2cER3MFZ3NDhMaEF6YmZISklDM2dGSDdnNFhJdkdPTUZLeTYzTXNkb0NpX25ydGo3X2Nndy1pRGZsN0NoVTU4a0dXdVFEbC1OM3hScXJYLUY3OFM3cVNIQm81eWFlaXEyQVRtSTRLaGhoU2lrMWpuVXFR?oc=5"
     }
   ]
 }
