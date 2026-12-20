@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "arctic",
-  "collectedAt": "2026-12-20T03:48:55.256Z",
+  "collectedAt": "2026-12-20T05:19:11.660Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 11
+      "count": 7
     },
     {
       "id": "rci-arctic",
@@ -40,9 +40,9 @@
     {
       "id": "cryopolitics",
       "url": "https://www.cryopolitics.com/feed/",
-      "status": "ok",
-      "count": 3,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS cryopolitics request failed: fetch failed"
     },
     {
       "id": "gnews-svalbard",
@@ -73,7 +73,7 @@
       "note": "no single-country filter for this theatre"
     }
   ],
-  "count": 251,
+  "count": 249,
   "events": [
     {
       "id": "news-1may0f6",
@@ -8230,44 +8230,6 @@
       "lat": 72,
       "lng": -40,
       "coordsNote": "Headline gazetteer match: \"Greenland\" (region); verify via source article."
-    },
-    {
-      "id": "news-1lxz1v7",
-      "kind": "news",
-      "date": "2026-12-17",
-      "isoDate": "2026-12-17T04:53:42.000Z",
-      "description": "Targets Before the Plan: Russia’s New Arctic Strategy - SLDinfo.com (SLDinfo.com, 2026-12-17. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "SLDinfo.com",
-      "axis": "Other",
-      "tags": [
-        "SLDinfo.com",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "SLDinfo.com",
-      "source": "SLDinfo.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTDA3TGF0ZFJ3RmE1NmVyWVY5TTlxSHo2dl9SZ2phVWpyaERfX3J3TkZxdnpCb2Q2ekVCUWhYZWJkVF82QlBzSnJqTl9kVEhYMnB1bHcwUENSRUhHWDRxbmlUdy1HM0FmMjZPVHN6aVlhREVUVW40Sk16bXBlWkhlLXF3U2xXZ1U?oc=5"
-    },
-    {
-      "id": "news-b48xbq",
-      "kind": "news",
-      "date": "2026-12-17",
-      "isoDate": "2026-12-17T04:22:48.000Z",
-      "description": "Slow Going for Russia's Last Westbound Convoy of the Year on Arctic Route - The Maritime Executive (The Maritime Executive, 2026-12-17. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Maritime Executive",
-      "axis": "Other",
-      "tags": [
-        "The Maritime Executive",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Maritime Executive",
-      "source": "The Maritime Executive",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbnQyczRobUpUZVFCVkhOQlNjSUpNR1Y5dlY4TVhPN2NBenZReXFrdk1MRGFtd3ZDTGNiSF9UX2RPeW5rbHJNU0d6aXI0eUxWSFpIODloY3JSdGhOaW9jMXRBN0xXQ2Myc3gzTnFFN254NlFnaUVFSHREeG9wd05nWjhxNy1XcmxGZmFTb1ZFX2hwMEZSMWtycGZtalBnSWJOaEQ2V0pLT3Z6LU1od1EzQ2tR?oc=5"
     }
   ]
 }
