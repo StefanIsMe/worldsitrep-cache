@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "arctic",
-  "collectedAt": "2026-12-20T01:29:19.888Z",
+  "collectedAt": "2026-12-20T02:48:51.503Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 6
+      "count": 4
     },
     {
       "id": "rci-arctic",
@@ -47,9 +47,9 @@
     {
       "id": "gnews-svalbard",
       "url": "https://news.google.com/rss/search?q=Svalbard%20Norway%20Russia%20Arctic&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-svalbard request failed with HTTP 429"
     },
     {
       "id": "gnews-greenland",
@@ -73,7 +73,7 @@
       "note": "no single-country filter for this theatre"
     }
   ],
-  "count": 243,
+  "count": 246,
   "events": [
     {
       "id": "news-1may0f6",
@@ -295,6 +295,142 @@
         "goldstein": -6.5,
         "tone": -3.2,
         "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338900432",
+      "kind": "event",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T00:00:00.000Z",
+      "observedAt": "2026-12-20T02:45:00.000Z",
+      "description": "Disapproval — Police → Russia near Petersburg, Sankt-Peterburg, Russia. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 59.8944,
+      "lng": 30.2642,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "Police",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Petersburg, Sankt-Peterburg, Russia",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.inquisitr.com/sean-leonard-allen-telegram-shooting-threats/",
+      "gdelt": {
+        "globalEventId": "1338900432",
+        "eventCode": "112",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -6.77,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338900545",
+      "kind": "event",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T00:00:00.000Z",
+      "observedAt": "2026-12-20T02:45:00.000Z",
+      "description": "Coercion — Mayor → Russia near Petersburg, Sankt-Peterburg, Russia. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 59.8944,
+      "lng": 30.2642,
+      "action": "Coercion (GDELT 173)",
+      "actor": "Mayor",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Petersburg, Sankt-Peterburg, Russia",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.inquisitr.com/sean-leonard-allen-telegram-shooting-threats/",
+      "gdelt": {
+        "globalEventId": "1338900545",
+        "eventCode": "173",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -6.77,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338900546",
+      "kind": "event",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T00:00:00.000Z",
+      "observedAt": "2026-12-20T02:45:00.000Z",
+      "description": "Coercion — Mayor → Russia near Petersburg, Sankt-Peterburg, Russia. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 59.8944,
+      "lng": 30.2642,
+      "action": "Coercion (GDELT 173)",
+      "actor": "Mayor",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Petersburg, Sankt-Peterburg, Russia",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.inquisitr.com/sean-leonard-allen-telegram-shooting-threats/",
+      "gdelt": {
+        "globalEventId": "1338900546",
+        "eventCode": "173",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -6.77,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338900834",
+      "kind": "event",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T00:00:00.000Z",
+      "observedAt": "2026-12-20T02:45:00.000Z",
+      "description": "Disapproval — South Carolina → Russia near Helsinki, Eteläuomen Läi, Finland. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 60.1756,
+      "lng": 24.9342,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "South Carolina",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Helsinki, Eteläuomen Läi, Finland",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.inquisitr.com/serbia-explosions-russia-gru-us-intelligence/",
+      "gdelt": {
+        "globalEventId": "1338900834",
+        "eventCode": "112",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -4.84,
+        "mentions": 2,
         "sources": 1
       }
     },
@@ -7962,25 +8098,6 @@
       "locationStr": "The Maritime Executive",
       "source": "The Maritime Executive",
       "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbnQyczRobUpUZVFCVkhOQlNjSUpNR1Y5dlY4TVhPN2NBenZReXFrdk1MRGFtd3ZDTGNiSF9UX2RPeW5rbHJNU0d6aXI0eUxWSFpIODloY3JSdGhOaW9jMXRBN0xXQ2Myc3gzTnFFN254NlFnaUVFSHREeG9wd05nWjhxNy1XcmxGZmFTb1ZFX2hwMEZSMWtycGZtalBnSWJOaEQ2V0pLT3Z6LU1od1EzQ2tR?oc=5"
-    },
-    {
-      "id": "news-l0xwuq",
-      "kind": "news",
-      "date": "2026-12-17",
-      "isoDate": "2026-12-17T02:12:06.000Z",
-      "description": "AIDEA to pay millions in penalty for delaying Arctic refuge seismic exploration (Anchorage Daily News, 2026-12-17. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Anchorage Daily News",
-      "axis": "Other",
-      "tags": [
-        "Anchorage Daily News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Anchorage Daily News",
-      "source": "Anchorage Daily News",
-      "sourceUrl": "https://www.adn.com/business-economy/energy/2026/12/16/aidea-to-pay-millions-in-penalty-for-delaying-arctic-refuge-seismic-exploration/"
     }
   ]
 }
