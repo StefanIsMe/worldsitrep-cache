@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "taiwan",
-  "collectedAt": "2026-12-20T15:08:09.456Z",
+  "collectedAt": "2026-12-20T16:36:31.485Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 4
+      "count": 6
     },
     {
       "id": "taipei-times",
@@ -48,7 +48,7 @@
       "id": "st-asia",
       "url": "https://www.straitstimes.com/news/asia/rss.xml",
       "status": "ok",
-      "count": 4,
+      "count": 5,
       "filtered": 40
     },
     {
@@ -62,7 +62,7 @@
       "id": "gnews-kinmen",
       "url": "https://news.google.com/rss/search?q=Kinmen%20Matsu%20Taiwan%20coast%20guard&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "count": 48,
+      "count": 49,
       "filtered": 0
     },
     {
@@ -80,8 +80,27 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 266,
+  "count": 268,
   "events": [
+    {
+      "id": "news-1vamw5g",
+      "kind": "news",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T15:42:00.000Z",
+      "description": "Malaysian Armed Forces on highest alert round the clock against cyberthreats: Chief of defence force (Straits Times, 2026-12-20. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Straits Times",
+      "axis": "Other",
+      "tags": [
+        "Straits Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Straits Times",
+      "source": "Straits Times",
+      "sourceUrl": "https://www.straitstimes.com/asia/se-asia/malaysian-armed-forces-on-highest-alert-round-the-clock-against-cyberthreats-chief-of-defence-force"
+    },
     {
       "id": "news-19ekpce",
       "kind": "news",
@@ -858,6 +877,74 @@
         "goldstein": -5,
         "tone": 0,
         "mentions": 7,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338951531",
+      "kind": "event",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T00:00:00.000Z",
+      "observedAt": "2026-12-20T15:00:00.000Z",
+      "description": "Disapproval — Senate → China near Taiwan. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 24,
+      "lng": 121,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "Senate",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.chvnradio.com/articles/congress-sends-bill-to-trump-targeting-chinas-forced-organ-harvesting-of-religious-minorities",
+      "gdelt": {
+        "globalEventId": "1338951531",
+        "eventCode": "112",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -3.93,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338952635",
+      "kind": "event",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T00:00:00.000Z",
+      "observedAt": "2026-12-20T15:15:00.000Z",
+      "description": "Threat — Europe → Taiwan near Taiwan. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 24,
+      "lng": 121,
+      "action": "Threat (GDELT 130)",
+      "actor": "Europe",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.dailykos.com/stories/2026/12/20/800143287/community/wh/",
+      "gdelt": {
+        "globalEventId": "1338952635",
+        "eventCode": "130",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -5.58,
+        "mentions": 4,
         "sources": 1
       }
     },
@@ -7761,25 +7848,6 @@
       "locationStr": "SCMP",
       "source": "SCMP",
       "sourceUrl": "https://www.scmp.com/news/china/diplomacy/article/3378532/us-house-votes-approve-chinese-car-ban-sends-trump"
-    },
-    {
-      "id": "news-1pdfgdc",
-      "kind": "news",
-      "date": "2026-12-17",
-      "isoDate": "2026-12-17T15:16:12.000Z",
-      "description": "Lutnick rejects allegations of weak China chip controls in fiery US Senate hearing (SCMP, 2026-12-17. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "SCMP",
-      "axis": "Other",
-      "tags": [
-        "SCMP",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "SCMP",
-      "source": "SCMP",
-      "sourceUrl": "https://www.scmp.com/news/us/diplomacy/article/3378525/lutnick-rejects-allegations-weak-china-chip-controls-fiery-us-senate-hearing"
     }
   ]
 }
