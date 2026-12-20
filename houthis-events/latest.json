@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "houthis",
-  "collectedAt": "2026-12-20T19:20:25.426Z",
+  "collectedAt": "2026-12-20T20:20:26.852Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 4
+      "count": 1
     },
     {
       "id": "gcaptain",
@@ -40,9 +40,9 @@
     {
       "id": "splash247",
       "url": "https://splash247.com/feed/",
-      "status": "ok",
-      "count": 2,
-      "filtered": 8
+      "status": "failed",
+      "count": 0,
+      "error": "RSS splash247 request failed with HTTP 415"
     },
     {
       "id": "loadstar",
@@ -55,8 +55,8 @@
       "id": "france24-me",
       "url": "https://www.france24.com/en/middle-east/rss",
       "status": "ok",
-      "count": 4,
-      "filtered": 26
+      "count": 3,
+      "filtered": 27
     },
     {
       "id": "gnews-hodeidah",
@@ -82,6 +82,48 @@
   ],
   "count": 392,
   "events": [
+    {
+      "id": "news-intvny",
+      "kind": "news",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T19:33:00.000Z",
+      "description": "Jeddah Gas Facility Hit by Houthi Drone as Saudi Coalition Warns - ClashReport (ClashReport, 2026-12-20. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "ClashReport",
+      "axis": "Other",
+      "tags": [
+        "ClashReport",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "ClashReport",
+      "source": "ClashReport",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQkVxRWZocTNnQXN1MHBUenhUMlA2RTZmTHNudHlrdlVmRGxiRXlDTTJrc0FDUmZXTlZQQ0FROHpSVHlXbTYxTEEtZV9OY3VsYkc2blh1SkEtNVZGRnUzTXR4WU12TEZQX0hmNXAwN3NhdGszSEJEbGExRi1CbU03cE11d0lEY2QzMHB5MzZicl9wbDI2NkxRcHRoRjZ1SlFfVS1kTUhNNnJsdlBNM3dEbXJ4LWlQQnY0ZHZZMXlHak0?oc=5"
+    },
+    {
+      "id": "news-13lr1eg",
+      "kind": "news",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T18:24:19.000Z",
+      "description": "Saudi-led coalition says Houthi drone struck gas company in Red Sea city of Jeddah - The Jerusalem Post (The Jerusalem Post, 2026-12-20. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Jerusalem Post",
+      "axis": "Other",
+      "tags": [
+        "The Jerusalem Post",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Red Sea",
+      "source": "The Jerusalem Post",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1xeU9nUWFBc052VGxWaXlualZHOFRjSEJ1TmVwbzZtWWZhaTJNSGxGVlJjd190R1dXVDVwMDJjQlRLSUZHUEZxbWRpbzZiLWxvMTBuTHA3N1g0NlRt?oc=5",
+      "lat": 15.5,
+      "lng": 41.5,
+      "coordsNote": "Headline gazetteer match: \"Red Sea\" (region); verify via source article."
+    },
     {
       "id": "news-oy8xn1",
       "kind": "news",
@@ -603,29 +645,6 @@
       "locationStr": "Hindustan Times",
       "source": "Hindustan Times",
       "sourceUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQYjdLd2dOcDdPWGZ5eXpvbFFJN1ZlOVBzZV9LYnpkaDNsdHVQeldLOFFXRUNqOTZEejBlT1l3QU9pTjEtOUdRNUVwWDUyWGdOM0xvYlZkMEpWbllHN2Z4RDdjZmpBUlBfdE16ZUtrOVF3X01LT3B6UUJraEdoY2VCdzF3cGlobFJycnJTNkFMcGZXdkI1WHdBb3FOc2twcmxhWHdLSUstdXNNWXlQZjAtd3BqUjk0Zkt2MGNXYXV4WWZYX1BsNnJkSlhXWkZjR0RhZ20xQk5kRTJfUzdyclRtUFpxT0F2emtj0gHuAUFVX3lxTFB3QUtuVl9vU2pQb3cyQUcwNjRvdm9DQUx0NjJVM2ZSVlVHQkJMWTBGOTRSZ1BVN0w2UDlSWUJiTk5ZZjFKQ1ZjNW1KellFLVNRMnVObWJnb2VsNDdNa2xzeWlxckpLcV95LWhlMWdKZFc5c1lNcWZvSGt2X0dmeDRUV3RrdDlZTldoTkp0UlRQaFltaC1INHA0b09sNWpydkoxNEprSzhLdktQV1F0QnZBeWJ1YmZ4TGZjLVNyQ1VIaVl0UF9Wank2VGdsM3QyX2xfM3QyWUJMd29Lc0JIOWYwbTU5Zmpobmp2bHNsTEE?oc=5"
-    },
-    {
-      "id": "news-13lr1eg",
-      "kind": "news",
-      "date": "2026-12-20",
-      "isoDate": "2026-12-20T09:00:57.000Z",
-      "description": "Saudi-led coalition says Houthi drone struck gas company in Red Sea city of Jeddah - The Jerusalem Post (The Jerusalem Post, 2026-12-20. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Jerusalem Post",
-      "axis": "Other",
-      "tags": [
-        "The Jerusalem Post",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Red Sea",
-      "source": "The Jerusalem Post",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1xeU9nUWFBc052VGxWaXlualZHOFRjSEJ1TmVwbzZtWWZhaTJNSGxGVlJjd190R1dXVDVwMDJjQlRLSUZHUEZxbWRpbzZiLWxvMTBuTHA3N1g0NlRt?oc=5",
-      "lat": 15.5,
-      "lng": 41.5,
-      "coordsNote": "Headline gazetteer match: \"Red Sea\" (region); verify via source article."
     },
     {
       "id": "news-j07tmd",
@@ -3628,6 +3647,40 @@
       }
     },
     {
+      "id": "gdelt-1338974577",
+      "kind": "event",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T00:00:00.000Z",
+      "observedAt": "2026-12-20T20:00:00.000Z",
+      "description": "Threat — Saudi Arabia → United Arab Emirates near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Threat (GDELT 130)",
+      "actor": "Saudi Arabia",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.tribuneindia.com/news/world/houthi-military-spokesperson-claims-saudi-coalition-conducted-146-airstrikes-across-yemen-in-24-hours/",
+      "gdelt": {
+        "globalEventId": "1338974577",
+        "eventCode": "130",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -3.35,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
       "id": "news-1lsfelv",
       "kind": "news",
       "date": "2026-12-19",
@@ -3664,6 +3717,25 @@
       "locationStr": "Reuters",
       "source": "Reuters",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZU1FZEtDTUFXOXFQR0JmN2d2aFpITTBtLTNrWTVQQ01ncld2WlhCSTF1NU91cGFGb3QyQnFlb0tIdzREY0lkSFVfNjlOdVFsOEtGQS13T1RJVEsxNEE1ekMyYl9uT2dmN1pwMFJiRlF0Q2k0V1prNHpVR0hhM1VGUUlRNnhwNG05Q2JiWWJtRXk5X2sxdzZGQVBPMXFDNS1hM1BoUl9BalM0ZkNQT29XOFJGZw?oc=5"
+    },
+    {
+      "id": "news-oxhbgt",
+      "kind": "news",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T22:21:28.000Z",
+      "description": "Houthis Say They Struck Three Power Stations in Saudi Arabia’s Jazan Region: 8 outlets compared - NewsCord (NewsCord, 2026-12-19. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "NewsCord",
+      "axis": "Other",
+      "tags": [
+        "NewsCord",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "NewsCord",
+      "source": "NewsCord",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUTQ3M3ZjMnlIRzg3dS01QjZtWlJaX0RILVRmaWFNNUlHVmJYaDhVWlJqdEVVVl9adWMtSFRqaTFSVlZmSTRzRlg4UDN3WGpUSmNIMjZTb1ZwQXhOTlM3TlFmOUljVFBqVTVtRl8wa2JQMk1fa1hwZWphMlN4VnpyOXRMNEtLVGJxQnJ1aXlPZ2tVTDh4QnVxMXFvTlJGN0Z1VXMwS2NPX2UyOExJRXBUYkhOTk90dktFUlcxNEZibXFqODNCRHB0RlJRMmRXbmYzelUtbHJFZnhubDR0M2IyNjdn?oc=5"
     },
     {
       "id": "news-157blhv",
@@ -4539,18 +4611,18 @@
       "kind": "news",
       "date": "2026-12-19",
       "isoDate": "2026-12-19T08:51:02.000Z",
-      "description": "'There is no doubt': Romania blames Russia over Black Sea drone strikes - Euronews (Euronews, 2026-12-19. Headline + link only.)",
+      "description": "'There is no doubt': Romania blames Russia over Black Sea drone strikes - Euronews.com (Euronews.com, 2026-12-19. Headline + link only.)",
       "type": "other",
       "action": "News report",
-      "actor": "Euronews",
+      "actor": "Euronews.com",
       "axis": "Other",
       "tags": [
-        "Euronews",
+        "Euronews.com",
         "headline"
       ],
       "coordsTier": "unplaced",
-      "locationStr": "Euronews",
-      "source": "Euronews",
+      "locationStr": "Euronews.com",
+      "source": "Euronews.com",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUGM3S1ctdkNTXzBJdTdLSlJGQWhkYUhyOFJNXzBOYWg1VE1jOHNDNUY0UnRidkZXSktCZzVCQ0l2SEU3UXVkSzZGdkNCblN4el9veS1PXzF5VDZmVEtZb2Npc2NyTEg5TW1USFBNdVpLNUVVdFpadHQtbTdYRHQ5YlpmZXBaSFBxd3lDc0RQSUFjbE5KSjlNbW92cmFPR0w1eVpPbXRpTU4?oc=5"
     },
     {
@@ -11317,67 +11389,6 @@
       "locationStr": "WSJ",
       "source": "WSJ",
       "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTjMwQ2xmbmg2a216em93bm5tc1QtSzBVMmdVMFNOQ1AzeFVqaDJsLUlRS0R5YUg1RVAweHp0SDhrTGJfYnZZVkJOYnpsNEdzRHZVa21SYmJNdWVXUjVyeWFmSk9BSExNSGpUZENHRmZSQ1pYSF9RaGlxY2o5UEplUHpnWFJFT3ZUS0ZDWlpCeFhNaUFwVG44NGs2WnlOY1NsWl9KWktWQTk5bTRn?oc=5"
-    },
-    {
-      "id": "news-1yy5gdg",
-      "kind": "news",
-      "date": "2026-12-17",
-      "isoDate": "2026-12-17T19:48:29.000Z",
-      "description": "Iran attacks most tankers in single day since start of war - Al Jazeera (Al Jazeera, 2026-12-17. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Al Jazeera",
-      "axis": "Other",
-      "tags": [
-        "Al Jazeera",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Al Jazeera",
-      "source": "Al Jazeera",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa0hVd0YzNm91WW93Y3FrNFp5RFZ0LWdZQWkzazBxTFVoOHh6eWRnanAwSGRFanI4NlFpQkRQQzd4NTR6UjdqWjA1TGJSSXIwTHFyWlFPT2dVWExSc0ItblF5MUJTYjFKTHZsZHA4a0x1YUp1RnFJRjBMa3k2MzZGVUVKZ2NERUFvSnlVWlpaeDJBcWpHVzRCaGg5czJDMkU1WkHSAacBQVVfeXFMTi1GVktTS3NJY0hER1lLZm9SMXdqMGtGOFRPQnQ1MkpYeTF5RUZEUEFNeE9EMW85YjFKcEctVmRaZkxneTRpQ3REWkhUNFdNdnJwSWo0eUFXZzk3STdIN24tMlVHcVBrdzFmN2h4TU11MWp2TkZiRXdDcWZJMnlVaFVQZ29jTG84TGNMalFlMmlxdDFkMzhISHV3VFFGdjJkQi1sRXFSTkE?oc=5"
-    },
-    {
-      "id": "news-14cs1ss",
-      "kind": "news",
-      "date": "2026-12-17",
-      "isoDate": "2026-12-17T19:44:09.000Z",
-      "description": "Iran attacks most tankers in single day since start of war - Yahoo (Yahoo, 2026-12-17. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yahoo",
-      "axis": "Other",
-      "tags": [
-        "Yahoo",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Yahoo",
-      "source": "Yahoo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZ2NWenpGaHZGZXV1RGxPWW1DQ2R5bU00bHh5OXpOZFAyY1J6cDk4NERPNERQSjlKOXhZNnBzZnBqUk51eU85RzROZ0RwV1E2eEhnRTliLURmNE5LNTVJTk5KcHhmaWZyd3YwaVl3WkxuVlR0N3BlVUt3c1YwaHF5Z3o0dGdYdmU1eFAxTGtsazI1a3M?oc=5"
-    },
-    {
-      "id": "news-bqv51n",
-      "kind": "news",
-      "date": "2026-12-17",
-      "isoDate": "2026-12-17T19:37:00.000Z",
-      "description": "China sought safe transit from Houthis for Red Sea oil shipments: Report - Middle East Eye (Middle East Eye, 2026-12-17. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Middle East Eye",
-      "axis": "Other",
-      "tags": [
-        "Middle East Eye",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Red Sea",
-      "source": "Middle East Eye",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQX3UwWFRDQW9yQjVOMVJLQU1WRDEzNlBmYzVYV1lvTWdrb05INmdWejVOT3BwLS05SUMxNUdZM2lKc2l3NUxvTTZldXVtNFc2OHpFbExxUmE4aDQzX3JTQ3EwUko5eFg2SVZlb2dfbGozcU9JNjQ3b3lhRVdqQzltVEFWaEhDRHlRYlhpX0tSVURBWlduRWxjVlhBWHc0QQ?oc=5",
-      "lat": 15.5,
-      "lng": 41.5,
-      "coordsNote": "Headline gazetteer match: \"Red Sea\" (region); verify via source article."
     }
   ]
 }
