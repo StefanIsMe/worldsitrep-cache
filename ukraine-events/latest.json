@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "ukraine",
-  "collectedAt": "2026-12-20T21:50:50.376Z",
+  "collectedAt": "2026-12-20T22:45:28.980Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 5
+      "count": 0
     },
     {
       "id": "kyiv-independent",
@@ -78,8 +78,9 @@
     {
       "id": "gnews-peace",
       "url": "https://news.google.com/rss/search?q=Ukraine%20peace%20talks%20ceasefire%20negotiations&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-peace request failed with HTTP 429"
     },
     {
       "id": "isw-assessments",
@@ -98,6 +99,29 @@
   ],
   "count": 1500,
   "events": [
+    {
+      "id": "news-hll1dv",
+      "kind": "news",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T22:06:09.000Z",
+      "description": "Ukraine war latest: Putin's 'pride and joy' Crimea bridge hit again; Russia accused of deadly Serbia sabotage - Sky News (Sky News, 2026-12-20. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Sky News",
+      "axis": "Other",
+      "tags": [
+        "Sky News",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Crimea",
+      "source": "Sky News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQczVfOFFrdy1TNzJxNC1oVC1qU1RTa3ZZSTdGdjUwQXJEYzh5am8ySEpiaElhYXBCLUJmZU5ZV3ZqcEVRYmlZSmtnYnN0N1JfMV9lMVBuTnVmb0g0VmFPN255RE1PRG9GZnJsRXpnNVRsNG9tT0doVjBjQzNHbkVGVjZ1b1oyZXp6bi04ZUFiQ0o1OWgwdkVuTHJDSHdRbzdabHEtUEtKaW9IOUVkNW45Q1RKV1k?oc=5",
+      "lat": 45.3,
+      "lng": 34.4,
+      "coordsNote": "Headline gazetteer match: \"Crimea\" (region); verify via source article."
+    },
     {
       "id": "news-1ll614h",
       "kind": "news",
@@ -223,6 +247,29 @@
       "locationStr": "Ukrinform",
       "source": "Ukrinform",
       "sourceUrl": "https://www.ukrinform.net/rubric-polytics/4197317-macron-seeks-to-bolster-military-aid-to-ukraine-before-leaving-office-media.html"
+    },
+    {
+      "id": "news-1u92pus",
+      "kind": "news",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T20:21:08.000Z",
+      "description": "Ukraine attempted 1st ballistic missile attack on Moscow, says Russian military official - Anadolu Ajansı (Anadolu Ajansı, 2026-12-20. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Anadolu Ajansı",
+      "axis": "Other",
+      "tags": [
+        "Anadolu Ajansı",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Moscow",
+      "source": "Anadolu Ajansı",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaUZ6cUxwbVJubXFsbWpHbm9MWG5NNWN6Y2hMa3c1Y3ZGZ21GOERVUlE0d29nNEtlV0QzbmZsR1pYRWtTUTFuaGlXcVpyUmdaNlNsaFYwOVk2RU8zdVBPZDJoMTlhenlwR1MyaC1GWF9OVWZQYXlNQlY2YnhITElOWFpmOHlBS3Ytb0NDaEdaQWRuQzdrNkRZRzg1dmpCVnZFaFlSbjhEVFpWRllLbUVXTXVYUXE3OWJtUFR6UVFqdV9EQlJWeUhlcmN4R1ZBTWJnRXJ5Ni1HRQ?oc=5",
+      "lat": 55.76,
+      "lng": 37.62,
+      "coordsNote": "Headline gazetteer match: \"Moscow\" (city); verify via source article."
     },
     {
       "id": "news-wwq53w",
@@ -1161,19 +1208,19 @@
       "kind": "news",
       "date": "2026-12-20",
       "isoDate": "2026-12-20T15:11:00.000Z",
-      "description": "Ukraine Forces Attack Crimea Bridge for the Second Time in Days - Bloomberg (Bloomberg, 2026-12-20. Headline + link only.)",
+      "description": "Ukraine Forces Attack Crimea Bridge for the Second Time in Days - Bloomberg.com (Bloomberg.com, 2026-12-20. Headline + link only.)",
       "type": "other",
       "action": "News report",
-      "actor": "Bloomberg",
+      "actor": "Bloomberg.com",
       "axis": "Other",
       "tags": [
-        "Bloomberg",
+        "Bloomberg.com",
         "headline",
         "headline-geocoded"
       ],
       "coordsTier": "approximate",
       "locationStr": "Crimea",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd1RDR3F6Y0lBSzV4U3B6TDV4X0NaeFc4TDluMGMyODN6WlRjZW1PeVlQM2UyQU9wX25WbHVXTVR6dVp0U01HT0lxeW5sdzJuQ2NWWWNSMHVKOG1qNjZ3OGJuWWlpNVg5czRzWEZpXzRSY0Z5OWlJOURKa3BJSGdxdndFZDViYWxyTW9SdFFfVkRWUzBXR3V5M2VfU1VCOVQzRzd2cW1tb0hFSWtmVXR6bUVyRm0?oc=5",
       "lat": 45.3,
       "lng": 34.4,
@@ -3544,7 +3591,7 @@
       "kind": "news",
       "date": "2026-12-20",
       "isoDate": "2026-12-20T07:26:22.000Z",
-      "description": "Russia Halts Rail Traffic on Crimean Bridge After Overnight Drone and Missile Attack - Kyiv Post (Kyiv Post, 2026-12-20. Headline + link only.)",
+      "description": "Overnight Attack Suspends Train Traffic Across Crimean Bridge - Kyiv Post (Kyiv Post, 2026-12-20. Headline + link only.)",
       "type": "other",
       "action": "News report",
       "actor": "Kyiv Post",
@@ -29119,29 +29166,6 @@
       "coordsNote": "Headline gazetteer match: \"Crimea\" (region); verify via source article."
     },
     {
-      "id": "news-hll1dv",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T18:16:16.000Z",
-      "description": "Ukraine war latest: Putin's 'pride and joy' Crimea bridge hit again; Russia accused of deadly Serbia sabotage - Sky News (Sky News, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Sky News",
-      "axis": "Other",
-      "tags": [
-        "Sky News",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Crimea",
-      "source": "Sky News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQczVfOFFrdy1TNzJxNC1oVC1qU1RTa3ZZSTdGdjUwQXJEYzh5am8ySEpiaElhYXBCLUJmZU5ZV3ZqcEVRYmlZSmtnYnN0N1JfMV9lMVBuTnVmb0g0VmFPN255RE1PRG9GZnJsRXpnNVRsNG9tT0doVjBjQzNHbkVGVjZ1b1oyZXp6bi04ZUFiQ0o1OWgwdkVuTHJDSHdRbzdabHEtUEtKaW9IOUVkNW45Q1RKV1k?oc=5",
-      "lat": 45.3,
-      "lng": 34.4,
-      "coordsNote": "Headline gazetteer match: \"Crimea\" (region); verify via source article."
-    },
-    {
       "id": "news-4988ra",
       "kind": "news",
       "date": "2026-12-18",
@@ -40539,40 +40563,6 @@
         "goldstein": -9.2,
         "tone": -6.35,
         "mentions": 1,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1338686455",
-      "kind": "event",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T00:00:00.000Z",
-      "observedAt": "2026-12-18T12:15:00.000Z",
-      "description": "Coercion — Hungarian → Budapest near Kyiv, Kyyiv, Misto, Ukraine. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
-      "type": "other",
-      "lat": 50.4333,
-      "lng": 30.5167,
-      "action": "Coercion (GDELT 1711)",
-      "actor": "Hungarian",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Coercion"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
-      "locationStr": "Kyiv, Kyyiv, Misto, Ukraine",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://www.euronews.com/2026/12/18/possible-russian-link-emerges-in-hungarys-raid-on-ukrainian-cash-convoy",
-      "gdelt": {
-        "globalEventId": "1338686455",
-        "eventCode": "1711",
-        "geoType": 4,
-        "quadClass": 4,
-        "goldstein": -9.2,
-        "tone": -6.35,
-        "mentions": 2,
         "sources": 1
       }
     }
