@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "arctic",
-  "collectedAt": "2026-12-20T13:50:46.817Z",
+  "collectedAt": "2026-12-20T15:08:09.456Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 0
+      "count": 3
     },
     {
       "id": "rci-arctic",
@@ -55,7 +55,7 @@
       "id": "gnews-greenland",
       "url": "https://news.google.com/rss/search?q=Greenland%20Nuuk%20Arctic%20military&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "count": 48,
+      "count": 47,
       "filtered": 0
     },
     {
@@ -73,8 +73,31 @@
       "note": "no single-country filter for this theatre"
     }
   ],
-  "count": 270,
+  "count": 271,
   "events": [
+    {
+      "id": "news-15f1fmr",
+      "kind": "news",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T14:22:55.000Z",
+      "description": "A secret Cold War project uncovered a 416,000-year-old warning beneath Greenland’s ice - Science Daily (Science Daily, 2026-12-20. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Science Daily",
+      "axis": "Other",
+      "tags": [
+        "Science Daily",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Greenland",
+      "source": "Science Daily",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jOHNnczc2ZmlEOWQxSDBYbkg2NzJUdTdneVAxZzFwekh6YUlXd0RWaV9CdjhBbFZPcFBtbXlsYVRIVUkyZ0o2TmlwTXRnWWVmdFVTSkNGUXlhcjlkbUpYNGJvTkQ5bnh4bGFHOVF3?oc=5",
+      "lat": 72,
+      "lng": -40,
+      "coordsNote": "Headline gazetteer match: \"Greenland\" (region); verify via source article."
+    },
     {
       "id": "news-1may0f6",
       "kind": "news",
@@ -1484,6 +1507,108 @@
         "quadClass": 4,
         "goldstein": -7.2,
         "tone": -6.09,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338944163",
+      "kind": "event",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T00:00:00.000Z",
+      "observedAt": "2026-12-20T13:30:00.000Z",
+      "description": "Demand — Unspecified → Government near Whitehall, Orkney Islands, United Kingdom. Machine-coded by GDELT 2.1 (3 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 59.15,
+      "lng": -2.61667,
+      "action": "Demand (GDELT 100)",
+      "actor": "Unspecified",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Demand"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Whitehall, Orkney Islands, United Kingdom",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.stokesentinel.co.uk/news/stoke-on-trent-news/new-fears-green-spaces-council-11276546",
+      "gdelt": {
+        "globalEventId": "1338944163",
+        "eventCode": "100",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -5,
+        "tone": -2.84,
+        "mentions": 3,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338944334",
+      "kind": "event",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T00:00:00.000Z",
+      "observedAt": "2026-12-20T13:30:00.000Z",
+      "description": "Disapproval — United Kingdom → Unspecified near Whitehall, Orkney Islands, United Kingdom. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 59.15,
+      "lng": -2.61667,
+      "action": "Disapproval (GDELT 111)",
+      "actor": "United Kingdom",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Whitehall, Orkney Islands, United Kingdom",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.stokesentinel.co.uk/news/stoke-on-trent-news/new-fears-green-spaces-council-11276546",
+      "gdelt": {
+        "globalEventId": "1338944334",
+        "eventCode": "111",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -2.84,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1338944341",
+      "kind": "event",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T00:00:00.000Z",
+      "observedAt": "2026-12-20T13:30:00.000Z",
+      "description": "Demand — United Kingdom → Government near Whitehall, Orkney Islands, United Kingdom. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 59.15,
+      "lng": -2.61667,
+      "action": "Demand (GDELT 100)",
+      "actor": "United Kingdom",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Demand"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Whitehall, Orkney Islands, United Kingdom",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.stokesentinel.co.uk/news/stoke-on-trent-news/new-fears-green-spaces-council-11276546",
+      "gdelt": {
+        "globalEventId": "1338944341",
+        "eventCode": "100",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -5,
+        "tone": -2.84,
         "mentions": 2,
         "sources": 1
       }
@@ -8954,67 +9079,6 @@
       "lat": 72,
       "lng": -40,
       "coordsNote": "Headline gazetteer match: \"Greenland\" (region); verify via source article."
-    },
-    {
-      "id": "news-14qre5p",
-      "kind": "news",
-      "date": "2026-12-17",
-      "isoDate": "2026-12-17T14:52:15.000Z",
-      "description": "Greenland Fjord Microbes Diverge in Summer Under Different Glaciers - Bioengineer.org (Bioengineer.org, 2026-12-17. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Bioengineer.org",
-      "axis": "Other",
-      "tags": [
-        "Bioengineer.org",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Greenland",
-      "source": "Bioengineer.org",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWFNsTE5qOFhTMUNDeUx1UmgzUU9oSFY1M3NTajlLSDBUWUp0U2dFVmRCSUgwM1VwNUJhMjJsbEljM0Q5c0RwMGpnUC1qQjlwRXV6ODZRTDRyc19yNFcyRWc3eHBGVzRKeHZBMUFTeTdKQVl1S09BMXJJTHZJVEtYY2prREw4d3hPTURiZFBIRFNiZ3ROV0c0?oc=5",
-      "lat": 72,
-      "lng": -40,
-      "coordsNote": "Headline gazetteer match: \"Greenland\" (region); verify via source article."
-    },
-    {
-      "id": "news-11nrub3",
-      "kind": "news",
-      "date": "2026-12-17",
-      "isoDate": "2026-12-17T14:15:07.000Z",
-      "description": "Seventeen Ships: The Chokepoint in Russia’s Arctic LNG Trade - CSIS | Center for Strategic and International Studies (CSIS | Center for Strategic and International Studies, 2026-12-17. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "CSIS | Center for Strategic and International Studies",
-      "axis": "Other",
-      "tags": [
-        "CSIS | Center for Strategic and International Studies",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "CSIS | Center for Strategic and International Studies",
-      "source": "CSIS | Center for Strategic and International Studies",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQlFyb2h5SUo0MFE3ZDR0Vm85T2N3N20zODJ5Q2ktdTFvYTI4UXQ3ZTU0UzBoZVJfSjNPclhFaUdYLVJONG0yYmtpakpnNXlXOXh5RVB3X195azR2MXZCY3ltZkxqODlHaDFTWFFwSWx6U2d3YjRZUDRGMmo3aDB1TzlySWQzTVNn?oc=5"
-    },
-    {
-      "id": "news-1phmecq",
-      "kind": "news",
-      "date": "2026-12-17",
-      "isoDate": "2026-12-17T14:13:44.000Z",
-      "description": "EU Reimposes Sanctions on Three LNG Tankers After Russian Gas Deliveries - gCaptain (gCaptain, 2026-12-17. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "gCaptain",
-      "axis": "Other",
-      "tags": [
-        "gCaptain",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "gCaptain",
-      "source": "gCaptain",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVktreEt6UEVGYndLZ1FVLV8xUXRxSllpcm5UMUxKbUs3WnVBNHdJNnh1bFZfcnN5X2lzdWUtQjJuZzE2dFdmVXZXemo4UnczSU5RVjl3dHZtXzdlS2pzSFNac1czYlBLb0xPN1Z2dHJmMFVCdEV0RXpGWEg4c0FyS3E5OVhhMkgxQmNUWUNITDY4Q0wxUFB3bXVR?oc=5"
     }
   ]
 }

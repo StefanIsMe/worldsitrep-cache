@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "us-election",
-  "collectedAt": "2026-12-20T13:50:46.817Z",
+  "collectedAt": "2026-12-20T15:08:09.456Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -27,8 +27,8 @@
       "id": "gnews-election",
       "url": "https://news.google.com/rss/search?q=US%20election%20Trump%202028&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "count": 40,
-      "filtered": 10
+      "count": 41,
+      "filtered": 9
     },
     {
       "id": "gnews-policy",
@@ -41,8 +41,8 @@
       "id": "thehill",
       "url": "https://thehill.com/feed/",
       "status": "ok",
-      "count": 29,
-      "filtered": 21
+      "count": 31,
+      "filtered": 19
     },
     {
       "id": "politico-congress",
@@ -69,8 +69,8 @@
       "id": "axios",
       "url": "https://api.axios.com/feed/",
       "status": "ok",
-      "count": 31,
-      "filtered": 19
+      "count": 30,
+      "filtered": 20
     },
     {
       "id": "gnews-protest",
@@ -89,9 +89,9 @@
     {
       "id": "gnews-midterms",
       "url": "https://news.google.com/rss/search?q=US%20midterm%20elections%202026%20polls&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-midterms request failed with HTTP 429"
     },
     {
       "id": "reliefweb",
@@ -101,8 +101,84 @@
       "note": "no single-country filter for this theatre"
     }
   ],
-  "count": 301,
+  "count": 295,
   "events": [
+    {
+      "id": "news-8fobo",
+      "kind": "news",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T15:06:48.000Z",
+      "description": "Vance's best path to the presidency runs through a Trump resignation, a not 2028 win, Kalshi odds show - Kalshi News (Kalshi News, 2026-12-20. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Kalshi News",
+      "axis": "Other",
+      "tags": [
+        "Kalshi News",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Kalshi News",
+      "source": "Kalshi News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsNzRDWHZhV01PT0lkb3RxdV9xRjltekJVUWZiemUyMVl5V0Z6RGRJQzJ3OEZTTGE5dVpXVl9UeHN6TkFiekY4Yk5GRFptNEVlOWVma0JMaVk2U0pfU3Y1N29SMzdmOThNSmFr?oc=5"
+    },
+    {
+      "id": "news-7914l9",
+      "kind": "news",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T14:56:31.000Z",
+      "description": "Trump submits report on election fraud (The Hill, 2026-12-20. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/homenews/administration/6293261-trump-announces-voter-fraud-report/"
+    },
+    {
+      "id": "news-1vovl4a",
+      "kind": "news",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T14:40:03.000Z",
+      "description": "Senate passes resolution banning sexual relationships between senators, staff (The Hill, 2026-12-20. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/homenews/senate/6293219-senate-bans-staff-relationships/"
+    },
+    {
+      "id": "news-1xrcy6b",
+      "kind": "news",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T14:16:32.000Z",
+      "description": "Live updates: Lame-duck winds down after early Senate votes (The Hill, 2026-12-20. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/homenews/administration/6293212-live-updates-lame-duck-winds-down-after-early-senate-votes/"
+    },
     {
       "id": "news-162z7ac",
       "kind": "news",
@@ -916,6 +992,25 @@
       "locationStr": "PBS",
       "source": "PBS",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNN1hFeEdoUmd2TDZvTHdaUS1lT1lFeV9jRUJCM3prdV9xYW1mRkVrT0EwTjJZRDFBcUUzNWJPZUp0RS05YkxUdFZuWGRZeW1ld0VwdVNFZDEyZlFrVnQxZ2ZGcV9ZdGxWRFlCYTF6bi1LREd0UTdubEo2QndESnhILW1OOURDdUJKZ3BMUGZZU21pUzBPcFAtVy1URVdxM1BoVjUyZVZHNGJPcU93TS1rQlFRQQ?oc=5"
+    },
+    {
+      "id": "news-1cdlcja",
+      "kind": "news",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T16:02:34.000Z",
+      "description": "Vance faces boos at divided gathering of young conservatives - CNN (CNN, 2026-12-19. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "CNN",
+      "axis": "Other",
+      "tags": [
+        "CNN",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "CNN",
+      "source": "CNN",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XamExMWFRbGphV2dLcjdidW9ON3A3b21BelIxVWNHVTN4OGFSWG03NDhtWEx6YU1XRE5RTVhDTkMzbnFvZUs4ZnRTWTlLLUhhTlU3MWxJS3lKZjBFZ2RjRDdLa0pocmdfSUxxQXh3SnNoRmlKcVhjN3JtYVBnX2c?oc=5"
     },
     {
       "id": "news-1part2",
@@ -5672,215 +5767,6 @@
       "locationStr": "Politico",
       "source": "Politico",
       "sourceUrl": "https://www.politico.com/live-updates/2026/12/17/congress/nvidia-board-kessler-must-testify-before-senate-banking-scott-says-01217587"
-    },
-    {
-      "id": "news-1lm5a65",
-      "kind": "news",
-      "date": "2026-12-17",
-      "isoDate": "2026-12-17T15:00:00.000Z",
-      "description": "Democrats can start unifying America with education (The Hill, 2026-12-17. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/opinion/6285665-governors-opt-in-education-funding/"
-    },
-    {
-      "id": "news-1cyj1ar",
-      "kind": "news",
-      "date": "2026-12-17",
-      "isoDate": "2026-12-17T14:46:08.000Z",
-      "description": "WATCH: Lutnick says indictments of Alice Huang and her husband are coming 'very, very soon' (PBS NewsHour, 2026-12-17. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "PBS NewsHour",
-      "axis": "Other",
-      "tags": [
-        "PBS NewsHour",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "PBS NewsHour",
-      "source": "PBS NewsHour",
-      "sourceUrl": "https://www.pbs.org/newshour/politics/watch-lutnick-says-indictments-of-alice-huang-and-her-husband-are-coming-very-very-soon"
-    },
-    {
-      "id": "news-a4190p",
-      "kind": "news",
-      "date": "2026-12-17",
-      "isoDate": "2026-12-17T14:40:25.000Z",
-      "description": "Trump vetoes 2nd Epstein files bill, daring Congress to override him (PBS NewsHour, 2026-12-17. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "PBS NewsHour",
-      "axis": "Other",
-      "tags": [
-        "PBS NewsHour",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "PBS NewsHour",
-      "source": "PBS NewsHour",
-      "sourceUrl": "https://www.pbs.org/newshour/politics/trump-vetoes-2nd-epstein-files-bill-daring-congress-to-override-him"
-    },
-    {
-      "id": "news-14516em",
-      "kind": "news",
-      "date": "2026-12-17",
-      "isoDate": "2026-12-17T14:33:54.000Z",
-      "description": "GOP Senate Banking chair to Lutnick: &#8216;Our tweets, Mr. Secretary, they matter&#8217; (The Hill, 2026-12-17. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/homenews/senate/6287209-tim-scott-lutnick-hearing-export-controls/"
-    },
-    {
-      "id": "news-1prhxln",
-      "kind": "news",
-      "date": "2026-12-17",
-      "isoDate": "2026-12-17T14:25:50.000Z",
-      "description": "Gallego: Senate Republicans &#8216;hate&#8217; Lutnick (The Hill, 2026-12-17. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/policy/technology/6287179-lutnick-nvidia-ai-scandal-hearing/"
-    },
-    {
-      "id": "news-1ks31qk",
-      "kind": "news",
-      "date": "2026-12-17",
-      "isoDate": "2026-12-17T14:12:52.000Z",
-      "description": "Live Updates: Commerce Secretary Lutnick testifies in Senate hearing on AI chips and China (PBS NewsHour, 2026-12-17. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "PBS NewsHour",
-      "axis": "Other",
-      "tags": [
-        "PBS NewsHour",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "PBS NewsHour",
-      "source": "PBS NewsHour",
-      "sourceUrl": "https://www.pbs.org/newshour/politics/live-updates-commerce-secretary-lutnick-testifies-in-senate-hearing-on-ai-chips-and-china"
-    },
-    {
-      "id": "news-1485pud",
-      "kind": "news",
-      "date": "2026-12-17",
-      "isoDate": "2026-12-17T14:08:00.000Z",
-      "description": "Trump vetoes Epstein files bill at the last minute (The Hill, 2026-12-17. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/homenews/administration/6285690-trump-vetoes-epstein-files-act/"
-    },
-    {
-      "id": "news-1ue33p3",
-      "kind": "news",
-      "date": "2026-12-17",
-      "isoDate": "2026-12-17T14:06:00.000Z",
-      "description": "Judge Blocks Trump’s Plan To Fast-Track Deportation Appeals - Newsweek (Newsweek, 2026-12-17. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Newsweek",
-      "axis": "Other",
-      "tags": [
-        "Newsweek",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Newsweek",
-      "source": "Newsweek",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbWpheVhHQi1PQkhxeUlfVXptZV96Wk9BbzRyOG1Jc0J5N0VuVHFPZDZ3a3JoTnhnRHhVWEtDdjRZZGlMN0RHakdCRTZaVENmOFNINHFuVUxpN19zTTFFT0hBM3dqZTVVMkkxMHVweFV5R2ljOWx5SDZ0YnFKSVVNTGVabnhZazdicUhNX2gtSGZ1VWc?oc=5"
-    },
-    {
-      "id": "news-1fxmqh6",
-      "kind": "news",
-      "date": "2026-12-17",
-      "isoDate": "2026-12-17T14:01:00.000Z",
-      "description": "Trump DOJ’s Overhaul of Immigration Appeals Blocked by Judge - Bloomberg Law News (Bloomberg Law News, 2026-12-17. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Bloomberg Law News",
-      "axis": "Other",
-      "tags": [
-        "Bloomberg Law News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Bloomberg Law News",
-      "source": "Bloomberg Law News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOGRFMUsyOTZ0c3VaWmdXVzNvU0ZWcnVxUXpYV2IxanBPeGV2YVhUeVdqcmJ5b1kzbGFjaC1LYzJSWE5UYkY3dXdVeDRES0ctQ1kyTlNHZkZVMC03VWZaS19KV3ZTOHMtbGRCamlWQmI0WUlqNVNkMnZ2azBLRG1ubWkxbGJCdTl4NWpnLS1nZzdTWVpQRjhGSVZvS1lPVFBVRDRkR2pldHBmUjRx?oc=5"
-    },
-    {
-      "id": "news-10fgqqc",
-      "kind": "news",
-      "date": "2026-12-17",
-      "isoDate": "2026-12-17T13:57:38.000Z",
-      "description": "Lutnick faces Senate grilling over US chip exports (The Hill, 2026-12-17. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/homenews/senate/6287036-watch-live-howard-lutnick-senate-banking-committee-nvidia-megaspeed-us-export-controls-chip-scandal/"
-    },
-    {
-      "id": "news-1muqvuu",
-      "kind": "news",
-      "date": "2026-12-17",
-      "isoDate": "2026-12-17T13:55:15.000Z",
-      "description": "Watch: House seeks to override Trump&#8217;s veto on second Epstein files bill (The Hill, 2026-12-17. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/homenews/house/6287035-watch-live-house-epstein-files-transparency-act-2-trump-veto-override-vote/"
     }
   ]
 }
