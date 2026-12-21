@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "houthis",
-  "collectedAt": "2026-12-21T19:23:03.677Z",
+  "collectedAt": "2026-12-21T20:53:53.648Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 9
+      "count": 11
     },
     {
       "id": "gcaptain",
@@ -20,15 +20,15 @@
       "id": "bbc-yemen",
       "url": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
       "status": "ok",
-      "count": 3,
+      "count": 4,
       "filtered": 27
     },
     {
       "id": "gnews-houthis",
       "url": "https://news.google.com/rss/search?q=Houthis%20Yemen%20Red%20Sea&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-houthis request failed with HTTP 429"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "gnews-shipping",
@@ -40,9 +40,9 @@
     {
       "id": "splash247",
       "url": "https://splash247.com/feed/",
-      "status": "ok",
-      "count": 1,
-      "filtered": 9
+      "status": "failed",
+      "count": 0,
+      "error": "RSS splash247 request failed with HTTP 415"
     },
     {
       "id": "loadstar",
@@ -80,8 +80,27 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 477,
+  "count": 474,
   "events": [
+    {
+      "id": "news-yjtoop",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T19:58:49.000Z",
+      "description": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace (BBC, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "BBC",
+      "axis": "Other",
+      "tags": [
+        "BBC",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "BBC",
+      "source": "BBC",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss"
+    },
     {
       "id": "news-kflqo3",
       "kind": "news",
@@ -241,6 +260,25 @@
       "lat": 16.34712,
       "lng": 47.89153,
       "coordsNote": "OSM geocode: matched \"Yemen\" → Yemen; © OpenStreetMap contributors."
+    },
+    {
+      "id": "news-jypa2g",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T13:25:09.000Z",
+      "description": "Gulf stocks mixed as attacks, US rate hike concerns weigh - Reuters (Reuters, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Reuters",
+      "axis": "Other",
+      "tags": [
+        "Reuters",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Reuters",
+      "source": "Reuters",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd3JFNHRNQV9FbWVLUFRFRTRqaXlXbU1PY0FWR1UwODlvWVhNamdYOUpFUXZZeFZmTzZzdEItbnNtQ0tTRjRsSGZnLWFic0VSQnhzZjN3aEtPenU3N1k3bk5GanRENlllX3FrZ0RHcF95dVRJekIxTTdOLXVzN3duVW1ZQU5BTDhUZjlEeHRGM1lmOVhFNUZxV2ZYdU5rcnAtd2hQMjgtY3F5cWdzd0E?oc=5"
     },
     {
       "id": "news-57up6h",
@@ -4489,6 +4527,74 @@
         "goldstein": -9.5,
         "tone": -4.13,
         "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339115325",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T20:00:00.000Z",
+      "description": "Fight — Culprit → Unspecified near Yemen. Machine-coded by GDELT 2.1 (6 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Fight (GDELT 193)",
+      "actor": "Culprit",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.liverpoolecho.co.uk/news/liverpool-news/woman-21-shot-face-bb-35085034",
+      "gdelt": {
+        "globalEventId": "1339115325",
+        "eventCode": "193",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -3.84,
+        "mentions": 6,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339121029",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T20:45:00.000Z",
+      "description": "Threat — Saudi Arabia → Unspecified near Yemen. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Threat (GDELT 138)",
+      "actor": "Saudi Arabia",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.businessinsurance.com/houthis-threaten-attacks-on-saudi-shipping-hubs/",
+      "gdelt": {
+        "globalEventId": "1339121029",
+        "eventCode": "138",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -7,
+        "tone": -13.04,
+        "mentions": 10,
         "sources": 1
       }
     },
@@ -9371,25 +9477,6 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVm5oVzRjaElEaUFmcWo1ZVhJWWhrVmcyYklDaDNnS1ExNmdLVWd4TDVxVFNNMVI0aVc3UGVQOXFPT0R6YnNQR2RxRUFtbk9CVU9jbTNYSC1nZHRRR1ExcWJJTGhqcG1ET3ltWDRTb3ltTDBLTmNoTDRNWl94R3N2bnA2LTlfRzNGRGtJV05iMVV2Wk5RWUtLVXYxSHU0WUlvdjhwZE5IcHNUT2FGRHfSAbMBQVVfeXFMTzBRTTVBZWJQOUdzdmZDUDFwUWEtY3NBWUxwaHhsaFFXV0ZOU2xidnVIU2dSQ3lKTXJSaWRQQmROYlh4SlAwc1FIN1QySUMxRTc4bjhTb05JYkx4bm8tWFp6NEk5cHp6OHV4b1RyMWxxbnNrMDFPSzRNWExlOGI1WnNua292YUZnMlFrMzQ5WTNhajM4bm9pSFN1SmkweHNuc2NhLWJzVGRqcUFjRHFmWmN0SU0?oc=5"
     },
     {
-      "id": "news-1v19yte",
-      "kind": "news",
-      "date": "2026-12-19",
-      "isoDate": "2026-12-19T17:49:09.000Z",
-      "description": "Romania accuses Russia of targeting ships in Black Sea drone attacks - DW.com (DW.com, 2026-12-19. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "DW.com",
-      "axis": "Other",
-      "tags": [
-        "DW.com",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "DW.com",
-      "source": "DW.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQN0xyRGtTTmcxX1IwdzJqeVdhZTdzTnhzS3hTdFAzRFJRejJkNWs1TmQyQ0NaZUhTaTdEYXJRQ21mV1NlTWxoaEVJUDNxVUlteFozM2hIM0ZTcFBGRy1Kem5oSVNZYndzZG5BMWplRGVvREp2UVJmZ0RjSjZRVkM3SjlqVkxQZm8yWVJGRTdDUTlRaTN4UGk1NWVoaUJVakHSAZ8BQVVfeXFMUHB2Qk54X2J6a1M1a0FpLXh6a0dCRU1LLXQtQnJnQ1cwMThxdDVqVXEwckprcjhmUVVyakdPeXFEUHFxczFQWnhrNklwaFc0YVZ6WXNMV1RkYU03SVpEM2ZDd2d4V2E1SWkzRThYbXV4VTdPZThBVGc2Vm0zYjJJMDFuM0lBOVBZT1JVUFBTcVFTcThfbHphVEZkZmFOc01z?oc=5"
-    },
-    {
       "id": "news-1tcztqh",
       "kind": "news",
       "date": "2026-12-19",
@@ -9449,6 +9536,25 @@
       "locationStr": "gCaptain",
       "source": "gCaptain",
       "sourceUrl": "https://gcaptain.com/search-for-missing-captain-continues-after-black-sea-drone-strikes/"
+    },
+    {
+      "id": "news-1v19yte",
+      "kind": "news",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T16:51:38.000Z",
+      "description": "Romania accuses Russia of targeting ships in Black Sea drone attacks - DW.com (DW.com, 2026-12-19. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "DW.com",
+      "axis": "Other",
+      "tags": [
+        "DW.com",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "DW.com",
+      "source": "DW.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQN0xyRGtTTmcxX1IwdzJqeVdhZTdzTnhzS3hTdFAzRFJRejJkNWs1TmQyQ0NaZUhTaTdEYXJRQ21mV1NlTWxoaEVJUDNxVUlteFozM2hIM0ZTcFBGRy1Kem5oSVNZYndzZG5BMWplRGVvREp2UVJmZ0RjSjZRVkM3SjlqVkxQZm8yWVJGRTdDUTlRaTN4UGk1NWVoaUJVakHSAZ8BQVVfeXFMUHB2Qk54X2J6a1M1a0FpLXh6a0dCRU1LLXQtQnJnQ1cwMThxdDVqVXEwckprcjhmUVVyakdPeXFEUHFxczFQWnhrNklwaFc0YVZ6WXNMV1RkYU03SVpEM2ZDd2d4V2E1SWkzRThYbXV4VTdPZThBVGc2Vm0zYjJJMDFuM0lBOVBZT1JVUFBTcVFTcThfbHphVEZkZmFOc01z?oc=5"
     },
     {
       "id": "news-1delewz",
@@ -13842,143 +13948,6 @@
       "locationStr": "Crude Oil Prices Today | OilPrice.com",
       "source": "Crude Oil Prices Today | OilPrice.com",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPc19QTVRmWGJLYjNKTi1iMDhWUW1YQkRHUklpeW9WM3lKeEg0SmVsOVkybUJRV1I1TnhFcU9qd3hjbmYwVXdmaU5fSXRKUEZmVFFrUUItbjZVOG42RWY5dFd0d0hJbUo3MHAzT0FrRGdibEU1YnZUSjh1VVl5NTRMT2Y3X2RkQWdvQUdYZ0FKdHhheERaOUdEWkFPVzcwTjMxdC1mN040bXHSAa4BQVVfeXFMTnVkQ0c0VUVJVVA1V3g4OFBmNUsxWXJtYVplS1o4OUNaVXpqQWJKOEFIWEJTV3N3d3RQRHBrTjlaUnRxN2o1ZDZKZGNxZE5EUU1KaEdmd2hzZ3FENDBwUFFpWHVwcE1Rd3B1LWxBR2xxVW9WMTRVSmNYR0xpTUN5RVFWLXFvTm1xWHhNUnF2WngxcktRdlBwNjlOOHhVNlB2ZUpibVpoUUwtQVVIX3pB?oc=5"
-    },
-    {
-      "id": "news-3eppyv",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T20:28:26.000Z",
-      "description": "Three Black Sea ships struck by drones, Romania says - Reuters (Reuters, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Reuters",
-      "axis": "Other",
-      "tags": [
-        "Reuters",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Reuters",
-      "source": "Reuters",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZWhfUGFaU2Fzc1VCZTJNamp1dUlUNWJFVG12OEdJaHZQdkNSN1Y1aWs5OXcxZGt3NlJyWkpYQzM4YzdVc29vRk5kQTB2REZsN0hlRWFwTmNWWG04Z1NZempzUkxCT29lV1ZSN1ZHYjR4SjBJc1gxMGxtYkVEaHNLdVotQlFfWFYwNkhzUHNsTQ?oc=5"
-    },
-    {
-      "id": "news-qx1l3h",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T20:16:21.000Z",
-      "description": "Three Black Sea Ships Struck by Drones, Romania Says - U.S. News & World Report (U.S. News &amp; World Report, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "U.S. News &amp; World Report",
-      "axis": "Other",
-      "tags": [
-        "U.S. News &amp; World Report",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "U.S. News &amp; World Report",
-      "source": "U.S. News &amp; World Report",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcVVoT3BtQlY0ZkM0QVo1SGJEV1kwVDQwbnFwcGhFQ3RHbkxLd0dpTFZWMlVfMEZ5c2xRNHd1NnBfcDZ1cEY4eXpuUWtWclc3ZGhwNUFlRUowODNHTm5lTV9lb0IwQjhQaFQ2U2V2eFg3dnBjUWt5aDN2VVlPTndYOVNwU3BmbW5pakdBLXRDeWV5N1owdElwNUFGVllwaEdHUVhVVGdoQ3E?oc=5"
-    },
-    {
-      "id": "news-1ayy45y",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T20:10:00.000Z",
-      "description": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia - Japan Today (Japan Today, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Japan Today",
-      "axis": "Other",
-      "tags": [
-        "Japan Today",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Japan Today",
-      "source": "Japan Today",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVk00VGRESGRxMHFVbkpGSW43OEdiREtxSkRVeUtmcDBkNTgwNHY3TWxOejZ4OUdjX2NlQW15ZTQ4X3dRUGhhLXphWlRmWjdqOHVBSFJIbnM3UjZZM2ZuOFFmbUhZOFhrZ3NETkZUWjJULU5FMFRwd0pySmg4RGVmM2tXYjZkd2l1MjJQOVFicWl1TnN3S05CS3NldjBicjFNX3pEUFJINnNSdnIzQUE?oc=5"
-    },
-    {
-      "id": "news-89qtqm",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T19:26:42.000Z",
-      "description": "Yemen's Houthis Say They Targeted Energy Facilities Across Saudi Arabia - NDTV (NDTV, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "NDTV",
-      "axis": "Other",
-      "tags": [
-        "NDTV",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "NDTV",
-      "source": "NDTV",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaG5NRnY1enRoWGZIZ0VEYW1pNFFGN2dlRkFRLTQyN0pXbUJ1OWlQeWdqWkJCUnpZbDVEbklOaTZ5NXYzRjQzbEZyQVZ1RDdWc0g4eUQtVjhYOE5YYzZVWW1UZ3pKOE9rdmo3TTl4Tzg5NzN3VElUOEMzZlNSOG9LeUZBTlEza2x4LXcxenZTS2hSb0FOemtNVzFucjV5NFlPUlRZUGhuOWpVQTRYYnA0VdIBuAFBVV95cUxQWFpad0VwSG96d3NQU0pUYmliTXZsTVJucnllQWdJZzhKS2Z6QTA4aEhpamp1TkdPWlp0em5NMzFPWEFpQlBtcHpJdkt5NlVvY011N3dNNDRGdFQyaGktRUNSOHlaRGxidkRxcmMtWElnOW5VQlJnZ0NjMDZuOVJsaWRBQ0JybzdMejNfa0lLdTUxNXpVSkdiVUE3U01aRXVadjFqYmkwcWcyODVVamFPc3FNMWRnem1u?oc=5"
-    },
-    {
-      "id": "news-891s2e",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T19:26:02.000Z",
-      "description": "Yemen’s Houthis say they targeted energy facilities across Saudi Arabia - Internazionale (Internazionale, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Internazionale",
-      "axis": "Other",
-      "tags": [
-        "Internazionale",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Internazionale",
-      "source": "Internazionale",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZThGZDN5X2dfQm1rWjFfQVVWanJETm0zMkVMTnl0QTB5SHdCU0dGM0dKRl9BbDViLUlmblIxaGlfWFJXbXZUSUhhV0V0bDVnMVk2dVV3YnRDbXNtNy1tV2pCemJ5NnZXODlBaEpZOVAxZnlDWUhnUTNCejJpZzJLYjkwZ1MzN00ydFRaRTZIbWVnV2h3aHh6VTljenpxNExlMi04OTBrV3Y5T1lzUThVVzBmTmhwMzJ0YVdIa1lfNk9YMldmY2VzWk5DWEpDbVF4?oc=5"
-    },
-    {
-      "id": "news-1y8io86",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T19:25:06.000Z",
-      "description": "Oil Targeted in the Houthi Ports of Salif and Ras Isa - The Maritime Executive (The Maritime Executive, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Maritime Executive",
-      "axis": "Other",
-      "tags": [
-        "The Maritime Executive",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Maritime Executive",
-      "source": "The Maritime Executive",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWVB0SmFqMnRMT3FCTjU3X094Vzhja2IyQXpxSmdvbTI3cDVnYXJBZDFIVlNIYXllNGEtaEgweDZXT2FaTzNVVXN5a3ExREFFVi1Sd0FZM3pCcjc4NEhOM095WnlaaW9zUUg5aGxnT0ZSS1R3c1JGYm5NSEd3LWtGdU43UWw3RG15N3p2X01iSENpcFktLURv?oc=5"
-    },
-    {
-      "id": "news-1717uuh",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T19:24:07.000Z",
-      "description": "Iran-backed Houthi rebels say an airstrike in Yemen killed 2 children, and other Mideast news - Rocky Mount Telegram (Rocky Mount Telegram, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Rocky Mount Telegram",
-      "axis": "Other",
-      "tags": [
-        "Rocky Mount Telegram",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Yemen",
-      "source": "Rocky Mount Telegram",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQVjgtZUlNdGtTalA4S0Z5WUhsNDlla2Zza2JSNzFHWE5qLVFPd3BWcEQ1cW5FT0RIVEdYUkhxdDJOXzg4eWhxMmhnQ3ItVjdCSTIxWXpsOHI4ZV9VRkZxbE1iQTh0d21nZW5nbHZ3UUFJam9jVXRCWGZ3WHNNczN2aWprcW96bVlQTEVEWEhiWncyRGs2ekJPRG9Xd0NnYXVlV0VtekFtNndhdzF3MDBDXzJSbnlLYklPNWstMTIyNHZHVnJEUjlFQmktRzh1U3JjYlY1ZU9IdHEtRWRxVXJWN1ZWTFFNd0tfcl95TmQycURNWUVoelY3X1gxR1F3SkdxamFLVzYtVDl5c1FUQ0M5VWdJWQ?oc=5",
-      "lat": 16.34712,
-      "lng": 47.89153,
-      "coordsNote": "OSM geocode: matched \"Yemen\" → Yemen; © OpenStreetMap contributors."
     }
   ]
 }

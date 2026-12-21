@@ -1,34 +1,34 @@
 {
   "schemaVersion": 1,
   "theatre": "sahel",
-  "collectedAt": "2026-12-21T18:16:13.188Z",
+  "collectedAt": "2026-12-21T20:53:53.648Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 2
+      "count": 10
     },
     {
       "id": "aa-mali",
       "url": "https://allafrica.com/tools/headlines/rdf/mali/headlines.rdf",
-      "status": "ok",
-      "count": 2,
-      "filtered": 5
+      "status": "failed",
+      "count": 0,
+      "error": "RSS aa-mali request failed: fetch failed"
     },
     {
       "id": "aa-burkina",
       "url": "https://allafrica.com/tools/headlines/rdf/burkinafaso/headlines.rdf",
-      "status": "ok",
-      "count": 2,
-      "filtered": 2
+      "status": "failed",
+      "count": 0,
+      "error": "RSS aa-burkina request failed: fetch failed"
     },
     {
       "id": "aa-niger",
       "url": "https://allafrica.com/tools/headlines/rdf/niger/headlines.rdf",
-      "status": "ok",
-      "count": 4,
-      "filtered": 4
+      "status": "failed",
+      "count": 0,
+      "error": "RSS aa-niger request failed: fetch failed"
     },
     {
       "id": "gnews-sahel",
@@ -101,8 +101,27 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 140,
+  "count": 151,
   "events": [
+    {
+      "id": "news-1028omj",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T14:06:29.000Z",
+      "description": "Sahel states’ ECOWAS exit puts pressure on Nigeria: Experts - Channel Africa (Channel Africa, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Channel Africa",
+      "axis": "Other",
+      "tags": [
+        "Channel Africa",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Channel Africa",
+      "source": "Channel Africa",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWGxVRjE5ZVItekhUeW5BTi1vMzRPdW9ESkRQZlp3V3MwalpHOGdKMUN2d185UHh0N2pDZFhaS2ExWDZHUjRrUkxmQzBTZG05NWg5ODVnZFJFZHdHaTRfRUl1cUgyUjJhY2dhdEFBejMzZ2JnNGpJTnJmajJmQTVVMXFDdWZSY0NyZ1VOZnZaazRpXzF6alRYMjdiZ3haV2hyMy1GZjB6Z1RlSER0dGc?oc=5"
+    },
     {
       "id": "gdelt-1338992695",
       "kind": "event",
@@ -2717,6 +2736,346 @@
         "quadClass": 4,
         "goldstein": -4,
         "tone": -5.64,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339111709",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T19:30:00.000Z",
+      "description": "Protest — London → Niger near Niger. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 16,
+      "lng": 8,
+      "action": "Protest (GDELT 141)",
+      "actor": "London",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Protest"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Niger",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.premiumtimesng.com/news/top-news/933953-nigerian-govt-moves-to-strengthen-public-trust-through-coordinated-security-communication.html",
+      "gdelt": {
+        "globalEventId": "1339111709",
+        "eventCode": "141",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -6.5,
+        "tone": -2.41,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339114046",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T19:45:00.000Z",
+      "description": "Demand — Niger → Border Security near Diffa, Diffa, Niger. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 13.3154,
+      "lng": 12.6113,
+      "action": "Demand (GDELT 100)",
+      "actor": "Niger",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Demand"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Diffa, Diffa, Niger",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://punchng.com/just-in-expelled-arabs-fg-sets-up-taskforce-shut-selected-borders/",
+      "gdelt": {
+        "globalEventId": "1339114046",
+        "eventCode": "100",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -5,
+        "tone": -1.94,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339114048",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T19:45:00.000Z",
+      "description": "Coercion — Niger → Border Security near Diffa, Diffa, Niger. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 13.3154,
+      "lng": 12.6113,
+      "action": "Coercion (GDELT 174)",
+      "actor": "Niger",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Diffa, Diffa, Niger",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://punchng.com/just-in-expelled-arabs-fg-sets-up-taskforce-shut-selected-borders/",
+      "gdelt": {
+        "globalEventId": "1339114048",
+        "eventCode": "174",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -1.94,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339117778",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T20:15:00.000Z",
+      "description": "Demand — Niger → Ethnic Group near Niger. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 16,
+      "lng": 8,
+      "action": "Demand (GDELT 100)",
+      "actor": "Niger",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Demand"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Niger",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://dailypost.ng/2026/12/21/nigerian-govt-closes-borders-as-20000-mahamid-arabs-flood-yobe/",
+      "gdelt": {
+        "globalEventId": "1339117778",
+        "eventCode": "100",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -5,
+        "tone": -6.85,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339117779",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T20:15:00.000Z",
+      "description": "Coercion — Niger → Ethnic Group near Niger. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 16,
+      "lng": 8,
+      "action": "Coercion (GDELT 174)",
+      "actor": "Niger",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Niger",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://dailypost.ng/2026/12/21/nigerian-govt-closes-borders-as-20000-mahamid-arabs-flood-yobe/",
+      "gdelt": {
+        "globalEventId": "1339117779",
+        "eventCode": "174",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -6.85,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339117780",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T20:15:00.000Z",
+      "description": "Coercion — Niger → Government near Diffa, Diffa, Niger. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 13.3154,
+      "lng": 12.6113,
+      "action": "Coercion (GDELT 174)",
+      "actor": "Niger",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Diffa, Diffa, Niger",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://dailytrust.com/breaking-fg-shuts-down-borders-over-arabs-presence-in-yobe/",
+      "gdelt": {
+        "globalEventId": "1339117780",
+        "eventCode": "174",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": 0.58,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339117781",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T20:15:00.000Z",
+      "description": "Demand — Niger → Ethnic Group near Niger. Machine-coded by GDELT 2.1 (6 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 16,
+      "lng": 8,
+      "action": "Demand (GDELT 100)",
+      "actor": "Niger",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Demand"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Niger",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://dailypost.ng/2026/12/21/nigerian-govt-closes-borders-as-20000-mahamid-arabs-flood-yobe/",
+      "gdelt": {
+        "globalEventId": "1339117781",
+        "eventCode": "100",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -5,
+        "tone": -6.85,
+        "mentions": 6,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339117783",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T20:15:00.000Z",
+      "description": "Coercion — Niger → Ethnic Group near Niger. Machine-coded by GDELT 2.1 (3 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 16,
+      "lng": 8,
+      "action": "Coercion (GDELT 174)",
+      "actor": "Niger",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Niger",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://dailypost.ng/2026/12/21/nigerian-govt-closes-borders-as-20000-mahamid-arabs-flood-yobe/",
+      "gdelt": {
+        "globalEventId": "1339117783",
+        "eventCode": "174",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -6.85,
+        "mentions": 3,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339119077",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T20:30:00.000Z",
+      "description": "Coercion — President → Niger near Diffa, Diffa, Niger. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 13.3154,
+      "lng": 12.6113,
+      "action": "Coercion (GDELT 1721)",
+      "actor": "President",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Diffa, Diffa, Niger",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://leadership.ng/fg-sets-up-inter-agency-task-force-over-influx-of-migrants-from-niger-shuts-borders/",
+      "gdelt": {
+        "globalEventId": "1339119077",
+        "eventCode": "1721",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -0.33,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339119080",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T20:30:00.000Z",
+      "description": "Coercion — President → Niger near Diffa, Diffa, Niger. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 13.3154,
+      "lng": 12.6113,
+      "action": "Coercion (GDELT 1721)",
+      "actor": "President",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Diffa, Diffa, Niger",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://leadership.ng/fg-sets-up-inter-agency-task-force-over-influx-of-migrants-from-niger-shuts-borders/",
+      "gdelt": {
+        "globalEventId": "1339119080",
+        "eventCode": "1721",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -0.33,
         "mentions": 2,
         "sources": 1
       }
