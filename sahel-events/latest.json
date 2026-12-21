@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "sahel",
-  "collectedAt": "2026-12-21T11:22:19.614Z",
+  "collectedAt": "2026-12-21T12:22:23.018Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 9
+      "count": 14
     },
     {
       "id": "aa-mali",
@@ -82,9 +82,9 @@
     {
       "id": "gnews-burkina",
       "url": "https://news.google.com/rss/search?q=Burkina%20Faso%20junta%20attack&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-burkina request failed with HTTP 429"
     },
     {
       "id": "gnews-niger",
@@ -101,7 +101,7 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 118,
+  "count": 122,
   "events": [
     {
       "id": "gdelt-1338992695",
@@ -1834,6 +1834,176 @@
         "goldstein": -10,
         "tone": -5.37,
         "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339049320",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T11:45:00.000Z",
+      "description": "Fight — Niger → Terrorist near Niger. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 16,
+      "lng": 8,
+      "action": "Fight (GDELT 190)",
+      "actor": "Niger",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Niger",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://pmnewsnigeria.com/2026/12/21/troops-kill-nine-terrorists-as-two-surrender-in-borno/",
+      "gdelt": {
+        "globalEventId": "1339049320",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -7.24,
+        "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339049321",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T11:45:00.000Z",
+      "description": "Fight — Niger → Terrorist near Niger. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 16,
+      "lng": 8,
+      "action": "Fight (GDELT 190)",
+      "actor": "Niger",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Niger",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://pmnewsnigeria.com/2026/12/21/troops-kill-nine-terrorists-as-two-surrender-in-borno/",
+      "gdelt": {
+        "globalEventId": "1339049321",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -7.24,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339049443",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T11:45:00.000Z",
+      "description": "Fight — Terrorist → Niger near Niger. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 16,
+      "lng": 8,
+      "action": "Fight (GDELT 190)",
+      "actor": "Terrorist",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Niger",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://pmnewsnigeria.com/2026/12/21/troops-kill-nine-terrorists-as-two-surrender-in-borno/",
+      "gdelt": {
+        "globalEventId": "1339049443",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -7.24,
+        "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339049444",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T11:45:00.000Z",
+      "description": "Fight — Terrorist → Niger near Niger. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 16,
+      "lng": 8,
+      "action": "Fight (GDELT 190)",
+      "actor": "Terrorist",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Niger",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://pmnewsnigeria.com/2026/12/21/troops-kill-nine-terrorists-as-two-surrender-in-borno/",
+      "gdelt": {
+        "globalEventId": "1339049444",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -7.24,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339051353",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T12:00:00.000Z",
+      "description": "Rejection — Niger → Unspecified near Niger. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 16,
+      "lng": 8,
+      "action": "Rejection (GDELT 120)",
+      "actor": "Niger",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Rejection"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Niger",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://allafrica.com/stories/202612210459.html",
+      "gdelt": {
+        "globalEventId": "1339051353",
+        "eventCode": "120",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -4,
+        "tone": -4.64,
+        "mentions": 1,
         "sources": 1
       }
     },
@@ -4005,25 +4175,6 @@
       "locationStr": "DNE Africa",
       "source": "DNE Africa",
       "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1UNHU1dUVoSGczaTR3UUh3VXJoZnN5My1oU05FWElFVzFfbEhkcVhJeDNNV3Y3WXpqT255eHdKMm5fZnRPUm1yZW9kQjJwR0VmSkEzOGUzT1dWYXRqRUstWjZHSHFBNVVvaGVtUDE4YzJqU1hy?oc=5"
-    },
-    {
-      "id": "news-1icnx1k",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T11:44:00.000Z",
-      "description": "Sahel juntas outlast isolation in diplomatic gamble - Modern Ghana (Modern Ghana, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Modern Ghana",
-      "axis": "Other",
-      "tags": [
-        "Modern Ghana",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Modern Ghana",
-      "source": "Modern Ghana",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdUF3UU5Mcmt6X0k3RnIzWUcxZmZRT3NGZ3RHckJyYk9va2tPenpyel90YS1rREc3dzkyeTVVM18wUUFxLUF6bEI2dHZ6TTYxc2ZMa1B3dm05T0F0T2JhaU9sUFVBQ1VuaDZwWm1xcDRrclp5ODhDRHo1cXRiVWhYam56NmRudnNDT3dSUmtDU1pRWTZRYW9ZQ0Y2SE3SAZsBQVVfeXFMT3ZWV3lCQ1pSaTl2TGpPTFc2em02TWpSLUU5clRUT0t2ZnZ1WTdWQnpDOWh4cmVFWGFwbnBSSjVFUzJMZ191bVlrcXpOc2h6WWxuMVNMemJtbzhINjNqaGRpNTI1dzMzeTdfaHJ5Qm5xLW44d2hJRVlVejNlWXAwa0s3OWlnTkZ3Z0twRUUxa2FIazd4RHc1bEVQekU?oc=5"
     }
   ]
 }
