@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "us-election",
-  "collectedAt": "2026-12-21T08:51:43.220Z",
+  "collectedAt": "2026-12-21T10:21:54.788Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -27,8 +27,8 @@
       "id": "gnews-election",
       "url": "https://news.google.com/rss/search?q=US%20election%20Trump%202028&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "count": 42,
-      "filtered": 8
+      "count": 43,
+      "filtered": 7
     },
     {
       "id": "gnews-policy",
@@ -69,8 +69,8 @@
       "id": "axios",
       "url": "https://api.axios.com/feed/",
       "status": "ok",
-      "count": 31,
-      "filtered": 19
+      "count": 32,
+      "filtered": 18
     },
     {
       "id": "gnews-protest",
@@ -89,9 +89,9 @@
     {
       "id": "gnews-midterms",
       "url": "https://news.google.com/rss/search?q=US%20midterm%20elections%202026%20polls&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-midterms request failed with HTTP 429"
+      "status": "ok",
+      "count": 49,
+      "filtered": 1
     },
     {
       "id": "reliefweb",
@@ -101,8 +101,84 @@
       "note": "no single-country filter for this theatre"
     }
   ],
-  "count": 219,
+  "count": 217,
   "events": [
+    {
+      "id": "news-1bktoaa",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T10:00:04.000Z",
+      "description": "Exclusive poll: El-Sayed, Vance top college students' '28 picks (Axios, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Axios",
+      "axis": "Other",
+      "tags": [
+        "Axios",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Axios",
+      "source": "Axios",
+      "sourceUrl": "https://www.axios.com/2026/12/21/students-2028-poll-el-sayed-vance"
+    },
+    {
+      "id": "news-1wezc2s",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T10:00:00.000Z",
+      "description": "A new generation of conservatives face an uncertain future after Trump (NPR, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "NPR",
+      "axis": "Other",
+      "tags": [
+        "NPR",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "NPR",
+      "source": "NPR",
+      "sourceUrl": "https://www.npr.org/2026/12/21/nx-s1-6082859/a-new-generation-of-conservatives-face-an-uncertain-future-after-trump"
+    },
+    {
+      "id": "news-jj3cdi",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T10:00:00.000Z",
+      "description": "'Monumental' midterm leaves lessons, questions heading into presidential election (NPR, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "NPR",
+      "axis": "Other",
+      "tags": [
+        "NPR",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "NPR",
+      "source": "NPR",
+      "sourceUrl": "https://www.npr.org/2026/12/21/nx-s1-6053024/election-results-lessons-democrats-republicans"
+    },
+    {
+      "id": "news-17g9bf4",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T09:53:00.000Z",
+      "description": "Trump's troubles mount as battle for 2028 heats up - Israel Hayom (Israel Hayom, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Israel Hayom",
+      "axis": "Other",
+      "tags": [
+        "Israel Hayom",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Israel Hayom",
+      "source": "Israel Hayom",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSkx1T1FsWXgtM1Y1RXpqUFZJX3FsUVI2UFZJeXdpSTlpaF91STljbVVudDdTWng2QV9KZGFZTGJWNlN5Wl82THF2NE5fenpOMVRMZWZYUmFXUG1hNGY4a3NDaTdOT2FQUDJ6a0U5RlF6dXNsVVdBZWtsNkV4WngxZGt2WHdmRVlaajFoTmpfTHhnOFk?oc=5"
+    },
     {
       "id": "news-1xursml",
       "kind": "news",
@@ -121,6 +197,25 @@
       "locationStr": "Firstpost",
       "source": "Firstpost",
       "sourceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbFVpT0ROMng2ODQ0NHFuc3pUVm9TRS1oQ3RqaDR6S0c2Nlc4cm9QbExVNGNLVk00VFV4V1U4NWpaSWxDcW4zVENMMVc0UkRKQS12TEVreUI5OEM4TEZtU2FEZFhYUm9qbF85RE9OeGJTOVpwc2xnOTMxUnVWckdLZFVaaGw5cmZqREdWTUV6WnhGaGxRZXpjOUFVa0JoSjlVeFhLcDk0MGtMOWctdWg3Tlg4a1YzMFRnNUJyZEFvRi1pMkdoNXE3d1E4VzJrRVo5Z2szT0hDMDZQa2lvMXRR0gHkAUFVX3lxTFBsRTdfbDZfdWktNWxtY0h2Q2VWbVY0LUlDdlpMNzFRMWUzRHp3dG5LV1Q4ZW1YdHdqUlV4cFY3V0FRM2xheVpCamowYlNWMG9JN3F1amQ5ZmV4ZU1ET0YxTHpTNkcxaTh6YTE2Ymo3VGhYSkNsaVVLLVQtVzVUNFJ4WTYzZkhSYjdSZTAzbmhoUldCazBRQ2UzN2N6Q0c3emE5YzhWV0wtYzFBNG9iZmVyTUJEQ25mUFNlMFd0SFY0cW5lQkdXQXl2T2kwbHd1dzVyQzlWZVJxX2lnS2dUYmVfeXNnaQ?oc=5"
+    },
+    {
+      "id": "news-12olopt",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T06:30:21.000Z",
+      "description": "Tracking the 2026 Early Vote: Midterm Election Results - NBC News (NBC News, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "NBC News",
+      "axis": "Other",
+      "tags": [
+        "NBC News",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "NBC News",
+      "source": "NBC News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CNDhGdFFLbHU0dnFMZGZ5T2Z4LVNzYk5Mb0lHNXZhQW56U09sX1RmWmRLZmlvRnQtOHNHUlZlS3NZckF2WHF0LXVZOHROTTBCMnQzbkM2X1JCYkY5RGpwamRubEc4M3lPaFE?oc=5"
     },
     {
       "id": "news-93ekfa",
@@ -277,25 +372,6 @@
       "locationStr": "Axios",
       "source": "Axios",
       "sourceUrl": "https://www.axios.com/2026/12/20/democrats-swipe-left-primary-2028"
-    },
-    {
-      "id": "news-12olopt",
-      "kind": "news",
-      "date": "2026-12-20",
-      "isoDate": "2026-12-20T22:30:21.000Z",
-      "description": "Tracking the 2026 Early Vote: Midterm Election Results - NBC News (NBC News, 2026-12-20. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "NBC News",
-      "axis": "Other",
-      "tags": [
-        "NBC News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "NBC News",
-      "source": "NBC News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CNDhGdFFLbHU0dnFMZGZ5T2Z4LVNzYk5Mb0lHNXZhQW56U09sX1RmWmRLZmlvRnQtOHNHUlZlS3NZckF2WHF0LXVZOHROTTBCMnQzbkM2X1JCYkY5RGpwamRubEc4M3lPaFE?oc=5"
     },
     {
       "id": "news-1vljt6v",
@@ -1068,6 +1144,25 @@
       "locationStr": "Axios",
       "source": "Axios",
       "sourceUrl": "https://www.axios.com/2026/12/20/democrats-target-spacex-starlink-starshield"
+    },
+    {
+      "id": "news-1sveu89",
+      "kind": "news",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T12:00:00.000Z",
+      "description": "The GOP Wants Marco Rubio to Save It From JD Vance - Politico (Politico, 2026-12-20. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Politico",
+      "axis": "Other",
+      "tags": [
+        "Politico",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Politico",
+      "source": "Politico",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZmE0OHBCb1RILTA3OTltaGExNVppekFsLTNpeHhxaEVTUUtfVzFjLXVpYjcwbkpGTGhneVV5UUVhNlVkMU0yMjVaX1l5NDJScmNEV1BBLUtuLVk5WW9zMWRlUDU0ZWZjSTZ6T2lEbjMwRjdEbXBhNDk2Z2hPeHQyQ3RQcEdCUmhYd2xUMTB3djU?oc=5"
     },
     {
       "id": "news-1e82hox",
@@ -4028,6 +4123,25 @@
       "sourceUrl": "https://www.politico.com/live-updates/2026/12/18/congress/gop-break-trump-fuels-dem-oversight-01220312"
     },
     {
+      "id": "news-70mggj",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T12:58:13.000Z",
+      "description": "Fall 2026 Results - Yale Youth Poll (Yale Youth Poll, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Yale Youth Poll",
+      "axis": "Other",
+      "tags": [
+        "Yale Youth Poll",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Yale Youth Poll",
+      "source": "Yale Youth Poll",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ocEg1V2JXWDFlWWNRTFdiaUR6Q0l0cjVVNVpQVjhWTFVRY3lDa3VPd0xLWHZkRkxFTDh2eFctMkQtYVRFbk5HckxaS1B2LTdVSHFtZzRtTQ?oc=5"
+    },
+    {
       "id": "news-6poruy",
       "kind": "news",
       "date": "2026-12-18",
@@ -4159,158 +4273,6 @@
       "locationStr": "The Hill",
       "source": "The Hill",
       "sourceUrl": "https://thehill.com/homenews/administration/6289604-trump-epstein-veto-political-cost/"
-    },
-    {
-      "id": "news-zjvwca",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T10:15:19.000Z",
-      "description": "How natural gas is gaining ground among Democrats (Axios, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Axios",
-      "axis": "Other",
-      "tags": [
-        "Axios",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Axios",
-      "source": "Axios",
-      "sourceUrl": "https://www.axios.com/2026/12/18/natural-gas-gaining-ground-democrats"
-    },
-    {
-      "id": "news-187iwu4",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T10:06:03.000Z",
-      "description": "Donald Trump backs a Vance-Rubio ticket for the 2028 U.S. presidential election - Informat.ro (Informat.ro, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Informat.ro",
-      "axis": "Other",
-      "tags": [
-        "Informat.ro",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Informat.ro",
-      "source": "Informat.ro",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTzFLYy1acFMzUDNCX0N1aVRCYlJQdjhRMHp3NjVpQlBCUmZ0SmFHbjUxdDBONDE0bGVpTE9YN3RyN245VUMxYmxpS1h4MFZrMHJaWVlVc0VpNWxoZEh4em5GS3JTTlNEOVNmMWtRSVZ0S0Iwb0tENm8wQUlxdTdVbnV2RTRpZlJrb0ZLVklmNWFXNmhtaEVUQnBUVTc0TXc?oc=5"
-    },
-    {
-      "id": "news-npktk6",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T10:00:07.000Z",
-      "description": "\"The Axios Show\": How Rep. DeLauro picks her battles with Trump (Axios, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Axios",
-      "axis": "Other",
-      "tags": [
-        "Axios",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Axios",
-      "source": "Axios",
-      "sourceUrl": "https://www.axios.com/2026/12/18/rosa-delauro-the-axios-show-trump"
-    },
-    {
-      "id": "news-1hf58ao",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T10:00:00.000Z",
-      "description": "Federal judge sentences Luigi Mangione to 35 years in prison (NPR, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "NPR",
-      "axis": "Other",
-      "tags": [
-        "NPR",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "NPR",
-      "source": "NPR",
-      "sourceUrl": "https://www.npr.org/2026/12/18/nx-s1-6078622/mangione-sentencing-shooting-death-health-care-ceo"
-    },
-    {
-      "id": "news-104fh37",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T09:45:00.000Z",
-      "description": "New Epstein law immediately tests DOJ (Politico, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Politico",
-      "axis": "Other",
-      "tags": [
-        "Politico",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Politico",
-      "source": "Politico",
-      "sourceUrl": "https://www.politico.com/news/2026/12/18/jeffrey-epstein-files-law-lawsuit-justice-department-01220211"
-    },
-    {
-      "id": "news-1psfcjj",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T09:11:29.000Z",
-      "description": "Congress overrides Trump's veto over Epstein bill (NPR, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "NPR",
-      "axis": "Other",
-      "tags": [
-        "NPR",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "NPR",
-      "source": "NPR",
-      "sourceUrl": "https://www.npr.org/2026/12/18/nx-s1-6082804/congress-overrides-trumps-veto-over-epstein-bill"
-    },
-    {
-      "id": "news-157js7o",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T09:05:40.000Z",
-      "description": "Luigi Mangione to be sentenced in federal court over health care executive's killing (NPR, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "NPR",
-      "axis": "Other",
-      "tags": [
-        "NPR",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "NPR",
-      "source": "NPR",
-      "sourceUrl": "https://www.npr.org/2026/12/18/nx-s1-6081535/luigi-mangione-to-be-sentenced-in-federal-court-over-health-care-executives-killing"
-    },
-    {
-      "id": "news-1tc8myi",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T09:02:15.000Z",
-      "description": "Commerce Secretary Lutnick faced tough questions in Senate over Nvidia chips (NPR, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "NPR",
-      "axis": "Other",
-      "tags": [
-        "NPR",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "NPR",
-      "source": "NPR",
-      "sourceUrl": "https://www.npr.org/2026/12/18/nx-s1-6084106/commerce-secretary-lutnick-faced-tough-questions-in-senate-over-nvidia-chips"
     }
   ]
 }
