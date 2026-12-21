@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "houthis",
-  "collectedAt": "2026-12-21T13:22:55.520Z",
+  "collectedAt": "2026-12-21T14:52:35.656Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 22
+      "count": 2
     },
     {
       "id": "gcaptain",
@@ -55,8 +55,8 @@
       "id": "france24-me",
       "url": "https://www.france24.com/en/middle-east/rss",
       "status": "ok",
-      "count": 3,
-      "filtered": 27
+      "count": 2,
+      "filtered": 28
     },
     {
       "id": "gnews-hodeidah",
@@ -80,8 +80,31 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 458,
+  "count": 457,
   "events": [
+    {
+      "id": "news-1foosvd",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T13:27:25.000Z",
+      "description": "Houthis threaten Saudi ports following coalition operation in Yemen - safety4sea (safety4sea, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "safety4sea",
+      "axis": "Other",
+      "tags": [
+        "safety4sea",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Yemen",
+      "source": "safety4sea",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRUdzNldldktBUDl1aUd3UE5XTHY5b1pJaTI2S2o4ZXZoTE9FTUdyZGwyczBmd3BVS3FjbElhT2NnLXN6bk1pZkpBYU14c2RTSWNYZ1NZMDUxd1dFbEhCTUFPQUlkWVRENVNoZDFYN0hNbENmbzBEVzIwRjc5aVVDUjIweDF6aTRkVHlRcEZKbWxTVGZQOXc?oc=5",
+      "lat": 16.34712,
+      "lng": 47.89153,
+      "coordsNote": "OSM geocode: matched \"Yemen\" → Yemen; © OpenStreetMap contributors."
+    },
     {
       "id": "news-57up6h",
       "kind": "news",
@@ -3581,6 +3604,74 @@
       }
     },
     {
+      "id": "gdelt-1339067714",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T14:00:00.000Z",
+      "description": "Threat — Yemen → Yemen near Yemen. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Threat (GDELT 130)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.khabaragency.net/news257501.html",
+      "gdelt": {
+        "globalEventId": "1339067714",
+        "eventCode": "130",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -8.05,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339067715",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T14:00:00.000Z",
+      "description": "Threat — Yemen → Unspecified near Yemen. Machine-coded by GDELT 2.1 (6 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Threat (GDELT 130)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.khabaragency.net/news257501.html",
+      "gdelt": {
+        "globalEventId": "1339067715",
+        "eventCode": "130",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -8.05,
+        "mentions": 6,
+        "sources": 1
+      }
+    },
+    {
       "id": "news-qzv78l",
       "kind": "news",
       "date": "2026-12-20",
@@ -3735,6 +3826,25 @@
       "locationStr": "Reuters",
       "source": "Reuters",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFN0V21fMG9ITE55eXQ5MEZGSWgwU19ERHFMT3dlVFdQSWFEZVlPMDBPT2dsYnV4MFpGQmhacVpZMFE0X1FESXJwbG9kd1NRZlZlMlZrS0lUSHVwNnoxamNRdGIta2J0akFfMnB3WHk4anBkNkJCSGJYdkRiUDBBVW5ET0Q2bkFPVVFEVURmWTJpeERGVUhlWEQtS3RNTXdaRkwxSmlGUm1oZFJjWWh6ZU5OSTVZSXYz?oc=5"
+    },
+    {
+      "id": "news-1vlib9t",
+      "kind": "news",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T18:04:32.000Z",
+      "description": "Drone strike halts oil pumping in Basra as IRGC reports tanker blasts in the Strait of Hormuz - Yahoo (Yahoo, 2026-12-20. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Yahoo",
+      "axis": "Other",
+      "tags": [
+        "Yahoo",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Yahoo",
+      "source": "Yahoo",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYXpyM2xpUkxYa0otSzNLSFMxQzgzV295X19qNjVLeE8wUFYtT1otbU5nblNYWlB5bURzQklDMnhKSmk4TjEzMFIzd010Q1Z6eXF3eGVUWVpkOVhMYUo4R2YtM3drUkpIU3JlRGZqenBHTkFCYk9uZUVUc3dnZDhNNnh4S2poRlNoNW83UjFVWEw?oc=5"
     },
     {
       "id": "news-1k8l5x9",
@@ -13110,6 +13220,29 @@
       "coordsNote": "OSM geocode: matched \"Yemen\" → Yemen; © OpenStreetMap contributors."
     },
     {
+      "id": "news-dr5i4z",
+      "kind": "news",
+      "date": "2026-12-18",
+      "isoDate": "2026-12-18T16:08:18.000Z",
+      "description": "Yemen at War: The Houthis Tighten Their Siege on Taiz - International Crisis Group (International Crisis Group, 2026-12-18. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "International Crisis Group",
+      "axis": "Other",
+      "tags": [
+        "International Crisis Group",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Taiz",
+      "source": "International Crisis Group",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWkIzMWpRdVBNc2Z1UXNZREowemNTS0E4eWNENHpkaFk0UGhTSnY2cnMwSmJyTzRvRi10d0tSY3ZQMGkxUzl3X2g4b2dwTTZ3MWVXUzVFajlhcWw5a0xMNGFLYW1iM0U5bTc0cEtEOHZHVlMyNjhLUDgwQkIyanJNUk54NUI4OVZpenZMZGhPdG4tRzRtRVVwMVZCZDlQQmNiaXhkUUVpUVFZX0IwdERRcjNmRnNzd3pVX0E?oc=5",
+      "lat": 13.58,
+      "lng": 44.02,
+      "coordsNote": "Headline gazetteer match: \"Taiz\" (city); verify via source article."
+    },
+    {
       "id": "news-14h8up7",
       "kind": "news",
       "date": "2026-12-18",
@@ -13177,132 +13310,6 @@
       "lat": 16.34712,
       "lng": 47.89153,
       "coordsNote": "OSM geocode: matched \"Yemen\" → Yemen; © OpenStreetMap contributors."
-    },
-    {
-      "id": "news-3k7asr",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T14:51:03.000Z",
-      "description": "Iran-backed Houthi rebels say airstrike in Yemen kills 2 children, and other Mideast news - The Press Democrat (The Press Democrat, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Press Democrat",
-      "axis": "Other",
-      "tags": [
-        "The Press Democrat",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Yemen",
-      "source": "The Press Democrat",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPem5GUjBVMlhoRVIxeUVHSl9ObmlsajN4clJHaHA1cEhSYUpaSjU4MGhaZElSZ2p6OVRaR0p1OU9KUkc4VHdySzlqZHVLV1dmTzdva2d6Vk9sOGpFLW81RFZCUElhVG5TR2VnRHA1Z3VZUF94SmtZRENDa0ctb2w5SDRYQ0hKek1wc3d2dXlRNWVVZEFNM2daVUJTdWNpT0RhdzRtY2h3SWc5anpGUFlIeFZpWnE0dExtRVdWZWNqaEN4dDV0aXJPa2hR?oc=5",
-      "lat": 16.34712,
-      "lng": 47.89153,
-      "coordsNote": "OSM geocode: matched \"Yemen\" → Yemen; © OpenStreetMap contributors."
-    },
-    {
-      "id": "news-56rno",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T14:51:03.000Z",
-      "description": "Iran-backed Houthi rebels say an airstrike in Yemen killed 2 children, and other Mideast news - The Press Democrat (The Press Democrat, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Press Democrat",
-      "axis": "Other",
-      "tags": [
-        "The Press Democrat",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Yemen",
-      "source": "The Press Democrat",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRl9GTHlCUnpnV1RBVkU2XzJlQl9fMThFaWI3X3RnZkJ2TUx1eVdVSGZDeEN3dW02cFhyaTQ0bWRNZWQ4bmxIR0ppRXA4VWZ0R1cwUnNvRnJtc3YwREdLejVYamJtX19Hai1RYXVsYTJ6VlM4TldJS1o5WENGVW9UWndaQ2JCelZTSjhEZmxZdVhqY2p5Z3RHbklMRHFpQlU1RXFvbXpXYldRWFZHcUVaSGgwaHpCWDZWLWZRTEFabUlyWGdoa3ZxQXJ6WVR2cFE?oc=5",
-      "lat": 16.34712,
-      "lng": 47.89153,
-      "coordsNote": "OSM geocode: matched \"Yemen\" → Yemen; © OpenStreetMap contributors."
-    },
-    {
-      "id": "news-1dgzkk8",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T13:59:56.000Z",
-      "description": "Eight nations call for end to attacks on commercial shipping after talks in Berlin - Reuters (Reuters, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Reuters",
-      "axis": "Other",
-      "tags": [
-        "Reuters",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Reuters",
-      "source": "Reuters",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd0tkWDgwcWFjV29qMDIyclZCM0RhQWt4MEZuV2lRZGxrOUp5YmlwYndPVWswaV9lUGl3Njc2U3NCTUZENTVvdXdad1FkQzYtZ1BITWhuLUZHd01FOWx6VFZTQ1BxYjkxSVlQazA4VERORExLNE01T0t6M0NhSnVCcUtVQ0I4a1BVYW5KS2tZSFNRWElreGhKRnoyeU1tV21RTjlhWDRR?oc=5"
-    },
-    {
-      "id": "news-1d1pr62",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T13:44:38.000Z",
-      "description": "Iran war live: IRGC warns of crackdown on ship-to-ship transfers of oil - Al Jazeera (Al Jazeera, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Al Jazeera",
-      "axis": "Other",
-      "tags": [
-        "Al Jazeera",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Al Jazeera",
-      "source": "Al Jazeera",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSHlaQTRwMzBSR3pqaWhqRDV3VUtuWXVGTjR5clYxUmg5UnFSXzZMWk1DbHRRaWV5SllhTmZBaWNCcHNmc0JXZjRDYTVCaTRMVnVGajlZVUxhdWtnQU9WaVNPekNDN3RwQTI5aUFpQjNfUkh4M2ZOQzV3OE1JUW1JVHR4S00wdXB2TkhoOXhmZThmSXdXeE5RZnBKMGVLME01WmRnekpDSVBsLXM1TzZVQTJHYmpMbmphSGJWcGJmONIBxAFBVV95cUxQbTRCZHN1ck5xWWpac0pBSkxBb1cwdzlZdTVCWllLX0M0a0pLbmhQZ1dTVmVSQjlWME9aYXVZTFMwM1ozWWlDQnJsc2YtZmplQzZmR2xIQVV1d2NJU1EyMGU2UGJUdDJ1TTYwXzNjTi1WT0l3SGltQW1SelpON0FNMzZYY0ZxNi1uMHd5NXNsSnZDbzVIcWZWeEZrdTY1VjdsTkt3UjJ2cmphWHUtQlY3ZkF3cWR5NEMtTE1CRElseDF5UWVt?oc=5"
-    },
-    {
-      "id": "news-10y213j",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T13:43:10.000Z",
-      "description": "Iran-backed Houthi rebels say airstrike in Yemen kills 2 children, and other Mideast news - Seattle Post-Intelligencer (Seattle Post-Intelligencer, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Seattle Post-Intelligencer",
-      "axis": "Other",
-      "tags": [
-        "Seattle Post-Intelligencer",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Yemen",
-      "source": "Seattle Post-Intelligencer",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObUstSGR2eUdrR3NqMS14SEJLTFVQVy1wS3ZrZjcwWHlfWWJwUldsaDZRY1dyamdLLWl5QTVlUUt5RDREMWpFWFV0bkdWcnpncFdzTnUtTE1sb0tSWVo2Z2d2d1U1MVZWRGdfYktFOEM2RTNiVmR3QmhxM3U5XzdqVVRBLUxrVkIzUHZEeHdteFZSSkxrSHBHNw?oc=5",
-      "lat": 16.34712,
-      "lng": 47.89153,
-      "coordsNote": "OSM geocode: matched \"Yemen\" → Yemen; © OpenStreetMap contributors."
-    },
-    {
-      "id": "news-1n4qp89",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T13:42:13.000Z",
-      "description": "Eight Nations Discuss Shipping Security in Berlin - gCaptain (gCaptain, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "gCaptain",
-      "axis": "Other",
-      "tags": [
-        "gCaptain",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "gCaptain",
-      "source": "gCaptain",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWbDc4SW5SSER0bDF5MnU4RjZqQlNrRG0yUTllNzYzcnhMZ2RvUmRfYUt3d24wMEhFOGM1SG1pcjJ5UVAxdzRMUjBjM1JYMlc5dksxTGxTMTRVcHBQYW9VNGVYMTVyVmVOUkxrYlhqdFpZMjc3R2RJU0J5SQ?oc=5"
     }
   ]
 }
