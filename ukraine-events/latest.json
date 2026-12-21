@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "ukraine",
-  "collectedAt": "2026-12-21T09:34:53.390Z",
+  "collectedAt": "2026-12-21T10:51:49.740Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 17
+      "count": 9
     },
     {
       "id": "kyiv-independent",
@@ -37,19 +37,19 @@
       "id": "kyiv-post",
       "url": "https://www.kyivpost.com/feed",
       "status": "ok",
-      "count": 43
+      "count": 44
     },
     {
       "id": "ukrinform-en",
       "url": "https://www.ukrinform.net/rss/block-lastnews",
       "status": "ok",
-      "count": 27
+      "count": 28
     },
     {
       "id": "interfax-ukraine",
       "url": "https://en.interfax.com.ua/news/last.rss",
       "status": "ok",
-      "count": 17
+      "count": 15
     },
     {
       "id": "rferl-ukraine-war",
@@ -72,8 +72,9 @@
     {
       "id": "gnews-blackout",
       "url": "https://news.google.com/rss/search?q=Ukraine%20blackout%20energy%20grid%20strikes&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-blackout request failed with HTTP 429"
     },
     {
       "id": "gnews-peace",
@@ -99,6 +100,223 @@
   "count": 1500,
   "events": [
     {
+      "id": "news-1kyf8ib",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T10:50:31.000Z",
+      "description": "Kushner presses for Russian gas transit via Ukraine – media (Interfax-Ukraine, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Interfax-Ukraine",
+      "axis": "Other",
+      "tags": [
+        "Interfax-Ukraine",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Interfax-Ukraine",
+      "source": "Interfax-Ukraine",
+      "sourceUrl": "https://en.interfax.com.ua/news/general/1255602.html"
+    },
+    {
+      "id": "news-13j1xd",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T10:35:00.000Z",
+      "description": "Ukrainian Armed Forces transition to digital target management (Ukrinform, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Ukrinform",
+      "axis": "Other",
+      "tags": [
+        "Ukrinform",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Ukrinform",
+      "source": "Ukrinform",
+      "sourceUrl": "https://www.ukrinform.net/rubric-ato/4197450-ukrainian-armed-forces-transition-to-digital-target-management.html"
+    },
+    {
+      "id": "news-f9wp4e",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T10:28:31.000Z",
+      "description": "Ukraine retakes another 100 square kilometers in Donbas, eliminates over 5,000 Russian troops in Operation Vivaldi, military says (Kyiv Independent, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Kyiv Independent",
+      "axis": "Other",
+      "tags": [
+        "Kyiv Independent",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Donbas",
+      "source": "Kyiv Independent",
+      "sourceUrl": "https://kyivindependent.com/ukraine-retakes-another-100-square-kilometers-in-donbas-eliminates-over-5-000-russian-troops-in-operation-vivaldi-military-says/",
+      "lat": 48.3,
+      "lng": 38.3,
+      "coordsNote": "Headline gazetteer match: \"Donbas\" (region); verify via source article."
+    },
+    {
+      "id": "news-zqa3so",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T10:22:45.000Z",
+      "description": "Canada Provides Ukraine $3.15 Billion for 2027 Budget as Frozen Russian Assets Add Billions - UNITED24 Media (UNITED24 Media, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "UNITED24 Media",
+      "axis": "Other",
+      "tags": [
+        "UNITED24 Media",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "UNITED24 Media",
+      "source": "UNITED24 Media",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQREhldzBtTVV0ZnNCUGtUTElER1VnOWN0RnlUeDB6YWZ1cm1WNVZZMjF0THVNa00zR1g0Q2lYbnFNbGFydHMzNG5wMFRwbkFHYjZncEZYX1Q2dzlfOXU2djRLMUM1dmpGSllxaElrakdwRjBlWUQxejhEVkVtMzJPUldxN09KWjl3SU5mWnBNdEpsbU1hRV9yTUowcU4tYkNqMElJWlBUT2N1VTRxQXR0SHp1RThIVE9zZEh2SGx4ck1lYjZWbXp5UkNKUW00dk9GMFE?oc=5"
+    },
+    {
+      "id": "news-1xek3t7",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T10:22:01.000Z",
+      "description": "Rosatom Chief Meets IAEA Head in Kaliningrad to Discuss Zaporizhzhia NPP (Kyiv Post, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Kyiv Post",
+      "axis": "Other",
+      "tags": [
+        "Kyiv Post",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Zaporizhzhia",
+      "source": "Kyiv Post",
+      "sourceUrl": "https://www.kyivpost.com/post/93549",
+      "lat": 47.84,
+      "lng": 35.14,
+      "coordsNote": "Headline gazetteer match: \"Zaporizhzhia\" (city); verify via source article."
+    },
+    {
+      "id": "news-175sxyw",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T10:00:00.000Z",
+      "description": "In 2026, Ukraine ‘Brought the War Home’ to Russia. Will That Change Anything? - The Moscow Times (The Moscow Times, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Moscow Times",
+      "axis": "Other",
+      "tags": [
+        "The Moscow Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Moscow Times",
+      "source": "The Moscow Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYWliZXBtRF9QWDJ6b1VQMU4zNHBxQkFnM2dRUzFoNkU0eU0yOXJvXzFFbXc1TEVScUxqaU1uN3R0TUphazdSLVlCdWkycm5wNVVuNEwxXy1QSTdaazQtWElYWGdlTzhWRG51OGpNWXNlUjFYY2VBc3puUXJuaUpyTHN0SzlvZDJfSFRwVHZwZkI3TE9ERDlNaHdSZmVIc3JVVmx6ZDl4SUJoQU5QVExoVlVhQjg5S2hjakE?oc=5"
+    },
+    {
+      "id": "news-c5n88x",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T09:54:00.000Z",
+      "description": "Ukraine immediately offers Serbia assistance after explosions at defense plant – Sybiha (Ukrinform, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Ukrinform",
+      "axis": "Other",
+      "tags": [
+        "Ukrinform",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Ukrinform",
+      "source": "Ukrinform",
+      "sourceUrl": "https://www.ukrinform.net/rubric-polytics/4197435-ukraine-immediately-offers-serbia-assistance-after-explosions-at-defense-plant-sybiha.html"
+    },
+    {
+      "id": "news-uefrvg",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T09:46:46.000Z",
+      "description": "Ukraine's army shifts to digital target management (Interfax-Ukraine, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Interfax-Ukraine",
+      "axis": "Other",
+      "tags": [
+        "Interfax-Ukraine",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Interfax-Ukraine",
+      "source": "Interfax-Ukraine",
+      "sourceUrl": "https://en.interfax.com.ua/news/general/1255557.html"
+    },
+    {
+      "id": "news-i415zk",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T09:44:18.000Z",
+      "description": "Ukraine's public broadcaster drops Vienna New Year's Concert over Russian conductor (Kyiv Independent, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Kyiv Independent",
+      "axis": "Other",
+      "tags": [
+        "Kyiv Independent",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Kyiv Independent",
+      "source": "Kyiv Independent",
+      "sourceUrl": "https://kyivindependent.com/ukraines-public-broadcaster-drops-vienna-new-years-concert-over-russian-conductor/"
+    },
+    {
+      "id": "news-rflo5w",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T09:42:48.000Z",
+      "description": "Ukraine's veterans affairs minister announces decision to join military amid calls for his resignation (Kyiv Independent, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Kyiv Independent",
+      "axis": "Other",
+      "tags": [
+        "Kyiv Independent",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Kyiv Independent",
+      "source": "Kyiv Independent",
+      "sourceUrl": "https://kyivindependent.com/ukraines-veterans-affairs-minister-announces-decision-to-join-military-amid-calls-for-his-resignation/"
+    },
+    {
+      "id": "news-i586wt",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T09:38:00.000Z",
+      "description": "Agricultural land prices in Ukraine more than double in five years – Opendatabot (Ukrinform, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Ukrinform",
+      "axis": "Other",
+      "tags": [
+        "Ukrinform",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Ukrinform",
+      "source": "Ukrinform",
+      "sourceUrl": "https://www.ukrinform.net/rubric-economy/4197429-agricultural-land-prices-in-ukraine-more-than-double-in-five-years-opendatabot.html"
+    },
+    {
       "id": "news-1g4pvql",
       "kind": "news",
       "date": "2026-12-21",
@@ -116,6 +334,25 @@
       "locationStr": "UNITED24 Media",
       "source": "UNITED24 Media",
       "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQmNkcW5FT3hQdU5oanFZVXhlaWJyOEpuTmJ0N0wyVHVoemZuWlpRWFBpWGZmbHcwSndfZ25fdV82a2dQZXVwQVhWU21NTWYwTXNvbTNOR3ExSWEtdXBuTDIwcWluUFBaVUdNcjg3ZktnOUYySHplbGdTMVRiTFFuV3ZUdjFBTUltd1M3ZkNfVzNuTWIwdFJ0QWNRM3RINEVtV0hka3N2eGlnUzNkRTFmSWtXbDMta2JSQVQzRkVjdm02am5Ob2dkT0ZmVF8?oc=5"
+    },
+    {
+      "id": "news-9uedny",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T09:30:00.000Z",
+      "description": "Zaluzhnyi to return to Ukraine amid mounting pressure, adviser says (Kyiv Independent, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Kyiv Independent",
+      "axis": "Other",
+      "tags": [
+        "Kyiv Independent",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Kyiv Independent",
+      "source": "Kyiv Independent",
+      "sourceUrl": "https://kyivindependent.com/zaluzhnyi-plans-to-return-to-ukraine-amid-growing-pressure-adviser-says/"
     },
     {
       "id": "news-pvc4fp",
@@ -156,6 +393,71 @@
       "sourceUrl": "https://en.interfax.com.ua/news/general/1255545.html"
     },
     {
+      "id": "news-xeu6b7",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T09:29:00.000Z",
+      "description": "European Commission explains when it could estimate Ukraine's EU accession date (Ukrainska Pravda, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Ukrainska Pravda",
+      "axis": "Other",
+      "tags": [
+        "Ukrainska Pravda",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Ukrainska Pravda",
+      "source": "Ukrainska Pravda",
+      "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/21/8068704/"
+    },
+    {
+      "id": "news-xeu6c4",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T09:29:00.000Z",
+      "description": "Russians hit energy facility in Ternopil (Ukrainska Pravda, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Ukrainska Pravda",
+      "axis": "Other",
+      "tags": [
+        "Ukrainska Pravda",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Ternopil",
+      "source": "Ukrainska Pravda",
+      "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/21/8068705/",
+      "lat": 49.55,
+      "lng": 25.59,
+      "coordsNote": "Headline gazetteer match: \"Ternopil\" (city); verify via source article."
+    },
+    {
+      "id": "news-1xek3t4",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T09:28:49.000Z",
+      "description": "Ukraine's Zaporizhzhia Faces Christmas Under Anti-Drone Nets (Kyiv Post, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Kyiv Post",
+      "axis": "Other",
+      "tags": [
+        "Kyiv Post",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Zaporizhzhia",
+      "source": "Kyiv Post",
+      "sourceUrl": "https://www.kyivpost.com/post/93546",
+      "lat": 47.84,
+      "lng": 35.14,
+      "coordsNote": "Headline gazetteer match: \"Zaporizhzhia\" (city); verify via source article."
+    },
+    {
       "id": "news-1soxgkw",
       "kind": "news",
       "date": "2026-12-21",
@@ -177,6 +479,25 @@
       "lat": 45.36,
       "lng": 36.47,
       "coordsNote": "Headline gazetteer match: \"Kerch\" (city); verify via source article."
+    },
+    {
+      "id": "news-m6at10",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T09:19:41.000Z",
+      "description": "Ukraine regains another 100 sq km on east front, senior commander says - Reuters (Reuters, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Reuters",
+      "axis": "Other",
+      "tags": [
+        "Reuters",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Reuters",
+      "source": "Reuters",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNY0UzOGhrRzY4UDQ1UXg5Y0hkcWdfbmZ5YTVsdXNVdUhlWGhRNkw3LTVJOU13TEpmek5LLTVnYkZlclNfazJfejFtNHJ3UUtUQlE5d2w1a3lCWk5QVUVGVzk5Vkt2R2tjZTVCV1NKd29qV2RELTN0bW1iMTllZGNvWi1pRnhrNVl6TEdsczRYTTBwQ0lUbDF0QUlUX20waTVlU1c1Z2R2SjRfMXdrQXFzQ0M1X2N4a0FIOGtBZnhEbi00SFBTNVB6MQ?oc=5"
     },
     {
       "id": "news-de7tlg",
@@ -297,6 +618,25 @@
       "sourceUrl": "https://www.ukrinform.net/rubric-economy/4197407-taras-kachka-reinstated-as-ukraines-trade-representative.html"
     },
     {
+      "id": "news-xetm8v",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T08:57:00.000Z",
+      "description": "Poland detains men who planned to set fire to warehouse storing tyres for Ukrainian forces (Ukrainska Pravda, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Ukrainska Pravda",
+      "axis": "Other",
+      "tags": [
+        "Ukrainska Pravda",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Ukrainska Pravda",
+      "source": "Ukrainska Pravda",
+      "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/21/8068698/"
+    },
+    {
       "id": "news-5gf7gf",
       "kind": "news",
       "date": "2026-12-21",
@@ -400,6 +740,25 @@
       "sourceUrl": "https://www.kyivpost.com/post/93540"
     },
     {
+      "id": "news-17nk1z8",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T08:44:15.000Z",
+      "description": "Ukrainian Writers on Navigating Language in Times of War - Literary Hub (Literary Hub, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Literary Hub",
+      "axis": "Other",
+      "tags": [
+        "Literary Hub",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Literary Hub",
+      "source": "Literary Hub",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMlZnaWhOb0c0Uno1LUR5WjNZVVNFZ1dLUDhpMUtEMVVJd3VQaE93RmoxRkZ0Mkl3MGRvRUNnUTg4WFZ3cWwzOHhnVWJHSE9VSmIxVExBZWptV3RKbmtwZ0lzYnp4TVpzT3Y2VmVVMzc3bWpzZzRJbmNKOEVmbmpaYTZR?oc=5"
+    },
+    {
       "id": "news-1xek3sa",
       "kind": "news",
       "date": "2026-12-21",
@@ -436,6 +795,48 @@
       "locationStr": "Ukrinform",
       "source": "Ukrinform",
       "sourceUrl": "https://www.ukrinform.net/rubric-polytics/4197393-zaluzhnyi-resigns-as-ukraines-ambassador-to-uk-foreign-minister.html"
+    },
+    {
+      "id": "news-xetm71",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T08:40:00.000Z",
+      "description": "Ukrainian Foreign Ministry receives UK ambassador Zaluzhnyi's resignation letter (Ukrainska Pravda, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Ukrainska Pravda",
+      "axis": "Other",
+      "tags": [
+        "Ukrainska Pravda",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Ukrainska Pravda",
+      "source": "Ukrainska Pravda",
+      "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/21/8068696/"
+    },
+    {
+      "id": "news-xetm64",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T08:39:00.000Z",
+      "description": "Russian railway company claims suburban train services have resumed across Crimean Bridge, authorities later deny claim (Ukrainska Pravda, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Ukrainska Pravda",
+      "axis": "Other",
+      "tags": [
+        "Ukrainska Pravda",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Crimea",
+      "source": "Ukrainska Pravda",
+      "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/21/8068695/",
+      "lat": 45.3,
+      "lng": 34.4,
+      "coordsNote": "Headline gazetteer match: \"Crimean\" (region); verify via source article."
     },
     {
       "id": "news-pw6y5d",
@@ -629,6 +1030,25 @@
       "sourceUrl": "https://www.kyivpost.com/post/93534"
     },
     {
+      "id": "news-18wyc7k",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T08:07:00.000Z",
+      "description": "We enter 2027 in a quagmire of forever wars. Now fatigue and attrition are our only hope of peace | Nesrine Malik - The Guardian (The Guardian, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Guardian",
+      "axis": "Other",
+      "tags": [
+        "The Guardian",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Guardian",
+      "source": "The Guardian",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORE9YUWRxd0FlbnAxdHZub2RucGx0RDYyMFc5LTZFcTI0dVJXdVM3MnlXQjF4b2tMVFNHcHk2c1pTc09VRC1ISzczeFduSlp6dEdmeENQeENWcjlTakxZNk1xRUwzM3dQcXI1UFpNYUxUWXFTdFFVRDM0RWVuOHVxZzYxRUNDMG5OX2loRENxTUNvODRVaFNEYklucF9mdy1DaG9tWkZ5X2FaaFJaUXc?oc=5"
+    },
+    {
       "id": "news-1n729oh",
       "kind": "news",
       "date": "2026-12-21",
@@ -646,6 +1066,25 @@
       "locationStr": "Ukrinform",
       "source": "Ukrinform",
       "sourceUrl": "https://www.ukrinform.net/rubric-ato/4197376-drone-attacks-target-chemical-plant-and-missile-arsenal-in-russia.html"
+    },
+    {
+      "id": "news-xetlfj",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T08:05:00.000Z",
+      "description": "3rd Army Corps Commander Biletskyi announces completion of fifth stage of Operation Vivaldi and liberation of another 100 sq km – video (Ukrainska Pravda, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Ukrainska Pravda",
+      "axis": "Other",
+      "tags": [
+        "Ukrainska Pravda",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Ukrainska Pravda",
+      "source": "Ukrainska Pravda",
+      "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/21/8068689/"
     },
     {
       "id": "news-r8a3ln",
@@ -1086,6 +1525,29 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUmdtRlk4SGw4ZHl4LWhEbGdwc2ZQRC1TYmxOVVR3QXFIYVp5OE5jb0w4UFMyeVFhSHgzRmNCVkd4eE9LeDA4UjBxVFpET2hnVDZQZVNKWlVtV3R6YXQwZ3FDaTBLeUVKNDJPam85Y0cwNHJFWDNPelpXMWN1bHlTaEpfSVl2aU1rbThDNzRkRXVQdHpGVFgxUXV1YlEzaEpxREVFWUZ5QzNGRTY0ZmxR?oc=5"
     },
     {
+      "id": "news-8jb8ad",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T06:44:47.000Z",
+      "description": "Train travel partly restored on Crimea bridge after Ukrainian strikes - Euronews.com (Euronews.com, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Euronews.com",
+      "axis": "Other",
+      "tags": [
+        "Euronews.com",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Crimea",
+      "source": "Euronews.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeUNVT3RkYjlURk8tc194aVhaOWMzSzc2SG1DMnQya2FFa1NDdXgzc1dfVThPTzNTOE81R2drVExIWVNFdWJsTzBWTUI2LU0zWWdfYnVnRjdYQmx1YXdHMUh0a2VyR3lMempiejlEMHUxX0g1bHZ3Zk5qTmF0ajhyV1hYb3hTeEZudmc5ZmtYeTkwNzNlNGRXbUxXaGdIMGNnOEtzeGd5dncxdXFWeVVHeHByeF84OEtI?oc=5",
+      "lat": 45.3,
+      "lng": 34.4,
+      "coordsNote": "Headline gazetteer match: \"Crimea\" (region); verify via source article."
+    },
+    {
       "id": "news-sy6d5g",
       "kind": "news",
       "date": "2026-12-21",
@@ -1130,6 +1592,29 @@
       "lat": 45.3,
       "lng": 34.4,
       "coordsNote": "Headline gazetteer match: \"Crimean\" (region); verify via source article."
+    },
+    {
+      "id": "news-rgxz6v",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T06:15:22.000Z",
+      "description": "Operation Griffin’s Claws: Ukraine’s Drone Campaign to Cut Off Crimea - MiGFlug (MiGFlug, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "MiGFlug",
+      "axis": "Other",
+      "tags": [
+        "MiGFlug",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Crimea",
+      "source": "MiGFlug",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOVhwM2tRVWRVMDl6SkVXMG5QOVkzUGZacG5rdTg0dzg3YkVWdk40eXZKRXR5b2lpSzc0c0cwU2xhT2NaSy1DSFBmQjNDdk5wa1dMenZTcHlQUXJWWjNqVlBZQlZXd09FdHRBUURZaVZ6RVYyN1lhU1RVT3VnRzdZNFVEUF8zMVdoZ19vLUNDSUEyOExpSnpuVEdVZkFGWk5CVS0zRndpSnljejQ?oc=5",
+      "lat": 45.3,
+      "lng": 34.4,
+      "coordsNote": "Headline gazetteer match: \"Crimea\" (region); verify via source article."
     },
     {
       "id": "news-1nmnivj",
@@ -1567,6 +2052,25 @@
       "sourceUrl": "https://www.ukrinform.net/rubric-polytics/4197333-fm-sybiha-welcomes-germanys-ratification-of-convention-establishing-international-claims-commission-for-ukraine.html"
     },
     {
+      "id": "news-y0flag",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T04:23:51.000Z",
+      "description": "Trump’s Ukraine Policy Isn’t Working - The Free Press (The Free Press, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Free Press",
+      "axis": "Other",
+      "tags": [
+        "The Free Press",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Free Press",
+      "source": "The Free Press",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxdkxXa2dXdEgxc2o5cjBsbjVDeTVyWmhyTHQ4a1kzUFVQbS16c0hDUU1mb3lpSHAtc3JjTzdiVHVEZ2dGMS1TSW9PQlczSi1GZlpkSDFwUkpvTmMteWhISFl3dUU2UVhnTHc?oc=5"
+    },
+    {
       "id": "news-w8goh3",
       "kind": "news",
       "date": "2026-12-21",
@@ -1668,6 +2172,25 @@
       "locationStr": "Ukrainska Pravda",
       "source": "Ukrainska Pravda",
       "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/21/8068659/"
+    },
+    {
+      "id": "news-7oiw3z",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T02:44:51.000Z",
+      "description": "Putin Loves Trump’s Latest Peace Gambit—and Europe Is Spooked - WSJ (WSJ, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "WSJ",
+      "axis": "Other",
+      "tags": [
+        "WSJ",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "WSJ",
+      "source": "WSJ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVkJUSnNqdzhvMnF6ZVpBMkdYRktYRlB6UmljN2xPcnkwcFhPSmRxM2tXWktJQkFVTVZ6WU80bTczVFVfR1B2eks4ZFZ0d2NNNEVuM0tRVjRSSjM5SjN0b1h4YlhjZXpOWVNlTy1iZm5FMjlJeXlBQTY4WkJUaEQ2NU8tQ1U4Ukk?oc=5"
     },
     {
       "id": "news-17tcwzc",
@@ -6787,6 +7310,312 @@
       }
     },
     {
+      "id": "gdelt-1339034654",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T09:45:00.000Z",
+      "description": "Fight — Russian forces → Russian forces near Ukraine. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 49,
+      "lng": 32,
+      "action": "Fight (GDELT 194)",
+      "actor": "Russian forces",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Ukraine",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.themoscowtimes.com/2026/12/21/drones-target-stavropol-and-north-ossetia-as-moscow-acknowledges-ballistic-a812580",
+      "gdelt": {
+        "globalEventId": "1339034654",
+        "eventCode": "194",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -6.05,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339035889",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T10:00:00.000Z",
+      "description": "Assault — School → Victoria near Ukraine. Machine-coded by GDELT 2.1 (6 mentions, 1 source); open the source article for details.",
+      "type": "strike",
+      "lat": 49,
+      "lng": 32,
+      "action": "Assault (GDELT 1823)",
+      "actor": "School",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Assault"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Ukraine",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.winnipegfreepress.com/uncategorized/2026/12/21/manitobas-kinew-says-work-expected-to-start-in-2027-on-legislature-bison-statue",
+      "gdelt": {
+        "globalEventId": "1339035889",
+        "eventCode": "1823",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": 0.35,
+        "mentions": 6,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339035891",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T10:00:00.000Z",
+      "description": "Assault — School → Canada near Ukraine. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "strike",
+      "lat": 49,
+      "lng": 32,
+      "action": "Assault (GDELT 1823)",
+      "actor": "School",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Assault"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Ukraine",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.winnipegfreepress.com/uncategorized/2026/12/21/manitobas-kinew-says-work-expected-to-start-in-2027-on-legislature-bison-statue",
+      "gdelt": {
+        "globalEventId": "1339035891",
+        "eventCode": "1823",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": 0.35,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339036177",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T10:00:00.000Z",
+      "description": "Unconventional mass violence — Legislature → Canada near Ukraine. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "strike",
+      "lat": 49,
+      "lng": 32,
+      "action": "Unconventional mass violence (GDELT 201)",
+      "actor": "Legislature",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Unconventional mass violence"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Ukraine",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.winnipegfreepress.com/uncategorized/2026/12/21/manitobas-kinew-says-work-expected-to-start-in-2027-on-legislature-bison-statue",
+      "gdelt": {
+        "globalEventId": "1339036177",
+        "eventCode": "201",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -9.5,
+        "tone": 0.35,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339037823",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T10:15:00.000Z",
+      "description": "Fight — Ukraine → Commander near Kyiv, Kyyiv, Misto, Ukraine. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 50.4333,
+      "lng": 30.5167,
+      "action": "Fight (GDELT 194)",
+      "actor": "Ukraine",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Kyiv, Kyyiv, Misto, Ukraine",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.dailymail.com/news/article-16384973/Humiliation-Putin-relentless-Ukrainian-strikes-Crimea-bridge-cut-connections-Russia.html",
+      "gdelt": {
+        "globalEventId": "1339037823",
+        "eventCode": "194",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -6.74,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339039184",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T10:30:00.000Z",
+      "description": "Coercion — Judge → Unspecified near Ukraine. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 49,
+      "lng": 32,
+      "action": "Coercion (GDELT 172)",
+      "actor": "Judge",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Ukraine",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.southernstar.ie/subscriber-exclusives/driver-with-no-insurance-caught-by-anpr-alert-4384733",
+      "gdelt": {
+        "globalEventId": "1339039184",
+        "eventCode": "172",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -4.85,
+        "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339039185",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T10:30:00.000Z",
+      "description": "Coercion — Judge → Unspecified near Ukraine. Machine-coded by GDELT 2.1 (6 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 49,
+      "lng": 32,
+      "action": "Coercion (GDELT 173)",
+      "actor": "Judge",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Ukraine",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.southernstar.ie/subscriber-exclusives/driver-with-no-insurance-caught-by-anpr-alert-4384733",
+      "gdelt": {
+        "globalEventId": "1339039185",
+        "eventCode": "173",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -4.85,
+        "mentions": 6,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339039357",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T10:30:00.000Z",
+      "description": "Coercion — Ukraine → Unspecified near Ukraine. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 49,
+      "lng": 32,
+      "action": "Coercion (GDELT 172)",
+      "actor": "Ukraine",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Ukraine",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.southernstar.ie/subscriber-exclusives/driver-with-no-insurance-caught-by-anpr-alert-4384733",
+      "gdelt": {
+        "globalEventId": "1339039357",
+        "eventCode": "172",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -4.85,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339039358",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T10:30:00.000Z",
+      "description": "Coercion — Ukraine → Ukraine near Ukraine. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 49,
+      "lng": 32,
+      "action": "Coercion (GDELT 173)",
+      "actor": "Ukraine",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Ukraine",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.southernstar.ie/subscriber-exclusives/driver-with-no-insurance-caught-by-anpr-alert-4384733",
+      "gdelt": {
+        "globalEventId": "1339039358",
+        "eventCode": "173",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -4.85,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
       "id": "news-1wsjowl",
       "kind": "news",
       "date": "2026-12-20",
@@ -6848,19 +7677,23 @@
       "kind": "news",
       "date": "2026-12-20",
       "isoDate": "2026-12-20T23:02:20.000Z",
-      "description": "Zelenskyy Hails Fresh EU, Canada Funding Amid US Aid Uncertainties (RFE/RL, 2026-12-20. Headline + link only.)",
+      "description": "Zelenskyy Announces New Western Support As Ukraine Hits Putin's Crimea Bridge Again (RFE/RL, 2026-12-20. Headline + link only.)",
       "type": "other",
       "action": "News report",
       "actor": "RFE/RL",
       "axis": "Other",
       "tags": [
         "RFE/RL",
-        "headline"
+        "headline",
+        "headline-geocoded"
       ],
-      "coordsTier": "unplaced",
-      "locationStr": "RFE/RL",
+      "coordsTier": "approximate",
+      "locationStr": "Crimea",
       "source": "RFE/RL",
-      "sourceUrl": "https://www.rferl.org/a/ukraine-zelenskyy-iras-germany-eu-canada-defense-funds/33924580.html"
+      "sourceUrl": "https://www.rferl.org/a/ukraine-zelenskyy-iras-germany-eu-canada-defense-funds/33924580.html",
+      "lat": 45.3,
+      "lng": 34.4,
+      "coordsNote": "Headline gazetteer match: \"Crimea\" (region); verify via source article."
     },
     {
       "id": "news-qx6wep",
@@ -7058,7 +7891,7 @@
       "kind": "news",
       "date": "2026-12-20",
       "isoDate": "2026-12-20T20:48:04.000Z",
-      "description": "U.S. Senate fails to pass national defense bill, stalling Ukraine funding (Kyiv Independent, 2026-12-20. Headline + link only.)",
+      "description": "US Senate fails to pass national defense bill, stalling Ukraine funding (Kyiv Independent, 2026-12-20. Headline + link only.)",
       "type": "other",
       "action": "News report",
       "actor": "Kyiv Independent",
@@ -7835,25 +8668,6 @@
       "locationStr": "Ukrainska Pravda",
       "source": "Ukrainska Pravda",
       "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/20/8068633/"
-    },
-    {
-      "id": "news-7oiw3z",
-      "kind": "news",
-      "date": "2026-12-20",
-      "isoDate": "2026-12-20T16:31:10.000Z",
-      "description": "Putin Loves Trump’s Latest Peace Gambit—and Europe Is Spooked - WSJ (WSJ, 2026-12-20. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "WSJ",
-      "axis": "Other",
-      "tags": [
-        "WSJ",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "WSJ",
-      "source": "WSJ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVkJUSnNqdzhvMnF6ZVpBMkdYRktYRlB6UmljN2xPcnkwcFhPSmRxM2tXWktJQkFVTVZ6WU80bTczVFVfR1B2eks4ZFZ0d2NNNEVuM0tRVjRSSjM5SjN0b1h4YlhjZXpOWVNlTy1iZm5FMjlJeXlBQTY4WkJUaEQ2NU8tQ1U4Ukk?oc=5"
     },
     {
       "id": "news-f8auc8",
@@ -8850,29 +9664,6 @@
       "locationStr": "Kyiv Post",
       "source": "Kyiv Post",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Fd3N4YVc3emhqaDJJZ0hfeG9HSUlqV0wwRnFsLTBxYThjaTFsc0xoc2I2ek5tNVg3VWl4TFUyMmVPb3RoZTZ3Mmo5SQ?oc=5"
-    },
-    {
-      "id": "news-vmwrnc",
-      "kind": "news",
-      "date": "2026-12-20",
-      "isoDate": "2026-12-20T13:15:51.000Z",
-      "description": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again - Al Jazeera (Al Jazeera, 2026-12-20. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Al Jazeera",
-      "axis": "Other",
-      "tags": [
-        "Al Jazeera",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Zaporizhzhia",
-      "source": "Al Jazeera",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS2xvUi1jQzkzdmtKTkZyWnllazFGNnA4TGJ4eUxKMjEyd0ZzVXFEZEM0ZF9WY3FFeldWYWVKN3BQbWRMaEtERDRYaFEzYnFKSU9LYV9ScTgxUTdGUlI5Y28zQUhCcFFmdlBUd0o1Q2tZX1UtUVFpYklSLXpJdm95Wk81Z00yYlExUEVKNjVmaTNNS09oR3lvRmYxNHhoT2I1R0xISVROcWRpUnpsbElvam1pOHBfSEXSAbwBQVVfeXFMTkRXNjUxRDJnb3ZUam9hSjROejNjTkgwWFhENkxHRUdpSmNieFB6YWwyREc5QS1TU1B3OU9fSkNTY0RDQ1BIWFBqRnFnd3piQTlHbzhvZG5LSTJrUTMwZlJGTl9BMmVfRGRFUUY0a2dmRjNFYnNrY1J1Q016SUhtUTZ0dEQxWmJvLUdYR21JUTdIT1dHSHBHcF9WRjFpdmNudWZPRmNIWlJ3RHRnQlhYMzVaZVJTbUxGdDBuVzI?oc=5",
-      "lat": 47.84,
-      "lng": 35.14,
-      "coordsNote": "Headline gazetteer match: \"Zaporizhzhia\" (city); verify via source article."
     },
     {
       "id": "news-1xek3pd",
@@ -10282,6 +11073,29 @@
       "locationStr": "The Observer",
       "source": "The Observer",
       "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRkxQZUJCXzYtNXhCVzdRN3dCWlM5emZJWFJDSzJCQmFWX2wwWlB2aVROa2NYNXdGdnd2ZDZLY0NSelBWZXJyVVdPbVdwU1h1WFVzSHZlZHJCUHkxRi0zajZTRWpkMWkyUnFsTFA5NThMdk5USzEyVDJ0ZVNaTDh1TDlTLUx4ZXVBVFA2eWd0clBLN19RbnVwY2ltb2thdDV3UXNDeXg3eU1CQ3FHNEZEX1h4UXY1ZEZiZVVsZFhVRzNtMzI3aXNtYzBGUUpSdw?oc=5"
+    },
+    {
+      "id": "news-gt10wa",
+      "kind": "news",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T08:56:13.000Z",
+      "description": "War in Ukraine: Russian drones have turned Kramatorsk into a kill zone - France 24 (France 24, 2026-12-20. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "France 24",
+      "axis": "Other",
+      "tags": [
+        "France 24",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Kramatorsk",
+      "source": "France 24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPejVCQVJvMkZGWmRob09QU0xFdHpVek95UjBxS3RKSDFXYUdSQWgtX2NXQU00QUdqSU9oemZQeF82bHRDRERubm1iUlNVNDFaVEJCQmpBM040MGRfQVBvci1QVVlpWC05OTgtbXNfV0FWSGFPbXdoT0M5Z21ScE1GcG9mbnA4Wk1wWGxDSmF3WlJGbkhIbUY1ZTJKVi1ydw?oc=5",
+      "lat": 48.73,
+      "lng": 37.56,
+      "coordsNote": "Headline gazetteer match: \"Kramatorsk\" (city); verify via source article."
     },
     {
       "id": "news-omvu2z",
@@ -24458,7 +25272,7 @@
       "kind": "news",
       "date": "2026-12-19",
       "isoDate": "2026-12-19T10:01:38.000Z",
-      "description": "Putin’s Vast Overstatements About Russia’s Gains in Ukraine War - The New York Times (The New York Times, 2026-12-19. Headline + link only.)",
+      "description": "Putin’s Alternative Battlefield Reality - The New York Times (The New York Times, 2026-12-19. Headline + link only.)",
       "type": "other",
       "action": "News report",
       "actor": "The New York Times",
@@ -24971,6 +25785,29 @@
       "locationStr": "The New York Times",
       "source": "The New York Times",
       "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZkZmVEFtcHdUaXVNYWJmQWhiR0pPb0ZjNnRVRWMxVHFidHZsZHhGVTFEMWJUU3FCUDFVbFB0NHVfWTR3a1VEOHFTdlBCZzR3cW84MmJNVGp5dXFPUzc0N3MxN3BKMVZoMVRwczBHeVBtbG1DTV9VOFBkRWppMThtTndPeXU2cGxrVV93dUR1LXpybnlrYW1EZ1hMeXhpQQ?oc=5"
+    },
+    {
+      "id": "news-vmwrnc",
+      "kind": "news",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T08:00:00.000Z",
+      "description": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again - Al Jazeera (Al Jazeera, 2026-12-19. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Al Jazeera",
+      "axis": "Other",
+      "tags": [
+        "Al Jazeera",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Zaporizhzhia",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS2xvUi1jQzkzdmtKTkZyWnllazFGNnA4TGJ4eUxKMjEyd0ZzVXFEZEM0ZF9WY3FFeldWYWVKN3BQbWRMaEtERDRYaFEzYnFKSU9LYV9ScTgxUTdGUlI5Y28zQUhCcFFmdlBUd0o1Q2tZX1UtUVFpYklSLXpJdm95Wk81Z00yYlExUEVKNjVmaTNNS09oR3lvRmYxNHhoT2I1R0xISVROcWRpUnpsbElvam1pOHBfSEXSAbwBQVVfeXFMTkRXNjUxRDJnb3ZUam9hSjROejNjTkgwWFhENkxHRUdpSmNieFB6YWwyREc5QS1TU1B3OU9fSkNTY0RDQ1BIWFBqRnFnd3piQTlHbzhvZG5LSTJrUTMwZlJGTl9BMmVfRGRFUUY0a2dmRjNFYnNrY1J1Q016SUhtUTZ0dEQxWmJvLUdYR21JUTdIT1dHSHBHcF9WRjFpdmNudWZPRmNIWlJ3RHRnQlhYMzVaZVJTbUxGdDBuVzI?oc=5",
+      "lat": 47.84,
+      "lng": 35.14,
+      "coordsNote": "Headline gazetteer match: \"Zaporizhzhia\" (city); verify via source article."
     },
     {
       "id": "news-9fxk7h",
@@ -39776,727 +40613,6 @@
       "lat": 45.3,
       "lng": 34.4,
       "coordsNote": "Headline gazetteer match: \"Crimean\" (region); verify via source article."
-    },
-    {
-      "id": "news-497jjs",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T11:53:00.000Z",
-      "description": "Three injured in Russian strikes on Zaporizhzhia (Ukrainska Pravda, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Ukrainska Pravda",
-      "axis": "Other",
-      "tags": [
-        "Ukrainska Pravda",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Zaporizhzhia",
-      "source": "Ukrainska Pravda",
-      "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/18/8068361/",
-      "lat": 47.84,
-      "lng": 35.14,
-      "coordsNote": "Headline gazetteer match: \"Zaporizhzhia\" (city); verify via source article."
-    },
-    {
-      "id": "news-497jiv",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T11:52:00.000Z",
-      "description": "Ukraine plans to pass \"core legislation\" for EU accession by end of 2027, deputy PM says (Ukrainska Pravda, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Ukrainska Pravda",
-      "axis": "Other",
-      "tags": [
-        "Ukrainska Pravda",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Ukrainska Pravda",
-      "source": "Ukrainska Pravda",
-      "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/18/8068360/"
-    },
-    {
-      "id": "news-1lc9hmh",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T11:50:00.000Z",
-      "description": "Ukraine again strikes Kerch bridge linking Russia to Crimea, Moscow-appointed governor says - CBS News (CBS News, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "CBS News",
-      "axis": "Other",
-      "tags": [
-        "CBS News",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Crimea",
-      "source": "CBS News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbHl3OW1PLUR1YnlaTXRNektEbDE5UzB2SGFPS1NrYkI1dVg5WmdTWFd5V0sxdlFLMFp0Q0FheFB4VlhLYjlJRGJvSktodzRNOXk4N3JreFBwYXhoMmNYUlFKVGVWVHNKU2stZWFRLWtqQlk5TjZraEhaMV9ZVlRNcDBGY0Q?oc=5",
-      "lat": 45.3,
-      "lng": 34.4,
-      "coordsNote": "Headline gazetteer match: \"Crimea\" (region); verify via source article."
-    },
-    {
-      "id": "news-1i2jlkq",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T11:46:34.000Z",
-      "description": "Ukraine strikes the Kerch Bridge in Crimea again, a Russia-appointed official says - Yahoo! Finance Canada (Yahoo! Finance Canada, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yahoo! Finance Canada",
-      "axis": "Other",
-      "tags": [
-        "Yahoo! Finance Canada",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Crimea",
-      "source": "Yahoo! Finance Canada",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZkJqTl83MHJlQVdRcjh4Y2NCaDhSLWhLeUExTVNubV9vdmxhU2VocDJSS193RVRrRzVVaVdIRDd3TUZaaWlua1RhV3F6bTd2andDMG1KVDNwelpIcTdyMDJmVXBoVUhoODhKa0JoUFJLYjNoUjhhdHduRWVTdU83bnlsaGpEcWo2dHpmYQ?oc=5",
-      "lat": 45.3,
-      "lng": 34.4,
-      "coordsNote": "Headline gazetteer match: \"Crimea\" (region); verify via source article."
-    },
-    {
-      "id": "news-1p81ff5",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T11:45:00.000Z",
-      "description": "Countering jet-powered Shahed drones is only a matter of time, NGU Commander says (Ukrinform, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Ukrinform",
-      "axis": "Other",
-      "tags": [
-        "Ukrinform",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Ukrinform",
-      "source": "Ukrinform",
-      "sourceUrl": "https://www.ukrinform.net/rubric-ato/4196689-countering-jetpowered-shahed-drones-is-only-a-matter-of-time-ngu-commander-says.html"
-    },
-    {
-      "id": "news-497isa",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T11:28:00.000Z",
-      "description": "Russia keeps Zaporizhzhia Nuclear Power Plant in unsafe condition while bringing it under Russian law (Ukrainska Pravda, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Ukrainska Pravda",
-      "axis": "Other",
-      "tags": [
-        "Ukrainska Pravda",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Zaporizhzhia",
-      "source": "Ukrainska Pravda",
-      "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/18/8068354/",
-      "lat": 47.84,
-      "lng": 35.14,
-      "coordsNote": "Headline gazetteer match: \"Zaporizhzhia\" (city); verify via source article."
-    },
-    {
-      "id": "news-13m69kq",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T11:25:00.000Z",
-      "description": "Russian occupation authorities confirm overnight attack on Kerch Bridge (Ukrinform, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Ukrinform",
-      "axis": "Other",
-      "tags": [
-        "Ukrinform",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Kerch",
-      "source": "Ukrinform",
-      "sourceUrl": "https://www.ukrinform.net/rubric-ato/4196678-russian-occupation-authorities-confirm-overnight-attack-on-kerch-bridge.html",
-      "lat": 45.36,
-      "lng": 36.47,
-      "coordsNote": "Headline gazetteer match: \"Kerch\" (city); verify via source article."
-    },
-    {
-      "id": "news-13bwucp",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T11:23:00.000Z",
-      "description": "Ukraine launches fresh drone attack on Crimea bridge, Russia says - Al Arabiya English (Al Arabiya English, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Al Arabiya English",
-      "axis": "Other",
-      "tags": [
-        "Al Arabiya English",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Crimea",
-      "source": "Al Arabiya English",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOGdveVplajZ4SWl0NzJUci1ySU9uUmhyOUFkTzFKUHl3ZlhnM2l1ZW1mTEpDSm5CNGhhOWw0WWxnSEFybWtkcEdqSDc2dnJBdVZ1UWI3M3NtX1EyaUVYVjRvdTA2em12RDJOcTNrNmhpWFp0ejRLQkIwQjJaQjBhTGpYeVE2Wl92NFhhc0U4TE5fSkthb3BtMXNXSzV1NFBnVXowcEhtZEstOEJZTDJkSU50S0ZVWG_SAbwBQVVfeXFMUE5jdS12THpwVmFwa080bEl4U1lOMC1faGtxbTl6TWMybTlIeTBTLTJCeUdLQ2ZrWnNqSEJTbl9KdnpKQkxCT3NDQnN4RWpLbGEzZ0NyR29BSThtVUFnbUllc2liTm14ZG9zMWlhOWJSdEUtSWdMSVYyMy1hMTUtMkk4cHlxbVlNSGVfRWppVng4WXBiUkNoMDZhbE04RFVDQktQRWdGUzBfQkI2MWFhMnl5RkFwU1dqdHJEcEQ?oc=5",
-      "lat": 45.3,
-      "lng": 34.4,
-      "coordsNote": "Headline gazetteer match: \"Crimea\" (region); verify via source article."
-    },
-    {
-      "id": "news-497iqg",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T11:17:00.000Z",
-      "description": "Ukrainian Association of Football could receive up to US$25m from FIFA: how funds will be used (Ukrainska Pravda, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Ukrainska Pravda",
-      "axis": "Other",
-      "tags": [
-        "Ukrainska Pravda",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Ukrainska Pravda",
-      "source": "Ukrainska Pravda",
-      "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/18/8068352/"
-    },
-    {
-      "id": "news-1xek24o",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T11:11:21.000Z",
-      "description": "Putin Orders Russia to Prepare Military Bases for Troops Near NATO Borders (Kyiv Post, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Kyiv Post",
-      "axis": "Other",
-      "tags": [
-        "Kyiv Post",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Kyiv Post",
-      "source": "Kyiv Post",
-      "sourceUrl": "https://www.kyivpost.com/post/93348"
-    },
-    {
-      "id": "news-aodi71",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T11:11:14.000Z",
-      "description": "Interfax-Ukraine to host press conference 'Establishing Integrity Council in cultural sector' (Interfax-Ukraine, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Interfax-Ukraine",
-      "axis": "Other",
-      "tags": [
-        "Interfax-Ukraine",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Interfax-Ukraine",
-      "source": "Interfax-Ukraine",
-      "sourceUrl": "https://en.interfax.com.ua/news/press-announcement/1254606.html"
-    },
-    {
-      "id": "news-1xek24l",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T11:08:48.000Z",
-      "description": "EU Opens Final 2 Clusters in Ukraine’s Accession Talks (Kyiv Post, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Kyiv Post",
-      "axis": "Other",
-      "tags": [
-        "Kyiv Post",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Kyiv Post",
-      "source": "Kyiv Post",
-      "sourceUrl": "https://www.kyivpost.com/post/93345"
-    },
-    {
-      "id": "news-7e54z3",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T11:08:27.000Z",
-      "description": "Ukraine's National Guard expands foreign recruitment with launch of new enlistment center (Kyiv Independent, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Kyiv Independent",
-      "axis": "Other",
-      "tags": [
-        "Kyiv Independent",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Kyiv Independent",
-      "source": "Kyiv Independent",
-      "sourceUrl": "https://kyivindependent.com/ukraines-national-guard-expands-foreign-recruitment-with-launch-of-new-enlistment-center/"
-    },
-    {
-      "id": "news-497hx4",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T11:08:00.000Z",
-      "description": "Another 2,200 personnel: Putin increases size of Russian armed forces for fifth time this year (Ukrainska Pravda, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Ukrainska Pravda",
-      "axis": "Other",
-      "tags": [
-        "Ukrainska Pravda",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Ukrainska Pravda",
-      "source": "Ukrainska Pravda",
-      "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/18/8068343/"
-    },
-    {
-      "id": "news-xi1vys",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T11:07:00.000Z",
-      "description": "EU opens accession negotiations with Ukraine on remaining two clusters (Ukrinform, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Ukrinform",
-      "axis": "Other",
-      "tags": [
-        "Ukrinform",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Ukrinform",
-      "source": "Ukrinform",
-      "sourceUrl": "https://www.ukrinform.net/rubric-polytics/4196674-eu-opens-accession-negotiations-with-ukraine-on-remaining-two-clusters.html"
-    },
-    {
-      "id": "news-16spxk5",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T10:59:04.000Z",
-      "description": "Ukrainian Drone Strike Halts Plant for Four Months—Disrupting 250 Iskander-M and All Yars Orders - UNITED24 Media (UNITED24 Media, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "UNITED24 Media",
-      "axis": "Other",
-      "tags": [
-        "UNITED24 Media",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "UNITED24 Media",
-      "source": "UNITED24 Media",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRnNNdkpkYkk5bGhOeUxBZkltaVllOGhjc2NpUkFWR3ZNbm5CLVVxRUo2NUxLeUdtVEs4b1RLS2tkalRTUjliby12VFFTT0E2OTdmZUZqcWFzTEExbFkxZ3pjT29yNlk1czNubmZxbW1mRkJhNFY1cmtBY29lUDhFeDNnMlJsRHBYSmdvcXNpTXVxVmpFd2RHTE4wZlpFMGFQYVRDS3JacXpmenV2R3p6TkFJRzVFQnRTZFZOUzY2TVJNRTBsQ3EwcGhUVmFBUmpBLTlJUzh5WDZINEE?oc=5"
-    },
-    {
-      "id": "news-1lmichj",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T10:52:55.000Z",
-      "description": "Ukraine plans to adopt bulk of laws needed for IBAR and closing EU clusters within a year - Chentsov (Interfax-Ukraine, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Interfax-Ukraine",
-      "axis": "Other",
-      "tags": [
-        "Interfax-Ukraine",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Interfax-Ukraine",
-      "source": "Interfax-Ukraine",
-      "sourceUrl": "https://en.interfax.com.ua/news/general/1254580.html"
-    },
-    {
-      "id": "news-a0ny67",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T10:50:06.000Z",
-      "description": "Russia’s Kerch Bridge Reportedly Struck by Ukraine’s Neptune Missiles Overnight - Kyiv Post (Kyiv Post, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Kyiv Post",
-      "axis": "Other",
-      "tags": [
-        "Kyiv Post",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Kerch",
-      "source": "Kyiv Post",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xRHJjQk4wRVZsMlhHcW92TENKSzc0SjB2NGlvNmZPQzRJeWVZdkdJN0NzN2NTVWs2NzhjVHd1TUtLM01mRXpuVUxUOA?oc=5",
-      "lat": 45.36,
-      "lng": 36.47,
-      "coordsNote": "Headline gazetteer match: \"Kerch\" (city); verify via source article."
-    },
-    {
-      "id": "news-v7tbi3",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T10:48:00.000Z",
-      "description": "Operation Whale: Ukrainian paratroopers explain how they liberated Krasnohirске in Zaporizhzhia region (Ukrinform, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Ukrinform",
-      "axis": "Other",
-      "tags": [
-        "Ukrinform",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Zaporizhzhia region",
-      "source": "Ukrinform",
-      "sourceUrl": "https://www.ukrinform.net/rubric-ato/4196664-operation-whale-ukrainian-paratroopers-explain-how-they-liberated-krasnohirske-in-zaporizhzhia-region.html",
-      "lat": 47.84,
-      "lng": 35.14,
-      "coordsNote": "Headline gazetteer match: \"Zaporizhzhia\" (region); verify via source article."
-    },
-    {
-      "id": "news-1axvqy7",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T10:43:15.000Z",
-      "description": "Ukraine strikes key bridge that connects Russia with Crimea - Al Jazeera (Al Jazeera, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Al Jazeera",
-      "axis": "Other",
-      "tags": [
-        "Al Jazeera",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Crimea",
-      "source": "Al Jazeera",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWmZUOG1DbjZOTUZjZU1FVG52NERweUtyV3pWYy1RSkdBdVNlY2dwS1ZtSF9aZVhCV3dzektseTkxMkxlc25tbW1TRWpCbFFUZGVuVTZZc2FjeENmS0tfSVVTN3J6ZE9JUkE2VGNtU29JRnNBZzU3U0l4TDJ5YWE0cktsdkQ3TlhJRk01RUJKSUhubkREMkU3RWQxM3ZqdkRYN0xZ0gGoAUFVX3lxTE92RVdCd2ZMNWtOUHh1eFJUaVF2aE1seGNlQlN5N3lyMWVVMzQ0ZEpCMlc4TEIwTmtwNXhTcnJ6ZE53ZUdLWTNOejRIMk5uUHdtVnMzUUZacXZSbDlJU1N2YzRld1NLMlJWd3NxVEtFWHIyT2tvMzZZdnlWWHpnUVZ5NFdmRE1NTTRxbHg3V1ZfazFBUkdCSVVYV0ctVGJmaVJ4THVxbW5rcw?oc=5",
-      "lat": 45.3,
-      "lng": 34.4,
-      "coordsNote": "Headline gazetteer match: \"Crimea\" (region); verify via source article."
-    },
-    {
-      "id": "news-1oafa4i",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T10:42:00.000Z",
-      "description": "‘Russian narrative’: Polish FM hits out at German far-right leader over Zelenskyy remarks - TVP World (TVP World, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "TVP World",
-      "axis": "Other",
-      "tags": [
-        "TVP World",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "TVP World",
-      "source": "TVP World",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOa2gwc0JFblVTN3V6UUJKQWpDTXE4ZkJFQk5lMFNBZ3I0NmZVbjd4TG0tRUZlWm40Z0lHdVZ4ZXNqcV9MNmM1SHZtYTM2U2N1cVI3OWRES1gyZGlKeFF6S1Y0eE1sWmhoVWZGZTFwV28xOWlRclR3WmRRWW1VMURGZXVnN1lVbDJfM1ZlRThXcmVDQQ?oc=5"
-    },
-    {
-      "id": "news-c6s35x",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T10:41:06.000Z",
-      "description": "Jet drones fly west to Volyn and Vinnytsia after evening strikes on Dnipro and Kryvyi Rih - Euromaidan Press (Euromaidan Press, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Euromaidan Press",
-      "axis": "Other",
-      "tags": [
-        "Euromaidan Press",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Kryvyi Rih",
-      "source": "Euromaidan Press",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNM3pZaU9jWURWVGVrS19XeHNqT2pRQ0lIaG40aFJwZllfMTYwUE5YZ1ZHdXREaTFzbk1rUERYdGNUYXdTUTFBTlg5WXNISWhtQVljM3FEMHVGdXdhNXJFQVVpSENGQjRCNGNvdHVGTTJtQldSTGdCV3VHTHZ4bS04ZzZUdy1Qb0hIdllISFZNdXUyVkRvOC1ZVzIyWm5tZFJzUlRrSmtLWHpNQlVpM1JLcU1XRmhiaWxQTVVQZkJ2X1RYb2ZMbWhFeQ?oc=5",
-      "lat": 47.91,
-      "lng": 33.39,
-      "coordsNote": "Headline gazetteer match: \"Kryvyi Rih\" (city); verify via source article."
-    },
-    {
-      "id": "news-1b42dgb",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T10:38:54.000Z",
-      "description": "Russian attacks kill 5, injure at least 46 across Ukraine over past day as Zaporizhzhia Oblast reports 20 wounded, including children (Kyiv Independent, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Kyiv Independent",
-      "axis": "Other",
-      "tags": [
-        "Kyiv Independent",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Zaporizhzhia region",
-      "source": "Kyiv Independent",
-      "sourceUrl": "https://kyivindependent.com/russian-attacks-kill-5-injure-at-least-46-across-ukraine-over-past-day-as-zaporizhzhia-oblast-reports-20-wounded-including-children/",
-      "lat": 47.84,
-      "lng": 35.14,
-      "coordsNote": "Headline gazetteer match: \"Zaporizhzhia\" (region); verify via source article."
-    },
-    {
-      "id": "news-1c6j8w6",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T10:38:54.000Z",
-      "description": "Russian attacks kill 5, injure at least 46 across Ukraine over past day as Zaporizhzhia Oblast reports 20 wounded, including children - The Kyiv Independent (The Kyiv Independent, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Kyiv Independent",
-      "axis": "Other",
-      "tags": [
-        "The Kyiv Independent",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Zaporizhzhia region",
-      "source": "The Kyiv Independent",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPX29Ta2VTbjNJWU9jZUt1TXdMOFRvRDJ6TGtfRzkwZ2cyNXFmeDVaWm1lQjhvd2xZcWNQVzZfVmdxYXprblQ2aEl5NXpfWXcwYWd4bU54WWc2S1JYNVdZdDN2ZWxGVGtUcVhLNFltem5HSWVkU3phanhPczBLSm9ncnQxUjhsUGg1d0tRNnNXSEJSZk03RVV6QjBGU2hSOHltempkeEc4cTduSmlnNk85MzV2dlc1eDFUUTNrT3hLak43bVhGS0s2SWpTYUp0cGJkZXpkeERXQldkMVU2RUtwaU13U1BQejV2Ui1sSnhjcnBnUQ?oc=5",
-      "lat": 47.84,
-      "lng": 35.14,
-      "coordsNote": "Headline gazetteer match: \"Zaporizhzhia\" (region); verify via source article."
-    },
-    {
-      "id": "news-umzr82",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T10:34:00.000Z",
-      "description": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia - The Guardian (The Guardian, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Guardian",
-      "axis": "Other",
-      "tags": [
-        "The Guardian",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Crimea",
-      "source": "The Guardian",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZTdLREhPRkstaFhTRTZ4UnpSVE5yUDV1RzRiS0dieV9TanhvTVY2MlJZU2ZzQU1rUWViLVE1dVV5SExxcWU4a2doN0hkRDM2ZnpRbk82cHltN2RnanFkdE8wZmo1LTRqdjhsdkdLVjEyRkwzLWJOeDM0M1FRQ0ZLa0hlNUN4OHZ0eXRBRGpZVWdvNUd1T1ZXeUp5UEgxa19kanVOanNFWDJZTU0?oc=5",
-      "lat": 45.3,
-      "lng": 34.4,
-      "coordsNote": "Headline gazetteer match: \"Crimea\" (region); verify via source article."
-    },
-    {
-      "id": "news-1kple3j",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T10:30:00.000Z",
-      "description": "Sweden allocates nearly $68 mln in additional military aid to Ukraine (Ukrinform, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Ukrinform",
-      "axis": "Other",
-      "tags": [
-        "Ukrinform",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Ukrinform",
-      "source": "Ukrinform",
-      "sourceUrl": "https://www.ukrinform.net/rubric-polytics/4196657-sweden-allocates-nearly-68-mln-in-additional-military-aid-to-ukraine.html"
-    },
-    {
-      "id": "news-ewp2d1",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T10:28:12.000Z",
-      "description": "SBU military counterintelligence expose 68 Russian agents, prevent 10 terrorist attacks in 2026 (Interfax-Ukraine, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Interfax-Ukraine",
-      "axis": "Other",
-      "tags": [
-        "Interfax-Ukraine",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Interfax-Ukraine",
-      "source": "Interfax-Ukraine",
-      "sourceUrl": "https://en.interfax.com.ua/news/general/1254560.html"
-    },
-    {
-      "id": "news-1yelqu5",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T10:25:03.000Z",
-      "description": "Chentsov: Ukraine takes EU farmers' concerns seriously, ready to find common ground (Interfax-Ukraine, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Interfax-Ukraine",
-      "axis": "Other",
-      "tags": [
-        "Interfax-Ukraine",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Interfax-Ukraine",
-      "source": "Interfax-Ukraine",
-      "sourceUrl": "https://en.interfax.com.ua/news/general/1254559.html"
-    },
-    {
-      "id": "news-1x404pn",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T10:23:09.000Z",
-      "description": "EU opens all 6 Ukraine talks clusters – Kyiv's envoy (Interfax-Ukraine, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Interfax-Ukraine",
-      "axis": "Other",
-      "tags": [
-        "Interfax-Ukraine",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Interfax-Ukraine",
-      "source": "Interfax-Ukraine",
-      "sourceUrl": "https://en.interfax.com.ua/news/general/1254557.html"
-    },
-    {
-      "id": "news-1xek23s",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T10:18:36.000Z",
-      "description": "Romania Foils Russian Sabotage Plots Targeting NATO Sites (Kyiv Post, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Kyiv Post",
-      "axis": "Other",
-      "tags": [
-        "Kyiv Post",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Kyiv Post",
-      "source": "Kyiv Post",
-      "sourceUrl": "https://www.kyivpost.com/post/93339"
-    },
-    {
-      "id": "news-5xbu3f",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T10:16:47.000Z",
-      "description": "'The enemy will not sit idle': Ukraine troops say they're braced for a hard winter - ABC News - Breaking News, Latest News and Videos (ABC News - Breaking News, Latest News and Videos, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "ABC News - Breaking News, Latest News and Videos",
-      "axis": "Other",
-      "tags": [
-        "ABC News - Breaking News, Latest News and Videos",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "ABC News - Breaking News, Latest News and Videos",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQa0RGcG5qd2NjclVralpSbS1lRzdWU3B0VWE0RVd4YnhqQWFmc3V1TF9BWjdvUUNaWEVMNkxGbUtFazFiWjR6OWRWLUNLZnJKWDRGaG9nSHRRRzR4S1JlaUhWbTF2NnZxLW13OFF2ZGlxU2pLbl9Rd1ZFRkg4ZjNGQ3dEQkJlam5kTWpoQTBENE05Yzl4VEJiOV90S0IwT25HVHFF0gGoAUFVX3lxTE41US1KdV9IcF9jakF6WmZrZFl4d1l3SHlqV1dKc0o2UTIxN0p2ZVdnSUo4aXRLc0kwUEY1R09acDhGMUFYUXQtUzA1Nkl5NWdNNmhwTDVsbUVsYkZqc3ZVUkFLdXpTZFZJYUFRZEpsRE9NYktmcjA4amJ0V29VTUFsYzJxLTY5eFZURFJSRUM3VUJ0dEZFZk5fS0VQcFdUVjFISWZIVHZOYQ?oc=5"
-    },
-    {
-      "id": "news-q9n4xv",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T10:16:47.000Z",
-      "description": "'The enemy will not sit idle': Ukraine troops say they're braced for a hard winter - ABC News - Breaking News, Latest News and Videos (ABC News - Breaking News, Latest News and Videos, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "ABC News - Breaking News, Latest News and Videos",
-      "axis": "Other",
-      "tags": [
-        "ABC News - Breaking News, Latest News and Videos",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "ABC News - Breaking News, Latest News and Videos",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQa0RGcG5qd2NjclVralpSbS1lRzdWU3B0VWE0RVd4YnhqQWFmc3V1TF9BWjdvUUNaWEVMNkxGbUtFazFiWjR6OWRWLUNLZnJKWDRGaG9nSHRRRzR4S1JlaUhWbTF2NnZxLW13OFF2ZGlxU2pLbl9Rd1ZFRkg4ZjNGQ3dEQkJlam5kTWpoQTBENE05Yzl4VEJiOV90S0IwT25HVHFF?oc=5"
-    },
-    {
-      "id": "news-497h4p",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T10:15:00.000Z",
-      "description": "Putin orders military bases along Russia's borders with NATO countries to be readied (Ukrainska Pravda, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Ukrainska Pravda",
-      "axis": "Other",
-      "tags": [
-        "Ukrainska Pravda",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Ukrainska Pravda",
-      "source": "Ukrainska Pravda",
-      "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/18/8068335/"
-    },
-    {
-      "id": "news-1va0kv9",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T10:11:20.000Z",
-      "description": "Ukraine hits Crimea bridge to Russia with fresh strike - AFP.com (AFP.com, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "AFP.com",
-      "axis": "Other",
-      "tags": [
-        "AFP.com",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Crimea",
-      "source": "AFP.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1pa3g3cnZHd2N0M2t0ZjJFLWpSdjl0UEpuZzkxYjA2dTdLZllGSnBDNHVJaWkwdy1Nc25qWkpvLWhQZTlXR2o3eEdaMHlxaWlXMGpURDg0OWl0VkdIa25fV2phV01xM0F4NnltWFo2TkZqMWJiX0dESw?oc=5",
-      "lat": 45.3,
-      "lng": 34.4,
-      "coordsNote": "Headline gazetteer match: \"Crimea\" (region); verify via source article."
-    },
-    {
-      "id": "news-497h11",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T10:04:00.000Z",
-      "description": "EU integration: Ukraine and EU officially open final negotiating clusters (Ukrainska Pravda, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Ukrainska Pravda",
-      "axis": "Other",
-      "tags": [
-        "Ukrainska Pravda",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Ukrainska Pravda",
-      "source": "Ukrainska Pravda",
-      "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/18/8068331/"
     }
   ]
 }
