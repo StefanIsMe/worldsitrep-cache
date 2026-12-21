@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "us-election",
-  "collectedAt": "2026-12-21T22:23:51.761Z",
+  "collectedAt": "2026-12-21T23:53:26.326Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -27,22 +27,22 @@
       "id": "gnews-election",
       "url": "https://news.google.com/rss/search?q=US%20election%20Trump%202028&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "count": 41,
-      "filtered": 9
+      "count": 43,
+      "filtered": 7
     },
     {
       "id": "gnews-policy",
       "url": "https://news.google.com/rss/search?q=Trump%20tariffs%20executive%20order&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-policy request failed with HTTP 429"
     },
     {
       "id": "thehill",
       "url": "https://thehill.com/feed/",
       "status": "ok",
-      "count": 28,
-      "filtered": 22
+      "count": 29,
+      "filtered": 21
     },
     {
       "id": "politico-congress",
@@ -104,6 +104,162 @@
   "count": 194,
   "events": [
     {
+      "id": "news-1k2niw6",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T23:40:00.000Z",
+      "description": "Houston mayor pushes back as DOJ sues city over immigration enforcement (PBS NewsHour, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "PBS NewsHour",
+      "axis": "Other",
+      "tags": [
+        "PBS NewsHour",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Houston",
+      "source": "PBS NewsHour",
+      "sourceUrl": "https://www.pbs.org/newshour/show/houston-mayor-pushes-back-as-doj-sues-city-over-immigration-enforcement",
+      "lat": 29.76,
+      "lng": -95.37,
+      "coordsNote": "Headline gazetteer match: \"Houston\" (city); verify via source article."
+    },
+    {
+      "id": "news-11400bj",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T23:30:46.000Z",
+      "description": "Mike Johnson reflects on legacy as House Speaker and GOP's midterm losses (PBS NewsHour, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "PBS NewsHour",
+      "axis": "Other",
+      "tags": [
+        "PBS NewsHour",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "PBS NewsHour",
+      "source": "PBS NewsHour",
+      "sourceUrl": "https://www.pbs.org/newshour/show/mike-johnson-reflects-on-legacy-as-house-speaker-and-gops-midterm-losses"
+    },
+    {
+      "id": "news-zz1z5t",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T23:05:28.000Z",
+      "description": "WATCH: House passes bill to limit AI chip exports in wake of Nvidia hearings, following the Senate (PBS NewsHour, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "PBS NewsHour",
+      "axis": "Other",
+      "tags": [
+        "PBS NewsHour",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "PBS NewsHour",
+      "source": "PBS NewsHour",
+      "sourceUrl": "https://www.pbs.org/newshour/politics/watch-house-passes-bill-to-limit-ai-chip-exports-in-wake-of-nvidia-hearings-following-the-senate"
+    },
+    {
+      "id": "news-jh3hgl",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T22:56:28.000Z",
+      "description": "Mamdani compliments 2028 contenders, avoids endorsements (The Hill, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/homenews/campaign/6295856-mamdani-comments-2028-presidential-contenders/"
+    },
+    {
+      "id": "news-blnuy6",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T22:52:04.000Z",
+      "description": "Boebert resigns immediately from Congress (The Hill, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/homenews/house/6295891-boebert-resigns-congress/"
+    },
+    {
+      "id": "news-19m93p3",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T22:45:14.000Z",
+      "description": "Trump reorganizes Park Service and Fish and Wildlife, moves coal mine regulator HQ out of DC (The Hill, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/policy/energy-environment/6295849-trump-burgum-interior-park-service-fish-and-wildlife-osmre/"
+    },
+    {
+      "id": "news-r0i073",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T22:29:58.000Z",
+      "description": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill (NPR, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "NPR",
+      "axis": "Other",
+      "tags": [
+        "NPR",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "NPR",
+      "source": "NPR",
+      "sourceUrl": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill"
+    },
+    {
+      "id": "news-13ed710",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T22:25:50.000Z",
+      "description": "Trump Accounts reach $13B in deposits after Elon Musk SpaceX gift, says Bessent (The Hill, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/homenews/administration/6295824-spacex-donates-shares-trump-accounts/"
+    },
+    {
       "id": "news-1wnaq02",
       "kind": "news",
       "date": "2026-12-21",
@@ -121,6 +277,25 @@
       "locationStr": "The Hill",
       "source": "The Hill",
       "sourceUrl": "https://thehill.com/homenews/senate/6295708-annie-andrews-graham-senate-staff/"
+    },
+    {
+      "id": "news-esf00r",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T22:13:29.000Z",
+      "description": "Americans in new poll render damning verdict on Trump’s next year in office - Yahoo (Yahoo, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Yahoo",
+      "axis": "Other",
+      "tags": [
+        "Yahoo",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Yahoo",
+      "source": "Yahoo",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQWZ5LUd2WFJXazZJdG83OUlvb1FpYndKSUR0UWwwZ1dnVURNLVVROU1TSl9tZ2pWSVpVX1hkcldmYkJ4WkdsOUpWQ2pMdHEwMHBUR0lpMkEzRHljTFd6ZGRFSXJNT3BGU01EeDI0azVmbU0xY3JVVmdmbnZjU2xjT3NHX01IMUxOeWdCemhBWkdmNzlLQWtNYjFidlpyZw?oc=5"
     },
     {
       "id": "news-11pte2l",
@@ -203,7 +378,7 @@
       "kind": "news",
       "date": "2026-12-21",
       "isoDate": "2026-12-21T21:53:47.000Z",
-      "description": "House passes chip bills, sending to Trump’s desk (The Hill, 2026-12-21. Headline + link only.)",
+      "description": "House passes chip export bills, sending to Trump’s desk (The Hill, 2026-12-21. Headline + link only.)",
       "type": "other",
       "action": "News report",
       "actor": "The Hill",
@@ -971,6 +1146,25 @@
       "sourceUrl": "https://thehill.com/opinion/judiciary/6289910-newsom-universal-commutation-legal-battle/"
     },
     {
+      "id": "news-1w593cl",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T13:59:00.000Z",
+      "description": "The case against JD Vance running for president in 2028 - Newsweek (Newsweek, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Newsweek",
+      "axis": "Other",
+      "tags": [
+        "Newsweek",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Newsweek",
+      "source": "Newsweek",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMFFCa1F3SWdUTVphdl9MZmNlTmpPU0wyamlxcXZRM0FGMkZsSnBQRTAwSl9ia1kxeEN0Y1hGMUxpQUItbGs3LWJlQ3JCZGRMZ1Q2bDNjUy1xTmdUa2tCam1LVlcxc0xXNXVRbXBqSTV6Q19meXhYUTFQQm95UTJ3UzVjT0o?oc=5"
+    },
+    {
       "id": "news-196rn45",
       "kind": "news",
       "date": "2026-12-21",
@@ -1254,6 +1448,25 @@
       "locationStr": "The Hill",
       "source": "The Hill",
       "sourceUrl": "https://thehill.com/homenews/senate/6292217-gop-fear-democrat-senate-control/"
+    },
+    {
+      "id": "news-dmp3ej",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T10:06:47.000Z",
+      "description": "Humiliated Vance Gets a Shocking 2028 Offer - The Daily Beast (The Daily Beast, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Daily Beast",
+      "axis": "Other",
+      "tags": [
+        "The Daily Beast",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Daily Beast",
+      "source": "The Daily Beast",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUmVjM1hXbUlkNmtUNFI1TUNoaDY3eEEwV0hiVXB4b1BoNlRGQzFVR1o2Nm9TQXFxWkpNSE01MEY4RDlfUU1tNDR3Zkc1dHN4akljMWVIdmFEWlpTVkdHWHFKNk02N1JfSU9zcHdoVUEtSFFsZUtOMGNXd0pONzRiYmZWOTBuVmZkYXQtamFPdmJtZw?oc=5"
     },
     {
       "id": "news-1bktoaa",
@@ -2258,6 +2471,25 @@
       "locationStr": "Axios",
       "source": "Axios",
       "sourceUrl": "https://www.axios.com/2026/12/18/congress-college-sports-bill-student-athletes"
+    },
+    {
+      "id": "news-1h0yy9y",
+      "kind": "news",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T12:13:39.000Z",
+      "description": "Commentary: Arkansas has 2 very different paths to the 2028 White House race - Arkansas Advocate (Arkansas Advocate, 2026-12-20. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Arkansas Advocate",
+      "axis": "Other",
+      "tags": [
+        "Arkansas Advocate",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Arkansas Advocate",
+      "source": "Arkansas Advocate",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPclBWdXpIUXc4LU1feUNQV1BBNDZSLVVyeGJsbmpMOUJKX2htV2J2bjhrMDV4Tk5rOEsxdTMyS0RFLWpvU2k1RkdhNWRxS1EtMU5EdUJmMFdQZFpBUzBpS1QtX1NQVVpQTTJtbktRSHhyRXFVV3NJMU1JcDBucHpVQzctSFBxY2xVbVJhLWRqcEhqUXl5bjlBZHJfbFdJa0pwU1hZaV9ZV1A?oc=5"
     },
     {
       "id": "news-xzqpg",
@@ -3604,238 +3836,6 @@
       "locationStr": "PBS NewsHour",
       "source": "PBS NewsHour",
       "sourceUrl": "https://www.pbs.org/newshour/politics/somali-refugees-without-permanent-residence-can-be-deported-rubio-determines"
-    },
-    {
-      "id": "news-9up661",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T23:47:40.000Z",
-      "description": "Rep. Cory Mills referred to DOJ over cash payments, alleged misconduct (NPR, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "NPR",
-      "axis": "Other",
-      "tags": [
-        "NPR",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "NPR",
-      "source": "NPR",
-      "sourceUrl": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash"
-    },
-    {
-      "id": "news-rv1t9w",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T23:42:52.000Z",
-      "description": "As Trump administration rhetoric against Cuba rises, how likely is the U.S. to invade? (PBS NewsHour, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "PBS NewsHour",
-      "axis": "Other",
-      "tags": [
-        "PBS NewsHour",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "PBS NewsHour",
-      "source": "PBS NewsHour",
-      "sourceUrl": "https://www.pbs.org/newshour/politics/as-trump-administration-rhetoric-against-cuba-rises-how-likely-is-the-u-s-to-invade"
-    },
-    {
-      "id": "news-u5633q",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T23:42:00.000Z",
-      "description": "Former VP Kamala Harris pondering 2028 presidential run as Democrats begin search for nominee - CBS News (CBS News, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "CBS News",
-      "axis": "Other",
-      "tags": [
-        "CBS News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "CBS News",
-      "source": "CBS News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNY28ycFE3TlhDTEUtWVFJdmtyWTZqMmN5SEl0Y2lpcjNyS2NUbXhXTW8zdEthSld2a3A5dzhrQ0xmazhMNHhHb3VnN0ZCQlN5X2J6X19UaUpkM3o1dWZmckZTdlI2aTZhUUNrXzBwNUZjbTA2aExHeXJIeUEtY19XblpOaTRfVkt2RmNMNGVZVldoeFN6WlZBZE10c2NpUEdEc1drNTZhQ3FEbTNydVpIRjEySU83dHRFaTcxSTBmTDYwUQ?oc=5"
-    },
-    {
-      "id": "news-1y6y81c",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T23:35:34.000Z",
-      "description": "Trump’s Foreign Student Ban Sent Back to Judge for Fresh Review - Bloomberg (Bloomberg, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Bloomberg",
-      "axis": "Other",
-      "tags": [
-        "Bloomberg",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Bloomberg",
-      "source": "Bloomberg",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcUE0Y0FkS3JGdjQzQmRzWmhIZktEdHE2dXkyREJuMzVRcmJyams1YmJBSkhhOEVnZTlEWVFDdGxuVjROU3AzcVBNM2tSNWd3anZ4Q25MWk5QdFQxWko2R1RVbHY0Y3U2RTNyTnlBTldkMjJ4SFlTZmsxcnZoZ0NiWE9fZ3c5OE4weEpDandtSWNHOUNhMUdfX3l5aTBFX0hURG5VeUhnWFowOUYxUWNiSThERXI?oc=5"
-    },
-    {
-      "id": "news-3om6az",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T23:35:14.000Z",
-      "description": "Brooks and Capehart the political consequences of Trump's Epstein files veto (PBS NewsHour, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "PBS NewsHour",
-      "axis": "Other",
-      "tags": [
-        "PBS NewsHour",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "PBS NewsHour",
-      "source": "PBS NewsHour",
-      "sourceUrl": "https://www.pbs.org/newshour/show/brooks-and-capehart-the-political-consequences-of-trumps-epstein-files-veto"
-    },
-    {
-      "id": "news-13ipcnv",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T23:23:13.000Z",
-      "description": "Oklahoma attorney general sues Blanche over Epstein files&#8217; release (The Hill, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/homenews/state-watch/6292203-oklahoma-sues-blanche-epstein-files/"
-    },
-    {
-      "id": "news-15ci77p",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T23:16:00.000Z",
-      "description": "Trump administration loses appeal over Harvard international student ban as court rules case is moot - MassLive (MassLive, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "MassLive",
-      "axis": "Other",
-      "tags": [
-        "MassLive",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "MassLive",
-      "source": "MassLive",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNzE3NkZqNzBDSkhPYXk4MmdlT1RnQjQtcm1hNV9UUDd5Vm1wVDJkbjNaa21uNDZSWkNyUlFna0VGVDEtdlFtalJ1c3hnTjZwRHdfVWl6Tl9BdXBhVFlHSUtJeE45WWFEeU5MdDBUTlNnekdrTVdoZ0FKZ1FOYjJlM25nN2ZQRU9EZU9LNkZMZUoweHloN1BUWlgxVUtTX0xkRDRxVnp5NmQwaDAtTzlBV0x4Z1dyYlhIUDhNV291N29hYlpzMHZjemg1bE4?oc=5"
-    },
-    {
-      "id": "news-njrta1",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T23:07:39.000Z",
-      "description": "The Nvidia scandal is coming for the Trump administration (NPR, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "NPR",
-      "axis": "Other",
-      "tags": [
-        "NPR",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "NPR",
-      "source": "NPR",
-      "sourceUrl": "https://www.npr.org/2026/12/18/nx-s1-6078571/the-nvidia-scandal-is-coming-for-the-trump-administration"
-    },
-    {
-      "id": "news-1hh36i9",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T22:54:00.000Z",
-      "description": "Americans may be losing interest in both parties. Are more votes up for grabs? | Justin Gest - The Guardian (The Guardian, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Guardian",
-      "axis": "Other",
-      "tags": [
-        "The Guardian",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Gest",
-      "source": "The Guardian",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPREZkNDQ3QUx3dG9iM1c2ZzVhZEU4SEdCb1NOSVhuZXZ6N0tUTWZwaW4wWXNvVU55TGlLcXkwZ1NxTV9IdDJrZFBiUFI5cDY4dmwtNGtCUzZDVHR1TW9kSk5CeWpCUVdDd3RDUUNrMU5MalVwcFgxMk9seHNpbUVoNlRsWktCNnpr?oc=5",
-      "lat": 38.41757,
-      "lng": -84.88273,
-      "coordsNote": "OSM geocode: matched \"Gest\" → Gest, Henry County, Kentucky; © OpenStreetMap contributors."
-    },
-    {
-      "id": "news-1h6vofa",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T22:43:46.000Z",
-      "description": "Arkansas Supreme Court chief justice challenges suspension over bar exam scandal (PBS NewsHour, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "PBS NewsHour",
-      "axis": "Other",
-      "tags": [
-        "PBS NewsHour",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "PBS NewsHour",
-      "source": "PBS NewsHour",
-      "sourceUrl": "https://www.pbs.org/newshour/politics/arkansas-supreme-court-chief-justice-challenges-suspension-over-bar-exam-scandal"
-    },
-    {
-      "id": "news-sbvngj",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T22:33:47.000Z",
-      "description": "Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea (PBS NewsHour, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "PBS NewsHour",
-      "axis": "Other",
-      "tags": [
-        "PBS NewsHour",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "PBS NewsHour",
-      "source": "PBS NewsHour",
-      "sourceUrl": "https://www.pbs.org/newshour/politics/trump-threatens-to-pull-u-s-troops-from-south-korea-unless-deal-on-trade-is-reached"
-    },
-    {
-      "id": "news-1o2x1kc",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T22:28:42.000Z",
-      "description": "Judge bristles at DOJ explanation for Comey grand jury &#8216;irregularities&#8217; (The Hill, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/regulation/court-battles/6292056-judge-justice-department-james-comey-grand-jury/"
     }
   ]
 }
