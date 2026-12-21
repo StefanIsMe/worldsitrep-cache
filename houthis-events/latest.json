@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "houthis",
-  "collectedAt": "2026-12-21T20:53:53.648Z",
+  "collectedAt": "2026-12-21T22:23:51.761Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 11
+      "count": 0
     },
     {
       "id": "gcaptain",
@@ -40,9 +40,9 @@
     {
       "id": "splash247",
       "url": "https://splash247.com/feed/",
-      "status": "failed",
+      "status": "ok",
       "count": 0,
-      "error": "RSS splash247 request failed with HTTP 415"
+      "filtered": 10
     },
     {
       "id": "loadstar",
@@ -80,8 +80,27 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 474,
+  "count": 472,
   "events": [
+    {
+      "id": "news-17emqdr",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T21:43:00.000Z",
+      "description": "Houthi Strike Kills One Worker at Saudi Port of Jazan - The Maritime Executive (The Maritime Executive, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Maritime Executive",
+      "axis": "Other",
+      "tags": [
+        "The Maritime Executive",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Maritime Executive",
+      "source": "The Maritime Executive",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQTBLZWMyeVdnT1hvRUU5RV92dk1QUy1kcWtxUVNFWHM3NzFWMndkeTFsZndwdFQxSDlzb2J1dW1Ud2o4SDFSMFFHTWxqb29ZWFJid1NBWDhwMTdOQnBmcVF0RHNEbFRXcGlOTTloRGtSY09JSWZUVEViZE5xUkx3TWpxaGE1TFphd21CMnpfbTlVLW9ydzVJ?oc=5"
+    },
     {
       "id": "news-yjtoop",
       "kind": "news",
@@ -13887,67 +13906,6 @@
       "locationStr": "WRAL",
       "source": "WRAL",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTHc4d08zZkJDakd2Zms0RTBHQjFrdkFjVFBvaVN3ZXRfZnlrZkZOcU1JUVQ2RFdYV1p2WHRFeENNcEdXbXA0QV82NHczLVIwWnc5RE5Cb2Y4R2JJT0ZSclN0cmg1eTBoZkRaU2YwRk9ZV0g0VTFmMnNucC1HZkpaay02VUdmdjhyWHVNcDdBLUh1YUVFR0VpbUZBVVViZ2pWX3V2OEFSZDBlZnc?oc=5"
-    },
-    {
-      "id": "news-rllls1",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T22:03:27.000Z",
-      "description": "Houthis claim fresh Saudi energy strikes as fighting spreads along Red Sea coast - Geo News (Geo News, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Geo News",
-      "axis": "Other",
-      "tags": [
-        "Geo News",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Red Sea",
-      "source": "Geo News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVFRQUGVzdnljZzMyRmJpQnBqQ1RiTE1FTlpPdXY5T1V3OTVDV19QTUhUNERiV3hJQk94UXBaSkRSN29FVHkxYmtYSjdTVC1GNTlzYVl2UkZNZmNhMXlBV2pHdVdtcEx5MHlhSGtEZFItZmJKUVh5Q3F6am1NRDVHRUxMdUFyaGNXelRqWk5id3gwYW9WYm5mdkZHaHl1TG9ldHM5T2ZJRzJXWXNQd2ZiVFdFWQ?oc=5",
-      "lat": 15.5,
-      "lng": 41.5,
-      "coordsNote": "Headline gazetteer match: \"Red Sea\" (region); verify via source article."
-    },
-    {
-      "id": "news-1lgodxs",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T21:33:27.000Z",
-      "description": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia - Reuters (Reuters, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Reuters",
-      "axis": "Other",
-      "tags": [
-        "Reuters",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Reuters",
-      "source": "Reuters",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUW5wRElJS0ZhZ2RVMjVEdThDZVhKY2JybUxoTjBnRUZXcVFYYWRsSlB2YTZCay10TW0zaVZHN08zUlZxcDYzRVdoYnpRNGRzR3RxT2dFaFJnRlpKc1A5ZjdjLU9xZWRBNXo0alUxNll1MjRmZVRkaVVDV1lkTjlkcjVIcjFwcVdzcWtpb1hvcVZjZGJJSWJmOHZhNDlhSkxqRndfVXZ6Y2pPSlJ1aE43OS1WT0xnbVVxVUswOUc4c0Nudw?oc=5"
-    },
-    {
-      "id": "news-p56p0q",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T21:30:00.000Z",
-      "description": "Houthis Claim Attacks on Two Saudi Oil Refineries - Crude Oil Prices Today | OilPrice.com (Crude Oil Prices Today | OilPrice.com, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Crude Oil Prices Today | OilPrice.com",
-      "axis": "Other",
-      "tags": [
-        "Crude Oil Prices Today | OilPrice.com",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Crude Oil Prices Today | OilPrice.com",
-      "source": "Crude Oil Prices Today | OilPrice.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPc19QTVRmWGJLYjNKTi1iMDhWUW1YQkRHUklpeW9WM3lKeEg0SmVsOVkybUJRV1I1TnhFcU9qd3hjbmYwVXdmaU5fSXRKUEZmVFFrUUItbjZVOG42RWY5dFd0d0hJbUo3MHAzT0FrRGdibEU1YnZUSjh1VVl5NTRMT2Y3X2RkQWdvQUdYZ0FKdHhheERaOUdEWkFPVzcwTjMxdC1mN040bXHSAa4BQVVfeXFMTnVkQ0c0VUVJVVA1V3g4OFBmNUsxWXJtYVplS1o4OUNaVXpqQWJKOEFIWEJTV3N3d3RQRHBrTjlaUnRxN2o1ZDZKZGNxZE5EUU1KaEdmd2hzZ3FENDBwUFFpWHVwcE1Rd3B1LWxBR2xxVW9WMTRVSmNYR0xpTUN5RVFWLXFvTm1xWHhNUnF2WngxcktRdlBwNjlOOHhVNlB2ZUpibVpoUUwtQVVIX3pB?oc=5"
     }
   ]
 }

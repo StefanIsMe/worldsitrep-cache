@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "arctic",
-  "collectedAt": "2026-12-21T20:53:53.648Z",
+  "collectedAt": "2026-12-21T22:23:51.761Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 29
+      "count": 17
     },
     {
       "id": "rci-arctic",
@@ -47,9 +47,9 @@
     {
       "id": "gnews-svalbard",
       "url": "https://news.google.com/rss/search?q=Svalbard%20Norway%20Russia%20Arctic&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-svalbard request failed with HTTP 429"
     },
     {
       "id": "gnews-greenland",
@@ -61,9 +61,9 @@
     {
       "id": "gnews-nsr",
       "url": "https://news.google.com/rss/search?q=Northern%20Sea%20Route%20Russia%20Arctic&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-nsr request failed with HTTP 429"
     },
     {
       "id": "reliefweb",
@@ -73,8 +73,31 @@
       "note": "no single-country filter for this theatre"
     }
   ],
-  "count": 334,
+  "count": 352,
   "events": [
+    {
+      "id": "news-x9u2k8",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T21:14:10.000Z",
+      "description": "Greenland the Unlikely Venue for Rebuild of Transatlantic Trust - Hudson Institute (Hudson Institute, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Hudson Institute",
+      "axis": "Other",
+      "tags": [
+        "Hudson Institute",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Greenland",
+      "source": "Hudson Institute",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWGdrMml2UUJ3enBFSU9NaXdEakx5VlZkaThaM1NxVXJ5V2tEaG9GcnFFMUd3SEw2V0xCLWFGRFljN09MNG9wYUhjYmtQSmQyMWJROWE0YkNFRy1HbXdJOE0weFRLS1E1dnFDWG81dTVYS050YjZhWVpXQTVSVzMtbDNienk?oc=5",
+      "lat": 72,
+      "lng": -40,
+      "coordsNote": "Headline gazetteer match: \"Greenland\" (region); verify via source article."
+    },
     {
       "id": "news-ktxa6r",
       "kind": "news",
@@ -306,6 +329,29 @@
       "coordsNote": "Headline gazetteer match: \"Greenland\" (region); verify via source article."
     },
     {
+      "id": "news-2k59mj",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T14:31:11.000Z",
+      "description": "Greenland’s leader says he feared US military capture amid Trump interest - Arctic Today (Arctic Today, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Arctic Today",
+      "axis": "Other",
+      "tags": [
+        "Arctic Today",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Greenland",
+      "source": "Arctic Today",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRXRQaFJaNVNDelIyQlZLS3BhaG9sNUczYTBXY1lsNGx1c052YnM4ZXZHb05Hd0lEZjBzVWhLN00yWThxU0xNR1VhbHRKNDZXQ2g5eGNjRWYtam8yS2V6c3RGUWtFcHp2QWZ5VTF5eUtSd0h5ampfeWZSN2hacXgxSWwyNWZ3VzBfWGZ2NlRtdkp4anQwZlloUk5YVWFIX2s5ZTF3?oc=5",
+      "lat": 72,
+      "lng": -40,
+      "coordsNote": "Headline gazetteer match: \"Greenland\" (region); verify via source article."
+    },
+    {
       "id": "news-3im3a0",
       "kind": "news",
       "date": "2026-12-21",
@@ -347,29 +393,6 @@
       "locationStr": "Greenland",
       "source": "Newswav",
       "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQR09aWjR0c0xfRnRYQURZY2V0MG1lODhmaHhXWmtaQVJUNk9MOTFpeGV3XzlXVndPcU5tOHE4bGRyOGVXaEkyNVJNMDQyMV93R29EdkZVUDJnRnZ4N2FHMDRLVklTUzhmNXRjby10YTN4dHp1bnJYRDIyWXU4eUtQVlNVdS1GbmR4Qzl5elZhV1RSLWRTMkZ3Q0tsS3gtUHE3ZXlSYlNSUVdwZUxDR3g3Tzlub09CdFE?oc=5",
-      "lat": 72,
-      "lng": -40,
-      "coordsNote": "Headline gazetteer match: \"Greenland\" (region); verify via source article."
-    },
-    {
-      "id": "news-2k59mj",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T12:51:28.000Z",
-      "description": "Greenland’s leader says he feared US military capture amid Trump interest - Arctic Today (Arctic Today, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Arctic Today",
-      "axis": "Other",
-      "tags": [
-        "Arctic Today",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Greenland",
-      "source": "Arctic Today",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRXRQaFJaNVNDelIyQlZLS3BhaG9sNUczYTBXY1lsNGx1c052YnM4ZXZHb05Hd0lEZjBzVWhLN00yWThxU0xNR1VhbHRKNDZXQ2g5eGNjRWYtam8yS2V6c3RGUWtFcHp2QWZ5VTF5eUtSd0h5ampfeWZSN2hacXgxSWwyNWZ3VzBfWGZ2NlRtdkp4anQwZlloUk5YVWFIX2s5ZTF3?oc=5",
       "lat": 72,
       "lng": -40,
       "coordsNote": "Headline gazetteer match: \"Greenland\" (region); verify via source article."
@@ -5287,6 +5310,584 @@
         "goldstein": -2,
         "tone": -4.58,
         "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339122804",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T21:00:00.000Z",
+      "description": "Fight — Iceland → Unspecified near Skagi, Suðand, Iceland. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 64.3505,
+      "lng": -20.5907,
+      "action": "Fight (GDELT 193)",
+      "actor": "Iceland",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Skagi, Suðand, Iceland",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no",
+      "gdelt": {
+        "globalEventId": "1339122804",
+        "eventCode": "193",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -3.4,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339124304",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T21:15:00.000Z",
+      "description": "Threat — Police → Unspecified near Petersburg, Sankt-Peterburg, Russia. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 59.8944,
+      "lng": 30.2642,
+      "action": "Threat (GDELT 138)",
+      "actor": "Police",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Petersburg, Sankt-Peterburg, Russia",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.wftv.com/news/local/florida-man-accused-plotting-attack-jewish-community/HBKQMIO5EVAWTANFE3JVM57PSQ/",
+      "gdelt": {
+        "globalEventId": "1339124304",
+        "eventCode": "138",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -7,
+        "tone": -4.35,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339124313",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T21:15:00.000Z",
+      "description": "Coercion — Police → St. Petersburg near Petersburg, Sankt-Peterburg, Russia. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 59.8944,
+      "lng": 30.2642,
+      "action": "Coercion (GDELT 173)",
+      "actor": "Police",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Petersburg, Sankt-Peterburg, Russia",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.wftv.com/news/local/florida-man-accused-plotting-attack-jewish-community/HBKQMIO5EVAWTANFE3JVM57PSQ/",
+      "gdelt": {
+        "globalEventId": "1339124313",
+        "eventCode": "173",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -4.35,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339124845",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T21:15:00.000Z",
+      "description": "Assault — St. Petersburg → Jewish near Petersburg, Sankt-Peterburg, Russia. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "strike",
+      "lat": 59.8944,
+      "lng": 30.2642,
+      "action": "Assault (GDELT 185)",
+      "actor": "St. Petersburg",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Assault"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Petersburg, Sankt-Peterburg, Russia",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.wftv.com/news/local/florida-man-accused-plotting-attack-jewish-community/HBKQMIO5EVAWTANFE3JVM57PSQ/",
+      "gdelt": {
+        "globalEventId": "1339124845",
+        "eventCode": "185",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -8,
+        "tone": -4.35,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339126489",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T21:30:00.000Z",
+      "description": "Fight — Police → Village near Reykjavik, (IC10), Iceland. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 64.15,
+      "lng": -21.95,
+      "action": "Fight (GDELT 193)",
+      "actor": "Police",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Reykjavik, (IC10), Iceland",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.inquisitr.com/iceland-police-kill-polar-bears-skagi/",
+      "gdelt": {
+        "globalEventId": "1339126489",
+        "eventCode": "193",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -3.81,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339126494",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T21:30:00.000Z",
+      "description": "Fight — Police → Iceland near Skagi, Suðand, Iceland. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 64.3505,
+      "lng": -20.5907,
+      "action": "Fight (GDELT 190)",
+      "actor": "Police",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Skagi, Suðand, Iceland",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.inquisitr.com/iceland-police-kill-polar-bears-skagi/",
+      "gdelt": {
+        "globalEventId": "1339126494",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -3.81,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339126901",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T21:30:00.000Z",
+      "description": "Disapproval — Norway → Unspecified near Kirkenes, Finnmark, Norway. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 69.725,
+      "lng": 30.0517,
+      "action": "Disapproval (GDELT 111)",
+      "actor": "Norway",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Kirkenes, Finnmark, Norway",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.thebarentsobserver.com/news/vitaly-orlovs-brandnew-trawler-is-sailing-along-the-norwegian-coast/464236",
+      "gdelt": {
+        "globalEventId": "1339126901",
+        "eventCode": "111",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -0.49,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339126902",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T21:30:00.000Z",
+      "description": "Disapproval — Norway → Unspecified near Severnaya Verf, Sankt-Peterburg, Russia. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 59.8747,
+      "lng": 30.2303,
+      "action": "Disapproval (GDELT 111)",
+      "actor": "Norway",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Severnaya Verf, Sankt-Peterburg, Russia",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.thebarentsobserver.com/news/vitaly-orlovs-brandnew-trawler-is-sailing-along-the-norwegian-coast/464236",
+      "gdelt": {
+        "globalEventId": "1339126902",
+        "eventCode": "111",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -0.49,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339127756",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T21:45:00.000Z",
+      "description": "Fight — Iceland → Police near Skagi, Suðand, Iceland. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 64.3505,
+      "lng": -20.5907,
+      "action": "Fight (GDELT 193)",
+      "actor": "Iceland",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Skagi, Suðand, Iceland",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.ecoticias.com/en/polar-bears-iceland-skagi-shot-police-why-not-moved/54934/",
+      "gdelt": {
+        "globalEventId": "1339127756",
+        "eventCode": "193",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -1.28,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339127757",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T21:45:00.000Z",
+      "description": "Fight — Iceland → Iceland near Skagi, Suðand, Iceland. Machine-coded by GDELT 2.1 (6 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 64.3505,
+      "lng": -20.5907,
+      "action": "Fight (GDELT 193)",
+      "actor": "Iceland",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Skagi, Suðand, Iceland",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.ecoticias.com/en/polar-bears-iceland-skagi-shot-police-why-not-moved/54934/",
+      "gdelt": {
+        "globalEventId": "1339127757",
+        "eventCode": "193",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -1.28,
+        "mentions": 6,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339128861",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T22:00:00.000Z",
+      "description": "Fight — Unspecified → Police near Skagi, Suðand, Iceland. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 64.3505,
+      "lng": -20.5907,
+      "action": "Fight (GDELT 190)",
+      "actor": "Unspecified",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Skagi, Suðand, Iceland",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.ibtimes.co.uk/iceland-police-shoot-two-polar-bears-north-1840171",
+      "gdelt": {
+        "globalEventId": "1339128861",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -2.23,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339128892",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T22:00:00.000Z",
+      "description": "Demand — Unspecified → Reserve Bank near Sweden. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 62,
+      "lng": 15,
+      "action": "Demand (GDELT 100)",
+      "actor": "Unspecified",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Demand"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Sweden",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.nzherald.co.nz/business/markets/currency/reserve-banks-push-for-banks-to-improve-cash-services-slows-meanwhile-cyber-attacks-escalate/premium/SZRKG5KT2JFT3B75UM5BHDIWZI/",
+      "gdelt": {
+        "globalEventId": "1339128892",
+        "eventCode": "100",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -5,
+        "tone": -0.87,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339129052",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T22:00:00.000Z",
+      "description": "Fight — Police → Village near Skagi, Suðand, Iceland. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 64.3505,
+      "lng": -20.5907,
+      "action": "Fight (GDELT 193)",
+      "actor": "Police",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Skagi, Suðand, Iceland",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.ibtimes.co.uk/iceland-police-shoot-two-polar-bears-north-1840171",
+      "gdelt": {
+        "globalEventId": "1339129052",
+        "eventCode": "193",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -2.23,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339130729",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T22:15:00.000Z",
+      "description": "Coercion — Prison → Unspecified near Oslo, Oslo, Norway. Machine-coded by GDELT 2.1 (6 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 59.9167,
+      "lng": 10.75,
+      "action": "Coercion (GDELT 173)",
+      "actor": "Prison",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Oslo, Oslo, Norway",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.hola.com/us/royals/20261221942279/king-haakon-marius-borg-hoiby-king-harald-coffin/",
+      "gdelt": {
+        "globalEventId": "1339130729",
+        "eventCode": "173",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": 0.55,
+        "mentions": 6,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339130908",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T22:15:00.000Z",
+      "description": "Coercion — King → Police near Oslo, Oslo, Norway. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 59.9167,
+      "lng": 10.75,
+      "action": "Coercion (GDELT 173)",
+      "actor": "King",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Oslo, Oslo, Norway",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.hola.com/us/royals/20261221942279/king-haakon-marius-borg-hoiby-king-harald-coffin/",
+      "gdelt": {
+        "globalEventId": "1339130908",
+        "eventCode": "173",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": 0.55,
+        "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339131158",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T22:15:00.000Z",
+      "description": "Coercion — Norway → Prison near Oslo, Oslo, Norway. Machine-coded by GDELT 2.1 (6 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 59.9167,
+      "lng": 10.75,
+      "action": "Coercion (GDELT 173)",
+      "actor": "Norway",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Oslo, Oslo, Norway",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.hola.com/us/royals/20261221942279/king-haakon-marius-borg-hoiby-king-harald-coffin/",
+      "gdelt": {
+        "globalEventId": "1339131158",
+        "eventCode": "173",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": 0.55,
+        "mentions": 6,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339131159",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T22:15:00.000Z",
+      "description": "Assault — Norway → Prison near Oslo, Oslo, Norway. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "strike",
+      "lat": 59.9167,
+      "lng": 10.75,
+      "action": "Assault (GDELT 1821)",
+      "actor": "Norway",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Assault"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Oslo, Oslo, Norway",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.hola.com/us/royals/20261221942279/king-haakon-marius-borg-hoiby-king-harald-coffin/",
+      "gdelt": {
+        "globalEventId": "1339131159",
+        "eventCode": "1821",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -9,
+        "tone": 0.55,
+        "mentions": 4,
         "sources": 1
       }
     },
