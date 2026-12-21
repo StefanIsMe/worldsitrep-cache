@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "taiwan",
-  "collectedAt": "2026-12-21T18:16:13.188Z",
+  "collectedAt": "2026-12-21T19:23:03.677Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 0
+      "count": 3
     },
     {
       "id": "taipei-times",
@@ -19,9 +19,9 @@
     {
       "id": "gnews-strait",
       "url": "https://news.google.com/rss/search?q=Taiwan%20Strait%20China%20PLA&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-strait request failed with HTTP 429"
     },
     {
       "id": "gnews-defense",
@@ -34,8 +34,8 @@
       "id": "scmp-china",
       "url": "https://www.scmp.com/rss/4/feed",
       "status": "ok",
-      "count": 43,
-      "filtered": 7
+      "count": 44,
+      "filtered": 6
     },
     {
       "id": "dw-asia",
@@ -80,7 +80,7 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 239,
+  "count": 245,
   "events": [
     {
       "id": "news-1klo2sw",
@@ -275,6 +275,63 @@
       "locationStr": "Taipei Times",
       "source": "Taipei Times",
       "sourceUrl": "https://www.taipeitimes.com/News/editorials/archives/2026/12/22/2003869878"
+    },
+    {
+      "id": "news-cp70sw",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T19:06:10.000Z",
+      "description": "Russia’s Putin praises giant Arctic gas field once intended for exports to China (SCMP, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "SCMP",
+      "axis": "Other",
+      "tags": [
+        "SCMP",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "SCMP",
+      "source": "SCMP",
+      "sourceUrl": "https://www.scmp.com/news/world/russia-central-asia/article/3378901/russias-putin-praises-giant-arctic-gas-field-once-intended-exports-china"
+    },
+    {
+      "id": "news-1bk22fv",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T18:44:35.000Z",
+      "description": "Algeria says 6 Chinese nationals freed after Mali kidnapping (SCMP, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "SCMP",
+      "axis": "Other",
+      "tags": [
+        "SCMP",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "SCMP",
+      "source": "SCMP",
+      "sourceUrl": "https://www.scmp.com/news/china/article/3378900/algeria-says-6-chinese-nationals-freed-after-mali-kidnapping"
+    },
+    {
+      "id": "news-9e4io",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T16:52:41.000Z",
+      "description": "MERS cases in China unusual but not alarming, say experts (Straits Times, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Straits Times",
+      "axis": "Other",
+      "tags": [
+        "Straits Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Straits Times",
+      "source": "Straits Times",
+      "sourceUrl": "https://www.straitstimes.com/asia/east-asia/mers-cases-in-china-unusual-but-not-alarming-say-experts"
     },
     {
       "id": "news-o8yqu1",
@@ -2172,6 +2229,108 @@
         "goldstein": -2,
         "tone": -5.17,
         "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339107919",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T19:00:00.000Z",
+      "description": "Disapproval — China → Taiwan near Taipei, T'ai-pei, Taiwan. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 25.0478,
+      "lng": 121.532,
+      "action": "Disapproval (GDELT 110)",
+      "actor": "China",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Taipei, T'ai-pei, Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.ibtimes.co.uk/taiwan-rejects-trump-made-china-semiconductors-1840124",
+      "gdelt": {
+        "globalEventId": "1339107919",
+        "eventCode": "110",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -2.58,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339107920",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T19:00:00.000Z",
+      "description": "Disapproval — China → Taiwan near Taipei, T'ai-pei, Taiwan. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 25.0478,
+      "lng": 121.532,
+      "action": "Disapproval (GDELT 110)",
+      "actor": "China",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Taipei, T'ai-pei, Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.ibtimes.co.uk/taiwan-rejects-trump-made-china-semiconductors-1840124",
+      "gdelt": {
+        "globalEventId": "1339107920",
+        "eventCode": "110",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -2.58,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339108737",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T19:00:00.000Z",
+      "description": "Rejection — Taiwan → China near Taipei, T'ai-pei, Taiwan. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 25.0478,
+      "lng": 121.532,
+      "action": "Rejection (GDELT 120)",
+      "actor": "Taiwan",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Rejection"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Taipei, T'ai-pei, Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.ibtimes.co.uk/taiwan-rejects-trump-made-china-semiconductors-1840124",
+      "gdelt": {
+        "globalEventId": "1339108737",
+        "eventCode": "120",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4,
+        "tone": -2.58,
+        "mentions": 1,
         "sources": 1
       }
     },
