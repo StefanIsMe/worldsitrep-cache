@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "taiwan",
-  "collectedAt": "2026-12-21T00:51:23.330Z",
+  "collectedAt": "2026-12-21T01:38:04.746Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 0
+      "count": 1
     },
     {
       "id": "taipei-times",
@@ -34,14 +34,14 @@
       "id": "scmp-china",
       "url": "https://www.scmp.com/rss/4/feed",
       "status": "ok",
-      "count": 38,
-      "filtered": 12
+      "count": 39,
+      "filtered": 11
     },
     {
       "id": "dw-asia",
       "url": "https://rss.dw.com/rdf/rss-en-asia",
       "status": "ok",
-      "count": 4,
+      "count": 3,
       "filtered": 9
     },
     {
@@ -80,8 +80,61 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 188,
+  "count": 189,
   "events": [
+    {
+      "id": "news-1ijru48",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T01:00:10.000Z",
+      "description": "China to hike pensions despite looming retirement wave, tilt towards those on low payouts (SCMP, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "SCMP",
+      "axis": "Other",
+      "tags": [
+        "SCMP",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "SCMP",
+      "source": "SCMP",
+      "sourceUrl": "https://www.scmp.com/news/china/science/article/3378769/china-hike-pensions-despite-looming-retirement-wave-tilt-towards-those-low-payouts"
+    },
+    {
+      "id": "gdelt-1338994730",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T01:15:00.000Z",
+      "description": "Fight — Unspecified → London near Yang Yu, Lianjiang Xian, Taiwan. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 26.3686,
+      "lng": 119.971,
+      "action": "Fight (GDELT 190)",
+      "actor": "Unspecified",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Yang Yu, Lianjiang Xian, Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://artdaily.com/artdaily-preview/story/1007",
+      "gdelt": {
+        "globalEventId": "1338994730",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": 4.17,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
     {
       "id": "news-1726ako",
       "kind": "news",
@@ -5135,25 +5188,6 @@
       "locationStr": "SCMP",
       "source": "SCMP",
       "sourceUrl": "https://www.scmp.com/news/china/diplomacy/article/3378544/us-lawmaker-warns-american-ai-giants-need-be-regulated-much-china"
-    },
-    {
-      "id": "news-vquqqw",
-      "kind": "news",
-      "date": "2026-12-18",
-      "isoDate": "2026-12-18T01:00:07.000Z",
-      "description": "China unveils reusable drone interceptor to counter swarm attacks, cut air defence costs (SCMP, 2026-12-18. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "SCMP",
-      "axis": "Other",
-      "tags": [
-        "SCMP",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "SCMP",
-      "source": "SCMP",
-      "sourceUrl": "https://www.scmp.com/news/china/military/article/3378468/china-unveils-reusable-drone-interceptor-counter-swarm-attacks-cut-air-defence-costs"
     }
   ]
 }
