@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "iran",
-  "collectedAt": "2026-12-21T02:50:55.788Z",
+  "collectedAt": "2026-12-21T03:51:31.369Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 41
+      "count": 55
     },
     {
       "id": "gnews-iran",
@@ -54,9 +54,9 @@
     {
       "id": "mehr-en",
       "url": "https://en.mehrnews.com/rss",
-      "status": "ok",
-      "count": 18,
-      "filtered": 12
+      "status": "failed",
+      "count": 0,
+      "error": "RSS mehr-en request failed with HTTP 503"
     },
     {
       "id": "gnews-irgc",
@@ -80,36 +80,13 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 1143,
+  "count": 1159,
   "events": [
-    {
-      "id": "news-l0r7hh",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T02:30:02.000Z",
-      "description": "Ships hit in Strait of Hormuz, Iran seeks new oil export routes amid US blockade (Iran International, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Iran International",
-      "axis": "Other",
-      "tags": [
-        "Iran International",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Strait of Hormuz",
-      "source": "Iran International",
-      "sourceUrl": "https://www.iranintl.com/en/202612212278",
-      "lat": 26.57,
-      "lng": 56.25,
-      "coordsNote": "Headline gazetteer match: \"Strait of Hormuz\" (region); verify via source article."
-    },
     {
       "id": "news-1jly8g8",
       "kind": "news",
       "date": "2026-12-21",
-      "isoDate": "2026-12-21T02:27:20.000Z",
+      "isoDate": "2026-12-21T03:43:32.000Z",
       "description": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions - Al Jazeera (Al Jazeera, 2026-12-21. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -123,6 +100,48 @@
       "locationStr": "Al Jazeera",
       "source": "Al Jazeera",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbG40bEc2MTFzX1lMUGJCZmMtaFZDWXdhdzZtdk83Ym9NUGVrb245RTRMN19RZURlbGJ0QjRFZ2E4NWVRSWRiS0dXcWtxX2dxZW9MZlhzcHlyMHhTaGh0dXBkZ2h2b3o0Yy1hTy1YdGViQVprdlB2eFh4TV9KOUsxRnl6Q0tJSTFTcVhHelc4eFJCQWtBNWVXOG5NbFpiS3U4Wm1EVzFISWE1bEhiUWw0dUZRMmtKWmJ1WWJqOFZ1R1HSAcYBQVVfeXFMUEFmOXkxV0FneVpRMXhIUEowczhyZFdTLUplVU55NFdFRC0zVER2U25IekZKUENNZXl0QU8xbVJiMUx6d015UkxFdTg2ZXhSQ0J1STFueWNxcHl1elN0d0NSc0NfRHhibEZFZHNUeTdMdmZlTUVVRktoSThRbnI5YTdJOG9HcXVRNUVPZzM0NDZDeDBEMVAwS2NfVUlNMFJvR0hfZ1ExTDZvTUFKY3BHaEhSbEEzTm1lWDNGUE00dWJ2TW5yNGNB?oc=5"
+    },
+    {
+      "id": "news-kj33ex",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T03:39:27.000Z",
+      "description": "Why refining more oil would offer Iran little relief from US blockade (Iran International, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Iran International",
+      "axis": "Other",
+      "tags": [
+        "Iran International",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Iran International",
+      "source": "Iran International",
+      "sourceUrl": "https://www.iranintl.com/en/202612191780"
+    },
+    {
+      "id": "news-l0r7hh",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T02:30:02.000Z",
+      "description": "More ships hit in Hormuz as Iran seeks new routes to evade US blockade (Iran International, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Iran International",
+      "axis": "Other",
+      "tags": [
+        "Iran International",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Hormuz",
+      "source": "Iran International",
+      "sourceUrl": "https://www.iranintl.com/en/202612212278",
+      "lat": 27.06802,
+      "lng": 56.46417,
+      "coordsNote": "OSM geocode: matched \"Hormuz\" → Hormuz Island, دهستان هرمز, بخش هرمز; © OpenStreetMap contributors."
     },
     {
       "id": "gdelt-1338989699",
@@ -1791,6 +1810,482 @@
       }
     },
     {
+      "id": "gdelt-1339001833",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T03:00:00.000Z",
+      "description": "Demand — Iran → Iran near Tehran, Tehran, Iran. Machine-coded by GDELT 2.1 (6 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 35.75,
+      "lng": 51.5148,
+      "action": "Demand (GDELT 100)",
+      "actor": "Iran",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Demand"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Tehran, Tehran, Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.theyeshivaworld.com/news/israel-news/2639200/iran-backlash-dissidents-rip-israeli-deputy-foreign-ministers-claim-that-one-in-three-iranians-backs-the-ayatollahs.html",
+      "gdelt": {
+        "globalEventId": "1339001833",
+        "eventCode": "100",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -5,
+        "tone": -4.42,
+        "mentions": 6,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339001834",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T03:00:00.000Z",
+      "description": "Fight — Iran → Iraq near Kurdistan, Khuzestan, Iran. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 30.6693,
+      "lng": 50.2055,
+      "action": "Fight (GDELT 190)",
+      "actor": "Iran",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Kurdistan, Khuzestan, Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.theyeshivaworld.com/news/israel-news/2639160/quiet-diplomacy-israel-reportedly-sought-u-s-help-to-avert-clash-between-baghdad-and-iraqi-kurds.html",
+      "gdelt": {
+        "globalEventId": "1339001834",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -5.26,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339001842",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T03:00:00.000Z",
+      "description": "Demand — Iran → Iran near Tehran, Tehran, Iran. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 35.75,
+      "lng": 51.5148,
+      "action": "Demand (GDELT 100)",
+      "actor": "Iran",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Demand"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Tehran, Tehran, Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.theyeshivaworld.com/news/israel-news/2639200/iran-backlash-dissidents-rip-israeli-deputy-foreign-ministers-claim-that-one-in-three-iranians-backs-the-ayatollahs.html",
+      "gdelt": {
+        "globalEventId": "1339001842",
+        "eventCode": "100",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -5,
+        "tone": -4.42,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339002767",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T03:15:00.000Z",
+      "description": "Fight — Military → Unspecified near Iran. Machine-coded by GDELT 2.1 (3 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 32,
+      "lng": 53,
+      "action": "Fight (GDELT 194)",
+      "actor": "Military",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.933thedrive.com/2026/12/20/oil-prices-rise-on-supply-worries-stoked-by-middle-east-attacks/",
+      "gdelt": {
+        "globalEventId": "1339002767",
+        "eventCode": "194",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -4.44,
+        "mentions": 3,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339002790",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T03:15:00.000Z",
+      "description": "Fight — Saudi Arabia → Unspecified near Iran. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 32,
+      "lng": 53,
+      "action": "Fight (GDELT 194)",
+      "actor": "Saudi Arabia",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.933thedrive.com/2026/12/20/oil-prices-rise-on-supply-worries-stoked-by-middle-east-attacks/",
+      "gdelt": {
+        "globalEventId": "1339002790",
+        "eventCode": "194",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -4.44,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339002875",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T03:15:00.000Z",
+      "description": "Fight — Houthis → Producer near Iran. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 32,
+      "lng": 53,
+      "action": "Fight (GDELT 192)",
+      "actor": "Houthis",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.933thedrive.com/2026/12/20/oil-prices-rise-on-supply-worries-stoked-by-middle-east-attacks/",
+      "gdelt": {
+        "globalEventId": "1339002875",
+        "eventCode": "192",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -9.5,
+        "tone": -4.44,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339003381",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T03:30:00.000Z",
+      "description": "Fight — Djibouti → Houthis near Iran. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 32,
+      "lng": 53,
+      "action": "Fight (GDELT 192)",
+      "actor": "Djibouti",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.business-standard.com/markets/commodities/oil-prices-rise-as-west-asia-attacks-stoke-fears-over-supply-disruptions-126122100052_1.html",
+      "gdelt": {
+        "globalEventId": "1339003381",
+        "eventCode": "192",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -9.5,
+        "tone": -4.99,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339003523",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T03:30:00.000Z",
+      "description": "Force posture — Iran → Military near Gulf Of Oman, Iran (general), Iran. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 25.4489,
+      "lng": 57.7939,
+      "action": "Force posture (GDELT 154)",
+      "actor": "Iran",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Force posture"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Gulf Of Oman, Iran (general), Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.presstv.co.uk/Detail/2026/12/21/783688/iran-calls-out-us-carrier-deployment-1-500-miles-from-hormuz",
+      "gdelt": {
+        "globalEventId": "1339003523",
+        "eventCode": "154",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -7.2,
+        "tone": -3.21,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339004214",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T03:45:00.000Z",
+      "description": "Protest — Unspecified → Lebanese near Iran. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 32,
+      "lng": 53,
+      "action": "Protest (GDELT 141)",
+      "actor": "Unspecified",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Protest"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
+      "gdelt": {
+        "globalEventId": "1339004214",
+        "eventCode": "141",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -6.5,
+        "tone": -7.85,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339004543",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T03:45:00.000Z",
+      "description": "Rejection — Iran → Unspecified near Tehran, Tehran, Iran. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 35.75,
+      "lng": 51.5148,
+      "action": "Rejection (GDELT 120)",
+      "actor": "Iran",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Rejection"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Tehran, Tehran, Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.eurasiareview.com/20122026-will-the-us-lift-the-iran-blockade-before-april-why-the-deal-will-be-signed-in-doha-not-muscat-oped/",
+      "gdelt": {
+        "globalEventId": "1339004543",
+        "eventCode": "120",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4,
+        "tone": -3.87,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339004544",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T03:45:00.000Z",
+      "description": "Demand — Iran → Government near Tehran, Tehran, Iran. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 35.75,
+      "lng": 51.5148,
+      "action": "Demand (GDELT 100)",
+      "actor": "Iran",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Demand"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Tehran, Tehran, Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.eurasiareview.com/20122026-will-the-us-lift-the-iran-blockade-before-april-why-the-deal-will-be-signed-in-doha-not-muscat-oped/",
+      "gdelt": {
+        "globalEventId": "1339004544",
+        "eventCode": "100",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -5,
+        "tone": -3.87,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339004567",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T03:45:00.000Z",
+      "description": "Protest — Beirut → Lebanese near Iran. Machine-coded by GDELT 2.1 (3 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 32,
+      "lng": 53,
+      "action": "Protest (GDELT 141)",
+      "actor": "Beirut",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Protest"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
+      "gdelt": {
+        "globalEventId": "1339004567",
+        "eventCode": "141",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -6.5,
+        "tone": -7.85,
+        "mentions": 3,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339004608",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T03:45:00.000Z",
+      "description": "Disapproval — Army → Protester near Iran. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 32,
+      "lng": 53,
+      "action": "Disapproval (GDELT 1123)",
+      "actor": "Army",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
+      "gdelt": {
+        "globalEventId": "1339004608",
+        "eventCode": "1123",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -7.85,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339004805",
+      "kind": "event",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "observedAt": "2026-12-21T03:45:00.000Z",
+      "description": "Fight — Houthis → Producer near Iran. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 32,
+      "lng": 53,
+      "action": "Fight (GDELT 192)",
+      "actor": "Houthis",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "http://www.thejakartapost.com/business/2026/12/21/oil-prices-rise-on-supply-worries-stoked-by-middle-east-attacks",
+      "gdelt": {
+        "globalEventId": "1339004805",
+        "eventCode": "192",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -9.5,
+        "tone": -3.32,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
       "id": "news-e915n8",
       "kind": "news",
       "date": "2026-12-20",
@@ -1987,6 +2482,25 @@
       "locationStr": "Iran International",
       "source": "Iran International",
       "sourceUrl": "https://www.iranintl.com/en/202612206043"
+    },
+    {
+      "id": "news-fpgdu9",
+      "kind": "news",
+      "date": "2026-12-20",
+      "isoDate": "2026-12-20T18:22:44.000Z",
+      "description": "Ben-Gvir claims Eisenkot government concealing Iranian drone launches against Israel - Yahoo (Yahoo, 2026-12-20. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Yahoo",
+      "axis": "Other",
+      "tags": [
+        "Yahoo",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Yahoo",
+      "source": "Yahoo",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNUZLNGJpbmlYRTBGMWwxc0JqTDdBMmdJNGM1LWp4UDJ4WkxRc0Zkd3dzSXVLMzVZcXZoNDFWUk9jUm8zaEhIdTF0ZC01QjQxTE5aYnFFdGtpdDUtMjQ1ZzBFOERrellXS0FjNFR3TDFFVHUxcmxKYktseUZYaVJCWUlsRFNzQ3VMOVdqZnJXS04zbVBTdEJvRFQ1TQ?oc=5"
     },
     {
       "id": "news-51v24v",
@@ -19712,25 +20226,6 @@
       "sourceUrl": "https://www.iranintl.com/en/202612196668"
     },
     {
-      "id": "news-1gfchaw",
-      "kind": "news",
-      "date": "2026-12-19",
-      "isoDate": "2026-12-19T20:10:00.000Z",
-      "description": "Iran war updates: Houthis threaten Saudi ports after coalition hits Ras Isa - Al Jazeera (Al Jazeera, 2026-12-19. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Al Jazeera",
-      "axis": "Other",
-      "tags": [
-        "Al Jazeera",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Al Jazeera",
-      "source": "Al Jazeera",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdDFhZUk4OGlzWEZMbDFBMjI5Sm9NVVRJS2M1VUR2QzlZZGRWZnh2a3pWYjdlZjRBeEcyMUdCbHd6bW10cC1CTUNJc0otc1lzN1d3UWJyVUVOeGFRSGk4UGd2R3FEZVJNVS1MV0xHbHBPOGtDR3hSWFpDcDBlSWZiSnBnc3ljbGU1SnZJTm15Z0xvQkJHYUYxNFdZUENQV0trLV85S3liSFRKRHM3TElDQUNwR090NzlTLXfSAb8BQVVfeXFMTmRYVG84N0FIOFFBamVYXzRWcGxtcDFpYzNpbmZISmJXVW0zY0tldkVBZnZmdE5iLVlaVm42d01zYW9GNWp3dGJaNzZhMTc0RWlJY19TaFN5a3VXNVZuTWQ2aFRid0xBUlhuZTdNMmdSWDNxXzZhY3ZUU01vTGFfQ09Ua3JqQW45ZUQ1UlVaeTRiaFUzVG54Nkl0aHZ6cHdpMnBrOU5rTVVxc3B3aGJMcTRILTBaTEs4dHpaVVFxajg?oc=5"
-    },
-    {
       "id": "news-kj4nnw",
       "kind": "news",
       "date": "2026-12-19",
@@ -20592,6 +21087,25 @@
       "locationStr": "DW.com",
       "source": "DW.com",
       "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUUs5UENpTE0wZDRNcWxmeVR6cEk4cXJ1ZmhJT21ycG9EdFRMRXdxMEU3ZS1RUng3RFJQelZTN09ZanBtdUY5V2pFdWliZVZLenNpejc5VEt6YmFYZ2dIUEROV0xDUUZVdmp5aWdILVZfS0RKLUxHOEUxc2l0amhzTE1fTGV4TVHSAYcBQVVfeXFMTnZTUXBPQ2stQm0tdGp2TGVuLWt2V1FUdmthSzdBQy1yTlBZbi0zZzZ3VFJWejl3R2VUR2p4cFdoZmVSbWU3QVRLU3hEbUxlV09uNlFUQ25weTF0YXFfZUJ3N1J0NXJqajdUU3pGSmhKUEZ0cVdYMVVxYm1hdE5Zakh0dXdMSnNR?oc=5"
+    },
+    {
+      "id": "news-1gfchaw",
+      "kind": "news",
+      "date": "2026-12-19",
+      "isoDate": "2026-12-19T10:57:35.000Z",
+      "description": "Iran war updates: Houthis threaten Saudi ports after coalition hits Ras Isa - Al Jazeera (Al Jazeera, 2026-12-19. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Al Jazeera",
+      "axis": "Other",
+      "tags": [
+        "Al Jazeera",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Al Jazeera",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdDFhZUk4OGlzWEZMbDFBMjI5Sm9NVVRJS2M1VUR2QzlZZGRWZnh2a3pWYjdlZjRBeEcyMUdCbHd6bW10cC1CTUNJc0otc1lzN1d3UWJyVUVOeGFRSGk4UGd2R3FEZVJNVS1MV0xHbHBPOGtDR3hSWFpDcDBlSWZiSnBnc3ljbGU1SnZJTm15Z0xvQkJHYUYxNFdZUENQV0trLV85S3liSFRKRHM3TElDQUNwR090NzlTLXfSAb8BQVVfeXFMTmRYVG84N0FIOFFBamVYXzRWcGxtcDFpYzNpbmZISmJXVW0zY0tldkVBZnZmdE5iLVlaVm42d01zYW9GNWp3dGJaNzZhMTc0RWlJY19TaFN5a3VXNVZuTWQ2aFRid0xBUlhuZTdNMmdSWDNxXzZhY3ZUU01vTGFfQ09Ua3JqQW45ZUQ1UlVaeTRiaFUzVG54Nkl0aHZ6cHdpMnBrOU5rTVVxc3B3aGJMcTRILTBaTEs4dHpaVVFxajg?oc=5"
     },
     {
       "id": "news-64fvli",
