@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "france",
-  "collectedAt": "2026-12-22T21:17:03.645Z",
+  "collectedAt": "2026-12-22T21:42:58.335Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 19
+      "count": 12
     },
     {
       "id": "gnews-france-protests",
@@ -19,9 +19,9 @@
     {
       "id": "gnews-lycees",
       "url": "https://news.google.com/rss/search?q=France%20lyc%C3%A9es%20blockades&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-lycees request failed with HTTP 429"
+      "status": "ok",
+      "count": 37,
+      "filtered": 0
     },
     {
       "id": "france24-en",
@@ -11052,6 +11052,40 @@
         "goldstein": -10,
         "tone": -1.52,
         "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339292144",
+      "kind": "event",
+      "date": "2026-12-22",
+      "isoDate": "2026-12-22T00:00:00.000Z",
+      "observedAt": "2026-12-22T21:00:00.000Z",
+      "description": "Disapproval — French → The Us near Paris, France (general), France. Machine-coded by GDELT 2.1 (6 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 48.8667,
+      "lng": 2.33333,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "French",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Paris, France (general), France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.dailymail.com/tvshowbiz/article-16389035/Jerry-OConnell-Schenectady-new-york-hollywood.html",
+      "gdelt": {
+        "globalEventId": "1339292144",
+        "eventCode": "112",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": 1.44,
+        "mentions": 6,
         "sources": 1
       }
     },
@@ -31106,25 +31140,6 @@
       "locationStr": "The Guardian",
       "source": "The Guardian",
       "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY2REWWUwMkdPZWxqcjhJbWtrc0FibXYyamlpQUotTVNJSEtMcC1GUWx3cHF4UmlTbkhXQXpobDVUcDB2Tk9OM2g1MzVjdEdGUFpVazYtVVVjTjRiMzhyRm45TGtsdEZnNWVsdl9Jc2RrTl83eU1zX2MtczdSUVNHRGlwNnVzekU4ZEV1Q1R5bk1OLUVIdWdmQmpVdXU2YzBpM3dHcXRB?oc=5"
-    },
-    {
-      "id": "news-m133qi",
-      "kind": "news",
-      "date": "2026-12-19",
-      "isoDate": "2026-12-19T21:38:08.000Z",
-      "description": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush - Sight Magazine (Sight Magazine, 2026-12-19. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Sight Magazine",
-      "axis": "Other",
-      "tags": [
-        "Sight Magazine",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Sight Magazine",
-      "source": "Sight Magazine",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQb1NXbk9XdGtjMk95NmdTZWt6al92aEp1VmJzclJ1MjlZR21CTXZkYTJzcjkxMHBPTDl6WGxSRmFXU0hMazVoME5VRko5MW5taWJZaUctN1hLQWE2Skc4SmdRRE5IdmxUb2xfcVVWM1M1MnBpNEptdnJYTjlzZGxkblpJbncwS1lmUnhpa3JyV0pUVjdmRjNpQkpRbjFONlI3b0E2eFVON3NzSDVra0d5WnJZYmhFdUlhZkV2UkpVQXZ2aDg?oc=5"
     }
   ]
 }
