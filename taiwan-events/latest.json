@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "taiwan",
-  "collectedAt": "2026-12-22T06:54:28.222Z",
+  "collectedAt": "2026-12-22T08:01:54.436Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 5
+      "count": 2
     },
     {
       "id": "taipei-times",
@@ -19,9 +19,9 @@
     {
       "id": "gnews-strait",
       "url": "https://news.google.com/rss/search?q=Taiwan%20Strait%20China%20PLA&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-strait request failed with HTTP 429"
     },
     {
       "id": "gnews-defense",
@@ -80,8 +80,46 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 193,
+  "count": 197,
   "events": [
+    {
+      "id": "news-1stgd0v",
+      "kind": "news",
+      "date": "2026-12-22",
+      "isoDate": "2026-12-22T08:00:12.000Z",
+      "description": "Japan eyes 18-fold increase in arms exports, further straining ties with China (SCMP, 2026-12-22. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "SCMP",
+      "axis": "Other",
+      "tags": [
+        "SCMP",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "SCMP",
+      "source": "SCMP",
+      "sourceUrl": "https://www.scmp.com/news/china/military/article/3378966/japan-eyes-18-fold-increase-arms-exports-further-straining-ties-china"
+    },
+    {
+      "id": "news-15hbtqr",
+      "kind": "news",
+      "date": "2026-12-22",
+      "isoDate": "2026-12-22T07:50:42.000Z",
+      "description": "Japan defence minister faces scrutiny over death of soldier in suspected beating (Straits Times, 2026-12-22. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Straits Times",
+      "axis": "Other",
+      "tags": [
+        "Straits Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Straits Times",
+      "source": "Straits Times",
+      "sourceUrl": "https://www.straitstimes.com/asia/japan-defence-minister-faces-scrutiny-over-death-of-soldier-in-suspected-beating"
+    },
     {
       "id": "news-7s40jb",
       "kind": "news",
@@ -734,6 +772,74 @@
         "goldstein": -2,
         "tone": -6.12,
         "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339183630",
+      "kind": "event",
+      "date": "2026-12-22",
+      "isoDate": "2026-12-22T00:00:00.000Z",
+      "observedAt": "2026-12-22T07:15:00.000Z",
+      "description": "Disapproval — Australian → French near Taiwan. Machine-coded by GDELT 2.1 (7 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 24,
+      "lng": 121,
+      "action": "Disapproval (GDELT 111)",
+      "actor": "Australian",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://insideretail.asia/2026/12/22/3hreesixty-revamps-elements-store-in-hong-kong/",
+      "gdelt": {
+        "globalEventId": "1339183630",
+        "eventCode": "111",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": 5.78,
+        "mentions": 7,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339183631",
+      "kind": "event",
+      "date": "2026-12-22",
+      "isoDate": "2026-12-22T00:00:00.000Z",
+      "observedAt": "2026-12-22T07:15:00.000Z",
+      "description": "Disapproval — Australian → British near Taiwan. Machine-coded by GDELT 2.1 (3 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 24,
+      "lng": 121,
+      "action": "Disapproval (GDELT 111)",
+      "actor": "Australian",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://insideretail.asia/2026/12/22/3hreesixty-revamps-elements-store-in-hong-kong/",
+      "gdelt": {
+        "globalEventId": "1339183631",
+        "eventCode": "111",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": 5.78,
+        "mentions": 3,
         "sources": 1
       }
     },
