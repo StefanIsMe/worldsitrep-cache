@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "ukraine",
-  "collectedAt": "2026-12-22T03:53:50.874Z",
+  "collectedAt": "2026-12-22T04:53:56.131Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 0
+      "count": 7
     },
     {
       "id": "kyiv-independent",
@@ -24,16 +24,14 @@
     {
       "id": "gnews-war",
       "url": "https://news.google.com/rss/search?q=Ukraine%20war&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-war request failed with HTTP 503"
+      "status": "ok",
+      "count": 50
     },
     {
       "id": "gnews-strikes",
       "url": "https://news.google.com/rss/search?q=Ukraine%20drones%20OR%20missiles%20OR%20Kyiv%20strike&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-strikes request failed with HTTP 503"
+      "status": "ok",
+      "count": 50
     },
     {
       "id": "kyiv-post",
@@ -68,23 +66,20 @@
     {
       "id": "gnews-frontline",
       "url": "https://news.google.com/rss/search?q=Ukraine%20frontline%20Pokrovsk%20Kupiansk%20offensive&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-frontline request failed with HTTP 503"
+      "status": "ok",
+      "count": 50
     },
     {
       "id": "gnews-blackout",
       "url": "https://news.google.com/rss/search?q=Ukraine%20blackout%20energy%20grid%20strikes&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-blackout request failed with HTTP 503"
+      "status": "ok",
+      "count": 50
     },
     {
       "id": "gnews-peace",
       "url": "https://news.google.com/rss/search?q=Ukraine%20peace%20talks%20ceasefire%20negotiations&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-peace request failed with HTTP 503"
+      "status": "ok",
+      "count": 50
     },
     {
       "id": "isw-assessments",
@@ -103,6 +98,67 @@
   ],
   "count": 1500,
   "events": [
+    {
+      "id": "news-sw6qkf",
+      "kind": "news",
+      "date": "2026-12-22",
+      "isoDate": "2026-12-22T04:44:00.000Z",
+      "description": "Ukraine war live: Zelensky claims Putin preparing new strikes despite Christmas truce - The Independent (The Independent, 2026-12-22. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Independent",
+      "axis": "Other",
+      "tags": [
+        "The Independent",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Independent",
+      "source": "The Independent",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSmI0QXM4d3VYVVU1dHl3WG9Mc19FZER6Y0VQTU1XeWNkWXJfeU10Q3ZpVk53NHY4dm5iYlg3dmgtbmxtQ3Rpc3Z0MTgyODhydFVxZ2RnTjUta2VwMEJTVGNDczBISUJkQTZaTmNPYUxLSUx4Vk5fV3JxTGlzcUlGZkNRV194b1dFX0U2ZnlMemVtc2tWc1dTUmZhSl9reDFidmdZX3l0dm5HZkIzaU9jbERiaEhDQW8?oc=5"
+    },
+    {
+      "id": "news-18krsvs",
+      "kind": "news",
+      "date": "2026-12-22",
+      "isoDate": "2026-12-22T04:42:15.000Z",
+      "description": "Ukraine war live: Kyiv ‘destroys another section of Putin’s Crimean Bridge’ - The Independent (The Independent, 2026-12-22. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Independent",
+      "axis": "Other",
+      "tags": [
+        "The Independent",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Crimea",
+      "source": "The Independent",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOblNhVzVzd2pUaUVwWEE3akZacEJra3V0OFI1NmNGRmxNQXBPcmxWNS0wYllOcEpLUTNaT1UtM3hIT0pYWlBOWlNWcExXNU1ZbUhCZWpHblFRb1I0bWM0bDM0X1ZiYy1CbGhLYk5ZZHREQ292dERxRnNydXY3Vl9hNkFSYVh5RVBUTGlHV0ZBY1RXZWxSOVMzZTM2WUdTMjVlWGVzRGQ3b0lxbUhnVXZZWFkwSWJwRVBaZ3JKZkktWGdkTGloMVE?oc=5",
+      "lat": 45.3,
+      "lng": 34.4,
+      "coordsNote": "Headline gazetteer match: \"Crimean\" (region); verify via source article."
+    },
+    {
+      "id": "news-1n5s3dh",
+      "kind": "news",
+      "date": "2026-12-22",
+      "isoDate": "2026-12-22T04:33:00.000Z",
+      "description": "Zelensky orders scheme for free travel for workers in essential roles (Ukrinform, 2026-12-22. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Ukrinform",
+      "axis": "Other",
+      "tags": [
+        "Ukrinform",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Ukrinform",
+      "source": "Ukrinform",
+      "sourceUrl": "https://www.ukrinform.net/rubric-society/4197663-zelensky-orders-scheme-for-free-travel-for-workers-in-essential-roles.html"
+    },
     {
       "id": "news-10x6zlt",
       "kind": "news",
@@ -182,6 +238,25 @@
       "lat": 48.02,
       "lng": 37.8,
       "coordsNote": "Headline gazetteer match: \"Donetsk\" (region); verify via source article."
+    },
+    {
+      "id": "news-gh4sdh",
+      "kind": "news",
+      "date": "2026-12-22",
+      "isoDate": "2026-12-22T01:13:00.000Z",
+      "description": "Ukrainian drone strikes send Russia’s oil production plunging to 23-year low in major blow to Putin’s war machine - New York Post (New York Post, 2026-12-22. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "New York Post",
+      "axis": "Other",
+      "tags": [
+        "New York Post",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "New York Post",
+      "source": "New York Post",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWmN1VXB5bXdkeFVlMmJBQkpEalQ4MDlLN29PUEQzbWt0bE1NTTM2bmd6NGNSZWpPR1FIN2tVMXZCTzl4MWdXaUxDeEVwZjRiV2dOMi1xa2FMYmQ2OVpfU0ZEOEhKbGNTV3Zaa0FwRWJLQzNsM3dmZm90N0ZSTDVCU0ItM0l0cTRhVzhpcWpWUUEwVDlLSF94WWhuOW5OYlRBY3dSVmpfNDJGdndMQklzNkZnRVpDaDFsY3paN2U0Sk54elJ1OE5hVl9nN29yY09VVl9vN1dnN2lZZDJ0VTY3dEI1Uk5FXzVY?oc=5"
     },
     {
       "id": "news-1ous9l5",
@@ -1080,6 +1155,244 @@
       }
     },
     {
+      "id": "gdelt-1339165633",
+      "kind": "event",
+      "date": "2026-12-22",
+      "isoDate": "2026-12-22T00:00:00.000Z",
+      "observedAt": "2026-12-22T04:00:00.000Z",
+      "description": "Coercion — Unspecified → Ukraine near Kharkiv, Kharkivs'ka Oblast', Ukraine. Machine-coded by GDELT 2.1 (3 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 49.9808,
+      "lng": 36.2527,
+      "action": "Coercion (GDELT 173)",
+      "actor": "Unspecified",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Kharkiv, Kharkivs'ka Oblast', Ukraine",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://moabsunnews.com/2026/12/21/moab-rotary-ukraine-convoy-getz-fryer/",
+      "gdelt": {
+        "globalEventId": "1339165633",
+        "eventCode": "173",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": 2.9,
+        "mentions": 3,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339166169",
+      "kind": "event",
+      "date": "2026-12-22",
+      "isoDate": "2026-12-22T00:00:00.000Z",
+      "observedAt": "2026-12-22T04:00:00.000Z",
+      "description": "Fight — Ukraine → Unspecified near Kharkiv, Kharkivs'ka Oblast', Ukraine. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 49.9808,
+      "lng": 36.2527,
+      "action": "Fight (GDELT 192)",
+      "actor": "Ukraine",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Kharkiv, Kharkivs'ka Oblast', Ukraine",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://moabsunnews.com/2026/12/21/moab-rotary-ukraine-convoy-getz-fryer/",
+      "gdelt": {
+        "globalEventId": "1339166169",
+        "eventCode": "192",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -9.5,
+        "tone": 2.9,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339166866",
+      "kind": "event",
+      "date": "2026-12-22",
+      "isoDate": "2026-12-22T00:00:00.000Z",
+      "observedAt": "2026-12-22T04:15:00.000Z",
+      "description": "Fight — Community → Unspecified near Ukraine. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 49,
+      "lng": 32,
+      "action": "Fight (GDELT 190)",
+      "actor": "Community",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Ukraine",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.midweekherald.co.uk/news/26833774.nhs-urges-christmas-kindness-lonely-older-people/",
+      "gdelt": {
+        "globalEventId": "1339166866",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": 2.72,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339166949",
+      "kind": "event",
+      "date": "2026-12-22",
+      "isoDate": "2026-12-22T00:00:00.000Z",
+      "observedAt": "2026-12-22T04:15:00.000Z",
+      "description": "Disapproval — President → Ukraine near Kyiv, Kyyiv, Misto, Ukraine. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 50.4333,
+      "lng": 30.5167,
+      "action": "Disapproval (GDELT 110)",
+      "actor": "President",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Kyiv, Kyyiv, Misto, Ukraine",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.standard.net.au/story/9412989/zelenskiy-warns-russia-is-preparing-massive-strikes/",
+      "gdelt": {
+        "globalEventId": "1339166949",
+        "eventCode": "110",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -4.2,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339167057",
+      "kind": "event",
+      "date": "2026-12-22",
+      "isoDate": "2026-12-22T00:00:00.000Z",
+      "observedAt": "2026-12-22T04:15:00.000Z",
+      "description": "Fight — Worker → Donbas near Kyiv, Kyyiv, Misto, Ukraine. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 50.4333,
+      "lng": 30.5167,
+      "action": "Fight (GDELT 190)",
+      "actor": "Worker",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Kyiv, Kyyiv, Misto, Ukraine",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.standard.net.au/story/9412989/zelenskiy-warns-russia-is-preparing-massive-strikes/",
+      "gdelt": {
+        "globalEventId": "1339167057",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -4.2,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339167058",
+      "kind": "event",
+      "date": "2026-12-22",
+      "isoDate": "2026-12-22T00:00:00.000Z",
+      "observedAt": "2026-12-22T04:15:00.000Z",
+      "description": "Fight — Worker → Donbas near Kyiv, Kyyiv, Misto, Ukraine. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 50.4333,
+      "lng": 30.5167,
+      "action": "Fight (GDELT 190)",
+      "actor": "Worker",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Kyiv, Kyyiv, Misto, Ukraine",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.standard.net.au/story/9412989/zelenskiy-warns-russia-is-preparing-massive-strikes/",
+      "gdelt": {
+        "globalEventId": "1339167058",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -4.2,
+        "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339167241",
+      "kind": "event",
+      "date": "2026-12-22",
+      "isoDate": "2026-12-22T00:00:00.000Z",
+      "observedAt": "2026-12-22T04:15:00.000Z",
+      "description": "Fight — Ukraine → Military near Zaporizhzhya, Zaporiz'ka Oblast', Ukraine. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 47.8229,
+      "lng": 35.1903,
+      "action": "Fight (GDELT 190)",
+      "actor": "Ukraine",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Zaporizhzhya, Zaporiz'ka Oblast', Ukraine",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.standard.net.au/story/9412989/zelenskiy-warns-russia-is-preparing-massive-strikes/",
+      "gdelt": {
+        "globalEventId": "1339167241",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -4.2,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
       "id": "news-g544ee",
       "kind": "news",
       "date": "2026-12-21",
@@ -1280,29 +1593,6 @@
       "locationStr": "Ukrinform",
       "source": "Ukrinform",
       "sourceUrl": "https://www.ukrinform.net/rubric-ato/4197676-russian-drone-attack-on-zhmerynka-kills-teenager-and-injures-18-people.html"
-    },
-    {
-      "id": "news-18krsvs",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T21:26:57.000Z",
-      "description": "Ukraine war live: Kyiv ‘destroys another section of Putin’s Crimean Bridge’ - The Independent (The Independent, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Independent",
-      "axis": "Other",
-      "tags": [
-        "The Independent",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Crimea",
-      "source": "The Independent",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOblNhVzVzd2pUaUVwWEE3akZacEJra3V0OFI1NmNGRmxNQXBPcmxWNS0wYllOcEpLUTNaT1UtM3hIT0pYWlBOWlNWcExXNU1ZbUhCZWpHblFRb1I0bWM0bDM0X1ZiYy1CbGhLYk5ZZHREQ292dERxRnNydXY3Vl9hNkFSYVh5RVBUTGlHV0ZBY1RXZWxSOVMzZTM2WUdTMjVlWGVzRGQ3b0lxbUhnVXZZWFkwSWJwRVBaZ3JKZkktWGdkTGloMVE?oc=5",
-      "lat": 45.3,
-      "lng": 34.4,
-      "coordsNote": "Headline gazetteer match: \"Crimean\" (region); verify via source article."
     },
     {
       "id": "news-79bump",
@@ -2128,25 +2418,6 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE10N3htQlgxZDNfRnBMZGxkT2E1ZXh0dm5GYUtOeGV2NS1OUk1LOWZQQzB4WU1odmpqekdja2piOHIwd25TVWIzTXQ4RQ?oc=5"
     },
     {
-      "id": "news-7oiw3z",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T18:25:24.000Z",
-      "description": "Putin Loves Trump’s Latest Peace Gambit—and Europe Is Spooked - WSJ (WSJ, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "WSJ",
-      "axis": "Other",
-      "tags": [
-        "WSJ",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "WSJ",
-      "source": "WSJ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVkJUSnNqdzhvMnF6ZVpBMkdYRktYRlB6UmljN2xPcnkwcFhPSmRxM2tXWktJQkFVTVZ6WU80bTczVFVfR1B2eks4ZFZ0d2NNNEVuM0tRVjRSSjM5SjN0b1h4YlhjZXpOWVNlTy1iZm5FMjlJeXlBQTY4WkJUaEQ2NU8tQ1U4Ukk?oc=5"
-    },
-    {
       "id": "news-1pl9b0i",
       "kind": "news",
       "date": "2026-12-21",
@@ -2885,6 +3156,25 @@
       "lat": 47.84,
       "lng": 35.14,
       "coordsNote": "Headline gazetteer match: \"Zaporizhzhia\" (city); verify via source article."
+    },
+    {
+      "id": "news-7oiw3z",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T16:36:34.000Z",
+      "description": "Putin Loves Trump’s Latest Peace Gambit—and Europe Is Spooked - WSJ (WSJ, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "WSJ",
+      "axis": "Other",
+      "tags": [
+        "WSJ",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "WSJ",
+      "source": "WSJ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVkJUSnNqdzhvMnF6ZVpBMkdYRktYRlB6UmljN2xPcnkwcFhPSmRxM2tXWktJQkFVTVZ6WU80bTczVFVfR1B2eks4ZFZ0d2NNNEVuM0tRVjRSSjM5SjN0b1h4YlhjZXpOWVNlTy1iZm5FMjlJeXlBQTY4WkJUaEQ2NU8tQ1U4Ukk?oc=5"
     },
     {
       "id": "news-1nr84c8",
@@ -40684,212 +40974,6 @@
       "locationStr": "Ukrinform",
       "source": "Ukrinform",
       "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOR3NOdnFCZTd2TjI1NDdfS3V3QVhrb0JCdlIzSktFczVKNS1TaWV5X3lYQ2ZPQVdlRjFtNng1d2swZXRlVUVldDJ1Ri1OQy1EbUVWZXpjZlBFMDMyVHlPcGhKTnVRdk5PQTg5b1hWS2dUSGVSUVRLaC1ZeDFyUEFFNUczRnJxQXdudENlWV9nX25pWktNcURXRlZITF95UnphNGJyRzhIVdIBrAFBVV95cUxOSTB4d1lmUXdGVk9qNzZ1LUMyTUYydkFaaFN5Um1kV0EyNXRfMkUtVHFGQ1BpQVd2eVpibjhKTS1peDRGajJJOHFUMGNSVWJnNnYwUWJ1QmhNSXlLT3pRcHJ5VExibXU0WVFfTEw2c0pWMGVMMFFKa3Uzb0tDT3c5R0VyOG1SWnpPRkY1UVZaSFlIU3NtR21iNjd3NFVySjQ5OXNPd3g1QWh1LTE2?oc=5"
-    },
-    {
-      "id": "news-1xek0h4",
-      "kind": "news",
-      "date": "2026-12-19",
-      "isoDate": "2026-12-19T06:57:00.000Z",
-      "description": "Ukraine’s First Human Evacuation Across the Dnipro (Kyiv Post, 2026-12-19. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Kyiv Post",
-      "axis": "Other",
-      "tags": [
-        "Kyiv Post",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Dnipro",
-      "source": "Kyiv Post",
-      "sourceUrl": "https://www.kyivpost.com/post/93159",
-      "lat": 48.46,
-      "lng": 35.05,
-      "coordsNote": "Headline gazetteer match: \"Dnipro\" (city); verify via source article."
-    },
-    {
-      "id": "news-5dljyy",
-      "kind": "news",
-      "date": "2026-12-19",
-      "isoDate": "2026-12-19T06:52:00.000Z",
-      "description": "US Congress expected to show broad support for new military aid to Ukraine (Ukrainska Pravda, 2026-12-19. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Ukrainska Pravda",
-      "axis": "Other",
-      "tags": [
-        "Ukrainska Pravda",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Ukrainska Pravda",
-      "source": "Ukrainska Pravda",
-      "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/19/8068470/"
-    },
-    {
-      "id": "news-10vwf37",
-      "kind": "news",
-      "date": "2026-12-19",
-      "isoDate": "2026-12-19T06:33:59.000Z",
-      "description": "Russian Ballistic Missile and Jet Drone Attack on Cherkasy Region Kills 1, Injures 4 - Kyiv Post (Kyiv Post, 2026-12-19. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Kyiv Post",
-      "axis": "Other",
-      "tags": [
-        "Kyiv Post",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Cherkasy region",
-      "source": "Kyiv Post",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8zRU5VNTBmQ3c1RndzMzZjeE5sT1hYbHR4bTRkV1FEVVBHaThTaGdpaC1NNW92U2MtMmtCeFQyX1ZQNVdCOS00UVI1Yw?oc=5",
-      "lat": 49.44,
-      "lng": 32.06,
-      "coordsNote": "Headline gazetteer match: \"Cherkasy\" (region); verify via source article."
-    },
-    {
-      "id": "news-1mle0fy",
-      "kind": "news",
-      "date": "2026-12-19",
-      "isoDate": "2026-12-19T06:32:00.000Z",
-      "description": "Russian attack on Zaporizhzhia’s Voznesenivskyi district injures two and damages apartment block (Ukrinform, 2026-12-19. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Ukrinform",
-      "axis": "Other",
-      "tags": [
-        "Ukrinform",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Zaporizhzhia",
-      "source": "Ukrinform",
-      "sourceUrl": "https://www.ukrinform.net/rubric-ato/4196904-russian-attack-on-zaporizhzhias-voznesenivskyi-district-injures-two-and-damages-apartment-block.html",
-      "lat": 47.84,
-      "lng": 35.14,
-      "coordsNote": "Headline gazetteer match: \"Zaporizhzhia\" (city); verify via source article."
-    },
-    {
-      "id": "news-1xek2x1",
-      "kind": "news",
-      "date": "2026-12-19",
-      "isoDate": "2026-12-19T06:31:00.000Z",
-      "description": "Russian Ballistic Missile and Jet Drone Attack on Cherkasy Region Kills 1, Injures 4 (Kyiv Post, 2026-12-19. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Kyiv Post",
-      "axis": "Other",
-      "tags": [
-        "Kyiv Post",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Cherkasy region",
-      "source": "Kyiv Post",
-      "sourceUrl": "https://www.kyivpost.com/post/93426",
-      "lat": 49.44,
-      "lng": 32.06,
-      "coordsNote": "Headline gazetteer match: \"Cherkasy\" (region); verify via source article."
-    },
-    {
-      "id": "news-5dljc1",
-      "kind": "news",
-      "date": "2026-12-19",
-      "isoDate": "2026-12-19T06:26:00.000Z",
-      "description": "Battlefield sees 115 combat clashes over past day – Ukraine's General Staff (Ukrainska Pravda, 2026-12-19. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Ukrainska Pravda",
-      "axis": "Other",
-      "tags": [
-        "Ukrainska Pravda",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Ukrainska Pravda",
-      "source": "Ukrainska Pravda",
-      "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/19/8068468/"
-    },
-    {
-      "id": "news-p0ayvu",
-      "kind": "news",
-      "date": "2026-12-19",
-      "isoDate": "2026-12-19T06:05:00.000Z",
-      "description": "Ilsk oil refinery in Russia on fire after attack, social media reports (Ukrinform, 2026-12-19. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Ukrinform",
-      "axis": "Other",
-      "tags": [
-        "Ukrinform",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Ukrinform",
-      "source": "Ukrinform",
-      "sourceUrl": "https://www.ukrinform.net/rubric-ato/4196903-ilsk-oil-refinery-in-russia-on-fire-after-attack-social-media-reports.html"
-    },
-    {
-      "id": "news-1xek2w0",
-      "kind": "news",
-      "date": "2026-12-19",
-      "isoDate": "2026-12-19T06:04:00.000Z",
-      "description": "ISW Russian Offensive Campaign Assessment, December 18, 2026 (Kyiv Post, 2026-12-19. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Kyiv Post",
-      "axis": "Other",
-      "tags": [
-        "Kyiv Post",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Kyiv Post",
-      "source": "Kyiv Post",
-      "sourceUrl": "https://www.kyivpost.com/post/93412"
-    },
-    {
-      "id": "news-1h71d2m",
-      "kind": "news",
-      "date": "2026-12-19",
-      "isoDate": "2026-12-19T06:00:00.000Z",
-      "description": "Ukraine has a new tactic to weaken Putin’s air attacks – and it’s working - The i Paper (The i Paper, 2026-12-19. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The i Paper",
-      "axis": "Other",
-      "tags": [
-        "The i Paper",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The i Paper",
-      "source": "The i Paper",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOVgzTWpFcmhNTU1XZi1TM013a0xYYVZtZWVzbDk3cTh2bzVTdktTTV9IZTAwcnlDeUdFM05sWWtxMmdhRUoyZzNMMUxwLTlrMHZ2NkltYmFxc3lFeEJXUjUxZUVPRW1rb2xPdzNSVmdfR1dwT1hiMlJKczU2TWtHbUVGVDVoako4SWZzbUFQWjVyeS1C?oc=5"
-    },
-    {
-      "id": "news-5dljb4",
-      "kind": "news",
-      "date": "2026-12-19",
-      "isoDate": "2026-12-19T05:52:00.000Z",
-      "description": "Ukraine's air defences down 126 Russian drones overnight, with strikes recorded at 14 locations (Ukrainska Pravda, 2026-12-19. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Ukrainska Pravda",
-      "axis": "Other",
-      "tags": [
-        "Ukrainska Pravda",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Ukrainska Pravda",
-      "source": "Ukrainska Pravda",
-      "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/19/8068467/"
     }
   ]
 }
