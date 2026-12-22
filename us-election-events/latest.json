@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "us-election",
-  "collectedAt": "2026-12-21T23:53:26.326Z",
+  "collectedAt": "2026-12-22T00:53:52.721Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -27,22 +27,22 @@
       "id": "gnews-election",
       "url": "https://news.google.com/rss/search?q=US%20election%20Trump%202028&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "count": 43,
-      "filtered": 7
+      "count": 42,
+      "filtered": 8
     },
     {
       "id": "gnews-policy",
       "url": "https://news.google.com/rss/search?q=Trump%20tariffs%20executive%20order&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-policy request failed with HTTP 429"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "thehill",
       "url": "https://thehill.com/feed/",
       "status": "ok",
-      "count": 29,
-      "filtered": 21
+      "count": 28,
+      "filtered": 22
     },
     {
       "id": "politico-congress",
@@ -55,8 +55,8 @@
       "id": "pbs-politics",
       "url": "https://www.pbs.org/newshour/feeds/rss/politics",
       "status": "ok",
-      "count": 19,
-      "filtered": 1
+      "count": 18,
+      "filtered": 2
     },
     {
       "id": "rollcall-congress",
@@ -101,8 +101,65 @@
       "note": "no single-country filter for this theatre"
     }
   ],
-  "count": 194,
+  "count": 195,
   "events": [
+    {
+      "id": "news-mt7b07",
+      "kind": "news",
+      "date": "2026-12-22",
+      "isoDate": "2026-12-22T00:53:15.000Z",
+      "description": "Scoop: Trump \"attaboy\" call for former aide Johnny McEntee amid 2028 buzz (Axios, 2026-12-22. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Axios",
+      "axis": "Other",
+      "tags": [
+        "Axios",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Axios",
+      "source": "Axios",
+      "sourceUrl": "https://www.axios.com/2026/12/21/trump-mcentee-2028-buzz"
+    },
+    {
+      "id": "news-1bt9bq0",
+      "kind": "news",
+      "date": "2026-12-22",
+      "isoDate": "2026-12-22T00:43:29.000Z",
+      "description": "Lauren Boebert launches Cameo account after resigning early from Congress (Politico, 2026-12-22. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Politico",
+      "axis": "Other",
+      "tags": [
+        "Politico",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Politico",
+      "source": "Politico",
+      "sourceUrl": "https://www.politico.com/live-updates/2026/12/21/congress/boebert-resigns-launches-cameo-01223684"
+    },
+    {
+      "id": "news-9egeg9",
+      "kind": "news",
+      "date": "2026-12-22",
+      "isoDate": "2026-12-22T00:13:22.000Z",
+      "description": "GOP worried Trump will keep Hegseth in place with Dem Senate (The Hill, 2026-12-22. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/homenews/6296076-gop-worried-trump-keeps-hegseth/"
+    },
     {
       "id": "news-1k2niw6",
       "kind": "news",
@@ -585,25 +642,6 @@
       "locationStr": "Politico",
       "source": "Politico",
       "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZmc5VkhsYXRoemo4N2xURUNMNHlJOEs0Q0gwVzB0aVJsVFJVZkJoaFk1WUNqdm4xQnNJQ0dNeF9rUUJjSGpnVXhWVjF2SmRYTHNKbzFlbUVfVms1RlNQdXFZLW0yeVF2UWphVllZUnBfajFVLUdETUFmVFFtbU9EZkc1U2RIdw?oc=5"
-    },
-    {
-      "id": "news-mt7b07",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T19:24:46.000Z",
-      "description": "Scoop: Trump \"attaboy\" call for former aide Johnny McEntee amid 2028 buzz (Axios, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Axios",
-      "axis": "Other",
-      "tags": [
-        "Axios",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Axios",
-      "source": "Axios",
-      "sourceUrl": "https://www.axios.com/2026/12/21/trump-mcentee-2028-buzz"
     },
     {
       "id": "news-140ilyl",
@@ -1661,6 +1699,25 @@
       "locationStr": "Chosunbiz",
       "source": "Chosunbiz",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa1NGMnI2VEFkMGRtallMejZvNWJaeUM1azkzUE1yY1dKbVRnS2Q0ejFJTksweC1zcmp5N2pmMF9iaGRybnlkSlRIbDhvZmI3VzBBMGlsZjJ4elh4dXZKMlM1RkFCMUFoMHZUV1ZwQmRMNXA4QVpGaDZrOTR3bllNelpnR2xDbFI10gGcAUFVX3lxTFB0U0loSktnQXZFa21NVEJwWVBOLU9XY2hWN3hDNXpnRkNJb0V5TDBhdmQyMTNNZ2RGTnNVRWJJbVYxMEJEQWJrT2daN3ZZVGJoZFYxRWF1anN6bmlJMzBhNExVdUFudDMtWGxzUGthQUk2LXpMVDJsNDZiQjY1M3liaXR4a0p4eERyWHRXQjhrdTRKOXd6d1h1aUZxSA?oc=5"
+    },
+    {
+      "id": "news-1pruufa",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T00:26:00.000Z",
+      "description": "US midterms 2026: live results - The Economist (The Economist, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Economist",
+      "axis": "Other",
+      "tags": [
+        "The Economist",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Economist",
+      "source": "The Economist",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5veVBJOU1BQW5yR0p6MVlhaEMxZkZCQnVqNjZQemw4M0VJMEpsdmZnWWdmLW9EbWtyUUhFNjJrNnlWU3R4NGZOLWR6blp6RGlfby1QRzQ3UFlfNGNXNG9raWw2Rm95UXctMkN0UGM1c2FLQnZ3bVJhNnNR?oc=5"
     },
     {
       "id": "news-wyvm4h",
@@ -3798,44 +3855,6 @@
       "locationStr": "NBC News",
       "source": "NBC News",
       "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPU0RjcmxTd2dTN2pQSVVBR0lmQ1dpZmY1TE5Ra2VwMVJ5OVZLaHRfUUN6dGhCaWI2bk1sVzQ2NlQyb3lDdk9NVEF6ZFpfdDNpTHh1OGtjcDRNTFlYQ0hpTTA4YXhBRElFLTg3MWs0S1lYQzUwNEw3OUpyOW5mTUxxanVoQ05yTVNmQUM2VlhmOGt2cElMdHMyMHNoanJPV1JTMkRCV3dTOGgtRGZYMVhhbnp0ZTA5VWN0UHdhbl9ITl9jTmdWbGc?oc=5"
-    },
-    {
-      "id": "news-9pldbx",
-      "kind": "news",
-      "date": "2026-12-19",
-      "isoDate": "2026-12-19T00:46:49.000Z",
-      "description": "&#8216;Skinny NDAA&#8217; gains traction, but key senators demand vote on full $1.15T defense bill (The Hill, 2026-12-19. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/homenews/senate/6292324-senate-skinny-ndaa-traction/"
-    },
-    {
-      "id": "news-72qw8e",
-      "kind": "news",
-      "date": "2026-12-19",
-      "isoDate": "2026-12-19T00:31:58.000Z",
-      "description": "Somali refugees without permanent residence can be deported, Rubio determines (PBS NewsHour, 2026-12-19. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "PBS NewsHour",
-      "axis": "Other",
-      "tags": [
-        "PBS NewsHour",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "PBS NewsHour",
-      "source": "PBS NewsHour",
-      "sourceUrl": "https://www.pbs.org/newshour/politics/somali-refugees-without-permanent-residence-can-be-deported-rubio-determines"
     }
   ]
 }
