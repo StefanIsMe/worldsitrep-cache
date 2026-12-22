@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "houthis",
-  "collectedAt": "2026-12-22T05:24:17.997Z",
+  "collectedAt": "2026-12-22T06:54:28.222Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 20
+      "count": 9
     },
     {
       "id": "gcaptain",
@@ -21,7 +21,7 @@
       "url": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
       "status": "ok",
       "count": 4,
-      "filtered": 27
+      "filtered": 26
     },
     {
       "id": "gnews-houthis",
@@ -40,9 +40,9 @@
     {
       "id": "splash247",
       "url": "https://splash247.com/feed/",
-      "status": "failed",
+      "status": "ok",
       "count": 0,
-      "error": "RSS splash247 request failed with HTTP 415"
+      "filtered": 10
     },
     {
       "id": "loadstar",
@@ -80,7 +80,7 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 398,
+  "count": 408,
   "events": [
     {
       "id": "news-hf4mar",
@@ -1177,6 +1177,331 @@
         "mentions": 1,
         "sources": 1
       }
+    },
+    {
+      "id": "gdelt-1339175500",
+      "kind": "event",
+      "date": "2026-12-22",
+      "isoDate": "2026-12-22T00:00:00.000Z",
+      "observedAt": "2026-12-22T05:45:00.000Z",
+      "description": "Fight — Media → Yemen near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (3 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Fight (GDELT 190)",
+      "actor": "Media",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.hindustantimes.com/world-news/us-approves-possible-12-billion-defense-and-satellite-tech-sale-to-saudi-arabia-amid-houthi-attacks-101797914452513.html",
+      "gdelt": {
+        "globalEventId": "1339175500",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -2.44,
+        "mentions": 3,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339175815",
+      "kind": "event",
+      "date": "2026-12-22",
+      "isoDate": "2026-12-22T00:00:00.000Z",
+      "observedAt": "2026-12-22T05:45:00.000Z",
+      "description": "Fight — Yemen → Media near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (3 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Fight (GDELT 190)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.hindustantimes.com/world-news/us-approves-possible-12-billion-defense-and-satellite-tech-sale-to-saudi-arabia-amid-houthi-attacks-101797914452513.html",
+      "gdelt": {
+        "globalEventId": "1339175815",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -2.44,
+        "mentions": 3,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339178276",
+      "kind": "event",
+      "date": "2026-12-22",
+      "isoDate": "2026-12-22T00:00:00.000Z",
+      "observedAt": "2026-12-22T06:15:00.000Z",
+      "description": "Disapproval — Army → Unspecified near Yemen. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "Army",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://aa.com.tr/en/middle-east/saudi-coalition-intercepts-houthi-ballistic-missile-targeting-eastern-region/4166645",
+      "gdelt": {
+        "globalEventId": "1339178276",
+        "eventCode": "112",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -7.67,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339180951",
+      "kind": "event",
+      "date": "2026-12-22",
+      "isoDate": "2026-12-22T00:00:00.000Z",
+      "observedAt": "2026-12-22T06:45:00.000Z",
+      "description": "Fight — Kingdom → Iran near Yemen. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Fight (GDELT 190)",
+      "actor": "Kingdom",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://tradearabia.com:443/News/491639/US-approves-possible-$12bn-Ballistic-Missile-Warning-System-sale-to-Saudi-Arabia/MISC",
+      "gdelt": {
+        "globalEventId": "1339180951",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": 1.42,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339180960",
+      "kind": "event",
+      "date": "2026-12-22",
+      "isoDate": "2026-12-22T00:00:00.000Z",
+      "observedAt": "2026-12-22T06:45:00.000Z",
+      "description": "Fight — Kingdom → Yemen near Yemen. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Fight (GDELT 190)",
+      "actor": "Kingdom",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://tradearabia.com:443/News/491639/US-approves-possible-$12bn-Ballistic-Missile-Warning-System-sale-to-Saudi-Arabia/MISC",
+      "gdelt": {
+        "globalEventId": "1339180960",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": 1.42,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339181047",
+      "kind": "event",
+      "date": "2026-12-22",
+      "isoDate": "2026-12-22T00:00:00.000Z",
+      "observedAt": "2026-12-22T06:45:00.000Z",
+      "description": "Fight — Iran → Kingdom near Yemen. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Fight (GDELT 190)",
+      "actor": "Iran",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://tradearabia.com:443/News/491639/US-approves-possible-$12bn-Ballistic-Missile-Warning-System-sale-to-Saudi-Arabia/MISC",
+      "gdelt": {
+        "globalEventId": "1339181047",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": 1.42,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339181068",
+      "kind": "event",
+      "date": "2026-12-22",
+      "isoDate": "2026-12-22T00:00:00.000Z",
+      "observedAt": "2026-12-22T06:45:00.000Z",
+      "description": "Fight — Iran → Yemen near Yemen. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Fight (GDELT 190)",
+      "actor": "Iran",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://tradearabia.com:443/News/491639/US-approves-possible-$12bn-Ballistic-Missile-Warning-System-sale-to-Saudi-Arabia/MISC",
+      "gdelt": {
+        "globalEventId": "1339181068",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": 1.42,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339181244",
+      "kind": "event",
+      "date": "2026-12-22",
+      "isoDate": "2026-12-22T00:00:00.000Z",
+      "observedAt": "2026-12-22T06:45:00.000Z",
+      "description": "Coercion — Oman → Prisoner near Yemen. Machine-coded by GDELT 2.1 (8 mentions, 2 sources); open the source article for details.",
+      "type": "other",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Coercion (GDELT 174)",
+      "actor": "Oman",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/22/human-rights-experts-oman-deportation-guantanamo-yemenis",
+      "gdelt": {
+        "globalEventId": "1339181244",
+        "eventCode": "174",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -8.55,
+        "mentions": 8,
+        "sources": 2
+      }
+    },
+    {
+      "id": "gdelt-1339181476",
+      "kind": "event",
+      "date": "2026-12-22",
+      "isoDate": "2026-12-22T00:00:00.000Z",
+      "observedAt": "2026-12-22T06:45:00.000Z",
+      "description": "Fight — Yemen → Iran near Yemen. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Fight (GDELT 190)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://tradearabia.com:443/News/491639/US-approves-possible-$12bn-Ballistic-Missile-Warning-System-sale-to-Saudi-Arabia/MISC",
+      "gdelt": {
+        "globalEventId": "1339181476",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": 1.42,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "news-h8tcgr",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T22:49:35.000Z",
+      "description": "Iran says it’s behind a drone attack on air base in Kuwait used by US forces, and other Mideast news - RochesterFirst (RochesterFirst, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "RochesterFirst",
+      "axis": "Other",
+      "tags": [
+        "RochesterFirst",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "RochesterFirst",
+      "source": "RochesterFirst",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVHI3RThXOGZXZkpMbjYzOHRZNEdrQWpFMVQ5RS1fU1NubVlyM3B3SkJCTGp1QXhxM2JRdnRtY2dUZE1DbDNocVZiVGk5M2ZYNDlTWUhYcVBrUGwtWUJSX3dINFlfdnJQZnVPU0c3aTlUOW5KT29mR1RncDAtenpiNjFXUkpFY2ZWbXc3R3BTRUhxM0FsVFE4TXI3NWhMbkRTajVjcV9VWGxBZ3k5Y2Q4ajFZZVZydnUzTmtXOXUxWEx5M2pVRkJ0anBINEpPekE5djBBa3ZwU0phbTI1TWxhRXdR0gHnAUFVX3lxTE0zRGpGeTMteXBLUS1aTkh3N0FvNldOV1dMbEpZMzVHc05mY2hJNmVSalBTN1FQMVFMMlRYcF9CVVdTXy1zRmtXNWNSVEZmX0I3eEtiQ0Z3TnZncVhRVHJTTDV6WGNhOHRLbzdPWEdUNHRKQ052WUhFalduNWpvUExqM1RoWGhvNHZ1RVJTRkN4MkJuRVdZMGd5U0xQMHhtaHdoUS1tRmJRRGk3TVI2T2R3X29WdlB1dVMtS2tQajM4cGgzSk91UW5NX0d4Zjl0cDUxNjlhMFVqallPbTVfWnJ1RnlGMDB0aw?oc=5"
     },
     {
       "id": "news-yjtoop",
