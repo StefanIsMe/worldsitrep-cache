@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "korea",
-  "collectedAt": "2026-12-22T16:14:57.285Z",
+  "collectedAt": "2026-12-22T17:25:12.890Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 7
+      "count": 8
     },
     {
       "id": "yna-nk",
@@ -27,8 +27,8 @@
       "id": "korea-times",
       "url": "https://feed.koreatimes.co.kr/k/allnews.xml",
       "status": "ok",
-      "count": 0,
-      "filtered": 2
+      "count": 1,
+      "filtered": 7
     },
     {
       "id": "gnews-korea",
@@ -94,8 +94,27 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 612,
+  "count": 614,
   "events": [
+    {
+      "id": "news-1owrw8h",
+      "kind": "news",
+      "date": "2026-12-22",
+      "isoDate": "2026-12-22T17:22:03.000Z",
+      "description": "Zelenskyy claims first successful strike on Russian target using Ukrainian ballistic missile (Korea Times, 2026-12-22. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Korea Times",
+      "axis": "Other",
+      "tags": [
+        "Korea Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Korea Times",
+      "source": "Korea Times",
+      "sourceUrl": "https://www.koreatimes.co.kr/world/20261223/zelenskyy-claims-first-successful-strike-on-russian-target-using-ukrainian-ballistic-missile?utm_source=rss"
+    },
     {
       "id": "news-9mppu3",
       "kind": "news",
@@ -8009,6 +8028,40 @@
         "quadClass": 4,
         "goldstein": -10,
         "tone": -5.47,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339261137",
+      "kind": "event",
+      "date": "2026-12-22",
+      "isoDate": "2026-12-22T00:00:00.000Z",
+      "observedAt": "2026-12-22T16:45:00.000Z",
+      "description": "Disapproval — Representatives → Unspecified near South Korea. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 37,
+      "lng": 127.5,
+      "action": "Disapproval (GDELT 110)",
+      "actor": "Representatives",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "South Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://organiser.org/2026/12/22/434089/bharat/no-ism-only-dharma-world-hindu-congress-dharma-conference-pushes-for-stronger-asian-civilisational-alliance/",
+      "gdelt": {
+        "globalEventId": "1339261137",
+        "eventCode": "110",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": 2.09,
         "mentions": 4,
         "sources": 1
       }
