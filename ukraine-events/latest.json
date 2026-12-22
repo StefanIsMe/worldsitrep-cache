@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "ukraine",
-  "collectedAt": "2026-12-22T02:53:37.655Z",
+  "collectedAt": "2026-12-22T03:53:50.874Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 4
+      "count": 0
     },
     {
       "id": "kyiv-independent",
@@ -24,14 +24,16 @@
     {
       "id": "gnews-war",
       "url": "https://news.google.com/rss/search?q=Ukraine%20war&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-war request failed with HTTP 503"
     },
     {
       "id": "gnews-strikes",
       "url": "https://news.google.com/rss/search?q=Ukraine%20drones%20OR%20missiles%20OR%20Kyiv%20strike&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-strikes request failed with HTTP 503"
     },
     {
       "id": "kyiv-post",
@@ -43,7 +45,7 @@
       "id": "ukrinform-en",
       "url": "https://www.ukrinform.net/rss/block-lastnews",
       "status": "ok",
-      "count": 25
+      "count": 24
     },
     {
       "id": "interfax-ukraine",
@@ -66,20 +68,23 @@
     {
       "id": "gnews-frontline",
       "url": "https://news.google.com/rss/search?q=Ukraine%20frontline%20Pokrovsk%20Kupiansk%20offensive&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-frontline request failed with HTTP 503"
     },
     {
       "id": "gnews-blackout",
       "url": "https://news.google.com/rss/search?q=Ukraine%20blackout%20energy%20grid%20strikes&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-blackout request failed with HTTP 503"
     },
     {
       "id": "gnews-peace",
       "url": "https://news.google.com/rss/search?q=Ukraine%20peace%20talks%20ceasefire%20negotiations&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-peace request failed with HTTP 503"
     },
     {
       "id": "isw-assessments",
@@ -98,6 +103,44 @@
   ],
   "count": 1500,
   "events": [
+    {
+      "id": "news-10x6zlt",
+      "kind": "news",
+      "date": "2026-12-22",
+      "isoDate": "2026-12-22T03:48:54.000Z",
+      "description": "Russia expects invitation to Serbia blast probe if other countries involved (Kyiv Independent, 2026-12-22. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Kyiv Independent",
+      "axis": "Other",
+      "tags": [
+        "Kyiv Independent",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Kyiv Independent",
+      "source": "Kyiv Independent",
+      "sourceUrl": "https://kyivindependent.com/russia-expects-invitation-to-serbia-blast-probe-if-other-countries-involved/"
+    },
+    {
+      "id": "news-12vvea5",
+      "kind": "news",
+      "date": "2026-12-22",
+      "isoDate": "2026-12-22T03:29:00.000Z",
+      "description": "UK will not renew licenses for imports of fuel refined from Russian oil (Ukrinform, 2026-12-22. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Ukrinform",
+      "axis": "Other",
+      "tags": [
+        "Ukrinform",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Ukrinform",
+      "source": "Ukrinform",
+      "sourceUrl": "https://www.ukrinform.net/rubric-economy/4197614-uk-will-not-renew-licenses-for-imports-of-fuel-refined-from-russian-oil.html"
+    },
     {
       "id": "news-rqrv4e",
       "kind": "news",
@@ -40847,48 +40890,6 @@
       "locationStr": "Ukrainska Pravda",
       "source": "Ukrainska Pravda",
       "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/19/8068467/"
-    },
-    {
-      "id": "news-lf53hm",
-      "kind": "news",
-      "date": "2026-12-19",
-      "isoDate": "2026-12-19T05:52:00.000Z",
-      "description": "Ukraine's air defences down 126 Russian drones overnight, with strikes recorded at 14 locations - Українська правда (Українська правда, 2026-12-19. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Українська правда",
-      "axis": "Other",
-      "tags": [
-        "Українська правда",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Українська правда",
-      "source": "Українська правда",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VZi1pM211UWNfdTNaMnE5YS1NRnI2cE1VYkNocTdmSXZwZ25uNW9VdEluNXRhNW9wRTFSbGtJUnJkNE1ySHFSbTZVUzd6LVZqT19TY21OUklCQ2ZvVWNXb0NtN1fSAXBBVV95cUxNM0Vjd2ZYeldSdDlLZnMwQmZKRng4aUxtWnlkU3ZuNVg4eUdKV1lpa25JeDdBQ0NxX2ZFUjZQNFBXY2s3VXExWUY0c1JkRDZzTEl3UXppcmRMOG16ckozOTI0cFN0emlXaV9IREF5Y0hT?oc=5"
-    },
-    {
-      "id": "news-1qp7hup",
-      "kind": "news",
-      "date": "2026-12-19",
-      "isoDate": "2026-12-19T05:50:47.000Z",
-      "description": "Smoke seen near aviation plant in Russia's Rostov Oblast amid Ukrainian attack - The Kyiv Independent (The Kyiv Independent, 2026-12-19. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Kyiv Independent",
-      "axis": "Other",
-      "tags": [
-        "The Kyiv Independent",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Rostov-on-Don region",
-      "source": "The Kyiv Independent",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQUIyV01YNlZCT212aUhwV2IweTNLUU1qZTJ3TU03VzdqQk0zX2lVYjF5T1dpbHBhRmVWVHlwREF3WERlcmc4MG1USlB6UzdPek5pVFhESnJrYnBVMHRWeG9BUlBiSkVpTUJEelgxSTBLOWthX0ZRTV9pbkJCVWltQUZ1MzZLakpaUWw5UVFFNGJlSXJBX1dmUHo1VlJyVHNsUU1JNU1mUl9CQQ?oc=5",
-      "lat": 47.24,
-      "lng": 39.72,
-      "coordsNote": "Headline gazetteer match: \"Rostov-on-Don\" (region); verify via source article."
     }
   ]
 }
