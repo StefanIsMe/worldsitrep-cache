@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "myanmar",
-  "collectedAt": "2026-12-23T16:57:22.515Z",
+  "collectedAt": "2026-12-23T17:57:27.388Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -19,9 +19,9 @@
     {
       "id": "myanmar-now",
       "url": "https://myanmar-now.org/en/feed/",
-      "status": "ok",
-      "count": 10,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS myanmar-now request failed with HTTP 403"
     },
     {
       "id": "dvb",
@@ -40,9 +40,9 @@
     {
       "id": "gnews-myanmar",
       "url": "https://news.google.com/rss/search?q=Myanmar&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-myanmar request failed with HTTP 429"
     },
     {
       "id": "gnews-war",
@@ -66,8 +66,27 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 165,
+  "count": 166,
   "events": [
+    {
+      "id": "news-ir57rn",
+      "kind": "news",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T17:48:00.000Z",
+      "description": "Myanmar military to halt offensive operations for two days over Christmas - bdnews24.com (bdnews24.com, 2026-12-23. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "bdnews24.com",
+      "axis": "Other",
+      "tags": [
+        "bdnews24.com",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "bdnews24.com",
+      "source": "bdnews24.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Fc0I2T1o0NllYZEtxNnRId2NidHJQOGZDcS1KZzhhYm9yRmw5WXF4UEMyQ3RfbWYzQTkwMVJ5LU0zSEZYMXEyeDBDc2wtQVE5aWxBVw?oc=5"
+    },
     {
       "id": "news-1tl6sbg",
       "kind": "news",

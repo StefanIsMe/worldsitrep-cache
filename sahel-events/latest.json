@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "sahel",
-  "collectedAt": "2026-12-23T15:57:18.959Z",
+  "collectedAt": "2026-12-23T17:57:27.388Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 16
+      "count": 21
     },
     {
       "id": "aa-mali",
@@ -90,7 +90,7 @@
       "id": "gnews-niger",
       "url": "https://news.google.com/rss/search?q=Niger%20Niamey%20AES%20junta&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "count": 44,
+      "count": 48,
       "filtered": 0
     },
     {
@@ -101,8 +101,27 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 410,
+  "count": 416,
   "events": [
+    {
+      "id": "news-1mn8g2i",
+      "kind": "news",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T17:52:08.000Z",
+      "description": "Sahel junta leaders vow to fight attempts to ‘destabilize’ their alliance as security worsens - News-Times (News-Times, 2026-12-23. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "News-Times",
+      "axis": "Other",
+      "tags": [
+        "News-Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "News-Times",
+      "source": "News-Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRV9Sd0d5WFpLTU5JRnY2UjcySmJNTVAya2lzSXdhMTI3NENwbER3cjZHYnFFWmZER3ZCcTNqUDdxSzIyWEJCZTlQaFJHaldIdE83c0JWM3dmYlk1Q0NLU3FSZUFZdGpjTjNUWGZPRzRNRGdFTm5iakZoUUl1LUNocnp6U1AtLXhfMHg5OVV2UHA1bTBVdldNQnE4ckNLTVR1bF9YWQ?oc=5"
+    },
     {
       "id": "gdelt-1339310488",
       "kind": "event",
@@ -4486,6 +4505,176 @@
         "goldstein": -2,
         "tone": -5.96,
         "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339431510",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T17:30:00.000Z",
+      "description": "Threat — Burkina Faso → Unspecified near Burkina Faso. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 13,
+      "lng": -2,
+      "action": "Threat (GDELT 130)",
+      "actor": "Burkina Faso",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Burkina Faso",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.winnipegfreepress.com/world/2026/12/23/sahel-junta-leaders-vow-to-fight-attempts-to-destabilize-their-alliance-as-security-worsens",
+      "gdelt": {
+        "globalEventId": "1339431510",
+        "eventCode": "130",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -2.88,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339431809",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T17:30:00.000Z",
+      "description": "Threat — Mali → Unspecified near Niamey, Niamey, Niger. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 13.5167,
+      "lng": 2.11667,
+      "action": "Threat (GDELT 138)",
+      "actor": "Mali",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Niamey, Niamey, Niger",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.winnipegfreepress.com/world/2026/12/23/sahel-junta-leaders-vow-to-fight-attempts-to-destabilize-their-alliance-as-security-worsens",
+      "gdelt": {
+        "globalEventId": "1339431809",
+        "eventCode": "138",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -7,
+        "tone": -2.88,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339431854",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T17:30:00.000Z",
+      "description": "Assault — Government → Unspecified near Burkina Faso. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "strike",
+      "lat": 13,
+      "lng": -2,
+      "action": "Assault (GDELT 181)",
+      "actor": "Government",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Assault"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Burkina Faso",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.winnipegfreepress.com/world/2026/12/23/sahel-junta-leaders-vow-to-fight-attempts-to-destabilize-their-alliance-as-security-worsens",
+      "gdelt": {
+        "globalEventId": "1339431854",
+        "eventCode": "181",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -9,
+        "tone": -2.88,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339432080",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T17:30:00.000Z",
+      "description": "Assault — Niger → Bandit near Niger. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "strike",
+      "lat": 16,
+      "lng": 8,
+      "action": "Assault (GDELT 181)",
+      "actor": "Niger",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Assault"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Niger",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.nigerianeye.com/2026/12/troops-rescue-25-abducted-traders-in.html",
+      "gdelt": {
+        "globalEventId": "1339432080",
+        "eventCode": "181",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -9,
+        "tone": -5.44,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339432253",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T17:30:00.000Z",
+      "description": "Threat — Mercenary → Unspecified near Bamako, Bamako, Mali. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 12.65,
+      "lng": -8,
+      "action": "Threat (GDELT 130)",
+      "actor": "Mercenary",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Bamako, Bamako, Mali",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.winnipegfreepress.com/world/2026/12/23/sahel-junta-leaders-vow-to-fight-attempts-to-destabilize-their-alliance-as-security-worsens",
+      "gdelt": {
+        "globalEventId": "1339432253",
+        "eventCode": "130",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -2.88,
+        "mentions": 10,
         "sources": 1
       }
     },
