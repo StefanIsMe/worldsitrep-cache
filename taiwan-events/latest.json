@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "taiwan",
-  "collectedAt": "2026-12-23T04:26:00.875Z",
+  "collectedAt": "2026-12-23T05:26:43.339Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 6
+      "count": 0
     },
     {
       "id": "taipei-times",
@@ -26,9 +26,9 @@
     {
       "id": "gnews-defense",
       "url": "https://news.google.com/rss/search?q=Taiwan%20PLA%20military%20drills&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-defense request failed with HTTP 429"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "scmp-china",
@@ -48,15 +48,15 @@
       "id": "st-asia",
       "url": "https://www.straitstimes.com/news/asia/rss.xml",
       "status": "ok",
-      "count": 15,
-      "filtered": 35
+      "count": 17,
+      "filtered": 33
     },
     {
       "id": "gnews-arms",
       "url": "https://news.google.com/rss/search?q=Taiwan%20US%20arms%20sale&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-arms request failed with HTTP 429"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "gnews-kinmen",
@@ -80,8 +80,46 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 228,
+  "count": 230,
   "events": [
+    {
+      "id": "news-5faq3d",
+      "kind": "news",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T05:02:00.000Z",
+      "description": "Tiny Japan island grapples with oversized role in future Taiwan conflict (Straits Times, 2026-12-23. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Straits Times",
+      "axis": "Other",
+      "tags": [
+        "Straits Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Straits Times",
+      "source": "Straits Times",
+      "sourceUrl": "https://www.straitstimes.com/asia/east-asia/tiny-japan-island-grapples-with-oversized-role-in-future-taiwan-conflict"
+    },
+    {
+      "id": "news-rw4x9g",
+      "kind": "news",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T04:51:00.000Z",
+      "description": "AI toys win hearts in China despite safety concerns (Straits Times, 2026-12-23. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Straits Times",
+      "axis": "Other",
+      "tags": [
+        "Straits Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Straits Times",
+      "source": "Straits Times",
+      "sourceUrl": "https://www.straitstimes.com/asia/east-asia/ai-toys-win-hearts-in-china-despite-safety-concerns"
+    },
     {
       "id": "news-1n1d850",
       "kind": "news",

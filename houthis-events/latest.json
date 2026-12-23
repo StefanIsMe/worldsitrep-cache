@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "houthis",
-  "collectedAt": "2026-12-23T04:26:00.875Z",
+  "collectedAt": "2026-12-23T05:26:43.339Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 2
+      "count": 1
     },
     {
       "id": "gcaptain",
@@ -40,9 +40,9 @@
     {
       "id": "splash247",
       "url": "https://splash247.com/feed/",
-      "status": "ok",
-      "count": 4,
-      "filtered": 6
+      "status": "failed",
+      "count": 0,
+      "error": "RSS splash247 request failed with HTTP 415"
     },
     {
       "id": "loadstar",
@@ -80,7 +80,7 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 417,
+  "count": 415,
   "events": [
     {
       "id": "news-fywdot",
@@ -941,6 +941,40 @@
         "goldstein": -2,
         "tone": -7.46,
         "mentions": 3,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339339891",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T04:45:00.000Z",
+      "description": "Disapproval — Saudi Arabia → Unspecified near Yemen. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "Saudi Arabia",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.theyeshivaworld.com/news/israel-news/2640413/iranian-backing-hamas-admits-tehran-still-funds-terror-group-seeks-deeper-alliance.html",
+      "gdelt": {
+        "globalEventId": "1339339891",
+        "eventCode": "112",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -0.44,
+        "mentions": 2,
         "sources": 1
       }
     },
@@ -12290,71 +12324,6 @@
       "locationStr": "Internazionale",
       "source": "Internazionale",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaktYSWxybFFCWW80SGpzaF9ZYl9pTUhybXZ5X2U0bHdlSG5IV1ZqSDRtb2dzOTJteEx6TXA2cHBPV3lSU3RjWkVMMlBaWmRNQTFNYk1hLVQxSW5lblZMcVpXejl4ZXgyeDgxQ2ZzTUZROHE1V2dyYmx3alNYTWdFYkZFaHFIc0c2MUhCdVJvclVndXg4NFBLa3BFQ0hRcnRYb3RMbTV5YnRBRVJoMWZWbGFJRHBQdWF1M0lGSTVTb1NEZ2J5WTJ2Vm13?oc=5"
-    },
-    {
-      "id": "news-1ihhfft",
-      "kind": "news",
-      "date": "2026-12-20",
-      "isoDate": "2026-12-20T05:15:48.000Z",
-      "description": "Yemen’s Houthis reply to 130 Saudi Bombings with attacks on Power Plants, Refineries - Informed Comment (Informed Comment, 2026-12-20. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Informed Comment",
-      "axis": "Other",
-      "tags": [
-        "Informed Comment",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Informed Comment",
-      "source": "Informed Comment",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIRVZ4Z1BtR2FvSUxKbGZPRlZYeWlUb1VKWGFibF8wd1RjZDRWUmR0a0hrUUszM3NqcWkwQ3BwbmdJZVV1UTFfNTFCNDJFUDlYc2NQMnRrU2ZQZVN5enE0dGpackRHVGV6RDd5aElTX0lTalk?oc=5"
-    },
-    {
-      "id": "news-8kdapm",
-      "kind": "news",
-      "date": "2026-12-20",
-      "isoDate": "2026-12-20T05:09:40.000Z",
-      "description": "Saudi Port Threat Puts Red Sea Shipping Costs in Focus - CEOWORLD magazine (CEOWORLD magazine, 2026-12-20. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "CEOWORLD magazine",
-      "axis": "Other",
-      "tags": [
-        "CEOWORLD magazine",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Red Sea",
-      "source": "CEOWORLD magazine",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOb0lBYXBocEFwYlhKZ05nVThraWZyTk53aF9WNVpkOEpickZ4dEN4YV9yQVRuUTFMLUNOdk01QXREZ1NpNXZBN3lKbTdiM0tNQ21NMkVhbzZQWXlBSFRvczRMaTBVelRzRVgtbzJVSW4zTEZianFOSDBnS0VrSUtDQnBzcXFKZnpnX09VMWZNRGo?oc=5",
-      "lat": 15.5,
-      "lng": 41.5,
-      "coordsNote": "Headline gazetteer match: \"Red Sea\" (region); verify via source article."
-    },
-    {
-      "id": "news-1t1z1v7",
-      "kind": "news",
-      "date": "2026-12-20",
-      "isoDate": "2026-12-20T05:06:16.000Z",
-      "description": "Xinhua News | Houthis threaten to target all Saudi Red Sea ports in response to attack on Yemeni port - Xinhua (Xinhua, 2026-12-20. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Xinhua",
-      "axis": "Other",
-      "tags": [
-        "Xinhua",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Red Sea",
-      "source": "Xinhua",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ndDVOTk91LWV6X0pQdlNsMGs4LUJKM1MtZFpYOHRMUEg3eHREdlB4QWEtbXJPdlpLSWE1cXNYT1A3bHlGeXRlOEx5QkI1SGJMUEk4QUpWV0pjMWw4cXl4YWk1a29jRnoxdFoyd0ZwckhHVTVJYWFqV1FFN1E?oc=5",
-      "lat": 15.5,
-      "lng": 41.5,
-      "coordsNote": "Headline gazetteer match: \"Red Sea\" (region); verify via source article."
     }
   ]
 }

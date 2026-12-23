@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "france",
-  "collectedAt": "2026-12-23T04:26:00.875Z",
+  "collectedAt": "2026-12-23T05:26:43.339Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 0
+      "count": 1
     },
     {
       "id": "gnews-france-protests",
@@ -19,9 +19,9 @@
     {
       "id": "gnews-lycees",
       "url": "https://news.google.com/rss/search?q=France%20lyc%C3%A9es%20blockades&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 38,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-lycees request failed with HTTP 429"
     },
     {
       "id": "france24-en",
@@ -1071,6 +1071,40 @@
         "goldstein": -2,
         "tone": 1.35,
         "mentions": 6,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339339641",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T04:45:00.000Z",
+      "description": "Disapproval — London → Mongolian near France. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 46,
+      "lng": 2,
+      "action": "Disapproval (GDELT 111)",
+      "actor": "London",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.thetimes.com/life-style/luxury/article/cashmere-experts-softest-jumpers-times-luxury-d6glvbw6d",
+      "gdelt": {
+        "globalEventId": "1339339641",
+        "eventCode": "111",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": 2.02,
+        "mentions": 8,
         "sources": 1
       }
     },
@@ -24524,25 +24558,6 @@
       "locationStr": "Latest news from Azerbaijan",
       "source": "Latest news from Azerbaijan",
       "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSDNKWEx2dHQxamhXWDFGNmlXN2czWkhjWFd4TkhYcWttWktKeEhuOV9GeVhDSDFLSkFYbkJJQTBhX2Y2OW11V05mbjIzTG8zQVFta09ya3Vjc1JlQ2FMS1ZadmpUbjFkUlRSLXZ0YkZkNmxCQ2pBVzMydV9fZWYyTGtFZU5rRHEwOExDcEVnX05jaXRvZjlOSjRrSQ?oc=5"
-    },
-    {
-      "id": "news-us6cxr",
-      "kind": "news",
-      "date": "2026-12-20",
-      "isoDate": "2026-12-20T04:29:00.000Z",
-      "description": "Mass protests again rock France! 70,000 police deployed as 73,000 rally against rising living costs - wat - The Times of India (The Times of India, 2026-12-20. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Times of India",
-      "axis": "Other",
-      "tags": [
-        "The Times of India",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Times of India",
-      "source": "The Times of India",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPVFlqSG9JZDRwRGxJcXdqa3hCQXg2d291S0tWSXRxclM3Z3dfeUhWWGZRQVZ1TElpdXNvU1hvanRVc0ZwYlVlS0VVTW5jNWJHNkV2eEdmRjFXaGNMeFF0dzRTNFplOTN0VDc4dnl3c3VaNEdYVkRFYzZzeU94dkFJRktRenU1SGJzM1hUX0JoTHpOaE9ZbnNJdFlPZmJnTGtzbE4wb29iNjk2eFowbVVYVXIxUjU0bFlxc0UxV3NqeEhDcE5md2RmVU5xTGxvX3NlYjVHSmMxYUwwZDdfNDBiaTFKZTRqekZuWFNjUXoybUtGUHhocTdDbnhFUkFXclpYN0lkdldfTWLSAY4CQVVfeXFMTjZCMHpZWnlETDJRek9INjlDbHdhSThEQ2xBMzFqaC1BM2c4cEhyclpOeGFscGxkaUwwNnBEMGJlRWlYYzFiM2h6WjZNZmc4N0FBSGlVN0ZsekxfRFZrZDloSEVpTG9PTTg3b2NONy1VWE9qSF9ialE0MmNod0xZNkg4QTl5NWp5V0wteGwzUGpJR3V3aXpYNnR0LVVLUTZrSHNKdEc0aEhuWEhyZ1pZSXZiRVc5MlVIeUs4YmR3bjZkT0lBdzRkeGFNRXFRWk9YLVYxbXJGejNfQ1U4OFB3RC1XVnVZeTNvbUlQTWRWYUthbzE4akhMRHFlRWFERXp6T3U1cmJJOFRxVmJsdUJ3?oc=5"
     }
   ]
 }

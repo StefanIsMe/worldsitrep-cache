@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "arctic",
-  "collectedAt": "2026-12-23T04:26:00.875Z",
+  "collectedAt": "2026-12-23T05:26:43.339Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 3
+      "count": 0
     },
     {
       "id": "rci-arctic",
@@ -61,9 +61,9 @@
     {
       "id": "gnews-nsr",
       "url": "https://news.google.com/rss/search?q=Northern%20Sea%20Route%20Russia%20Arctic&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-nsr request failed with HTTP 429"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "reliefweb",
@@ -73,8 +73,27 @@
       "note": "no single-country filter for this theatre"
     }
   ],
-  "count": 384,
+  "count": 385,
   "events": [
+    {
+      "id": "news-1q852bi",
+      "kind": "news",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T04:08:13.000Z",
+      "description": "India and Europe must shape Arctic trade routes before Russia and China set the rules - ThePrint (ThePrint, 2026-12-23. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "ThePrint",
+      "axis": "Other",
+      "tags": [
+        "ThePrint",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "ThePrint",
+      "source": "ThePrint",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSXZWME9STWQxUzZiaVphNmRJcUtpNFQtY3RfdkJVb3ZiNEswSkxibE0yY1dULXJrRTJwMkNsYkVJSTdKUDNtcjdreS1OX1pnNGxHOEl5Z05FTHJ3VFpUY2NPNFFRQXNxLVpTNWpqVFQtSWFVeXI0SmM5UlczSW9mVnQyM0RVdlBtai1GcEMxS2EzZ9IBlwFBVV95cUxPbUVOQi1fd0w5M29pcGhNZGlMSFp1OTBqWjllQnA2Z0IxbmROM0w0eW5ybDFuM0xJN0hCSFdMZXhDa25KclU3SkViaE94d1lydkxLbXpVX1VfVWl2ZFFJV1pLcS1RWnpPZ0lTZlU5aTlmZHJlc29lcnRxS3Q0U0thUV9reGhoYUlqeWZIRWJOamFGTmh3Z0xB?oc=5"
+    },
     {
       "id": "news-17oehsd",
       "kind": "news",
