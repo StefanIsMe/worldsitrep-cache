@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "us-election",
-  "collectedAt": "2026-12-23T18:57:30.115Z",
+  "collectedAt": "2026-12-23T20:28:03.235Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -27,8 +27,8 @@
       "id": "gnews-election",
       "url": "https://news.google.com/rss/search?q=US%20election%20Trump%202028&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "count": 44,
-      "filtered": 6
+      "count": 43,
+      "filtered": 7
     },
     {
       "id": "gnews-policy",
@@ -41,8 +41,8 @@
       "id": "thehill",
       "url": "https://thehill.com/feed/",
       "status": "ok",
-      "count": 37,
-      "filtered": 13
+      "count": 36,
+      "filtered": 14
     },
     {
       "id": "politico-congress",
@@ -55,8 +55,8 @@
       "id": "pbs-politics",
       "url": "https://www.pbs.org/newshour/feeds/rss/politics",
       "status": "ok",
-      "count": 13,
-      "filtered": 7
+      "count": 15,
+      "filtered": 5
     },
     {
       "id": "rollcall-congress",
@@ -69,8 +69,8 @@
       "id": "axios",
       "url": "https://api.axios.com/feed/",
       "status": "ok",
-      "count": 24,
-      "filtered": 26
+      "count": 25,
+      "filtered": 25
     },
     {
       "id": "gnews-protest",
@@ -82,9 +82,9 @@
     {
       "id": "gnews-courts",
       "url": "https://news.google.com/rss/search?q=federal%20judge%20blocks%20executive%20order%20ruling&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-courts request failed with HTTP 429"
     },
     {
       "id": "gnews-midterms",
@@ -101,8 +101,198 @@
       "note": "no single-country filter for this theatre"
     }
   ],
-  "count": 259,
+  "count": 263,
   "events": [
+    {
+      "id": "news-34szzq",
+      "kind": "news",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T20:12:32.000Z",
+      "description": "Majority believes Trump vetoed Epstein bill to protect himself, others: Poll (The Hill, 2026-12-23. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/homenews/administration/6300099-trump-epstein-files-disapproval/"
+    },
+    {
+      "id": "news-1k6qh0w",
+      "kind": "news",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T19:46:43.000Z",
+      "description": "Federal judge halts Trump administration's plan to deport thousands of Somali refugees (PBS NewsHour, 2026-12-23. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "PBS NewsHour",
+      "axis": "Other",
+      "tags": [
+        "PBS NewsHour",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "PBS NewsHour",
+      "source": "PBS NewsHour",
+      "sourceUrl": "https://www.pbs.org/newshour/politics/federal-judge-halts-trump-administrations-plan-to-deport-thousands-of-somali-refugees"
+    },
+    {
+      "id": "news-1aa8hkk",
+      "kind": "news",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T19:45:43.000Z",
+      "description": "300,000 immigrants on Medicare may lose coverage Feb. 1 (The Hill, 2026-12-23. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/policy/healthcare/6299221-medicare-coverage-losses-trump-immigration-crackdown/"
+    },
+    {
+      "id": "news-119a7fs",
+      "kind": "news",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T19:44:25.000Z",
+      "description": "After \"great meeting\" with Eisenkot, Trump tells Axios Iran strikes \"not urgent\" (Axios, 2026-12-23. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Axios",
+      "axis": "Other",
+      "tags": [
+        "Axios",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Axios",
+      "source": "Axios",
+      "sourceUrl": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes"
+    },
+    {
+      "id": "news-17hxrfs",
+      "kind": "news",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T19:36:15.000Z",
+      "description": "MLB says it has lost money 7 straight seasons in letter to Congress defending salary cap push (PBS NewsHour, 2026-12-23. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "PBS NewsHour",
+      "axis": "Other",
+      "tags": [
+        "PBS NewsHour",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "PBS NewsHour",
+      "source": "PBS NewsHour",
+      "sourceUrl": "https://www.pbs.org/newshour/nation/mlb-says-it-has-lost-money-7-straight-seasons-in-letter-to-congress-defending-salary-cap-push"
+    },
+    {
+      "id": "news-1kjtk6t",
+      "kind": "news",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T19:19:02.000Z",
+      "description": "Exclusive: Zelensky says he warned Trump hours before massive Russian attack (Axios, 2026-12-23. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Axios",
+      "axis": "Other",
+      "tags": [
+        "Axios",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Axios",
+      "source": "Axios",
+      "sourceUrl": "https://www.axios.com/2026/12/23/zelensky-warned-trump-russian-attack-ceasefire"
+    },
+    {
+      "id": "news-ssytnn",
+      "kind": "news",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T19:18:42.000Z",
+      "description": "WATCH LIVE: Trump expected to sign farm bill at Mar-a-Lago (PBS NewsHour, 2026-12-23. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "PBS NewsHour",
+      "axis": "Other",
+      "tags": [
+        "PBS NewsHour",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "PBS NewsHour",
+      "source": "PBS NewsHour",
+      "sourceUrl": "https://www.pbs.org/newshour/politics/watch-live-trump-expected-to-sign-farm-bill-at-mar-a-lago"
+    },
+    {
+      "id": "news-1v1t5pi",
+      "kind": "news",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T19:08:00.000Z",
+      "description": "Slotkin proposes age cap, term limits for Supreme Court justices (The Hill, 2026-12-23. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/homenews/senate/6299859-elissa-slotkin-age-cap-term-limits-supreme-court-justices/"
+    },
+    {
+      "id": "news-1n93qsb",
+      "kind": "news",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T19:05:25.000Z",
+      "description": "Live updates: Trump set to sign farm bill; judge pauses Somali refugee deportation plan (The Hill, 2026-12-23. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/homenews/administration/6298710-live-updates-trump-farm-bill-dc-red-cross/"
+    },
+    {
+      "id": "news-du3g0n",
+      "kind": "news",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T19:00:56.000Z",
+      "description": "New home sales hit 4-year low as Democrats prepare to take over Congress (The Hill, 2026-12-23. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/business/6299768-new-home-sales-four-year-low/"
+    },
     {
       "id": "news-1u525vd",
       "kind": "news",
@@ -562,25 +752,6 @@
       "locationStr": "The Hill",
       "source": "The Hill",
       "sourceUrl": "https://thehill.com/homenews/administration/6298928-donald-trump-jarrod-agen-white-house-communications-director-pick/"
-    },
-    {
-      "id": "news-1n93qsb",
-      "kind": "news",
-      "date": "2026-12-23",
-      "isoDate": "2026-12-23T13:52:08.000Z",
-      "description": "Live updates: Trump slated to sign farm bill, signals opposition to chip export controls (The Hill, 2026-12-23. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/homenews/administration/6298710-live-updates-trump-farm-bill-dc-red-cross/"
     },
     {
       "id": "news-setutu",
@@ -1098,25 +1269,6 @@
       "locationStr": "The Hill",
       "source": "The Hill",
       "sourceUrl": "https://thehill.com/policy/defense/6298586-trump-eisenkot-meeting-iran-plans/"
-    },
-    {
-      "id": "news-119a7fs",
-      "kind": "news",
-      "date": "2026-12-23",
-      "isoDate": "2026-12-23T00:52:28.000Z",
-      "description": "Trump says \"no immediate plan\" for Iran strikes after meeting Eisenkot (Axios, 2026-12-23. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Axios",
-      "axis": "Other",
-      "tags": [
-        "Axios",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Axios",
-      "source": "Axios",
-      "sourceUrl": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes"
     },
     {
       "id": "news-19k6f2",
@@ -4999,82 +5151,6 @@
       "lat": 37.82929,
       "lng": -81.96427,
       "coordsNote": "OSM geocode: matched \"McConnell\" → McConnell, Logan County, West Virginia; © OpenStreetMap contributors."
-    },
-    {
-      "id": "news-1orqgu6",
-      "kind": "news",
-      "date": "2026-12-20",
-      "isoDate": "2026-12-20T20:24:00.000Z",
-      "description": "Vance to run to US president in 2028 — media - Azərtac (Azərtac, 2026-12-20. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Azərtac",
-      "axis": "Other",
-      "tags": [
-        "Azərtac",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Azərtac",
-      "source": "Azərtac",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZHBGZE1zUWt1NF9qYTdTbWtJcVA1Yk9fajdzckY0ejgwZ0NGaWZ1SUdSb0hPSUVSaHVUcVRiSWtoVXpLM2UyNm1Cay1oc1ppNEZ3OEM5QUEzRS1kMmUxcWZfbVpkS29jeE1lSUdVNnU1UjFsODRzMG4wV2RqS0gtd1p2YmlBVTg?oc=5"
-    },
-    {
-      "id": "news-1toegiz",
-      "kind": "news",
-      "date": "2026-12-20",
-      "isoDate": "2026-12-20T20:10:18.000Z",
-      "description": "Massie suggests 2028 GOP nominee must condemn Iran war to win (The Hill, 2026-12-20. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/homenews/campaign/6293606-thomas-massie-gop-nominee-condemn-iran-war/"
-    },
-    {
-      "id": "news-1w3d266",
-      "kind": "news",
-      "date": "2026-12-20",
-      "isoDate": "2026-12-20T20:00:22.000Z",
-      "description": "Senate declines to vote on Trump nominee who stirred controversy over pregnancy rights (PBS NewsHour, 2026-12-20. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "PBS NewsHour",
-      "axis": "Other",
-      "tags": [
-        "PBS NewsHour",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "PBS NewsHour",
-      "source": "PBS NewsHour",
-      "sourceUrl": "https://www.pbs.org/newshour/politics/senate-declines-to-vote-on-trump-nominee-who-stirred-controversy-over-pregnancy-rights"
-    },
-    {
-      "id": "news-14h6ssu",
-      "kind": "news",
-      "date": "2026-12-20",
-      "isoDate": "2026-12-20T19:01:07.000Z",
-      "description": "Scott says he&#8217;s unsure Lutnick gave &#8216;the whole truth&#8217; in Senate Banking testimony (The Hill, 2026-12-20. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/homenews/administration/6293531-scott-questions-lutnick-testimony/"
     }
   ]
 }
