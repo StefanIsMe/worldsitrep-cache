@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "us-election",
-  "collectedAt": "2026-12-23T09:57:20.234Z",
+  "collectedAt": "2026-12-23T11:26:28.866Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -27,8 +27,8 @@
       "id": "gnews-election",
       "url": "https://news.google.com/rss/search?q=US%20election%20Trump%202028&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "count": 43,
-      "filtered": 7
+      "count": 44,
+      "filtered": 6
     },
     {
       "id": "gnews-policy",
@@ -48,8 +48,8 @@
       "id": "politico-congress",
       "url": "https://rss.politico.com/congress.xml",
       "status": "ok",
-      "count": 26,
-      "filtered": 4
+      "count": 27,
+      "filtered": 3
     },
     {
       "id": "pbs-politics",
@@ -69,15 +69,15 @@
       "id": "axios",
       "url": "https://api.axios.com/feed/",
       "status": "ok",
-      "count": 28,
-      "filtered": 22
+      "count": 24,
+      "filtered": 26
     },
     {
       "id": "gnews-protest",
       "url": "https://news.google.com/rss/search?q=Trump%20protest%20National%20Guard%20deployment&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-protest request failed with HTTP 429"
+      "status": "ok",
+      "count": 49,
+      "filtered": 1
     },
     {
       "id": "gnews-courts",
@@ -101,8 +101,122 @@
       "note": "no single-country filter for this theatre"
     }
   ],
-  "count": 250,
+  "count": 252,
   "events": [
+    {
+      "id": "news-19dry10",
+      "kind": "news",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T11:19:52.000Z",
+      "description": "‘The process is the punishment’: Former Trump officials apply lessons of Jan. 6 fallout to coming oversight (Politico, 2026-12-23. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Politico",
+      "axis": "Other",
+      "tags": [
+        "Politico",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Politico",
+      "source": "Politico",
+      "sourceUrl": "https://www.politico.com/news/2026/12/23/the-process-is-the-punishment-former-trump-officials-apply-lessons-of-jan-6-fallout-to-coming-oversight-01223677"
+    },
+    {
+      "id": "news-14wt3e0",
+      "kind": "news",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T11:00:00.000Z",
+      "description": "Vance faces hurdles to winning Rupert Murdoch media primary (The Hill, 2026-12-23. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/homenews/administration/6297974-fox-wall-street-journal-vance/"
+    },
+    {
+      "id": "news-yi0xt3",
+      "kind": "news",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T10:10:05.000Z",
+      "description": "Democrats draw a line at the Red Cross (Axios, 2026-12-23. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Axios",
+      "axis": "Other",
+      "tags": [
+        "Axios",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Axios",
+      "source": "Axios",
+      "sourceUrl": "https://www.axios.com/2026/12/23/democrats-trump-red-cross-white-house"
+    },
+    {
+      "id": "news-1p5pt7",
+      "kind": "news",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T10:00:00.000Z",
+      "description": "Trump has transformed government's oversight offices. Watchdog groups sound the alarm (NPR, 2026-12-23. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "NPR",
+      "axis": "Other",
+      "tags": [
+        "NPR",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "NPR",
+      "source": "NPR",
+      "sourceUrl": "https://www.npr.org/2026/12/23/g-s1-160778/trump-nominations-inspector-general"
+    },
+    {
+      "id": "news-1yehlzx",
+      "kind": "news",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T10:00:00.000Z",
+      "description": "Senate Democrats ask watchdog to probe the integrity of U.S. statistics under Trump (NPR, 2026-12-23. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "NPR",
+      "axis": "Other",
+      "tags": [
+        "NPR",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "NPR",
+      "source": "NPR",
+      "sourceUrl": "https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census"
+    },
+    {
+      "id": "news-tdi42r",
+      "kind": "news",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T10:00:00.000Z",
+      "description": "Trump upended education in America. What can a new Congress do about it? (NPR, 2026-12-23. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "NPR",
+      "axis": "Other",
+      "tags": [
+        "NPR",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "NPR",
+      "source": "NPR",
+      "sourceUrl": "https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress"
+    },
     {
       "id": "news-1u6bui9",
       "kind": "news",
@@ -178,6 +292,25 @@
       "locationStr": "Politico",
       "source": "Politico",
       "sourceUrl": "https://www.politico.com/news/2026/12/23/trump-nominees-senate-blockade-01224472"
+    },
+    {
+      "id": "news-11q6vj9",
+      "kind": "news",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T08:54:27.000Z",
+      "description": "2026 Arizona Midterm Election Results - AP News (AP News, 2026-12-23. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "AP News",
+      "axis": "Other",
+      "tags": [
+        "AP News",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "AP News",
+      "source": "AP News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBXZmpsZ3hhUzB4QUo1cVdmaGFCWTZTR2lhN3NRNzFFZDNaSXI2RGJxYzBwTy1SYVNFZ3VKUFZnMS1RSE9rTG01dkZFY1R4dHNHU2VLUTVCeHJYM1J4d2FBS1g3VGxySklybkZv?oc=5"
     },
     {
       "id": "news-12olopt",
@@ -351,6 +484,29 @@
       "sourceUrl": "https://thehill.com/homenews/administration/6298505-white-criticizes-red-cross-sale/"
     },
     {
+      "id": "news-1r0g5jv",
+      "kind": "news",
+      "date": "2026-12-22",
+      "isoDate": "2026-12-22T23:40:46.000Z",
+      "description": "Latest Polls: 2026 Elections, Trump Approval and More - The New York Times (The New York Times, 2026-12-22. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The New York Times",
+      "axis": "Other",
+      "tags": [
+        "The New York Times",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "New York",
+      "source": "The New York Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE13dUthYmI5ZUtKY2YzQ2F6Z1RUVHhzXzRwcGdZN3ktUDdmQTNXY0xOR2FFbEZSSzhvMTRZNWNfS1Y2NGs2eV9WNmhPa0Q5UkU3WE1WQUZTendZcjNOQ0JGYlU2VHdMaTd3MXI0?oc=5",
+      "lat": 40.71,
+      "lng": -74,
+      "coordsNote": "Headline gazetteer match: \"New York\" (city); verify via source article."
+    },
+    {
       "id": "news-pdzz9b",
       "kind": "news",
       "date": "2026-12-22",
@@ -391,29 +547,6 @@
       "lat": 27.75677,
       "lng": -81.46398,
       "coordsNote": "OSM geocode: matched \"Florida\" → Florida, United States; © OpenStreetMap contributors."
-    },
-    {
-      "id": "news-1r0g5jv",
-      "kind": "news",
-      "date": "2026-12-22",
-      "isoDate": "2026-12-22T23:04:25.000Z",
-      "description": "Latest Polls: 2026 Elections, Trump Approval and More - The New York Times (The New York Times, 2026-12-22. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The New York Times",
-      "axis": "Other",
-      "tags": [
-        "The New York Times",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "New York",
-      "source": "The New York Times",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE13dUthYmI5ZUtKY2YzQ2F6Z1RUVHhzXzRwcGdZN3ktUDdmQTNXY0xOR2FFbEZSSzhvMTRZNWNfS1Y2NGs2eV9WNmhPa0Q5UkU3WE1WQUZTendZcjNOQ0JGYlU2VHdMaTd3MXI0?oc=5",
-      "lat": 40.71,
-      "lng": -74,
-      "coordsNote": "Headline gazetteer match: \"New York\" (city); verify via source article."
     },
     {
       "id": "news-yuhgmq",
@@ -3735,6 +3868,25 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTnVUY25QMGxuSGxRd3pKZkNQN3FOdXlhZDVUb2MtSXVjQ0NQbEFJU3VwUk5XNktFSnJtNkVmZ3NaVkxoNTZrWG5kRlJTWjBvZFdsNFBHUHlMSUpJZklJUy1qNGJzZU5GLWRZZW1uVGI3VWROdmtUOWEyZ0tDWklRN3RhLW5DNXFqeGc?oc=5"
     },
     {
+      "id": "news-1byqa3y",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T09:13:02.000Z",
+      "description": "Federal judge lifts all blocks on Trump mail-in ballots executive order - ABC News - Breaking News, Latest News and Videos (ABC News - Breaking News, Latest News and Videos, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "ABC News - Breaking News, Latest News and Videos",
+      "axis": "Other",
+      "tags": [
+        "ABC News - Breaking News, Latest News and Videos",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "ABC News - Breaking News, Latest News and Videos",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRy04Q2xhT2NLTnYwZ3c5UTlQZUhjejc5WTN0U2F1TEpFdm0wOHJ3WHZmQ3lZbG5jdV9ISkZucmMxUHdvZnczMHBydGV6OUNVUU9yRVI3YzZuUkF6UTA4MjlwRWdpTDZfZ3B6ZjZldHYzWjQ2T0NNcmt2c0pEdWtUQ0k3R09VNXBRSHh3b1VyYnZrODVxaDE1aXpWak5hd1Rja0I2Zlp30gGrAUFVX3lxTE14RXJENTlqSkFXc3Qycmd5YnBZNkFVVjRmWTBuN1NWVXQ3d3kwcjd5LUhRY2xWQ25qWS1BVDNHM0YzeXJhRmFuMV96elpWakMxVmtyUUlEdXlpejhXTW5wUmljWXV1LUpxZVMyU0dDQTdNb2tjdVN6eGZYZlpyX21UbVNia3U4UzhSUzlfWGk3YktncnBTWEZLclhOOUxWWk5vVFlPWmRqMW8xRQ?oc=5"
+    },
+    {
       "id": "news-17g9bf4",
       "kind": "news",
       "date": "2026-12-21",
@@ -4794,124 +4946,6 @@
       "locationStr": "Politico",
       "source": "Politico",
       "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZmE0OHBCb1RILTA3OTltaGExNVppekFsLTNpeHhxaEVTUUtfVzFjLXVpYjcwbkpGTGhneVV5UUVhNlVkMU0yMjVaX1l5NDJScmNEV1BBLUtuLVk5WW9zMWRlUDU0ZWZjSTZ6T2lEbjMwRjdEbXBhNDk2Z2hPeHQyQ3RQcEdCUmhYd2xUMTB3djU?oc=5"
-    },
-    {
-      "id": "news-1e82hox",
-      "kind": "news",
-      "date": "2026-12-20",
-      "isoDate": "2026-12-20T11:00:00.000Z",
-      "description": "Senate wraps up 2026 session with late-night votes to pass remaining Trump priorities (The Hill, 2026-12-20. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/homenews/6293119-senate-wraps-marathon-votes-trump-priorities/"
-    },
-    {
-      "id": "news-1olmd8v",
-      "kind": "news",
-      "date": "2026-12-20",
-      "isoDate": "2026-12-20T11:00:00.000Z",
-      "description": "Minnesota prosecution of Pretti killing likely to spark legal battle with Trump administration (The Hill, 2026-12-20. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/regulation/court-battles/6291586-trump-administration-pretti-killing-charge-battle/"
-    },
-    {
-      "id": "news-bqvr6i",
-      "kind": "news",
-      "date": "2026-12-20",
-      "isoDate": "2026-12-20T10:00:15.000Z",
-      "description": "Federal Judge Orders Pentagon to Restore Civilian Union Contracts Terminated by Pete Hegseth - Military.com (Military.com, 2026-12-20. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Military.com",
-      "axis": "Other",
-      "tags": [
-        "Military.com",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Military.com",
-      "source": "Military.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNkU3YTRaTWtoWjM3U24yaHdySTBuSUJtRnZldUVFeHA5STE1di1Dd3ZKbGV6UDMwdkhqVEtKOG9QMFJVbkdjSl94VDRiWTFSZlR4TERORkNqdm1zMUc0UXdPZENVcTZNY2RhMHZFNGtpTVlVeGliNXc3NDRLc2NDemQ4TjRaYTZHZGlUT3ZoNk5JUHFLei1lV2RaTzR2azJ4Y25Z?oc=5"
-    },
-    {
-      "id": "news-xk13jr",
-      "kind": "news",
-      "date": "2026-12-20",
-      "isoDate": "2026-12-20T10:00:03.000Z",
-      "description": "Trump GOP critic eyes 2028 run with call for return to Reagan conservatism - Fox News (Fox News, 2026-12-20. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Fox News",
-      "axis": "Other",
-      "tags": [
-        "Fox News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Fox News",
-      "source": "Fox News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQV9zQUt1aHlJakZuU2xYbUdObGY2YkxiUks2V0JaUmlYdGFHbDRnWVBDOHdjRTF5VXlRUGJZTXRxa0NKVkZ5WEx2VUR3WEttYmEyVDlCZnlGRjJxRG02aFExS2hKdW1pRmwteFNBdmNwSV9ULXlhcTVTMmZTX0JTMGFCSWd1ZHhTdkhoU2RucXFpZDFKOU5wemExa9IBoAFBVV95cUxORi01cDAyb0w2MVloZW1yWDBmSHdXb1BiX3BPckZEQk9raGJhWnR3NVJzZVpIdUdjZTktbWZ0WVdFVXBfU2phLWhqZVdObVVjUXdOV2NkYzZza2oxeDJmMGRteWpxdUFKQkFTWmFSdjRSNUVhWmxzOFdxdERfeE5mN1R3LVNjWjFxWmU5MlF6eWNwY0MwWFpLWUlNd1B1WWpR?oc=5"
-    },
-    {
-      "id": "news-1cwgp3g",
-      "kind": "news",
-      "date": "2026-12-20",
-      "isoDate": "2026-12-20T10:00:00.000Z",
-      "description": "Map Shows Donald Trump’s Approval Rating in Every State After 23 Months - Newsweek (Newsweek, 2026-12-20. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Newsweek",
-      "axis": "Other",
-      "tags": [
-        "Newsweek",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Newsweek",
-      "source": "Newsweek",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOXV0VGJQQkVqODYwaE1TMWkxbUs0UFdlOUprRkdqY2J1MjlpZmV5bUJYV09mVXFTcktrZFpBRU5zX3kxeDFLUVRwd0hSTnpPQUx4YTVTZUNyZzZnQW4wVE5va0x1cmV2UDgtVDloY19hQ3E0Tlhub1FoOTNZdEN5QTJB?oc=5"
-    },
-    {
-      "id": "news-1sgzs1n",
-      "kind": "news",
-      "date": "2026-12-20",
-      "isoDate": "2026-12-20T10:00:00.000Z",
-      "description": "4 million Americans have no vote in Congress. Who represents them? (NPR, 2026-12-20. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "NPR",
-      "axis": "Other",
-      "tags": [
-        "NPR",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Congress",
-      "source": "NPR",
-      "sourceUrl": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
-      "lat": 34.15385,
-      "lng": -112.85492,
-      "coordsNote": "OSM geocode: matched \"Congress\" → Congress, Yavapai County, Arizona; © OpenStreetMap contributors."
     }
   ]
 }
