@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "france",
-  "collectedAt": "2026-12-23T05:26:43.339Z",
+  "collectedAt": "2026-12-23T06:56:36.111Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 1
+      "count": 3
     },
     {
       "id": "gnews-france-protests",
@@ -19,9 +19,9 @@
     {
       "id": "gnews-lycees",
       "url": "https://news.google.com/rss/search?q=France%20lyc%C3%A9es%20blockades&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-lycees request failed with HTTP 429"
+      "status": "ok",
+      "count": 37,
+      "filtered": 0
     },
     {
       "id": "france24-en",
@@ -1105,6 +1105,108 @@
         "goldstein": -2,
         "tone": 2.02,
         "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339347180",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T06:15:00.000Z",
+      "description": "Threat — France → Media near Paris, France (general), France. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 48.8667,
+      "lng": 2.33333,
+      "action": "Threat (GDELT 130)",
+      "actor": "France",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Paris, France (general), France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://cphpost.dk/2026-12-23/global/cyberattack-exposes-personal-information-of-35000-journalists-in-france/",
+      "gdelt": {
+        "globalEventId": "1339347180",
+        "eventCode": "130",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -5.51,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339347181",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T06:15:00.000Z",
+      "description": "Threat — France → Media near Paris, France (general), France. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 48.8667,
+      "lng": 2.33333,
+      "action": "Threat (GDELT 130)",
+      "actor": "France",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Paris, France (general), France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://cphpost.dk/2026-12-23/global/cyberattack-exposes-personal-information-of-35000-journalists-in-france/",
+      "gdelt": {
+        "globalEventId": "1339347181",
+        "eventCode": "130",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -5.51,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339348691",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T06:30:00.000Z",
+      "description": "Threat — Government → Unspecified near France. Machine-coded by GDELT 2.1 (6 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 46,
+      "lng": 2,
+      "action": "Threat (GDELT 138)",
+      "actor": "Government",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.riotimesonline.com/madagascar-premier-demands-graft-sanctions/",
+      "gdelt": {
+        "globalEventId": "1339348691",
+        "eventCode": "138",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -7,
+        "tone": -3.09,
+        "mentions": 6,
         "sources": 1
       }
     },
@@ -24497,67 +24599,6 @@
       "locationStr": "Latest news from Azerbaijan",
       "source": "Latest news from Azerbaijan",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNXJhalFzYkpNLXduNTR2VGU2RTJkZjFvWU0tXy1NZG1TNi1KcGJZcXgwSzFsaTFQdFNGeW5ReHdhc3FKb1dsLTUzRkxmZDRLVS1feFRoUW4tWklkLURlc1RJM2d5VlVoV01fbm9YSWZJSEFxN3YyWTVWZS1RcTd2YlV4XzJvUDdpNHhJS0psSUw3VVY5aWtwNWtDVGNnUGhzcXI0?oc=5"
-    },
-    {
-      "id": "news-gbfvi8",
-      "kind": "news",
-      "date": "2026-12-20",
-      "isoDate": "2026-12-20T06:17:01.000Z",
-      "description": "French protests draw 73,000 demonstrators and 70,000 police officers across dozens of cities, with 370 detained - UkrMedia News (UkrMedia News, 2026-12-20. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "UkrMedia News",
-      "axis": "Other",
-      "tags": [
-        "UkrMedia News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "UkrMedia News",
-      "source": "UkrMedia News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaMHJtZzd4QUhibUFndGRpRXBJajQ3QnVXaUtsQkxteHAzeEpRaXhqWTVlTjhFeE0zbk16N3RzRHZuSGpVbnlsU1NoUHJoVFlDR0FHclNVdmFFVVU3WkMtUkpOMjdkeGZaNUZzMmI1YmVzSlRlbnc?oc=5"
-    },
-    {
-      "id": "news-20hwvs",
-      "kind": "news",
-      "date": "2026-12-20",
-      "isoDate": "2026-12-20T06:09:49.000Z",
-      "description": "LOOK: Demonstrators gather in Paris, France, on Dec. 19, 2026, to protest the high cost of living and austerity measures during the first day of the Christmas holidays.\n\nThe protest is part of a nationwide Saturday of demonstrations organized by the “Yellow Vests” movement, with support from some trade unions and students demanding better school conditions.\n\nCourtesy: Stephanie Lecocq and Gonzalo Fuentes via Reuters\n\nVisit www.gmanetwork.com/news for updates. - Facebook (Facebook, 2026-12-20. He",
-      "type": "other",
-      "action": "News report",
-      "actor": "Facebook",
-      "axis": "Other",
-      "tags": [
-        "Facebook",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Paris",
-      "source": "Facebook",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdlNiT3NfakQyNXpmNXFXSkNqMDEwNEh3cWtUdGhNTVluODFsbTMxN2xmaXByM0R3amw5NExMaUxwOGticUY1ajRCTXpaaEllUk1XOS1aQ09lOF95X1piRGtzTUNfRnBnYVRPTVlZOEVsZXlqeWgxdExua254WU9SMFpOSUVBbG5aZnpPbVNTcGVNSXpRN29Xakstb0l4WndEMmZfS0Y2RTRYaEpVY1dscW5ZQzRreGVmVE90Y1h1VFh1Mi1ZRWs5TDUxNEpuTTI5N1Rr?oc=5",
-      "lat": 48.86,
-      "lng": 2.35,
-      "coordsNote": "Headline gazetteer match: \"Paris\" (city); verify via source article."
-    },
-    {
-      "id": "news-2k0eqr",
-      "kind": "news",
-      "date": "2026-12-20",
-      "isoDate": "2026-12-20T06:06:20.000Z",
-      "description": "France cost-of-living protests LIVE : 662 arrested as 73,000 take to streets - Latest news from Azerbaijan (Latest news from Azerbaijan, 2026-12-20. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Latest news from Azerbaijan",
-      "axis": "Other",
-      "tags": [
-        "Latest news from Azerbaijan",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Latest news from Azerbaijan",
-      "source": "Latest news from Azerbaijan",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSDNKWEx2dHQxamhXWDFGNmlXN2czWkhjWFd4TkhYcWttWktKeEhuOV9GeVhDSDFLSkFYbkJJQTBhX2Y2OW11V05mbjIzTG8zQVFta09ya3Vjc1JlQ2FMS1ZadmpUbjFkUlRSLXZ0YkZkNmxCQ2pBVzMydV9fZWYyTGtFZU5rRHEwOExDcEVnX05jaXRvZjlOSjRrSQ?oc=5"
     }
   ]
 }
