@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "houthis",
-  "collectedAt": "2026-12-23T12:26:40.535Z",
+  "collectedAt": "2026-12-23T13:26:52.576Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 31
+      "count": 3
     },
     {
       "id": "gcaptain",
@@ -48,8 +48,8 @@
       "id": "loadstar",
       "url": "https://theloadstar.com/feed/",
       "status": "ok",
-      "count": 0,
-      "filtered": 10
+      "count": 1,
+      "filtered": 9
     },
     {
       "id": "france24-me",
@@ -80,8 +80,27 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 433,
+  "count": 429,
   "events": [
+    {
+      "id": "news-22wz1h",
+      "kind": "news",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T13:18:44.000Z",
+      "description": "Asian port congestion restricts capacity released by Suez transit returns (The Loadstar, 2026-12-23. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Loadstar",
+      "axis": "Other",
+      "tags": [
+        "The Loadstar",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Loadstar",
+      "source": "The Loadstar",
+      "sourceUrl": "https://theloadstar.com/asian-port-congestion-restricts-capacity-released-by-suez-transit-returns/"
+    },
     {
       "id": "news-134ff6f",
       "kind": "news",
@@ -2471,6 +2490,108 @@
         "quadClass": 3,
         "goldstein": -2,
         "tone": -3.93,
+        "mentions": 3,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339391781",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T12:30:00.000Z",
+      "description": "Fight — Palestinian → Israel near Al-Khamis, Al Ma?wit, Yemen. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.2167,
+      "lng": 43.4833,
+      "action": "Fight (GDELT 190)",
+      "actor": "Palestinian",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Al-Khamis, Al Ma?wit, Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.durangoherald.com/articles/associated-press/protests-in-beirut-intensify-and-israeli-strikes-kill-3-in-gaza-and-other-mideast-news/",
+      "gdelt": {
+        "globalEventId": "1339391781",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -5.56,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339393645",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T12:45:00.000Z",
+      "description": "Threat — Israel → United States near Yemen. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Threat (GDELT 1384)",
+      "actor": "Israel",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://english.aawsat.com/opinion/5355931-year-strait-dire-straits%E2%80%A6-and-narrow-horizons",
+      "gdelt": {
+        "globalEventId": "1339393645",
+        "eventCode": "1384",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -7,
+        "tone": -4.38,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339393837",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T12:45:00.000Z",
+      "description": "Fight — Media → Yemen near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (3 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Fight (GDELT 190)",
+      "actor": "Media",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.surinametimes.com/artikel/us-approves-possible-defense-package-sale-to-saudi-arabia",
+      "gdelt": {
+        "globalEventId": "1339393837",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -2.66,
         "mentions": 3,
         "sources": 1
       }
@@ -13066,174 +13187,6 @@
       "locationStr": "The Defense Post",
       "source": "The Defense Post",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZEtpVkZxZVA0M1pPeWdOZXJ2M1JBdVFhQVhod0VrekxxcnhETGdoVnV0eEVkS1cyS0NrSjZMaHZRVVZJQ3V1QTBVa3FTOUVqdDVKc3p3MWllWHkyVjJMNXBUcUtyT2xrU3A5VmpraVBNUzZoeHp1NDF0TlZPY2Y4d1JuTjJWWlpudUhveERaaUdpelZaU0JPczNPSHpJMmFuSlE?oc=5"
-    },
-    {
-      "id": "news-1de425v",
-      "kind": "news",
-      "date": "2026-12-20",
-      "isoDate": "2026-12-20T13:26:34.000Z",
-      "description": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says - CNBC (CNBC, 2026-12-20. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "CNBC",
-      "axis": "Other",
-      "tags": [
-        "CNBC",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "CNBC",
-      "source": "CNBC",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rMlRUNENkZ01YaXFCenUyWDMyeUp1d29Bdk80dkFuMGdtZVNBWlVRZTRZZUt5S0ExMFE1VGk2TXZGajhXVndkd2NuLVhmckZSRVRhQXlfYlVJdnJKY2N4ZFlUSE5aV3VaVzdIcU1RVkttQWNneHNIUNIBfkFVX3lxTE1HZGdtRzYwOW5CZVQxclpSbGM5aG9QNXNxQXNiOWZSNXp3cmRMVDY3WDFuc0o1Tkt4VVR6Z2hnZ3ZwaVdTT3k2WGNLUlhEc295b05ua0NMWmlNYTJsNjN4eHlJcDI1TjE3MUE0cHgwQ0RzRXJEM3R4blNfWFhMUQ?oc=5"
-    },
-    {
-      "id": "news-1vp3puz",
-      "kind": "news",
-      "date": "2026-12-20",
-      "isoDate": "2026-12-20T13:26:34.000Z",
-      "description": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says - CNBC (CNBC, 2026-12-20. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "CNBC",
-      "axis": "Other",
-      "tags": [
-        "CNBC",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "CNBC",
-      "source": "CNBC",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rMlRUNENkZ01YaXFCenUyWDMyeUp1d29Bdk80dkFuMGdtZVNBWlVRZTRZZUt5S0ExMFE1VGk2TXZGajhXVndkd2NuLVhmckZSRVRhQXlfYlVJdnJKY2N4ZFlUSE5aV3VaVzdIcU1RVkttQWNneHNIUA?oc=5"
-    },
-    {
-      "id": "news-kimux3",
-      "kind": "news",
-      "date": "2026-12-20",
-      "isoDate": "2026-12-20T13:06:35.000Z",
-      "description": "Saudi coalition reports Houthi attack on Jeddah liquefied petroleum gas firm; Yemen group says 4 killed in Saudi strikes - The Times of Israel (The Times of Israel, 2026-12-20. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Times of Israel",
-      "axis": "Other",
-      "tags": [
-        "The Times of Israel",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Times of Israel",
-      "source": "The Times of Israel",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPbnhBQVVCc25FM1YtVW9XejJEVWJncVpEdzdDdVJKaGdHd0RHMDBtaFUzX1dhbHNqNDNtdnVZUkF4LVR4Q2NqSElMU184S1RvRWhjaDJLZVdCNTdPV01zLXIxemE5dnZTNUNRTUNGeF9KVnd1UG5RazkwcUtYUmdsc01kQzREd2dNdjdJcGhidnQ1dkxvbzdIcW5vdkRMN295QTV5bGdzNEx5czBiOHJDYTlfUnp5VzRKU0xNeTA5cmhLNlZvdFdqdWtVNEpNT2QwLVpyWEt0QXlnZ1gtQlVPR3RLMk1NcE54NU5Fbi1STVNFbkJFYkxWaA?oc=5"
-    },
-    {
-      "id": "news-ijnzri",
-      "kind": "news",
-      "date": "2026-12-20",
-      "isoDate": "2026-12-20T12:54:31.000Z",
-      "description": "Red Sea shipping faces renewed uncertainty after Yemen port operation - Goa Chronicle (Goa Chronicle, 2026-12-20. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Goa Chronicle",
-      "axis": "Other",
-      "tags": [
-        "Goa Chronicle",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Red Sea",
-      "source": "Goa Chronicle",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOFBwRWw1M2lzRHpybkFMYU1PekNhcmppeEN0NHVGWFhEMlZSTXYtSFpVaDNkUXFtSHNReC1tQVFQSHJRYldHMDR4MUNGd1UzOFJobGg5VHIydUNBVk8yZkhsSWhlZmRSRGFjd0ZvZzNoMjFZSWNTcjVzajIzamRNS1A3UlhTSm1iaUVpMWU2d2FqbFJ0czk3dlZIOA?oc=5",
-      "lat": 15.5,
-      "lng": 41.5,
-      "coordsNote": "Headline gazetteer match: \"Red Sea\" (region); verify via source article."
-    },
-    {
-      "id": "news-12jseu6",
-      "kind": "news",
-      "date": "2026-12-20",
-      "isoDate": "2026-12-20T12:52:14.000Z",
-      "description": "4 explosions heard in Yemens Sanaa amid renewed airstrikes and cross-border exchanges between Saudi-led coalition and Houthi forces - The Tribune (The Tribune, 2026-12-20. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Tribune",
-      "axis": "Other",
-      "tags": [
-        "The Tribune",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Tribune",
-      "source": "The Tribune",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOdk1tVHZiSkc1c1poWXVlV0IwQlFfZXpfQjZvMVltOVN6WWFHc1VUNHJjSXZjZ2E3bk13U0h6QlZzQnZUTkFyelI0YXRHSnRYMm81dnlPdnp3Zi1TNTFoX2k4ZmFvbzdqTGZuWDJDeURTSWtxZGlKX21wdXBjUmo5OUlIaE0wSnpfMFVFRTF1eHd3VHY5TDZOU2ZYbm5nWnRySEJBWjdVLVpWTE5pUzlmREIxNkNCSHp2NFREb0NDVlpkUnJwc0NsbjNJdlVKam11Vk9rMVUtcXp0SnZhRVpxOFgtNU4tMzFxbTR3Q19GUmJEV29UT3U0TDYwR0hYSF9tUTJjcE13N3VfQnJBbnVvTDItNkVhTU5qbnZsYUdnZ0lyZ9IBogJBVV95cUxOdk1tVHZiSkc1c1poWXVlV0IwQlFfZXpfQjZvMVltOVN6WWFHc1VUNHJjSXZjZ2E3bk13U0h6QlZzQnZUTkFyelI0YXRHSnRYMm81dnlPdnp3Zi1TNTFoX2k4ZmFvbzdqTGZuWDJDeURTSWtxZGlKX21wdXBjUmo5OUlIaE0wSnpfMFVFRTF1eHd3VHY5TDZOU2ZYbm5nWnRySEJBWjdVLVpWTE5pUzlmREIxNkNCSHp2NFREb0NDVlpkUnJwc0NsbjNJdlVKam11Vk9rMVUtcXp0SnZhRVpxOFgtNU4tMzFxbTR3Q19GUmJEV29UT3U0TDYwR0hYSF9tUTJjcE13N3VfQnJBbnVvTDItNkVhTU5qbnZsYUdnZ0lyZw?oc=5"
-    },
-    {
-      "id": "news-gt86mj",
-      "kind": "news",
-      "date": "2026-12-20",
-      "isoDate": "2026-12-20T12:51:42.000Z",
-      "description": "Houthis threaten Saudi Red Sea ports after coalition action off Yemen - Goa Chronicle (Goa Chronicle, 2026-12-20. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Goa Chronicle",
-      "axis": "Other",
-      "tags": [
-        "Goa Chronicle",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Red Sea",
-      "source": "Goa Chronicle",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWm1WZmFKd1haZk9JNFdzOFIwREtNa2VnYm02Q2ZNdHRhb2c3Q2JZdWFaNXFJWFhMSDExRV9mVnBlVktQdzBPU2tkLWd3T2s3VE5HamhJTlE2UzdRZTdHR3dOdkRVNFhWb05RdWdsSGFyZWxkVWlEcG5WZ2RyMjdINGVWUFFCMlpEWFJwYU10aWdSNlNwcVFXR25WOA?oc=5",
-      "lat": 15.5,
-      "lng": 41.5,
-      "coordsNote": "Headline gazetteer match: \"Red Sea\" (region); verify via source article."
-    },
-    {
-      "id": "news-1j34zma",
-      "kind": "news",
-      "date": "2026-12-20",
-      "isoDate": "2026-12-20T12:49:00.000Z",
-      "description": "4 explosions heard in Yemen's Sanaa amid renewed airstrikes and cross-border exchanges between Saudi-led coalition and Houthi forces - ANI News (ANI News, 2026-12-20. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "ANI News",
-      "axis": "Other",
-      "tags": [
-        "ANI News",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Yemen's Sanaa",
-      "source": "ANI News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNY3Vfc1Vha2tVYWhZcEU4c0lJbkMwbjl2ZnpnUXh6VndpS213U0k4V2YzNDUxdzZicDZJUlhsTktkU0FKM0lBSGxvRkNsSW1Ca3FaUFJYcDN1NUNmZDBRcERjendmQmVoOEZmdU81R21rMUFtaXR3RHJzd3RoOGNlQnBmRURyXzVqNlh5VWhILXJ1dXh1YXJxMmtnSkJNdXJfcENxN1NlNDRCWUZ3TWZiWDJmQ1Y2LVB3eDVTSU5xbnlDTVBiWmZrRlA5U21WZzBFZUI0bGYzX0MtSkRnYVNwYW9ubHEwdy1xUDRWa0htSmpURlNHaU5DUElvdHhuaW15U1RyWERTaS1ic3VKSWZlZVBSOUxpcGhBZjlJ?oc=5",
-      "lat": 15.35386,
-      "lng": 44.20588,
-      "coordsNote": "OSM geocode: matched \"Yemen's Sanaa\" → Sana'a, At Tahrir District, Amanat Al Asimah; © OpenStreetMap contributors."
-    },
-    {
-      "id": "news-6x1kb5",
-      "kind": "news",
-      "date": "2026-12-20",
-      "isoDate": "2026-12-20T12:49:00.000Z",
-      "description": "4 explosions heard in Yemen's Sanaa amid renewed airstrikes and cross-border exchanges between Saudi-led coalition and Houthi forces - ANI News (ANI News, 2026-12-20. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "ANI News",
-      "axis": "Other",
-      "tags": [
-        "ANI News",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Yemen's Sanaa",
-      "source": "ANI News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQUHlrd2RHWEEzcTMtQ3VvMGNVVU5NTWdLblFQNDdGVnJKeko3ZUdJOW5PQ1BTYXFicHA3QmNsc3pqUWFlb0dVcVZzN2tVbHFEOWRtYnRsVDR6V3pBX2RtNWNKbHh1bFB4Z1ZtUDZnM1BBRVNOUmI2ajgzNXhIaU9PdjhxRkdWOFpEREZ1X0pCWHl3T3BIbEduZXRFTDcyLXpEZkFLc2RHQUlxQ3Y2TFdXZGQ1N1hFWktScUQ5SmQ0aEpzREZud0M2RUN0MmxMU1JBTFhHWWZleTJ1VUREUERHdGVXXzBWRmJyQ2lRSmJVb0ltWjJWOXR6bG9wc2tQdHNYMmh3ZHdSZ0ZYek9rMElvWHp6VG81Q0tibGV5aA?oc=5",
-      "lat": 15.35386,
-      "lng": 44.20588,
-      "coordsNote": "OSM geocode: matched \"Yemen's Sanaa\" → Sana'a, At Tahrir District, Amanat Al Asimah; © OpenStreetMap contributors."
     }
   ]
 }
