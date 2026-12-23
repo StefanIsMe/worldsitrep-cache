@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "houthis",
-  "collectedAt": "2026-12-23T02:56:08.958Z",
+  "collectedAt": "2026-12-23T04:26:00.875Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 6
+      "count": 2
     },
     {
       "id": "gcaptain",
@@ -40,9 +40,9 @@
     {
       "id": "splash247",
       "url": "https://splash247.com/feed/",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS splash247 request failed with HTTP 415"
+      "status": "ok",
+      "count": 4,
+      "filtered": 6
     },
     {
       "id": "loadstar",
@@ -80,8 +80,31 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 414,
+  "count": 417,
   "events": [
+    {
+      "id": "news-fywdot",
+      "kind": "news",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T03:40:13.000Z",
+      "description": "Saudi Port threat puts Red Sea Shipping Costs in Focus - India Shipping News (India Shipping News, 2026-12-23. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "India Shipping News",
+      "axis": "Other",
+      "tags": [
+        "India Shipping News",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Red Sea",
+      "source": "India Shipping News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWVVFSndGd20wSmdDSm5zRFVtZ1VrV3JUdGRaU3Flc1FpTVdhMkRkVG1tMzR2U3Vtenpld1RGTlJXOGQyaWxnb1ZaOGdhM3lHZHlJRzQ3VU4tWUFpMXNaTEUxS2hGTDZOUFpVSF9yVURrZmRMT2ZmaTZqaVpUQ3Vpbko1N2dWdlEzR2Y4SDBDeEFpbDVPMXR1V0NvMWQtQ045OVBIa3MxTERxcGtF?oc=5",
+      "lat": 15.5,
+      "lng": 41.5,
+      "coordsNote": "Headline gazetteer match: \"Red Sea\" (region); verify via source article."
+    },
     {
       "id": "news-x3hg88",
       "kind": "news",
@@ -854,6 +877,74 @@
       }
     },
     {
+      "id": "gdelt-1339335055",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T03:45:00.000Z",
+      "description": "Fight — Saudi Arabia → Unspecified near Uthmaniyah, Al ?udaydah, Yemen. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 14.4566,
+      "lng": 43.2974,
+      "action": "Fight (GDELT 190)",
+      "actor": "Saudi Arabia",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Uthmaniyah, Al ?udaydah, Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.aol.co.uk/articles/yemen-houthis-saudi-strike-kills-030523000.html",
+      "gdelt": {
+        "globalEventId": "1339335055",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -7.46,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339335218",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T03:45:00.000Z",
+      "description": "Disapproval — Yemen → Saudi Arabia near Uthmaniyah, Al ?udaydah, Yemen. Machine-coded by GDELT 2.1 (3 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 14.4566,
+      "lng": 43.2974,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Uthmaniyah, Al ?udaydah, Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.aol.co.uk/articles/yemen-houthis-saudi-strike-kills-030523000.html",
+      "gdelt": {
+        "globalEventId": "1339335218",
+        "eventCode": "112",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -7.46,
+        "mentions": 3,
+        "sources": 1
+      }
+    },
+    {
       "id": "news-t8xibm",
       "kind": "news",
       "date": "2026-12-22",
@@ -1046,6 +1137,25 @@
       "locationStr": "BBC",
       "source": "BBC",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10aDBmdFNvaWI4QkR1NHRCeTVBZ2wyNnExN0gyOGlBdWR1V001NVJUNmM1R2FTSDNiTC1kM3VvbjFkWFAzM2RXQ3ptQzB3VTVMMG9EX0F4NEw3UUk?oc=5"
+    },
+    {
+      "id": "news-112ocqa",
+      "kind": "news",
+      "date": "2026-12-22",
+      "isoDate": "2026-12-22T17:04:59.000Z",
+      "description": "Yemen’s Houthis say they carried out multiple attacks across Saudi Arabia - TimesLIVE (TimesLIVE, 2026-12-22. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "TimesLIVE",
+      "axis": "Other",
+      "tags": [
+        "TimesLIVE",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "TimesLIVE",
+      "source": "TimesLIVE",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUFk2aDRwTmdlc3d0NFpjOUwxemswbFF3dWhvaktwVVhNV09Ndy1SLUNKYzVCZEdZYXVGY0ZVSlNXT0VGdzctQ1UzS0pQUlN2Zzd0bkNUazZRSEpjMTh3UDFvTjhvWGVlN1UzMjVOZ3M4ZzJQZHh5bGdrYTBpcm5OOVRvT3pjWGUtTzdhNkpfZnNFUzMwVDdMV3N4c0VSdEd0d19WSmJCOUFtNWRYSnFldXJyUXlkM1hYNHJtYzlOejI?oc=5"
     },
     {
       "id": "news-1gpo7a5",
@@ -6448,7 +6558,7 @@
       "kind": "news",
       "date": "2026-12-21",
       "isoDate": "2026-12-21T21:15:34.000Z",
-      "description": "Middle East latest: One killed and two injured in projectile attack on Saudi Arabia's Jazan port - The National (The National, 2026-12-21. Headline + link only.)",
+      "description": "Middle East latest: Kuwait responding to hostile missile and drone threats - The National (The National, 2026-12-21. Headline + link only.)",
       "type": "other",
       "action": "News report",
       "actor": "The National",
@@ -12242,29 +12352,6 @@
       "locationStr": "Red Sea",
       "source": "Xinhua",
       "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ndDVOTk91LWV6X0pQdlNsMGs4LUJKM1MtZFpYOHRMUEg3eHREdlB4QWEtbXJPdlpLSWE1cXNYT1A3bHlGeXRlOEx5QkI1SGJMUEk4QUpWV0pjMWw4cXl4YWk1a29jRnoxdFoyd0ZwckhHVTVJYWFqV1FFN1E?oc=5",
-      "lat": 15.5,
-      "lng": 41.5,
-      "coordsNote": "Headline gazetteer match: \"Red Sea\" (region); verify via source article."
-    },
-    {
-      "id": "news-1x22rco",
-      "kind": "news",
-      "date": "2026-12-20",
-      "isoDate": "2026-12-20T04:24:12.000Z",
-      "description": "Houthis Threaten Saudi Red Sea Ports as Yemen Fighting Escalates - https://www.businesstimes-bd.com/ (https://www.businesstimes-bd.com/, 2026-12-20. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "https://www.businesstimes-bd.com/",
-      "axis": "Other",
-      "tags": [
-        "https://www.businesstimes-bd.com/",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Red Sea",
-      "source": "https://www.businesstimes-bd.com/",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTFBrazVrQWJrcGw3ZThnYUdyeDRXV192aDQyLVM2cGFSbEVlM1MtT0J0aEVURFpWMnBmcXpxNGZoT0tIa2VaeG9BUUdPSkZxOVZuTm4wWGtVb1NodVYzQWJQS1V6dzk2MW5MVF9CZS1LT293QQ?oc=5",
       "lat": 15.5,
       "lng": 41.5,
       "coordsNote": "Headline gazetteer match: \"Red Sea\" (region); verify via source article."

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "myanmar",
-  "collectedAt": "2026-12-23T02:56:08.958Z",
+  "collectedAt": "2026-12-23T04:26:00.875Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -19,9 +19,9 @@
     {
       "id": "myanmar-now",
       "url": "https://myanmar-now.org/en/feed/",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS myanmar-now request failed with HTTP 403"
+      "status": "ok",
+      "count": 10,
+      "filtered": 0
     },
     {
       "id": "dvb",
@@ -66,7 +66,7 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 143,
+  "count": 142,
   "events": [
     {
       "id": "news-3qobih",
@@ -1681,6 +1681,25 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVWRGa3BDbWlPb3NYWFBMaW9CYVVTVVRHRnBZYzBzM3ZCNWxzVjZCSGJFYUxxeTh2M3ZnS1JfQTFNSTE5OXZSQjBlV1ZDRWJLNU0tT21CdDNPSmk4YXR5ZU1VMDRCYnhIa2JGZEtWRFQwaTBzWVdzeDZINVRzdVRaSnAzZmttQ3ZScDdF?oc=5"
     },
     {
+      "id": "news-1tf8ii",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T16:42:39.000Z",
+      "description": "Thailand rescues 240 migrants from island camps, probes human trafficking ring - Reuters (Reuters, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Reuters",
+      "axis": "Other",
+      "tags": [
+        "Reuters",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Reuters",
+      "source": "Reuters",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNUhpVkdScGI3UW9KYm1jTm03aGMzS2lkQkllNk01dnVaU0lpLUk2MHp1Q1FDd1AtVVlQdndpTHVtRC1Jd3V6XzBoVENoYjVtZlVNWkY5cmF2eWR2M1pxQUxfM200UVpFZ0Y5eUd3eVdNNUp3R29LbFI0aXEwRnhfTnVvNzNtM0ZlMFRMTGFMa1Z5Rnp2azVRaVU5eWhteHhmdEJPVkRRNW9hWnBzblB3OC1GeEM1MEdGdnFvbklrem1KUm51VWc?oc=5"
+    },
+    {
       "id": "news-1m4guvs",
       "kind": "news",
       "date": "2026-12-21",
@@ -1877,25 +1896,6 @@
       "locationStr": "Dealroom",
       "source": "Dealroom",
       "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPLXBXMWdSNjZ2cW1kaTgzVGpFTEpCT0s5UEtvdkp6UEZEMHNxNWZkUmN4RzZFa0lvbXVFVm9kYTd3WmFFTk1SazA3NG1fT3pzYUtneV91aVlpS1NmcnVNTEVUV1hGTkZPakxqaG5ieFVfS1BwQ3JJZy1iMlhDVm5sOFp0WnFJajFHNzd5dE0yUS1zU1JnWkxVMGdn?oc=5"
-    },
-    {
-      "id": "news-1tf8ii",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T12:22:32.000Z",
-      "description": "Thailand rescues 240 migrants from island camps, probes human trafficking ring - Reuters (Reuters, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Reuters",
-      "axis": "Other",
-      "tags": [
-        "Reuters",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Reuters",
-      "source": "Reuters",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNUhpVkdScGI3UW9KYm1jTm03aGMzS2lkQkllNk01dnVaU0lpLUk2MHp1Q1FDd1AtVVlQdndpTHVtRC1Jd3V6XzBoVENoYjVtZlVNWkY5cmF2eWR2M1pxQUxfM200UVpFZ0Y5eUd3eVdNNUp3R29LbFI0aXEwRnhfTnVvNzNtM0ZlMFRMTGFMa1Z5Rnp2azVRaVU5eWhteHhmdEJPVkRRNW9hWnBzblB3OC1GeEM1MEdGdnFvbklrem1KUm51VWc?oc=5"
     },
     {
       "id": "news-1cj7y7i",
@@ -3210,25 +3210,6 @@
       "locationStr": "Gulf News",
       "source": "Gulf News",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSUc0QXpRYWRJUFp4VTN6NEVEVE05N2FJeU9nZmV1eDNvSDJiSXd3eEdkeUs3VGczWVozZkpiSzFfUVdlV3ZscjM0bTI4QTJZdFgxVHFsMFpUbmh1Y2xTRzQ4NGl6VnFNOWxtSEd4RXhybTByQ0JNMHRQNThZTWlMczhZSkRVZzVLNmRxekdxV0NLbGxZLUlXemF6MEdGSzRudm54S2gyajNNTHZxM3QzTzl1b9IBxgFBVV95cUxONlVucDZIV2FuS05kM2ZVckljcVlNQ2psSnRkYVk3NGV2UmFuZ0RobU56NW1FV1BNVFBWTzB4c0o0Q1M1LXhOY2pYbTJWTnpzMnl3VGVvdzJ2cDlXVTZKdDM3VElNOThHM2pKS25ldmYwRlJHWFZCY3ZjbWVVa1M1Sk02V1hVS29tNWpQRFpkRUNzVUM5ZTFWSHh0ZVJuUmUxbEtMWkRyVEdWZnJxa2s5R1htMDVBX1l2cnpjd056dTlFR28wamc?oc=5"
-    },
-    {
-      "id": "news-1e4h35v",
-      "kind": "news",
-      "date": "2026-12-20",
-      "isoDate": "2026-12-20T03:49:00.000Z",
-      "description": "Myanmar-China Investment and Trade Fair records total sales of K12.7bil on second day - The Star (The Star, 2026-12-20. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Star",
-      "axis": "Other",
-      "tags": [
-        "The Star",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Star",
-      "source": "The Star",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNN3VwaXFLMkhMT09vWjJ5OXNCaVpiVEwxNGZDM2FuVGNUV2o2cHBZdE5Wd0s3bFFDdDY1VmlNVXY5NV94TEdBdzBwRDZQWS1CNm01MnIxTG1JVW4yRWFBR0NOeXFNMzlxNWg5bE9zMlAzZDJOWERUSmIzUWVLVW9RNUZ3ZTk4NmdIamJ1ZGp0bkcyM2Y4M0VvUGNTN2k1b1ByQW8yd3l2UDRlUmY0V20zY0lTZU51bktfS000SmJTZmtfRUhsek1UT09HLWZkVGgtWERMeXF2OEo3UEpKZmRxWQ?oc=5"
     }
   ]
 }

@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "taiwan",
-  "collectedAt": "2026-12-23T02:56:08.958Z",
+  "collectedAt": "2026-12-23T04:26:00.875Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 0
+      "count": 6
     },
     {
       "id": "taipei-times",
@@ -26,9 +26,9 @@
     {
       "id": "gnews-defense",
       "url": "https://news.google.com/rss/search?q=Taiwan%20PLA%20military%20drills&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-defense request failed with HTTP 429"
     },
     {
       "id": "scmp-china",
@@ -48,15 +48,15 @@
       "id": "st-asia",
       "url": "https://www.straitstimes.com/news/asia/rss.xml",
       "status": "ok",
-      "count": 14,
-      "filtered": 36
+      "count": 15,
+      "filtered": 35
     },
     {
       "id": "gnews-arms",
       "url": "https://news.google.com/rss/search?q=Taiwan%20US%20arms%20sale&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-arms request failed with HTTP 429"
     },
     {
       "id": "gnews-kinmen",
@@ -80,8 +80,84 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 220,
+  "count": 228,
   "events": [
+    {
+      "id": "news-1n1d850",
+      "kind": "news",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T04:00:12.000Z",
+      "description": "China’s modernising army makes running repairs on damaged drone with 3D printers (SCMP, 2026-12-23. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "SCMP",
+      "axis": "Other",
+      "tags": [
+        "SCMP",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "SCMP",
+      "source": "SCMP",
+      "sourceUrl": "https://www.scmp.com/news/china/military/article/3379068/chinas-modernising-army-makes-running-repairs-damaged-drone-3d-printers"
+    },
+    {
+      "id": "news-14cfrd9",
+      "kind": "news",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T03:46:00.000Z",
+      "description": "Japan faces growing fire ant threat as invasions hit record high (Straits Times, 2026-12-23. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Straits Times",
+      "axis": "Other",
+      "tags": [
+        "Straits Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Straits Times",
+      "source": "Straits Times",
+      "sourceUrl": "https://www.straitstimes.com/asia/east-asia/japan-faces-growing-fire-ant-threat-as-invasions-hit-record-high"
+    },
+    {
+      "id": "news-14ya3j1",
+      "kind": "news",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T03:20:08.000Z",
+      "description": "Peng Liyuan’s fashion soft power, cultural diplomacy: Chinese first lady’s year in spotlight (SCMP, 2026-12-23. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "SCMP",
+      "axis": "Other",
+      "tags": [
+        "SCMP",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "SCMP",
+      "source": "SCMP",
+      "sourceUrl": "https://www.scmp.com/news/china/diplomacy/article/3378212/peng-liyuans-fashion-soft-power-cultural-diplomacy-chinese-first-ladys-year-spotlight"
+    },
+    {
+      "id": "news-ntgmrp",
+      "kind": "news",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T03:05:00.000Z",
+      "description": "What to know about the mysterious new coronavirus cases in China (Straits Times, 2026-12-23. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Straits Times",
+      "axis": "Other",
+      "tags": [
+        "Straits Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Straits Times",
+      "source": "Straits Times",
+      "sourceUrl": "https://www.straitstimes.com/asia/east-asia/what-to-know-about-the-mysterious-new-coronavirus-cases-in-china"
+    },
     {
       "id": "news-li2ea6",
       "kind": "news",
@@ -242,6 +318,210 @@
         "goldstein": -6.5,
         "tone": 1.04,
         "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339332444",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T03:15:00.000Z",
+      "description": "Assault — Migrant Worker → Tainan near Xinying, Tainan Municipality, Taiwan. Machine-coded by GDELT 2.1 (20 mentions, 1 source); open the source article for details.",
+      "type": "strike",
+      "lat": 23.3069,
+      "lng": 120.311,
+      "action": "Assault (GDELT 182)",
+      "actor": "Migrant Worker",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Assault"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Xinying, Tainan Municipality, Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://focustaiwan.tw:443/society/202612230002",
+      "gdelt": {
+        "globalEventId": "1339332444",
+        "eventCode": "182",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -9.5,
+        "tone": -5.32,
+        "mentions": 20,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339332445",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T03:15:00.000Z",
+      "description": "Fight — Migrant Worker → Tainan near Chang Jung-Hsiang, Nantou Xian, Taiwan. Machine-coded by GDELT 2.1 (20 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 23.9945,
+      "lng": 120.842,
+      "action": "Fight (GDELT 190)",
+      "actor": "Migrant Worker",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Chang Jung-Hsiang, Nantou Xian, Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://focustaiwan.tw:443/society/202612230002",
+      "gdelt": {
+        "globalEventId": "1339332445",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -5.32,
+        "mentions": 20,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339335714",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T04:00:00.000Z",
+      "description": "Disapproval — Shenzhen → Taiwan near Taiwan Strait, Taiwan (general), Taiwan. Machine-coded by GDELT 2.1 (3 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 24,
+      "lng": 119,
+      "action": "Disapproval (GDELT 110)",
+      "actor": "Shenzhen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Taiwan Strait, Taiwan (general), Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://news.webindia123.com/news/Articles/World/20261223/4536464.html",
+      "gdelt": {
+        "globalEventId": "1339335714",
+        "eventCode": "110",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -2.87,
+        "mentions": 3,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339336085",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T04:00:00.000Z",
+      "description": "Fight — Military → China near Taiwan Strait, Taiwan (general), Taiwan. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 24,
+      "lng": 119,
+      "action": "Fight (GDELT 195)",
+      "actor": "Military",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Taiwan Strait, Taiwan (general), Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://news.webindia123.com/news/Articles/World/20261223/4536464.html",
+      "gdelt": {
+        "globalEventId": "1339336085",
+        "eventCode": "195",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -2.87,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339336274",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T04:00:00.000Z",
+      "description": "Fight — Taiwan → United States near Taiwan Strait, Taiwan (general), Taiwan. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 24,
+      "lng": 119,
+      "action": "Fight (GDELT 190)",
+      "actor": "Taiwan",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Taiwan Strait, Taiwan (general), Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://news.webindia123.com/news/Articles/World/20261223/4536464.html",
+      "gdelt": {
+        "globalEventId": "1339336274",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -2.87,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339336364",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T04:00:00.000Z",
+      "description": "Fight — United States → Taiwan near Taiwan Strait, Taiwan (general), Taiwan. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 24,
+      "lng": 119,
+      "action": "Fight (GDELT 190)",
+      "actor": "United States",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Taiwan Strait, Taiwan (general), Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://news.webindia123.com/news/Articles/World/20261223/4536464.html",
+      "gdelt": {
+        "globalEventId": "1339336364",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -2.87,
+        "mentions": 10,
         "sources": 1
       }
     },
@@ -5871,44 +6151,6 @@
       "locationStr": "SCMP",
       "source": "SCMP",
       "sourceUrl": "https://www.scmp.com/news/china/politics/article/3378441/china-widens-science-corruption-net-civilian-researchers-so-who-next"
-    },
-    {
-      "id": "news-1ci7vh5",
-      "kind": "news",
-      "date": "2026-12-20",
-      "isoDate": "2026-12-20T04:00:14.000Z",
-      "description": "Relics of 10,000-year-old marine civilisation unearthed in eastern China (SCMP, 2026-12-20. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "SCMP",
-      "axis": "Other",
-      "tags": [
-        "SCMP",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "SCMP",
-      "source": "SCMP",
-      "sourceUrl": "https://www.scmp.com/news/china/science/article/3378672/relics-10000-year-old-marine-civilisation-unearthed-eastern-china"
-    },
-    {
-      "id": "news-1yk67r0",
-      "kind": "news",
-      "date": "2026-12-20",
-      "isoDate": "2026-12-20T03:08:49.000Z",
-      "description": "China says US arms sales to Taiwan harm peace, stability - Yeni Safak English (Yeni Safak English, 2026-12-20. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yeni Safak English",
-      "axis": "Other",
-      "tags": [
-        "Yeni Safak English",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Yeni Safak English",
-      "source": "Yeni Safak English",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM1Zzc1JtUlJNT1ZLQ0tQaVFURHFTZC1ITmVvWmtWTmZMWGM5ZmpQaVFma2tBVXZDVWJ1SDNSWW9zOUVCYTRtbFJUb2VnLTE1M3JBTlltUV92V3I2S2FWUmNVS3d3bTBUV0tfOUNhQWYxeUh2ZWwxMWpfYmthQUR1bDR1ZHhDRzdUY1BPeXBiNEVodHU2bjZIX1R3?oc=5"
     }
   ]
 }
