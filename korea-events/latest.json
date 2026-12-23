@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "korea",
-  "collectedAt": "2026-12-23T14:27:10.735Z",
+  "collectedAt": "2026-12-23T15:57:18.959Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 14
+      "count": 10
     },
     {
       "id": "yna-nk",
@@ -27,15 +27,15 @@
       "id": "korea-times",
       "url": "https://feed.koreatimes.co.kr/k/allnews.xml",
       "status": "ok",
-      "count": 24,
-      "filtered": 26
+      "count": 0,
+      "filtered": 2
     },
     {
       "id": "gnews-korea",
       "url": "https://news.google.com/rss/search?q=North%20Korea%20missile%20Kim&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-korea request failed with HTTP 429"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "nknews",
@@ -94,7 +94,7 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 742,
+  "count": 753,
   "events": [
     {
       "id": "news-10ie104",
@@ -601,6 +601,25 @@
       "locationStr": "Korea Times",
       "source": "Korea Times",
       "sourceUrl": "https://www.koreatimes.co.kr/southkorea/education/20261223/kwangwoon-university-bbq-join-forces-to-bring-robofest-2027-to-korea?utm_source=rss"
+    },
+    {
+      "id": "news-y8gdaa",
+      "kind": "news",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T11:49:11.000Z",
+      "description": "North Korea’s Emerging Coast Guard: A New Gray-Zone Challenge in the Yellow Sea - RealClearDefense (RealClearDefense, 2026-12-23. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "RealClearDefense",
+      "axis": "Other",
+      "tags": [
+        "RealClearDefense",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "RealClearDefense",
+      "source": "RealClearDefense",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcHZoUUl1aTZVai05dGQzSGc3bF9pM0toT2gtZjNVRkgxcVM3Z1BxYUN6T21hbXRfQ2JZUXdXby1HSFpVX050VmhzS0RCYkw1dE1TOVZFeHR0UXAxV3VtUEdrc3FoNkU1dDQ1OVFUbWxGVFVVa0h0aEQ5VXRnc0F4OFY4dnpVS0ZEN0lyaVNwN2tfRDNPNFNRdU14S2tScndlcEhsdWhEWWlwVHc0eW1MSFA4MnBiSEdmbjFzTHY0R3FRd3NqekFQcFZmRHFudVNfM2g2Y0JVR3lwQQ?oc=5"
     },
     {
       "id": "news-h1g162",
@@ -5359,6 +5378,346 @@
         "goldstein": -2,
         "tone": -2.79,
         "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339414044",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T15:15:00.000Z",
+      "description": "Disapproval — Student → South Korea near Chung-Ang, Kyongsang-namdo, South Korea. Machine-coded by GDELT 2.1 (6 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 35.3466,
+      "lng": 128.439,
+      "action": "Disapproval (GDELT 111)",
+      "actor": "Student",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Chung-Ang, Kyongsang-namdo, South Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.timeslive.co.za/news/world/2026-12-23-in-pics-south-korean-students-march-on-parliament-for-democracy-over-judge-impeachment/",
+      "gdelt": {
+        "globalEventId": "1339414044",
+        "eventCode": "111",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -4.55,
+        "mentions": 6,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339414366",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T15:15:00.000Z",
+      "description": "Disapproval — South Korea → Parliament near Chung-Ang, Kyongsang-namdo, South Korea. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 35.3466,
+      "lng": 128.439,
+      "action": "Disapproval (GDELT 111)",
+      "actor": "South Korea",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Chung-Ang, Kyongsang-namdo, South Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.timeslive.co.za/news/world/2026-12-23-in-pics-south-korean-students-march-on-parliament-for-democracy-over-judge-impeachment/",
+      "gdelt": {
+        "globalEventId": "1339414366",
+        "eventCode": "111",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -4.55,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339414367",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T15:15:00.000Z",
+      "description": "Disapproval — South Korea → Parliament near Chung-Ang, Kyongsang-namdo, South Korea. Machine-coded by GDELT 2.1 (6 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 35.3466,
+      "lng": 128.439,
+      "action": "Disapproval (GDELT 111)",
+      "actor": "South Korea",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Chung-Ang, Kyongsang-namdo, South Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.timeslive.co.za/news/world/2026-12-23-in-pics-south-korean-students-march-on-parliament-for-democracy-over-judge-impeachment/",
+      "gdelt": {
+        "globalEventId": "1339414367",
+        "eventCode": "111",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -4.55,
+        "mentions": 6,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339414847",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T15:15:00.000Z",
+      "description": "Coercion — Vietnam → South Korea near Seoul, Soul-t'ukpyolsi, South Korea. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 37.5664,
+      "lng": 127,
+      "action": "Coercion (GDELT 173)",
+      "actor": "Vietnam",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Seoul, Soul-t'ukpyolsi, South Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://news.tuoitre.vn/police-in-northern-vietnamese-city-arrest-hand-over-record-29-foreign-fugitives-in-2026-103261223194647501.htm",
+      "gdelt": {
+        "globalEventId": "1339414847",
+        "eventCode": "173",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -9.67,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339414848",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T15:15:00.000Z",
+      "description": "Coercion — Vietnam → South Korea near Seoul, Soul-t'ukpyolsi, South Korea. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 37.5664,
+      "lng": 127,
+      "action": "Coercion (GDELT 173)",
+      "actor": "Vietnam",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Seoul, Soul-t'ukpyolsi, South Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://news.tuoitre.vn/police-in-northern-vietnamese-city-arrest-hand-over-record-29-foreign-fugitives-in-2026-103261223194647501.htm",
+      "gdelt": {
+        "globalEventId": "1339414848",
+        "eventCode": "173",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -9.67,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339414858",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T15:15:00.000Z",
+      "description": "Coercion — Bac Ninh → South Korea near Seoul, Soul-t'ukpyolsi, South Korea. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 37.5664,
+      "lng": 127,
+      "action": "Coercion (GDELT 173)",
+      "actor": "Bac Ninh",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Seoul, Soul-t'ukpyolsi, South Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://news.tuoitre.vn/police-in-northern-vietnamese-city-arrest-hand-over-record-29-foreign-fugitives-in-2026-103261223194647501.htm",
+      "gdelt": {
+        "globalEventId": "1339414858",
+        "eventCode": "173",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -9.67,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339416389",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T15:30:00.000Z",
+      "description": "Protest — South Korea → Chief Justice near Seoul, Soul-t'ukpyolsi, South Korea. Machine-coded by GDELT 2.1 (6 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 37.5664,
+      "lng": 127,
+      "action": "Protest (GDELT 141)",
+      "actor": "South Korea",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Protest"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Seoul, Soul-t'ukpyolsi, South Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.wgauradio.com/news/world/thousands-south/723MT5BCT45RXPHDGHWQMDJ4GU/",
+      "gdelt": {
+        "globalEventId": "1339416389",
+        "eventCode": "141",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -6.5,
+        "tone": -5.81,
+        "mentions": 6,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339418191",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T15:45:00.000Z",
+      "description": "Threat — Governor → Unspecified near Seoul, Soul-t'ukpyolsi, South Korea. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 37.5664,
+      "lng": 127,
+      "action": "Threat (GDELT 130)",
+      "actor": "Governor",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Seoul, Soul-t'ukpyolsi, South Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://openthemagazine.com/world/explained-south-korea-is-moving-174-public-institutions-out-of-seoul-can-a-country-decentralise-prosperity",
+      "gdelt": {
+        "globalEventId": "1339418191",
+        "eventCode": "130",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": 1.91,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339418269",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T15:45:00.000Z",
+      "description": "Rejection — Central Bank → Unspecified near Seoul, Soul-t'ukpyolsi, South Korea. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 37.5664,
+      "lng": 127,
+      "action": "Rejection (GDELT 120)",
+      "actor": "Central Bank",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Rejection"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Seoul, Soul-t'ukpyolsi, South Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://openthemagazine.com/world/explained-south-korea-is-moving-174-public-institutions-out-of-seoul-can-a-country-decentralise-prosperity",
+      "gdelt": {
+        "globalEventId": "1339418269",
+        "eventCode": "120",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4,
+        "tone": 1.91,
+        "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339418271",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T15:45:00.000Z",
+      "description": "Rejection — Central Bank → South Korea near Seoul, Soul-t'ukpyolsi, South Korea. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 37.5664,
+      "lng": 127,
+      "action": "Rejection (GDELT 120)",
+      "actor": "Central Bank",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Rejection"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Seoul, Soul-t'ukpyolsi, South Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://openthemagazine.com/world/explained-south-korea-is-moving-174-public-institutions-out-of-seoul-can-a-country-decentralise-prosperity",
+      "gdelt": {
+        "globalEventId": "1339418271",
+        "eventCode": "120",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4,
+        "tone": 1.91,
+        "mentions": 2,
         "sources": 1
       }
     },

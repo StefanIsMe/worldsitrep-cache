@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "houthis",
-  "collectedAt": "2026-12-23T14:27:10.735Z",
+  "collectedAt": "2026-12-23T15:57:18.959Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 3
+      "count": 2
     },
     {
       "id": "gcaptain",
@@ -21,7 +21,7 @@
       "url": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
       "status": "ok",
       "count": 6,
-      "filtered": 27
+      "filtered": 24
     },
     {
       "id": "gnews-houthis",
@@ -54,9 +54,9 @@
     {
       "id": "france24-me",
       "url": "https://www.france24.com/en/middle-east/rss",
-      "status": "failed",
+      "status": "ok",
       "count": 0,
-      "error": "RSS france24-me request failed with HTTP 403"
+      "filtered": 30
     },
     {
       "id": "gnews-hodeidah",
@@ -80,8 +80,27 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 433,
+  "count": 432,
   "events": [
+    {
+      "id": "news-hb430h",
+      "kind": "news",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T15:48:29.000Z",
+      "description": "New attacks reported on oil tankers off Iraqi hub - Yahoo (Yahoo, 2026-12-23. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Yahoo",
+      "axis": "Other",
+      "tags": [
+        "Yahoo",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Yahoo",
+      "source": "Yahoo",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTWZLVjBfeTJOYW1KdF9KSkdWUHJTMTAtMWtsNVZqSHp1RjdOLUZ2MHU2Y3JSR2tRZkNmeDhLZEpUWjctbGZXTGdMcFQ5MUc3dHZYR1duVjdHdFJ2SVo1RGRNVlFCMGJ0MGZkVkxYOXRUUU1CdEJ4bjkwNjZhSE9lcFF3ckhhWHltblN3WVZkTUUtUDQ?oc=5"
+    },
     {
       "id": "news-22wz1h",
       "kind": "news",
@@ -2694,6 +2713,74 @@
         "quadClass": 3,
         "goldstein": -2,
         "tone": -7.29,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339412295",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T15:00:00.000Z",
+      "description": "Threat — The Un → Yemen near Yemen. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Threat (GDELT 130)",
+      "actor": "The Un",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.rttnews.com/story.aspx?Id=3725249",
+      "gdelt": {
+        "globalEventId": "1339412295",
+        "eventCode": "130",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -0.43,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339416525",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T15:30:00.000Z",
+      "description": "Fight — Saudi Arabia → Unspecified near Yemen. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Fight (GDELT 190)",
+      "actor": "Saudi Arabia",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://tert.am/en/news/2026/12/23/Saudi%20Arabia/4295074",
+      "gdelt": {
+        "globalEventId": "1339416525",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -3.69,
         "mentions": 2,
         "sources": 1
       }
@@ -13236,82 +13323,6 @@
       "locationStr": "Reuters",
       "source": "Reuters",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFN0V21fMG9ITE55eXQ5MEZGSWgwU19ERHFMT3dlVFdQSWFEZVlPMDBPT2dsYnV4MFpGQmhacVpZMFE0X1FESXJwbG9kd1NRZlZlMlZrS0lUSHVwNnoxamNRdGIta2J0akFfMnB3WHk4anBkNkJCSGJYdkRiUDBBVW5ET0Q2bkFPVVFEVURmWTJpeERGVUhlWEQtS3RNTXdaRkwxSmlGUm1oZFJjWWh6ZU5OSTVZSXYz?oc=5"
-    },
-    {
-      "id": "news-12sg7de",
-      "kind": "news",
-      "date": "2026-12-20",
-      "isoDate": "2026-12-20T15:13:55.000Z",
-      "description": "Two Oil Tankers Struck By Drone At Iraq&#8217;s Basra Ports (gCaptain, 2026-12-20. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "gCaptain",
-      "axis": "Other",
-      "tags": [
-        "gCaptain",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "gCaptain",
-      "source": "gCaptain",
-      "sourceUrl": "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports/"
-    },
-    {
-      "id": "news-1wq8kky",
-      "kind": "news",
-      "date": "2026-12-20",
-      "isoDate": "2026-12-20T15:13:55.000Z",
-      "description": "Two Oil Tankers Struck By Drone At Iraq’s Basra Ports - gCaptain (gCaptain, 2026-12-20. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "gCaptain",
-      "axis": "Other",
-      "tags": [
-        "gCaptain",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "gCaptain",
-      "source": "gCaptain",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBaTFZEQ3BmclJKanRGdE5idkZIZUdqOExRcmVMNjhFcGVlNHN3VHBHbGJjZTcxTWF0ek5lVjVZalEzOWR5ellabkhmaFZqaWd2cHZCSWVxSmhPdVlFaUVHOGtmU25uV0pCMTR5RW9jQ1pRNGFIakdZNWVLNzBVb0E?oc=5"
-    },
-    {
-      "id": "news-2islr1",
-      "kind": "news",
-      "date": "2026-12-20",
-      "isoDate": "2026-12-20T14:34:57.000Z",
-      "description": "Houthi drone hits Khazeen Gas site in Jeddah, coalition says - Marine Link (Marine Link, 2026-12-20. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Marine Link",
-      "axis": "Other",
-      "tags": [
-        "Marine Link",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Marine Link",
-      "source": "Marine Link",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSFNMTFlEZ0cwTmxKbjV1NXozNFUyUGwyWXBaMVNva1FhOXAwRWlZMWFWN1paTjc1R1ItT1haTmR3M1ZxanZZSllodHpfNlM4VW14MVNneTkwUm1MaGtjZmMxOEY2M3BuLVFGVWFVbEhROXcySHZYeTg4Qlg4OHB4dlV0SXVyV0UwWDhDOHNXUEtqMktxUWJLVFdaV205TmVFdFBMWUZNdw?oc=5"
-    },
-    {
-      "id": "news-10x73si",
-      "kind": "news",
-      "date": "2026-12-20",
-      "isoDate": "2026-12-20T14:28:02.000Z",
-      "description": "Saudi-Led Coalition Says Houthi Drone Hit Jeddah Gas Facility - The Defense Post (The Defense Post, 2026-12-20. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Defense Post",
-      "axis": "Other",
-      "tags": [
-        "The Defense Post",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Defense Post",
-      "source": "The Defense Post",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZEtpVkZxZVA0M1pPeWdOZXJ2M1JBdVFhQVhod0VrekxxcnhETGdoVnV0eEVkS1cyS0NrSjZMaHZRVVZJQ3V1QTBVa3FTOUVqdDVKc3p3MWllWHkyVjJMNXBUcUtyT2xrU3A5VmpraVBNUzZoeHp1NDF0TlZPY2Y4d1JuTjJWWlpudUhveERaaUdpelZaU0JPczNPSHpJMmFuSlE?oc=5"
     }
   ]
 }
