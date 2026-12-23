@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "houthis",
-  "collectedAt": "2026-12-23T08:56:26.293Z",
+  "collectedAt": "2026-12-23T09:57:20.234Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 7
+      "count": 1
     },
     {
       "id": "gcaptain",
@@ -40,9 +40,9 @@
     {
       "id": "splash247",
       "url": "https://splash247.com/feed/",
-      "status": "ok",
-      "count": 2,
-      "filtered": 8
+      "status": "failed",
+      "count": 0,
+      "error": "RSS splash247 request failed with HTTP 415"
     },
     {
       "id": "loadstar",
@@ -80,7 +80,7 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 415,
+  "count": 413,
   "events": [
     {
       "id": "news-1f9lulg",
@@ -1342,6 +1342,40 @@
         "goldstein": -10,
         "tone": -6.56,
         "mentions": 12,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339368602",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T09:30:00.000Z",
+      "description": "Disapproval — Lawmaker → Unspecified near Yemen. Machine-coded by GDELT 2.1 (3 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Disapproval (GDELT 110)",
+      "actor": "Lawmaker",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.siasat.com/us-lawmakers-seek-veto-of-uaes-un-chief-bid-3606526/",
+      "gdelt": {
+        "globalEventId": "1339368602",
+        "eventCode": "110",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -1.91,
+        "mentions": 3,
         "sources": 1
       }
     },
@@ -7309,18 +7343,18 @@
       "kind": "news",
       "date": "2026-12-21",
       "isoDate": "2026-12-21T11:24:48.000Z",
-      "description": "Saudi Port Attacked as Houthis Step Up Strikes on Facilities - Bloomberg.com (Bloomberg.com, 2026-12-21. Headline + link only.)",
+      "description": "Saudi Port Attacked as Houthis Step Up Strikes on Facilities - Bloomberg (Bloomberg, 2026-12-21. Headline + link only.)",
       "type": "other",
       "action": "News report",
-      "actor": "Bloomberg.com",
+      "actor": "Bloomberg",
       "axis": "Other",
       "tags": [
-        "Bloomberg.com",
+        "Bloomberg",
         "headline"
       ],
       "coordsTier": "unplaced",
-      "locationStr": "Bloomberg.com",
-      "source": "Bloomberg.com",
+      "locationStr": "Bloomberg",
+      "source": "Bloomberg",
       "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMDJxWlljYk5vZ2JHVGhwVXVvN0h6VkcyTkYzY084YXRFaFpoTjB0NWc5OFBGSk5RbnFqejdFMUxpZ3dmTFZ4MXBDTXR1M1NfXzEyZEpSN2N1Q190T2w3ODRDWTVpbXZQbnBfQ1Q4UVIxQXRrcDJwNjEyT3NlVkZCcmZQUW05MTRUQmVVRUlvVWxTY082Y1c4Yko2ZDBQUEZGVXhJMk5CZmdTdHNuc004YUN3dlozdw?oc=5"
     },
     {
@@ -12386,63 +12420,6 @@
       "locationStr": "Daily Sabah",
       "source": "Daily Sabah",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUUVaRjNJVG1Mb3BRY0xyeElCUWM1Ri1WQTJqNloxeG5TNHVqMzZfci1Xd28yX2FfTGdlNG1wdGlOV05YUTR1ZjdtUlZhaHhQa2hoWWFXMklwaVBRVU0xRW1CZnhITWI2Wm1CSU50U1kwcGF2QlkzNDRjU3BpTnp2VlBoampBcXhwaTJ4RXcwdlFubFJWSjZxS1FwRTNsblo5aTV6NDZtcmdXRWvSAbABQVVfeXFMTVUxVTdPbm5haWFMWnpOb1UyRmpvUDdsbEhHS1V3Y1phazdOZzZmUlNxLW50VWtWdXZCeVRqd1NWNkFiSTE1SjBIMXdjTFBPRmZWcGFjVm9lNC1FcnU2R3dRSllIUmFnTlFsNHJTWVI2UWJIcDBPQmY0YllIN3ZISXdGdzJNSDVFSkhzVEstVDQ2N00zUlVxVG12MXZFc1FRUFZ0RDJ1Yk5teVlJXzlyRHY?oc=5"
-    },
-    {
-      "id": "news-1ves3dk",
-      "kind": "news",
-      "date": "2026-12-20",
-      "isoDate": "2026-12-20T09:52:15.000Z",
-      "description": "Romania Confirms Russia Attacked Three Commercial Ships Inside Its Territorial Waters - UNITED24 Media (UNITED24 Media, 2026-12-20. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "UNITED24 Media",
-      "axis": "Other",
-      "tags": [
-        "UNITED24 Media",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "UNITED24 Media",
-      "source": "UNITED24 Media",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeHgzdXVtM0RJd2s0Q21zVVR0aGlLRG1zaHJWdTZ1Szk1Rl8yQUhjdDBvUGp6SnFEdHBxNVRVNjBpR2prN0g2bEdNNUlXTmtsNFNrUll0NVRfb29MdjA1a1JFcXVRazYySGxZMEdselp4aGZrQlExVlh6VUVEOUtYcHVEWmJkczBDaklySzdURmFYR3hlUWxlNlJyWG5XUDM0bGc0QXdhYl9kaVdwMC1FZDRzbncxRG5QT3g2WC1CQk8?oc=5"
-    },
-    {
-      "id": "news-xaddfj",
-      "kind": "news",
-      "date": "2026-12-20",
-      "isoDate": "2026-12-20T09:44:18.000Z",
-      "description": "Saudi-led coalition says Houthi drone hits Jeddah gas facility - Al Jazeera (Al Jazeera, 2026-12-20. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Al Jazeera",
-      "axis": "Other",
-      "tags": [
-        "Al Jazeera",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Al Jazeera",
-      "source": "Al Jazeera",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVnFmb2ZhSnljX3pESVoyZExXTTdlbUwwZWpseXJGM1FHS0lQa2RRUHJwRVFSaGFybG4wS25rT1BJQ0RiQXlzNWJsMk9kdFJLMzl3NnJ0bW1UZndDd1ZsT3ZlTnJkNW5QQV9GMHJBNlh2SGczc3FTc1JuckVwVTlETU92LUpEbzFzQWhQeUhyRkZTZGZHeGpNRXNtZDBvcG1ySnRfbkhjc9IBrAFBVV95cUxPa3FpZm8tdERfakdRbE1abFNpdG1TbjUybXJ4c205R1ItWkxMT3REVXR4Y29aSU5yeUd0YXBGYVd5eHpzem5PdHpVbWhXelhGcllqdmw3dk9GUEZXbmZBNEJwNERHZW85X2tYVEdPSHRYV1Awck1lbGZ2WkhwWnFLZXhuNkdkb3Buc3F3czVid25aYVl6T01VN3hhdUx2SmlMckpvaUZLVDZrTE9R?oc=5"
-    },
-    {
-      "id": "news-18v8873",
-      "kind": "news",
-      "date": "2026-12-20",
-      "isoDate": "2026-12-20T09:23:01.000Z",
-      "description": "Houthis launched drone attack on Khazeen gas company in Jeddah, says Saudi amid rising tensions | World News - Hindustan Times (Hindustan Times, 2026-12-20. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Hindustan Times",
-      "axis": "Other",
-      "tags": [
-        "Hindustan Times",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Hindustan Times",
-      "source": "Hindustan Times",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQYjdLd2dOcDdPWGZ5eXpvbFFJN1ZlOVBzZV9LYnpkaDNsdHVQeldLOFFXRUNqOTZEejBlT1l3QU9pTjEtOUdRNUVwWDUyWGdOM0xvYlZkMEpWbllHN2Z4RDdjZmpBUlBfdE16ZUtrOVF3X01LT3B6UUJraEdoY2VCdzF3cGlobFJycnJTNkFMcGZXdkI1WHdBb3FOc2twcmxhWHdLSUstdXNNWXlQZjAtd3BqUjk0Zkt2MGNXYXV4WWZYX1BsNnJkSlhXWkZjR0RhZ20xQk5kRTJfUzdyclRtUFpxT0F2emtj0gHuAUFVX3lxTFB3QUtuVl9vU2pQb3cyQUcwNjRvdm9DQUx0NjJVM2ZSVlVHQkJMWTBGOTRSZ1BVN0w2UDlSWUJiTk5ZZjFKQ1ZjNW1KellFLVNRMnVObWJnb2VsNDdNa2xzeWlxckpLcV95LWhlMWdKZFc5c1lNcWZvSGt2X0dmeDRUV3RrdDlZTldoTkp0UlRQaFltaC1INHA0b09sNWpydkoxNEprSzhLdktQV1F0QnZBeWJ1YmZ4TGZjLVNyQ1VIaVl0UF9Wank2VGdsM3QyX2xfM3QyWUJMd29Lc0JIOWYwbTU5Zmpobmp2bHNsTEE?oc=5"
     }
   ]
 }

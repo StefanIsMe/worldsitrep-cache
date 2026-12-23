@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "us-election",
-  "collectedAt": "2026-12-23T08:56:26.293Z",
+  "collectedAt": "2026-12-23T09:57:20.234Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -27,8 +27,8 @@
       "id": "gnews-election",
       "url": "https://news.google.com/rss/search?q=US%20election%20Trump%202028&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "count": 44,
-      "filtered": 6
+      "count": 43,
+      "filtered": 7
     },
     {
       "id": "gnews-policy",
@@ -48,8 +48,8 @@
       "id": "politico-congress",
       "url": "https://rss.politico.com/congress.xml",
       "status": "ok",
-      "count": 24,
-      "filtered": 6
+      "count": 26,
+      "filtered": 4
     },
     {
       "id": "pbs-politics",
@@ -75,9 +75,9 @@
     {
       "id": "gnews-protest",
       "url": "https://news.google.com/rss/search?q=Trump%20protest%20National%20Guard%20deployment&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 49,
-      "filtered": 1
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-protest request failed with HTTP 429"
     },
     {
       "id": "gnews-courts",
@@ -101,8 +101,103 @@
       "note": "no single-country filter for this theatre"
     }
   ],
-  "count": 249,
+  "count": 250,
   "events": [
+    {
+      "id": "news-1u6bui9",
+      "kind": "news",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T09:56:49.000Z",
+      "description": "Exclusive: Vance promotes Luke Schroeder as Taylor Van Kirk leaves for private sector (Axios, 2026-12-23. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Axios",
+      "axis": "Other",
+      "tags": [
+        "Axios",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Axios",
+      "source": "Axios",
+      "sourceUrl": "https://www.axios.com/2026/12/23/vance-luke-schroeder-taylor-van-kirk"
+    },
+    {
+      "id": "news-190e9xw",
+      "kind": "news",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T09:45:00.000Z",
+      "description": "Raskin launches probe into Trump allies over &#8216;cottage industry of corruption&#8217; (The Hill, 2026-12-23. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/homenews/house/6298320-jamie-raskin-probe-trump-allies/"
+    },
+    {
+      "id": "news-ka6xw",
+      "kind": "news",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T09:45:00.000Z",
+      "description": "The Senate rejected Trump’s pick to run GAO. Now what? (Politico, 2026-12-23. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Politico",
+      "axis": "Other",
+      "tags": [
+        "Politico",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Politico",
+      "source": "Politico",
+      "sourceUrl": "https://www.politico.com/news/2026/12/23/trump-gao-watchdog-confirmation-01224764"
+    },
+    {
+      "id": "news-txjuzm",
+      "kind": "news",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T09:45:00.000Z",
+      "description": "Trump’s nominees face a Democratic Senate buzzsaw (Politico, 2026-12-23. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Politico",
+      "axis": "Other",
+      "tags": [
+        "Politico",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Politico",
+      "source": "Politico",
+      "sourceUrl": "https://www.politico.com/news/2026/12/23/trump-nominees-senate-blockade-01224472"
+    },
+    {
+      "id": "news-12olopt",
+      "kind": "news",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T07:30:21.000Z",
+      "description": "Tracking the 2026 Early Vote: Midterm Election Results - NBC News (NBC News, 2026-12-23. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "NBC News",
+      "axis": "Other",
+      "tags": [
+        "NBC News",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "NBC News",
+      "source": "NBC News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CNDhGdFFLbHU0dnFMZGZ5T2Z4LVNzYk5Mb0lHNXZhQW56U09sX1RmWmRLZmlvRnQtOHNHUlZlS3NZckF2WHF0LXVZOHROTTBCMnQzbkM2X1JCYkY5RGpwamRubEc4M3lPaFE?oc=5"
+    },
     {
       "id": "news-1tpxzgt",
       "kind": "news",
@@ -298,23 +393,27 @@
       "coordsNote": "OSM geocode: matched \"Florida\" → Florida, United States; © OpenStreetMap contributors."
     },
     {
-      "id": "news-12olopt",
+      "id": "news-1r0g5jv",
       "kind": "news",
       "date": "2026-12-22",
-      "isoDate": "2026-12-22T23:00:21.000Z",
-      "description": "Tracking the 2026 Early Vote: Midterm Election Results - NBC News (NBC News, 2026-12-22. Headline + link only.)",
+      "isoDate": "2026-12-22T23:04:25.000Z",
+      "description": "Latest Polls: 2026 Elections, Trump Approval and More - The New York Times (The New York Times, 2026-12-22. Headline + link only.)",
       "type": "other",
       "action": "News report",
-      "actor": "NBC News",
+      "actor": "The New York Times",
       "axis": "Other",
       "tags": [
-        "NBC News",
-        "headline"
+        "The New York Times",
+        "headline",
+        "headline-geocoded"
       ],
-      "coordsTier": "unplaced",
-      "locationStr": "NBC News",
-      "source": "NBC News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CNDhGdFFLbHU0dnFMZGZ5T2Z4LVNzYk5Mb0lHNXZhQW56U09sX1RmWmRLZmlvRnQtOHNHUlZlS3NZckF2WHF0LXVZOHROTTBCMnQzbkM2X1JCYkY5RGpwamRubEc4M3lPaFE?oc=5"
+      "coordsTier": "approximate",
+      "locationStr": "New York",
+      "source": "The New York Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE13dUthYmI5ZUtKY2YzQ2F6Z1RUVHhzXzRwcGdZN3ktUDdmQTNXY0xOR2FFbEZSSzhvMTRZNWNfS1Y2NGs2eV9WNmhPa0Q5UkU3WE1WQUZTendZcjNOQ0JGYlU2VHdMaTd3MXI0?oc=5",
+      "lat": 40.71,
+      "lng": -74,
+      "coordsNote": "Headline gazetteer match: \"New York\" (city); verify via source article."
     },
     {
       "id": "news-yuhgmq",
@@ -524,29 +623,6 @@
       "locationStr": "The Hill",
       "source": "The Hill",
       "sourceUrl": "https://thehill.com/business/6298001-polymarket-bans-jeff-frese/"
-    },
-    {
-      "id": "news-1r0g5jv",
-      "kind": "news",
-      "date": "2026-12-22",
-      "isoDate": "2026-12-22T21:19:51.000Z",
-      "description": "Latest Polls: 2026 Elections, Trump Approval and More - The New York Times (The New York Times, 2026-12-22. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The New York Times",
-      "axis": "Other",
-      "tags": [
-        "The New York Times",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "New York",
-      "source": "The New York Times",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE13dUthYmI5ZUtKY2YzQ2F6Z1RUVHhzXzRwcGdZN3ktUDdmQTNXY0xOR2FFbEZSSzhvMTRZNWNfS1Y2NGs2eV9WNmhPa0Q5UkU3WE1WQUZTendZcjNOQ0JGYlU2VHdMaTd3MXI0?oc=5",
-      "lat": 40.71,
-      "lng": -74,
-      "coordsNote": "Headline gazetteer match: \"New York\" (city); verify via source article."
     },
     {
       "id": "news-a1o6nb",
@@ -4836,63 +4912,6 @@
       "lat": 34.15385,
       "lng": -112.85492,
       "coordsNote": "OSM geocode: matched \"Congress\" → Congress, Yavapai County, Arizona; © OpenStreetMap contributors."
-    },
-    {
-      "id": "news-jkq96y",
-      "kind": "news",
-      "date": "2026-12-20",
-      "isoDate": "2026-12-20T09:30:00.000Z",
-      "description": "Five Foreign Policy Camps Likely To Shape US Global Strategy After Trump – Chatham House - TVC News (TVC News, 2026-12-20. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "TVC News",
-      "axis": "Other",
-      "tags": [
-        "TVC News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "TVC News",
-      "source": "TVC News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOUlnZnJ4SEFxT0hVajFyZmE1YjYtTGtMNVU2V2RZTVpPSkpoTklYSUtXa2JwcER2RmFaSzJjdTI0OExzRndiNkMtcTAyM0Y4a1F4Y2toUlpkb293LWZfeElybDVXS1djN210X0pPZTd0NUtZUmdubEtXaGlBMXpkZU94cXNyRHc1dXU0dm1yeW9vWmkwaEJHbjJoVlNpTXg2NWZfQk1Ic1JWRml0YnJn?oc=5"
-    },
-    {
-      "id": "news-1hyjphr",
-      "kind": "news",
-      "date": "2026-12-20",
-      "isoDate": "2026-12-20T09:27:09.000Z",
-      "description": "Senate wraps up votes for the year, leaving defense bill behind (Politico, 2026-12-20. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Politico",
-      "axis": "Other",
-      "tags": [
-        "Politico",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Politico",
-      "source": "Politico",
-      "sourceUrl": "https://www.politico.com/news/2026/12/20/senate-final-votes-2026-01222122"
-    },
-    {
-      "id": "news-1exrgnu",
-      "kind": "news",
-      "date": "2026-12-20",
-      "isoDate": "2026-12-20T09:00:21.000Z",
-      "description": "Trump Country Democrats will change the House — and the party - CNN (CNN, 2026-12-20. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "CNN",
-      "axis": "Other",
-      "tags": [
-        "CNN",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "CNN",
-      "source": "CNN",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYkFjeTByUVhCMXZVUVBUZ1haYjNSWmJSVmw5elI2UlIzZkItWFZwSGpaSExteUgtekdDM3Q2TjlWSkJvcnh4SzNDZ2wzQi1YbEYyWjl3bVVEQnNLQnRTem44X3gxdFJWVkkxb1V1Z0RWYlRRaDFRSUx3d2hvekhVZXRoNldBejhX?oc=5"
     }
   ]
 }
