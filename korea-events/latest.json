@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "korea",
-  "collectedAt": "2026-12-23T21:39:19.199Z",
+  "collectedAt": "2026-12-23T22:58:09.406Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 6
+      "count": 10
     },
     {
       "id": "yna-nk",
@@ -20,15 +20,15 @@
       "id": "yna-news",
       "url": "https://en.yna.co.kr/RSS/news.xml",
       "status": "ok",
-      "count": 22,
-      "filtered": 28
+      "count": 25,
+      "filtered": 25
     },
     {
       "id": "korea-times",
       "url": "https://feed.koreatimes.co.kr/k/allnews.xml",
       "status": "ok",
-      "count": 1,
-      "filtered": 9
+      "count": 2,
+      "filtered": 14
     },
     {
       "id": "gnews-korea",
@@ -75,9 +75,9 @@
     {
       "id": "gnews-nkru",
       "url": "https://news.google.com/rss/search?q=North%20Korea%20Russia%20troops%20Ukraine&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-nkru request failed with HTTP 429"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "gnews-yongbyon",
@@ -94,13 +94,32 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 792,
+  "count": 797,
   "events": [
+    {
+      "id": "news-1d17t2x",
+      "kind": "news",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T22:57:03.000Z",
+      "description": "Carols ring in new dream at Korea's only school for teen prisoners (Korea Times, 2026-12-23. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Korea Times",
+      "axis": "Other",
+      "tags": [
+        "Korea Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Korea Times",
+      "source": "Korea Times",
+      "sourceUrl": "https://www.koreatimes.co.kr/southkorea/society/20261224/carols-ring-in-new-dream-at-koreas-only-school-for-teen-prisoners?utm_source=rss"
+    },
     {
       "id": "news-f6itn2",
       "kind": "news",
       "date": "2026-12-23",
-      "isoDate": "2026-12-23T21:37:03.000Z",
+      "isoDate": "2026-12-23T22:57:03.000Z",
       "description": "Ideas for overcoming loneliness, making friends in Korea (Korea Times, 2026-12-23. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -118,6 +137,82 @@
       "lat": 36.63839,
       "lng": 127.69612,
       "coordsNote": "OSM geocode: matched \"Korea\" → South Korea; © OpenStreetMap contributors."
+    },
+    {
+      "id": "news-14vc7j7",
+      "kind": "news",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T21:58:46.000Z",
+      "description": "(EDITORIAL from Korea JoongAng Daily on Dec. 24) (Yonhap, 2026-12-23. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Yonhap",
+      "axis": "Other",
+      "tags": [
+        "Yonhap",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Yonhap",
+      "source": "Yonhap",
+      "sourceUrl": "https://en.yna.co.kr/view/AEN20261224000600315"
+    },
+    {
+      "id": "news-1481egy",
+      "kind": "news",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T21:58:37.000Z",
+      "description": "(EDITORIAL from The Korea Times on Dec. 24) (Yonhap, 2026-12-23. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Yonhap",
+      "axis": "Other",
+      "tags": [
+        "Yonhap",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Yonhap",
+      "source": "Yonhap",
+      "sourceUrl": "https://en.yna.co.kr/view/AEN20261224000500315"
+    },
+    {
+      "id": "news-13kqlep",
+      "kind": "news",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T21:58:28.000Z",
+      "description": "(EDITORIAL from The Korea Herald on Dec. 24) (Yonhap, 2026-12-23. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Yonhap",
+      "axis": "Other",
+      "tags": [
+        "Yonhap",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Yonhap",
+      "source": "Yonhap",
+      "sourceUrl": "https://en.yna.co.kr/view/AEN20261224000400315"
+    },
+    {
+      "id": "news-12xfscg",
+      "kind": "news",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T21:58:20.000Z",
+      "description": "Top headlines in major S. Korean newspapers (Yonhap, 2026-12-23. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Yonhap",
+      "axis": "Other",
+      "tags": [
+        "Yonhap",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Yonhap",
+      "source": "Yonhap",
+      "sourceUrl": "https://en.yna.co.kr/view/AEN20261224000300315"
     },
     {
       "id": "news-10ie104",
@@ -7022,6 +7117,142 @@
       }
     },
     {
+      "id": "gdelt-1339459701",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T21:30:00.000Z",
+      "description": "Disapproval — South Korea → Chinese near South Korea. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 37,
+      "lng": 127.5,
+      "action": "Disapproval (GDELT 111)",
+      "actor": "South Korea",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "South Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.carsguide.com.au/car-news/hyundai-cant-compete-with-chinese-brands-on-price-but-new-ioniq-evs-will-take-fight-to",
+      "gdelt": {
+        "globalEventId": "1339459701",
+        "eventCode": "111",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -1.87,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339461381",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T21:45:00.000Z",
+      "description": "Disapproval — Russia → News Agency near North Korea. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 40,
+      "lng": 127,
+      "action": "Disapproval (GDELT 111)",
+      "actor": "Russia",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "North Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://econotimes.com/Japan-Expands-Defense-in-New-Strategy-Facing-Funding-and-Nuclear-Sub-Debate-1789371",
+      "gdelt": {
+        "globalEventId": "1339461381",
+        "eventCode": "111",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -0.63,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339465845",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T22:30:00.000Z",
+      "description": "Disapproval — Us Official → Companies near Busan, Pusan-gwangyoksi, South Korea. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 35.1028,
+      "lng": 129.04,
+      "action": "Disapproval (GDELT 114)",
+      "actor": "Us Official",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Busan, Pusan-gwangyoksi, South Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.aol.com/articles/us-china-agree-6-month-211817000.html",
+      "gdelt": {
+        "globalEventId": "1339465845",
+        "eventCode": "114",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": 0,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339465846",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T22:30:00.000Z",
+      "description": "Disapproval — Us Official → Companies near Busan, Pusan-gwangyoksi, South Korea. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 35.1028,
+      "lng": 129.04,
+      "action": "Disapproval (GDELT 114)",
+      "actor": "Us Official",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Busan, Pusan-gwangyoksi, South Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.aol.com/articles/us-china-agree-6-month-211817000.html",
+      "gdelt": {
+        "globalEventId": "1339465846",
+        "eventCode": "114",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": 0,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
       "id": "news-15oveud",
       "kind": "news",
       "date": "2026-12-22",
@@ -7653,25 +7884,6 @@
       "sourceUrl": "https://www.koreatimes.co.kr/lifestyle/people-events/20261222/4th-grader-donates-global-korea-awards-prize-money-to-children-in-need?utm_source=rss"
     },
     {
-      "id": "news-u42ncd",
-      "kind": "news",
-      "date": "2026-12-22",
-      "isoDate": "2026-12-22T14:13:00.000Z",
-      "description": "The Billionaire at the Center of Russia’s Weapons Deals With Iran - The New York Times (The New York Times, 2026-12-22. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The New York Times",
-      "axis": "Other",
-      "tags": [
-        "The New York Times",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The New York Times",
-      "source": "The New York Times",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeXNmbExlOW1ORkFydy1hYW85YW56Wk5aUlRMX1A1MnhWMFU3OUZQMTlicFc3dTNUS3haakVDalU1OXBHWDBwWjJFT184Y3hlcWltQV83ZjduWXBOdHhvQ2tHMmQzLXgzbEUzSWtYMEJBTDBETTJPejBpamFoSXFCOHBtcUhwZFR4OU43cUJZSW51WUlJWjRZV19hUQ?oc=5"
-    },
-    {
       "id": "news-stsp2o",
       "kind": "news",
       "date": "2026-12-22",
@@ -7974,6 +8186,25 @@
       "locationStr": "Korea Times",
       "source": "Korea Times",
       "sourceUrl": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261222/n-korean-economy-expands-35-in-2025-exports-up-30?utm_source=rss"
+    },
+    {
+      "id": "news-u42ncd",
+      "kind": "news",
+      "date": "2026-12-22",
+      "isoDate": "2026-12-22T08:00:00.000Z",
+      "description": "Iran Is Shipping Arms to Russia, and This Billionaire Gets Them There - The New York Times (The New York Times, 2026-12-22. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The New York Times",
+      "axis": "Other",
+      "tags": [
+        "The New York Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The New York Times",
+      "source": "The New York Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeXNmbExlOW1ORkFydy1hYW85YW56Wk5aUlRMX1A1MnhWMFU3OUZQMTlicFc3dTNUS3haakVDalU1OXBHWDBwWjJFT184Y3hlcWltQV83ZjduWXBOdHhvQ2tHMmQzLXgzbEUzSWtYMEJBTDBETTJPejBpamFoSXFCOHBtcUhwZFR4OU43cUJZSW51WUlJWjRZV19hUQ?oc=5"
     },
     {
       "id": "news-1a2q59k",
@@ -22907,82 +23138,6 @@
       "locationStr": "Yonhap",
       "source": "Yonhap",
       "sourceUrl": "https://en.yna.co.kr/view/AEN20261221000900315"
-    },
-    {
-      "id": "news-11i8jwg",
-      "kind": "news",
-      "date": "2026-12-20",
-      "isoDate": "2026-12-20T22:08:31.000Z",
-      "description": "(EDITORIAL from Korea JoongAng Daily on Dec. 21) (Yonhap, 2026-12-20. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yonhap",
-      "axis": "Other",
-      "tags": [
-        "Yonhap",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Yonhap",
-      "source": "Yonhap",
-      "sourceUrl": "https://en.yna.co.kr/view/AEN20261221000600315"
-    },
-    {
-      "id": "news-10uxqu7",
-      "kind": "news",
-      "date": "2026-12-20",
-      "isoDate": "2026-12-20T22:07:51.000Z",
-      "description": "(EDITORIAL from Korea Times on Dec. 21) (Yonhap, 2026-12-20. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yonhap",
-      "axis": "Other",
-      "tags": [
-        "Yonhap",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Yonhap",
-      "source": "Yonhap",
-      "sourceUrl": "https://en.yna.co.kr/view/AEN20261221000500315"
-    },
-    {
-      "id": "news-107mxry",
-      "kind": "news",
-      "date": "2026-12-20",
-      "isoDate": "2026-12-20T22:07:29.000Z",
-      "description": "(EDITORIAL from Korea Herald on Dec. 21) (Yonhap, 2026-12-20. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yonhap",
-      "axis": "Other",
-      "tags": [
-        "Yonhap",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Yonhap",
-      "source": "Yonhap",
-      "sourceUrl": "https://en.yna.co.kr/view/AEN20261221000400315"
-    },
-    {
-      "id": "news-zkc4pp",
-      "kind": "news",
-      "date": "2026-12-20",
-      "isoDate": "2026-12-20T22:07:08.000Z",
-      "description": "Top headlines in major S. Korean newspapers (Yonhap, 2026-12-20. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yonhap",
-      "axis": "Other",
-      "tags": [
-        "Yonhap",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Yonhap",
-      "source": "Yonhap",
-      "sourceUrl": "https://en.yna.co.kr/view/AEN20261221000300315"
     }
   ]
 }

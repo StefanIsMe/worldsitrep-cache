@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "myanmar",
-  "collectedAt": "2026-12-23T21:39:19.199Z",
+  "collectedAt": "2026-12-23T22:58:09.406Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 0
+      "count": 1
     },
     {
       "id": "irrawaddy",
@@ -40,16 +40,16 @@
     {
       "id": "gnews-myanmar",
       "url": "https://news.google.com/rss/search?q=Myanmar&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-myanmar request failed with HTTP 429"
     },
     {
       "id": "gnews-war",
       "url": "https://news.google.com/rss/search?q=Myanmar%20civil%20war&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
+      "status": "failed",
       "count": 0,
-      "filtered": 0
+      "error": "RSS gnews-war request failed with HTTP 429"
     },
     {
       "id": "gnews-rakhine",
@@ -1117,6 +1117,40 @@
         "goldstein": -5,
         "tone": -12.44,
         "mentions": 3,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339465577",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T22:30:00.000Z",
+      "description": "Disapproval — Burma → Unspecified near Myanmar. Machine-coded by GDELT 2.1 (6 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 22,
+      "lng": 98,
+      "action": "Disapproval (GDELT 110)",
+      "actor": "Burma",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Myanmar",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.govinfosecurity.com/alleged-chinese-scam-boss-extradited-to-us-a-33807",
+      "gdelt": {
+        "globalEventId": "1339465577",
+        "eventCode": "110",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -11,
+        "mentions": 6,
         "sources": 1
       }
     },
@@ -3836,25 +3870,6 @@
       "locationStr": "Magzter",
       "source": "Magzter",
       "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeEN1NjU0S2RSTVZ0bVhFTVg0V0k4cFZTQVpYWnZTSXduakpfTlVIMXNMQVlRa1RLTk1oSFVaNTFrX2xXZHFOTVVWM1VXNmNvcFJnMVo2NzF5TzFMMEpGdWh1VWV2RHRhTTItaFFUUk9jb0RMVFNDY3JhNTd5ZGZELUNwa1RXci1nSWZxaDVnV1NycUpXcjQ1VENFYUxNS2pHOURaZGpCbW9ERXVEby1ISGNjY0FMQ2NsYnkwMXlHRGx6TTVtaWhr?oc=5"
-    },
-    {
-      "id": "news-zxadtj",
-      "kind": "news",
-      "date": "2026-12-20",
-      "isoDate": "2026-12-20T22:04:00.000Z",
-      "description": "Myanmar jails 18 Thais for 27 years over online fraud - Bangkok Post (Bangkok Post, 2026-12-20. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Bangkok Post",
-      "axis": "Other",
-      "tags": [
-        "Bangkok Post",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Bangkok Post",
-      "source": "Bangkok Post",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYktkX0pQM1hZUUhRamJNZkM1V1RMTlVEcnJXLXl1bkFjSUFILUlQREt5bFZ2d1N3Vm9hZHpHc2Q5S1o1bEg5QlBZTnJ3enRmUWJuZTkxLXI2WGlIbkhDeW5VUHBSWXRsQ3k2Y0FsTGtGRU9wdF93WWpfLTB6b1F5Ql9NNm84eHZIcTdjZHdDRHRLaENHV2VfNnhsQVlCZnk4WnpIVVNRZ2VrZw?oc=5"
     }
   ]
 }

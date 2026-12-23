@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "houthis",
-  "collectedAt": "2026-12-23T21:39:19.199Z",
+  "collectedAt": "2026-12-23T22:58:09.406Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 2
+      "count": 8
     },
     {
       "id": "gcaptain",
@@ -68,9 +68,9 @@
     {
       "id": "gnews-mandeb",
       "url": "https://news.google.com/rss/search?q=Bab%20el-Mandeb%20vessel%20drone%20attack&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-mandeb request failed with HTTP 429"
     },
     {
       "id": "reliefweb",
@@ -80,7 +80,7 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 437,
+  "count": 441,
   "events": [
     {
       "id": "news-1p4t8aj",
@@ -3150,6 +3150,210 @@
         "goldstein": -8,
         "tone": -3.34,
         "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339459578",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T21:30:00.000Z",
+      "description": "Disapproval — Rights Group → Unspecified near Al-Misrakh, Taizz, Yemen. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 13.4606,
+      "lng": 44.0204,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "Rights Group",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Al-Misrakh, Taizz, Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.pakistantoday.com.pk/2026/12/24/saudi-led-coalition-intercepts-houthi-drones-as-rights-groups-allege-executions-in-taiz",
+      "gdelt": {
+        "globalEventId": "1339459578",
+        "eventCode": "112",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -7.17,
+        "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339460165",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T21:30:00.000Z",
+      "description": "Fight — Yemen → Saudi Arabia near Al-Misrakh, Taizz, Yemen. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 13.4606,
+      "lng": 44.0204,
+      "action": "Fight (GDELT 194)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Al-Misrakh, Taizz, Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.pakistantoday.com.pk/2026/12/24/saudi-led-coalition-intercepts-houthi-drones-as-rights-groups-allege-executions-in-taiz",
+      "gdelt": {
+        "globalEventId": "1339460165",
+        "eventCode": "194",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -7.17,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339460166",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T21:30:00.000Z",
+      "description": "Fight — Yemen → Saudi Arabia near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Fight (GDELT 194)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.pakistantoday.com.pk/2026/12/24/saudi-led-coalition-intercepts-houthi-drones-as-rights-groups-allege-executions-in-taiz",
+      "gdelt": {
+        "globalEventId": "1339460166",
+        "eventCode": "194",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -7.17,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339461385",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T21:45:00.000Z",
+      "description": "Disapproval — Saudi Arabia → Military near Yemen. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "Saudi Arabia",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.arabnews.com/saudi-arabia/saudi-deputy-fm-highlights-opec-collaboration-at-moscow-conference-3017584",
+      "gdelt": {
+        "globalEventId": "1339461385",
+        "eventCode": "112",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": 2.34,
+        "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339462672",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T22:00:00.000Z",
+      "description": "Disapproval — Government → Prisoner near Al-Misrakh, Taizz, Yemen. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 13.4606,
+      "lng": 44.0204,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "Government",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Al-Misrakh, Taizz, Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://aa.com.tr/en/middle-east/yemen-urges-un-security-council-to-press-houthis-to-lift-siege-of-taiz/4169203",
+      "gdelt": {
+        "globalEventId": "1339462672",
+        "eventCode": "112",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -6.49,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339464139",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T22:15:00.000Z",
+      "description": "Force posture — Residents → Unspecified near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Force posture (GDELT 151)",
+      "actor": "Residents",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Force posture"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://english.news.cn/20261224/5efa6f6fc3d740f08c0a7a4aa793b814/c.html",
+      "gdelt": {
+        "globalEventId": "1339464139",
+        "eventCode": "151",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -7.2,
+        "tone": -7.73,
+        "mentions": 4,
         "sources": 1
       }
     },
@@ -13463,44 +13667,6 @@
         "mentions": 2,
         "sources": 1
       }
-    },
-    {
-      "id": "news-qzv78l",
-      "kind": "news",
-      "date": "2026-12-20",
-      "isoDate": "2026-12-20T22:48:46.000Z",
-      "description": "What does the reported Houthi attack on Jeddah mean for regional energy security? - Latest news from Azerbaijan (Latest news from Azerbaijan, 2026-12-20. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Latest news from Azerbaijan",
-      "axis": "Other",
-      "tags": [
-        "Latest news from Azerbaijan",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Latest news from Azerbaijan",
-      "source": "Latest news from Azerbaijan",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWUNzQXU0SlhXTGhKVDNoNzFGUGdxekJ3cktGNDQwMHNmTFdpcE5LYUJ5SWVRNXd0ek1DLVMwLW5xZnBENEZzaVlGZ2Exa2tWYzZ0RXE2d25tR09RdVJITDZyQ01CSTNVSGl5Sjd0ek9iemVaQ0txTGUyZzl3M1FKcExPeXJkRDNEQVRqOVFBV2JOeE43d0c0SkxhR2xEcjRwV3pN?oc=5"
-    },
-    {
-      "id": "news-1pwnq5v",
-      "kind": "news",
-      "date": "2026-12-20",
-      "isoDate": "2026-12-20T22:31:39.000Z",
-      "description": "Houthis target Saudi LPG company in Jeddah, claim strikes on ports, East-West oil pipeline - Geo News (Geo News, 2026-12-20. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Geo News",
-      "axis": "Other",
-      "tags": [
-        "Geo News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Geo News",
-      "source": "Geo News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLUYwWTlJMmthWG5sTUxSSFJlV3pCcXlBSkZaMWtSelNqRGdTZmJmN1c0V0Z4d2w2NGhuOUp3U2RRai1SZ0FWYUlxdHg1bTNQYUxzOVpjcnVSVDdXWDdBOXR2NGxVLW9xR01zNlBYeXRyOHBzTUplQTdRbG11cElEZlVtVUFPTkNaS3BSTlhJeWhVeUs0dkFhUXlLcEdldks4c3dQMDlqZVZxdXRwUVNScGdCZF8?oc=5"
     }
   ]
 }
