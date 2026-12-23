@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "iran",
-  "collectedAt": "2026-12-23T01:49:12.677Z",
+  "collectedAt": "2026-12-23T02:56:08.958Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 97
+      "count": 33
     },
     {
       "id": "gnews-iran",
@@ -61,9 +61,9 @@
     {
       "id": "gnews-irgc",
       "url": "https://news.google.com/rss/search?q=Iran%20IRGC%20missile%20strike%20Israel&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-irgc request failed with HTTP 429"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "gnews-natanz",
@@ -82,6 +82,25 @@
   ],
   "count": 1500,
   "events": [
+    {
+      "id": "news-hozgsg",
+      "kind": "news",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T02:32:57.000Z",
+      "description": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response - Al Jazeera (Al Jazeera, 2026-12-23. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Al Jazeera",
+      "axis": "Other",
+      "tags": [
+        "Al Jazeera",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Al Jazeera",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNd3hHZk5GQktZcDVwMDdxR2lkLU9kZ0thbmhiQUxoYVhINU1wVDJpLUIxbU1vT2I0QTI5WG1mMGI1Zzc5Nk95LW54eER4Sy11UjhyX2JnOWx3MFlfakJIZTdfTFVBMEl0TVNPUjdoaXJldVE0bFBBZjN2RVVQeF9LX25IczRNVGo1VDVHTDNsVUFYSG91RDJpajZEMDFFSHVMVXBNNmFDSXcxTXpQbk9vZXV6NTgxVGxxNTZMVkRxZElOUdIBxwFBVV95cUxQcDFWSGFySUlLMVZBc3I2LTV5aTFSNTBGU29qdnljQjBOR1hURnpBS3A2c3RBRzVsS0o5Ukl5Y3pYcjZNRTl2RmwtTktVTks3YkFtUzEzdWN6Vmw4NS01eFlnaUdvTlJQd0ZHSThpOGN6V0Y2Zk5wdGctOGFvb3BzRXIzVDlZSFBfTGo2MVhvTVVqUU1NWEZSOTJCeUR6R3VlUHExdU1HeTNNdFhMV01mS3FsdEtNZXdHWWhhVXEyOEs3R1B6NHNB?oc=5"
+    },
     {
       "id": "news-l25bfn",
       "kind": "news",
@@ -102,23 +121,23 @@
       "sourceUrl": "https://www.iranintl.com/en/202612231428"
     },
     {
-      "id": "news-hozgsg",
+      "id": "news-h5j9lp",
       "kind": "news",
       "date": "2026-12-23",
-      "isoDate": "2026-12-23T00:06:56.000Z",
-      "description": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response - Al Jazeera (Al Jazeera, 2026-12-23. Headline + link only.)",
+      "isoDate": "2026-12-23T00:20:24.000Z",
+      "description": "Live - Trump: US will make decision on Iran unless Tehran virtually surrenders - Iran International (Iran International, 2026-12-23. Headline + link only.)",
       "type": "other",
       "action": "News report",
-      "actor": "Al Jazeera",
+      "actor": "Iran International",
       "axis": "Other",
       "tags": [
-        "Al Jazeera",
+        "Iran International",
         "headline"
       ],
       "coordsTier": "unplaced",
-      "locationStr": "Al Jazeera",
-      "source": "Al Jazeera",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNd3hHZk5GQktZcDVwMDdxR2lkLU9kZ0thbmhiQUxoYVhINU1wVDJpLUIxbU1vT2I0QTI5WG1mMGI1Zzc5Nk95LW54eER4Sy11UjhyX2JnOWx3MFlfakJIZTdfTFVBMEl0TVNPUjdoaXJldVE0bFBBZjN2RVVQeF9LX25IczRNVGo1VDVHTDNsVUFYSG91RDJpajZEMDFFSHVMVXBNNmFDSXcxTXpQbk9vZXV6NTgxVGxxNTZMVkRxZElOUdIBxwFBVV95cUxQcDFWSGFySUlLMVZBc3I2LTV5aTFSNTBGU29qdnljQjBOR1hURnpBS3A2c3RBRzVsS0o5Ukl5Y3pYcjZNRTl2RmwtTktVTks3YkFtUzEzdWN6Vmw4NS01eFlnaUdvTlJQd0ZHSThpOGN6V0Y2Zk5wdGctOGFvb3BzRXIzVDlZSFBfTGo2MVhvTVVqUU1NWEZSOTJCeUR6R3VlUHExdU1HeTNNdFhMV01mS3FsdEtNZXdHWWhhVXEyOEs3R1B6NHNB?oc=5"
+      "locationStr": "Iran International",
+      "source": "Iran International",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQbkRZNmNpNGdaTUNid24yWFNUQWRZRlh5Zkk1YXRKaFNMM3VKczJaUGt6N3k0SkZHRkdhcmlKSEtVcEZISk1qQzBKbkNPM0x1bUZSNDViZ2pHNzlRSnc?oc=5"
     },
     {
       "id": "gdelt-1339309785",
@@ -5255,6 +5274,516 @@
       }
     },
     {
+      "id": "gdelt-1339325522",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T02:00:00.000Z",
+      "description": "Fight — Unspecified → Iraq near Tehran, Tehran, Iran. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 35.75,
+      "lng": 51.5148,
+      "action": "Fight (GDELT 195)",
+      "actor": "Unspecified",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Tehran, Tehran, Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.presstv.co.uk/Detail/2026/12/22/783842/irgc-warns-us-of-decisive-harsh-response-after-assassination-of-iranian-pilgrims-in-iraq",
+      "gdelt": {
+        "globalEventId": "1339325522",
+        "eventCode": "195",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -8.26,
+        "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339325895",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T02:00:00.000Z",
+      "description": "Threat — President → Iran near Tehran, Tehran, Iran. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 35.75,
+      "lng": 51.5148,
+      "action": "Threat (GDELT 130)",
+      "actor": "President",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Tehran, Tehran, Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://aa.com.tr/en/americas/trump-says-there-is-no-immediate-plan-for-iran/4167948",
+      "gdelt": {
+        "globalEventId": "1339325895",
+        "eventCode": "130",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -3.9,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339325957",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T02:00:00.000Z",
+      "description": "Threat — Iran → Iraq near Tehran, Tehran, Iran. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 35.75,
+      "lng": 51.5148,
+      "action": "Threat (GDELT 138)",
+      "actor": "Iran",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Tehran, Tehran, Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://aa.com.tr/en/us-israel-iran-war/iran-s-revolutionary-guard-vows-decisive-response-to-us-over-deadly-attack-in-iraq/4167934",
+      "gdelt": {
+        "globalEventId": "1339325957",
+        "eventCode": "138",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -7,
+        "tone": -6.75,
+        "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339325958",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T02:00:00.000Z",
+      "description": "Threat — Iran → Iraq near Tehran, Tehran, Iran. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 35.75,
+      "lng": 51.5148,
+      "action": "Threat (GDELT 138)",
+      "actor": "Iran",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Tehran, Tehran, Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://aa.com.tr/en/us-israel-iran-war/iran-s-revolutionary-guard-vows-decisive-response-to-us-over-deadly-attack-in-iraq/4167934",
+      "gdelt": {
+        "globalEventId": "1339325958",
+        "eventCode": "138",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -7,
+        "tone": -6.75,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339325969",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T02:00:00.000Z",
+      "description": "Fight — Iran → Army near Shahed, Fars, Iran. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 28.5934,
+      "lng": 52.2295,
+      "action": "Fight (GDELT 190)",
+      "actor": "Iran",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Shahed, Fars, Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://wcbm.com/national-headline/smuggled-nvidia-chips-reportedly-found-in-iranian-drones-as-congress-passes-massive-ai-security-bill/",
+      "gdelt": {
+        "globalEventId": "1339325969",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -4.56,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339325970",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T02:00:00.000Z",
+      "description": "Fight — Iran → Army near Shahed, Fars, Iran. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 28.5934,
+      "lng": 52.2295,
+      "action": "Fight (GDELT 190)",
+      "actor": "Iran",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Shahed, Fars, Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://wcbm.com/national-headline/smuggled-nvidia-chips-reportedly-found-in-iranian-drones-as-congress-passes-massive-ai-security-bill/",
+      "gdelt": {
+        "globalEventId": "1339325970",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -4.56,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339325991",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T02:00:00.000Z",
+      "description": "Threat — Iran → Iran near Tehran, Tehran, Iran. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 35.75,
+      "lng": 51.5148,
+      "action": "Threat (GDELT 130)",
+      "actor": "Iran",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Tehran, Tehran, Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://aa.com.tr/en/americas/trump-says-there-is-no-immediate-plan-for-iran/4167948",
+      "gdelt": {
+        "globalEventId": "1339325991",
+        "eventCode": "130",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -3.9,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339325994",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T02:00:00.000Z",
+      "description": "Threat — Iran → Iraq near Tehran, Tehran, Iran. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 35.75,
+      "lng": 51.5148,
+      "action": "Threat (GDELT 130)",
+      "actor": "Iran",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Tehran, Tehran, Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.presstv.co.uk/Detail/2026/12/22/783842/irgc-warns-us-of-decisive-harsh-response-after-assassination-of-iranian-pilgrims-in-iraq",
+      "gdelt": {
+        "globalEventId": "1339325994",
+        "eventCode": "130",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -8.26,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339325998",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T02:00:00.000Z",
+      "description": "Disapproval — Iraq → Israel near Tehran, Tehran, Iran. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 35.75,
+      "lng": 51.5148,
+      "action": "Disapproval (GDELT 1124)",
+      "actor": "Iraq",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Tehran, Tehran, Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://aa.com.tr/en/us-israel-iran-war/iran-s-revolutionary-guard-vows-decisive-response-to-us-over-deadly-attack-in-iraq/4167934",
+      "gdelt": {
+        "globalEventId": "1339325998",
+        "eventCode": "1124",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -6.75,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339326001",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T02:00:00.000Z",
+      "description": "Disapproval — Iraq → The Us near Tehran, Tehran, Iran. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 35.75,
+      "lng": 51.5148,
+      "action": "Disapproval (GDELT 1124)",
+      "actor": "Iraq",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Tehran, Tehran, Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://aa.com.tr/en/us-israel-iran-war/iran-s-revolutionary-guard-vows-decisive-response-to-us-over-deadly-attack-in-iraq/4167934",
+      "gdelt": {
+        "globalEventId": "1339326001",
+        "eventCode": "1124",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -6.75,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339326028",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T02:00:00.000Z",
+      "description": "Fight — Israel → Iran near Iran. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 32,
+      "lng": 53,
+      "action": "Fight (GDELT 190)",
+      "actor": "Israel",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.breitbart.com/middle-east/2026/12/22/watch-live-donald-trump-meets-with-new-israeli-prime-minister-gadi-eisenkot/",
+      "gdelt": {
+        "globalEventId": "1339326028",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -1.23,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339326056",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T02:00:00.000Z",
+      "description": "Fight — Israel → Iran near Iran. Machine-coded by GDELT 2.1 (6 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 32,
+      "lng": 53,
+      "action": "Fight (GDELT 190)",
+      "actor": "Israel",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.breitbart.com/middle-east/2026/12/22/watch-live-donald-trump-meets-with-new-israeli-prime-minister-gadi-eisenkot/",
+      "gdelt": {
+        "globalEventId": "1339326056",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -1.23,
+        "mentions": 6,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339326060",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T02:00:00.000Z",
+      "description": "Fight — Israel → Iran near Iran. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 32,
+      "lng": 53,
+      "action": "Fight (GDELT 190)",
+      "actor": "Israel",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.breitbart.com/middle-east/2026/12/22/watch-live-donald-trump-meets-with-new-israeli-prime-minister-gadi-eisenkot/",
+      "gdelt": {
+        "globalEventId": "1339326060",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -1.23,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339326491",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T02:00:00.000Z",
+      "description": "Fight — The Us → Iran near Tehran, Tehran, Iran. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 35.75,
+      "lng": 51.5148,
+      "action": "Fight (GDELT 195)",
+      "actor": "The Us",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Tehran, Tehran, Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://aa.com.tr/en/us-israel-iran-war/iran-s-revolutionary-guard-vows-decisive-response-to-us-over-deadly-attack-in-iraq/4167934",
+      "gdelt": {
+        "globalEventId": "1339326491",
+        "eventCode": "195",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -6.75,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339326492",
+      "kind": "event",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "observedAt": "2026-12-23T02:00:00.000Z",
+      "description": "Fight — The Us → Iraq near Tehran, Tehran, Iran. Machine-coded by GDELT 2.1 (3 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 35.75,
+      "lng": 51.5148,
+      "action": "Fight (GDELT 195)",
+      "actor": "The Us",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Tehran, Tehran, Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://aa.com.tr/en/us-israel-iran-war/iran-s-revolutionary-guard-vows-decisive-response-to-us-over-deadly-attack-in-iraq/4167934",
+      "gdelt": {
+        "globalEventId": "1339326492",
+        "eventCode": "195",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -6.75,
+        "mentions": 3,
+        "sources": 1
+      }
+    },
+    {
       "id": "news-14e92ri",
       "kind": "news",
       "date": "2026-12-22",
@@ -5708,18 +6237,18 @@
       "kind": "news",
       "date": "2026-12-22",
       "isoDate": "2026-12-22T13:44:12.000Z",
-      "description": "Drone strike in Iraq kills at least four as Iran hits Kuwait base - Euronews.com (Euronews.com, 2026-12-22. Headline + link only.)",
+      "description": "Drone strike in Iraq kills at least four as Iran hits Kuwait base - Euronews (Euronews, 2026-12-22. Headline + link only.)",
       "type": "other",
       "action": "News report",
-      "actor": "Euronews.com",
+      "actor": "Euronews",
       "axis": "Other",
       "tags": [
-        "Euronews.com",
+        "Euronews",
         "headline"
       ],
       "coordsTier": "unplaced",
-      "locationStr": "Euronews.com",
-      "source": "Euronews.com",
+      "locationStr": "Euronews",
+      "source": "Euronews",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaHFTWHo0RFRVYmF5aFMwQV92REhCUkFHNFQ4cWk4MFczSWFKSGQwQmpzSzEyVGdOWVgtWHJURlY1UkhpcFhhRmhzZDR5OTBoM0ZQN1hDQVZCZVdRcUd4LTJMUlQtcUo3UEx0REdLRmtNMHZWSmVLa3JXcW03SHl6V3JoanEzOE1FYTRyeUI1dnEyMjhvYUwtbkl2eDQ3YV9xVXBv?oc=5"
     },
     {
@@ -48939,318 +49468,6 @@
       "locationStr": "Mehr News English",
       "source": "Mehr News English",
       "sourceUrl": "https://en.mehrnews.com/news/250274/Over-300-m-people-share-Iran-s-culture-and-civilization"
-    },
-    {
-      "id": "news-dd6le4",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T15:12:55.000Z",
-      "description": "Acclaimed musical ‘Sweeney Todd’ on stage in Tehran (Tehran Times, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Tehran Times",
-      "axis": "Other",
-      "tags": [
-        "Tehran Times",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Tehran",
-      "source": "Tehran Times",
-      "sourceUrl": "https://www.tehrantimes.com/news/533387/Acclaimed-musical-Sweeney-Todd-on-stage-in-Tehran",
-      "lat": 35.69,
-      "lng": 51.39,
-      "coordsNote": "Headline gazetteer match: \"Tehran\" (city); verify via source article."
-    },
-    {
-      "id": "news-bzbfe8",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T15:11:49.000Z",
-      "description": "8th Tehran Virtual Book Fair planned for late January (Tehran Times, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Tehran Times",
-      "axis": "Other",
-      "tags": [
-        "Tehran Times",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Tehran Times",
-      "source": "Tehran Times",
-      "sourceUrl": "https://www.tehrantimes.com/news/533390/8th-Tehran-Virtual-Book-Fair-planned-for-late-January"
-    },
-    {
-      "id": "news-1sibdcx",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T15:04:15.000Z",
-      "description": "Iranophobia thwarted as global interest in Iran grows: VP Aref (IRNA English, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "IRNA English",
-      "axis": "Other",
-      "tags": [
-        "IRNA English",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "IRNA English",
-      "source": "IRNA English",
-      "sourceUrl": "https://en.irna.ir/news/86356252/Iranophobia-thwarted-as-global-interest-in-Iran-grows-VP-Aref"
-    },
-    {
-      "id": "news-1bkuy3d",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T14:32:00.000Z",
-      "description": "IRGC spokesperson warns of broader response to further hostile actions (IRNA English, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "IRNA English",
-      "axis": "Other",
-      "tags": [
-        "IRNA English",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "IRNA English",
-      "source": "IRNA English",
-      "sourceUrl": "https://en.irna.ir/news/86356229/IRGC-spokesperson-warns-of-broader-response-to-further-hostile"
-    },
-    {
-      "id": "news-aaaqqd",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T14:30:00.000Z",
-      "description": "Hundreds Of Billions Later: The Costs And Goals Of The Iran War - Forbes (Forbes, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Forbes",
-      "axis": "Other",
-      "tags": [
-        "Forbes",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Forbes",
-      "source": "Forbes",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNG80d2hfYnVwZi03bEhFMXJqSS1XSGF1T05OR19CWVk4SGlhRGoxOUxrSXlUTVZvQTMzT0ZFSlRDN1NMUmo4X3gwRnQ2VXdZcGwtTFdxN09WVFFTRDNWYmJXQWNrNXBvNzJPNmZCbE1zNzJkRFV0TVlUcXFrOXZlanBMaXpQSHhUUUdfUzRtZ1NOSVdZbHZPMDdDVzhmRUhSLUpGMVQzbWNCaEJpTnVQQWdzb0g?oc=5"
-    },
-    {
-      "id": "news-1ktligh",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T14:29:04.000Z",
-      "description": "‘Good News Soon’: Iran Vows ‘Complex Operation’ to Break US Blockade - Palestine Chronicle (Palestine Chronicle, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Palestine Chronicle",
-      "axis": "Other",
-      "tags": [
-        "Palestine Chronicle",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Palestine Chronicle",
-      "source": "Palestine Chronicle",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS2Fja2xycllMNTBmYzVRQlNvdzB2TE1MNkYtSXhhMHltREh1NlVpZ2NiaUhRTF96cXlJcVM5Q29PVkdYa3RYZXJWN3VvVG1hZjBXYS1kVFB3Z0hsdTBia3pjdFZuTnFMOU1fYmJabFY0cThtQUo2THdoLVFQbHFBeVNETENSRzFLY3V5ckJUcjNUSGZuUGV0OFF5X0JJV0g4?oc=5"
-    },
-    {
-      "id": "news-15an3au",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T14:26:59.000Z",
-      "description": "Iran Army shoots down US MQM-170 drone over Strait of Hormuz (IRNA English, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "IRNA English",
-      "axis": "Other",
-      "tags": [
-        "IRNA English",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Strait of Hormuz",
-      "source": "IRNA English",
-      "sourceUrl": "https://en.irna.ir/news/86356279/Iran-Army-shoots-down-US-MQM-170-drone-over-Strait-of-Hormuz",
-      "lat": 26.57,
-      "lng": 56.25,
-      "coordsNote": "Headline gazetteer match: \"Strait of Hormuz\" (region); verify via source article."
-    },
-    {
-      "id": "news-rrakub",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T14:18:47.000Z",
-      "description": "IRGC says ‘hybrid, multifaceted’ operation will soon break US blockade - PressTV (PressTV, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "PressTV",
-      "axis": "Other",
-      "tags": [
-        "PressTV",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "PressTV",
-      "source": "PressTV",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZXhhWlNRanVBdFlqYm9HT3NwODRiNWFueUotS0JIeVdySEVfSFBnek5LSTB5Ym1rdWdEVTJ4aEh3b0syOHNlTDdSS2xlYWJiZ0QxSFNRUmVVNGhQOVpEVUl2b2JTWXp1cVVuOTdaQU5qTjhXZlZ3T3V3YlhYUk81VWp1T2NjMFVfSVdZX1NvVVgzTWdyYWlDczRYRjFjRDE3OG1DYlJsa2NGSjBudkhjTUxSMHJpTkVNSzJDa3FHNk5wNFp0bWlTX01lREV2TDQ?oc=5"
-    },
-    {
-      "id": "news-1a3cvd8",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T13:58:14.000Z",
-      "description": "Iran's central bank governor to travel to Moscow (Mehr News English, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Mehr News English",
-      "axis": "Other",
-      "tags": [
-        "Mehr News English",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Mehr News English",
-      "source": "Mehr News English",
-      "sourceUrl": "https://en.mehrnews.com/news/250273/Iran-s-central-bank-governor-to-travel-to-Moscow"
-    },
-    {
-      "id": "news-tgyrrz",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T13:56:43.000Z",
-      "description": "Netanyahu confirms he was ready to attack Iran without the US; told IDF to get ready day before Eisenkot was sworn in; claims new PM canceled strike - The Times of Israel (The Times of Israel, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Times of Israel",
-      "axis": "Other",
-      "tags": [
-        "The Times of Israel",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Times of Israel",
-      "source": "The Times of Israel",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVUlNeEczZGtYWkx5M1lCalM4Vy1fWWhlTUFxSlRTTGZzNnlDRTJxVENQalQ3TzFGWVJRVFd1MWEtWlNWd2NjU2xCWHBJdmFYaV80Vk4wNWYzdi1yOXVqWHBaTjdoSU4tM3JuaFNRNTA2UUp6a3p0ZTRJVXR2SzRkenBuMThmN1N4RXEybVpsTFcxUlRkRVA2SndCOHF3Ql9ObGhMSktNOHU3YlZEN2poVngxcE5UQzhlM1E?oc=5"
-    },
-    {
-      "id": "news-uadb8m",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T13:36:47.000Z",
-      "description": "Iran air defense shoots down yet another US drone (Mehr News English, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Mehr News English",
-      "axis": "Other",
-      "tags": [
-        "Mehr News English",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Mehr News English",
-      "source": "Mehr News English",
-      "sourceUrl": "https://en.mehrnews.com/news/250272/Iran-air-defense-shoots-down-yet-another-US-drone"
-    },
-    {
-      "id": "news-q47uch",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T13:36:41.000Z",
-      "description": "Iran accuses UAE of 'interference' after ex-commander's strike claims - Euronews.com (Euronews.com, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Euronews.com",
-      "axis": "Other",
-      "tags": [
-        "Euronews.com",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Euronews.com",
-      "source": "Euronews.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTDRKVlFoZWRUemFiOE1kX0JKbm1oV1FDeDNRaXM2c0phbGxpNEtVd016UkdHNnoyUXZqa3NTekVPT2xlRnJsSWYzMzBnQ3QwNHh4RU5pczdJVW1yeEE0TGE5eHB1UHEwcGFfN1R0ZzFfYko1dkczMFVqRnRjUFFSQkR4R0tQS0JSdkdwSjFscWhDQXRBYk1lWUxWdDVhZDNYSGRTdw?oc=5"
-    },
-    {
-      "id": "news-upbywg",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T13:30:00.000Z",
-      "description": "Netanyahu accuses Eisenkot of blocking Iran strike ordered before he left office - Haaretz (Haaretz, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Haaretz",
-      "axis": "Other",
-      "tags": [
-        "Haaretz",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Haaretz",
-      "source": "Haaretz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNYWE1OFVCOExRVUVQV2dhZUtzUFdJU1dySnhUTUlFM3pCeG1WYk91OE43ZjBoYU83dDFvOHBLalRMWW9GdnhyMVgxR2E0QTh4QUQ3VjdBZG0wRTBaSkZ4MHdDYUVDT29UdC13WkJHaDJfR041bklmbzZXTU1nSFVnd2FNcDcydHJoMXNRbXc1emsyNVl5Q0Jwa2dBRkJoVDhHQ1cwODVlUDJMR09mMUo4bG9Pb1RJdXRoYk1ZR3NqZHhVYnFvT2pFRlpmYVQ1SjZkTDZvR3dtYjVVZ2xFWU1mQUlhTVFHejM2OEtKTFlIejcxdEtWbDJGQk1rNVc3Z29wdG1iTDZRNEhMZFVFbXFoLVA3RlgwMk42OXFpSzFpN3I?oc=5"
-    },
-    {
-      "id": "news-17gsoom",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T13:16:36.000Z",
-      "description": "Iran, Tajikistan co-host Yalda Night event in Pakistan to display shared cultural heritage (IRNA English, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "IRNA English",
-      "axis": "Other",
-      "tags": [
-        "IRNA English",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "IRNA English",
-      "source": "IRNA English",
-      "sourceUrl": "https://en.irna.ir/news/86356129/Iran-Tajikistan-co-host-Yalda-Night-event-in-Pakistan-to-display"
-    },
-    {
-      "id": "news-qivgrb",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T12:50:55.000Z",
-      "description": "Iran must turn from a transit corridor into a value-creating logistics hub of region (Tehran Times, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Tehran Times",
-      "axis": "Other",
-      "tags": [
-        "Tehran Times",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Tehran Times",
-      "source": "Tehran Times",
-      "sourceUrl": "https://www.tehrantimes.com/news/533391/Iran-must-turn-from-a-transit-corridor-into-a-value-creating"
-    },
-    {
-      "id": "news-lyrmp0",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T12:47:22.000Z",
-      "description": "Iran formally protests UAE over former official’s remarks (Mehr News English, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Mehr News English",
-      "axis": "Other",
-      "tags": [
-        "Mehr News English",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Mehr News English",
-      "source": "Mehr News English",
-      "sourceUrl": "https://en.mehrnews.com/news/250270/Iran-formally-protests-UAE-over-former-official-s-remarks"
     }
   ]
 }
