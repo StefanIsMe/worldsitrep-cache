@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "myanmar",
-  "collectedAt": "2026-12-23T17:57:27.388Z",
+  "collectedAt": "2026-12-23T18:57:30.115Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 4
+      "count": 0
     },
     {
       "id": "irrawaddy",
@@ -19,9 +19,9 @@
     {
       "id": "myanmar-now",
       "url": "https://myanmar-now.org/en/feed/",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS myanmar-now request failed with HTTP 403"
+      "status": "ok",
+      "count": 10,
+      "filtered": 0
     },
     {
       "id": "dvb",
@@ -40,9 +40,9 @@
     {
       "id": "gnews-myanmar",
       "url": "https://news.google.com/rss/search?q=Myanmar&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-myanmar request failed with HTTP 429"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "gnews-war",
@@ -66,7 +66,7 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 166,
+  "count": 169,
   "events": [
     {
       "id": "news-ir57rn",
@@ -86,6 +86,44 @@
       "locationStr": "bdnews24.com",
       "source": "bdnews24.com",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Fc0I2T1o0NllYZEtxNnRId2NidHJQOGZDcS1KZzhhYm9yRmw5WXF4UEMyQ3RfbWYzQTkwMVJ5LU0zSEZYMXEyeDBDc2wtQVE5aWxBVw?oc=5"
+    },
+    {
+      "id": "news-1iw2ejr",
+      "kind": "news",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T17:16:00.000Z",
+      "description": "Christmas truce: Myanmar military announces 36-hour ceasefire against pro-democracy rebels - The Times of India (The Times of India, 2026-12-23. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Times of India",
+      "axis": "Other",
+      "tags": [
+        "The Times of India",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Times of India",
+      "source": "The Times of India",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPYmVpZkNidHVEQ1VBNGQwNlhRNkV6TGY2QU93a1ZXNjNvQ3R1RnlCb0NINTE1MTNsRmROMjB5MEpvSzBhUC1ZTjVkLU1CTl81YVNaSGFPdUtiRFd3SUJjakIzSXdsQVhodWg5Rm5HVEVMWlBEUTlGYVdjTGl1N2VHeDE1bFJIZUdpUjVwR001TGhWSHAwbjc0dUhfT3BjcEQ3NUxRelpSY3ZXY0FJZEJTeE9EZ2RyXzE4dWlpWWV4eEpGOFljREpuNU9mS09IVFBEbXRFakVva2pWaWM0Wm9DVmpjanpubjZFNnVmUzVIcHREOVNUSEplVExZdEJHZ0Vl0gGGAkFVX3lxTE9DakEtdjF1OFUtQm5PTlhqSUtZMHZvbFhOcVhQVDlIQXJESFJfenp6UlBMZ0VCcnJYd2x6cTdkLUhLTmt6N19JWE40NndkLUFSakZyYUp3cmpuQzhJajBqSHJ2ckh0UGxTcG9BRHFqcnJldlRaekdhSFdvYjZWaFRpLVNoaS1rTHJqM1RsQXlJcFE3RUd1Q2ZMWTlZeER5Vy11em5HUkI0NXNyWXZoM1ZXeHdhU3ppWHI1SGNZQTlFMjlKc0UtdmpNX0dRYURkcFY3TEVIRjBfY3BkSV9RWHVtTjRCWjF4bkFoR2VkMk1QUEYxYXNmcnJCRE9PVTgta1g2VjAwR1E?oc=5"
+    },
+    {
+      "id": "news-nsxfg4",
+      "kind": "news",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T16:50:00.000Z",
+      "description": "Japan Extradites Alleged Myanmar Scam Boss to US - Organized Crime and Corruption Reporting Project | OCCRP (Organized Crime and Corruption Reporting Project | OCCRP, 2026-12-23. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Organized Crime and Corruption Reporting Project | OCCRP",
+      "axis": "Other",
+      "tags": [
+        "Organized Crime and Corruption Reporting Project | OCCRP",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Organized Crime and Corruption Reporting Project | OCCRP",
+      "source": "Organized Crime and Corruption Reporting Project | OCCRP",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUDZDV1ZCc00zZ21UUnhFUDBVTWNBLUpLN2xCUm85SWotZmtIVFBnVHhlOXFWOFJNM0JSRF8taVg5NC05M0kwUWZUTnM0SklFUk1lY0thQk0wU2VES1NDRHJHN1NReXVmNHhqQXBQRll3eWJUR2ZlMlU3NmVaM2VwdlpvWEE?oc=5"
     },
     {
       "id": "news-1tl6sbg",
@@ -129,7 +167,7 @@
       "id": "news-yxmpaq",
       "kind": "news",
       "date": "2026-12-23",
-      "isoDate": "2026-12-23T16:26:07.000Z",
+      "isoDate": "2026-12-23T16:25:00.000Z",
       "description": "Myanmar’s military-backed leader announces 36-hour unilateral ceasefire for Christmas - The Washington Post (The Washington Post, 2026-12-23. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -181,6 +219,25 @@
       "locationStr": "AP News",
       "source": "AP News",
       "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbV95S2ZZWlZwVmxQSEIwT2J2Q0JkTnJJTWxSa2NHRlQ4UnRsU2hJSDhxdnZPUzRsTnRxZnZOdHVZdGc2SnNmeVl0bnZ5YWNxSklBbjM2N29uR1U4bXVZYU5YRzBsTnZ0MjEyb2ctNFNqazc5SWNtWTdVTF9iWGlwVDkwYkpGQ1FIbVFBclJyZFlyMDk3cFl1WlJJSDhWZw?oc=5"
+    },
+    {
+      "id": "news-13b2so6",
+      "kind": "news",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T16:15:19.000Z",
+      "description": "Myanmar Military Targets Chin State Churches With Airstrikes - Barnabas Aid (Barnabas Aid, 2026-12-23. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Barnabas Aid",
+      "axis": "Other",
+      "tags": [
+        "Barnabas Aid",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Barnabas Aid",
+      "source": "Barnabas Aid",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWW15ZjRaOVZaaUtHMHk2dmFkTnYxQndyLTRyNUc4Ty10ZlNfanl5eVkwd3NGVXFERjlIdlpYNUVWbkFCNERoUmUwdUVzcWpwMVhKQkZ0NUNSQW9oeDk0eTNmX3dXZVY0OXVJVkM4UXpSTDBoRDBQM0F6RXVwaGhhUE5MVFRCMjhWQmI3WVFGT2NseDl3eWE1SGRJNFhnQQ?oc=5"
     },
     {
       "id": "news-1d6ljeb",
@@ -324,6 +381,25 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRGlxQmlBNXNKUlk5ZWlrY0pDMGFoenRMaDRrdjhYM25BejdhNktWbHd1Ukd6eDJBeHJyOVBQNXRHRmlnajFybVhDb05sbE4tTTF6SXBMc0p0VVlOTlhYdFVTc09GQThNN2hvTTVsZDZLYVZYTDdlTkR2d3pFenlieWIzdzRIb1huWUVRLXhaYWRuaGxKZFBOZ1VxLXVCX1YycDN5TXVGTHEwM1dnTDhlY1FSME53MFgwY2c?oc=5"
     },
     {
+      "id": "news-16yosuz",
+      "kind": "news",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T13:38:00.000Z",
+      "description": "Myanmar military declares two-day Christmas truce - Bangkok Post (Bangkok Post, 2026-12-23. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Bangkok Post",
+      "axis": "Other",
+      "tags": [
+        "Bangkok Post",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Bangkok Post",
+      "source": "Bangkok Post",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeFFHeWZ3eE1HOWNzVTF0MDYzYWl1amtmWnhuYUJBWXRKVVZTT0I2b2pfRmh0MXVXVTNKSGdqSFE4VjNZQkU1LXl2U0VLakN4SWhWN3paT2gzMmZBQVRwcnk2VVFldkhUUk5xcm9sSUdGekFCakJLaURBbkdFMUNvR0hvZzhUOHFfdlgwZXp6bU5QN0ZU?oc=5"
+    },
+    {
       "id": "news-140nya6",
       "kind": "news",
       "date": "2026-12-23",
@@ -379,25 +455,6 @@
       "locationStr": "Reuters",
       "source": "Reuters",
       "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQV0V4ZnJUNjN2YVBYMEtTaTlCaU4yZEVUY1ZiZ2Q2UVc4ajY3WU9GcWpjSnluZll5bEJrcVNMaU9ieVZBX0U4bzJ0TXE3enB6Sk85STlHODVwdTJuYmpuS3VLUUFpLTlySHVLZEpreTVYYS1Rd1llYmxIalhNd0RGSjBvMVpkdXBwM242VmJKeUFjQjN5TDROM3dKbHRVdGI4c25kazVCcGRPSTVxRDQ4UmROMWVFN2M?oc=5"
-    },
-    {
-      "id": "news-13b2so6",
-      "kind": "news",
-      "date": "2026-12-23",
-      "isoDate": "2026-12-23T11:12:36.000Z",
-      "description": "Myanmar Military Targets Chin State Churches With Airstrikes - Barnabas Aid (Barnabas Aid, 2026-12-23. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Barnabas Aid",
-      "axis": "Other",
-      "tags": [
-        "Barnabas Aid",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Barnabas Aid",
-      "source": "Barnabas Aid",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWW15ZjRaOVZaaUtHMHk2dmFkTnYxQndyLTRyNUc4Ty10ZlNfanl5eVkwd3NGVXFERjlIdlpYNUVWbkFCNERoUmUwdUVzcWpwMVhKQkZ0NUNSQW9oeDk0eTNmX3dXZVY0OXVJVkM4UXpSTDBoRDBQM0F6RXVwaGhhUE5MVFRCMjhWQmI3WVFGT2NseDl3eWE1SGRJNFhnQQ?oc=5"
     },
     {
       "id": "news-1iq9vn4",
