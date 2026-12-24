@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "arctic",
-  "collectedAt": "2026-12-24T17:59:47.147Z",
+  "collectedAt": "2026-12-24T18:59:50.907Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 7
+      "count": 9
     },
     {
       "id": "rci-arctic",
@@ -19,9 +19,9 @@
     {
       "id": "gnews-arctic",
       "url": "https://news.google.com/rss/search?q=Arctic%20Greenland&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-arctic request failed with HTTP 429"
     },
     {
       "id": "guardian-arctic",
@@ -47,9 +47,9 @@
     {
       "id": "gnews-svalbard",
       "url": "https://news.google.com/rss/search?q=Svalbard%20Norway%20Russia%20Arctic&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-svalbard request failed with HTTP 429"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "gnews-greenland",
@@ -61,9 +61,9 @@
     {
       "id": "gnews-nsr",
       "url": "https://news.google.com/rss/search?q=Northern%20Sea%20Route%20Russia%20Arctic&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-nsr request failed with HTTP 429"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "reliefweb",
@@ -73,7 +73,7 @@
       "note": "no single-country filter for this theatre"
     }
   ],
-  "count": 532,
+  "count": 536,
   "events": [
     {
       "id": "news-izbn5m",
@@ -4092,6 +4092,312 @@
         "goldstein": -5,
         "tone": -1.67,
         "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339583318",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T18:15:00.000Z",
+      "description": "Demand — Dutch → Unspecified near Norway. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 62,
+      "lng": 10,
+      "action": "Demand (GDELT 100)",
+      "actor": "Dutch",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Demand"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Norway",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears",
+      "gdelt": {
+        "globalEventId": "1339583318",
+        "eventCode": "100",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -5,
+        "tone": -2.37,
+        "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339583320",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T18:15:00.000Z",
+      "description": "Demand — Dutch Court → Unspecified near Norway. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 62,
+      "lng": 10,
+      "action": "Demand (GDELT 100)",
+      "actor": "Dutch Court",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Demand"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Norway",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears",
+      "gdelt": {
+        "globalEventId": "1339583320",
+        "eventCode": "100",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -5,
+        "tone": -2.37,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339583322",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T18:15:00.000Z",
+      "description": "Coercion — Norway → Unspecified near Norway. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 62,
+      "lng": 10,
+      "action": "Coercion (GDELT 172)",
+      "actor": "Norway",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Norway",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears",
+      "gdelt": {
+        "globalEventId": "1339583322",
+        "eventCode": "172",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -2.37,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339583323",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T18:15:00.000Z",
+      "description": "Coercion — Norway → Unspecified near Norway. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 62,
+      "lng": 10,
+      "action": "Coercion (GDELT 172)",
+      "actor": "Norway",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Norway",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears",
+      "gdelt": {
+        "globalEventId": "1339583323",
+        "eventCode": "172",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -2.37,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339583326",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T18:15:00.000Z",
+      "description": "Coercion — Norway → School near Norway. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 62,
+      "lng": 10,
+      "action": "Coercion (GDELT 172)",
+      "actor": "Norway",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Norway",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears",
+      "gdelt": {
+        "globalEventId": "1339583326",
+        "eventCode": "172",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -2.37,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339583327",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T18:15:00.000Z",
+      "description": "Coercion — Norway → School near Norway. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 62,
+      "lng": 10,
+      "action": "Coercion (GDELT 172)",
+      "actor": "Norway",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Norway",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears",
+      "gdelt": {
+        "globalEventId": "1339583327",
+        "eventCode": "172",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -2.37,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339584714",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T18:30:00.000Z",
+      "description": "Disapproval — Netflix → Unspecified near Norway. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 62,
+      "lng": 10,
+      "action": "Disapproval (GDELT 110)",
+      "actor": "Netflix",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Norway",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.hulldailymail.co.uk/news/celebs-tv/netflix-showing-christmas-series-so-11279902",
+      "gdelt": {
+        "globalEventId": "1339584714",
+        "eventCode": "110",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": 6.3,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339584715",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T18:30:00.000Z",
+      "description": "Disapproval — Netflix → Unspecified near Norway. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 62,
+      "lng": 10,
+      "action": "Disapproval (GDELT 110)",
+      "actor": "Netflix",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Norway",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.hulldailymail.co.uk/news/celebs-tv/netflix-showing-christmas-series-so-11279902",
+      "gdelt": {
+        "globalEventId": "1339584715",
+        "eventCode": "110",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": 6.3,
+        "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339584768",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T18:30:00.000Z",
+      "description": "Coercion — Norway → Parliament near Norway. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 62,
+      "lng": 10,
+      "action": "Coercion (GDELT 172)",
+      "actor": "Norway",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Norway",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.breitbart.com/europe/2026/12/24/dutch-court-bans-sale-of-meta-glasses-over-privacy-concerns/",
+      "gdelt": {
+        "globalEventId": "1339584768",
+        "eventCode": "172",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -0.56,
+        "mentions": 5,
         "sources": 1
       }
     },
@@ -17593,121 +17899,6 @@
       "locationStr": "Greenland",
       "source": "Hudson Institute",
       "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWGdrMml2UUJ3enBFSU9NaXdEakx5VlZkaThaM1NxVXJ5V2tEaG9GcnFFMUd3SEw2V0xCLWFGRFljN09MNG9wYUhjYmtQSmQyMWJROWE0YkNFRy1HbXdJOE0weFRLS1E1dnFDWG81dTVYS050YjZhWVpXQTVSVzMtbDNienk?oc=5",
-      "lat": 72,
-      "lng": -40,
-      "coordsNote": "Headline gazetteer match: \"Greenland\" (region); verify via source article."
-    },
-    {
-      "id": "news-ktxa6r",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T18:55:05.000Z",
-      "description": "Police in Iceland shot two polar bears on the Skagi peninsula, and agencies say moving strays to Greenland is too risky - ECOticias.com (ECOticias.com, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "ECOticias.com",
-      "axis": "Other",
-      "tags": [
-        "ECOticias.com",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Greenland",
-      "source": "ECOticias.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSDNDTmdWX1ctNHJlSExWbnBCNTJnOVlwS0tHcERtUzJSNTlkMWJ2b0FRR01tblBpN3pUUE44ZkxGTGFFN3drM3FrSDVQeEpHMUFIbk5aMnVTckJXMHRqWTZZczNXQmIzakZRV0dLaHZBQmNDM1Q1TDZ4SlZlcU1lZWUtRzNvSmNOMXd5ZEJYOGo?oc=5",
-      "lat": 72,
-      "lng": -40,
-      "coordsNote": "Headline gazetteer match: \"Greenland\" (region); verify via source article."
-    },
-    {
-      "id": "news-1ix4414",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T18:50:15.000Z",
-      "description": "Greenland PM ‘feared kidnap like Maduro’ during US crisis - The Times (The Times, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Times",
-      "axis": "Other",
-      "tags": [
-        "The Times",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Greenland",
-      "source": "The Times",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVmhXRFgyWFdBbVk4ODhGYk5VT1lEMjdjb2U2NnVlVDd2WkdnaHp2QWFMSG9tSXRybzllWW5pUS1ERUVKVGUyLVJrbTBQUWU3Yjl0UkhXUW4wMVRYZERMRmZ5dlBIazVFRHZPaGM1VG5BWnFyM3g1WTR5SXRiR0dGUHhGNm5ab1BEQlA0UV9pYVE1ek9LVHZOZ2VHRzVPNzh3RE9FbQ?oc=5",
-      "lat": 72,
-      "lng": -40,
-      "coordsNote": "Headline gazetteer match: \"Greenland\" (region); verify via source article."
-    },
-    {
-      "id": "news-1u4s0ql",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T18:32:22.000Z",
-      "description": "Greenland government feared U.S. would capture its prime minister like Venezuela's Maduro - PBS (PBS, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "PBS",
-      "axis": "Other",
-      "tags": [
-        "PBS",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Greenland",
-      "source": "PBS",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTk1QU0ktSWZHQTBKOWVtd3BnQ3FVQlY2azhHdDFfN3lGYVVzbENoYjZ3SThpUk14c2JjQWNjcF9TbHVIM3RDUy0zVTREMVlLV3U0MUFLa2xWQ0EzcTdaajVWYmZSUWdoS2NiNXdUdThEdV9teU9XTkRsc1JDNENHNlFFdFdOb1g5bGdacG1Zb21rWElsSmFOQ1VSZkk0R2V1R2VBOC1XczJtQzJyeE1SeUV4bWpMMTFhRElka0xMcw?oc=5",
-      "lat": 72,
-      "lng": -40,
-      "coordsNote": "Headline gazetteer match: \"Greenland\" (region); verify via source article."
-    },
-    {
-      "id": "news-58v1r7",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T18:16:04.000Z",
-      "description": "Greenland prime minister feared being captured by US military - BreakingNews.ie (BreakingNews.ie, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "BreakingNews.ie",
-      "axis": "Other",
-      "tags": [
-        "BreakingNews.ie",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Greenland",
-      "source": "BreakingNews.ie",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVW1ZTU1yUjdLMGJvd0JhNk9tTEE0N1FzYk1MaXpCYU1pVVZscVhtQlc3UHMwdFB6X0pnTlpDdmota0dzYjI5a29MLURnbXNEYmlsOGE3UWNEUE9nbTlSQUxzY1g1ZW9YdDR1Mmh6Zkl5MndXaTdLY190eG1XMXRNNU5QSlBhZ043QVJIVjdqNWVwWGdrNjNKdmx0UnFXeUxzX01DWmtzOWM3UUxXS256Wg?oc=5",
-      "lat": 72,
-      "lng": -40,
-      "coordsNote": "Headline gazetteer match: \"Greenland\" (region); verify via source article."
-    },
-    {
-      "id": "news-1vd1h24",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T18:05:47.000Z",
-      "description": "Greenland's PM feared US would capture him in Maduro-style swoop when Trump declared plans to seize Arctic island - Daily Mail (Daily Mail, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Daily Mail",
-      "axis": "Other",
-      "tags": [
-        "Daily Mail",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Greenland",
-      "source": "Daily Mail",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOY0xJdmlKTGxQc2tJNEFiSFIxSzlZN0hheTJZT0c1NVpiWEM0cm42MnlOWW8ybWRkVHlqdUFIbkxEaGxkVXFzVkZyZldPZU9jdUNLN2RvajJiNlBXMUpnYVVkQnBvWGpDZ1JEYURsSWVZSFRXUEhvZU1vcU5rMFhyZHpKc0FSUUp0M0xPQ0EzaW5WS010SFB1ZDZaM1VmUUJMQmFLSTUtSQ?oc=5",
       "lat": 72,
       "lng": -40,
       "coordsNote": "Headline gazetteer match: \"Greenland\" (region); verify via source article."
