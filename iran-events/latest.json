@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "iran",
-  "collectedAt": "2026-12-24T22:13:59.528Z",
+  "collectedAt": "2026-12-24T23:30:11.462Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 57
+      "count": 12
     },
     {
       "id": "gnews-iran",
@@ -61,9 +61,9 @@
     {
       "id": "gnews-irgc",
       "url": "https://news.google.com/rss/search?q=Iran%20IRGC%20missile%20strike%20Israel&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-irgc request failed with HTTP 429"
     },
     {
       "id": "gnews-natanz",
@@ -82,6 +82,29 @@
   ],
   "count": 1500,
   "events": [
+    {
+      "id": "news-f69wbz",
+      "kind": "news",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T23:07:14.000Z",
+      "description": "Iran Army shoots down US MQM-170 drone over Strait of Hormuz (IRNA English, 2026-12-24. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "IRNA English",
+      "axis": "Other",
+      "tags": [
+        "IRNA English",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Strait of Hormuz",
+      "source": "IRNA English",
+      "sourceUrl": "https://en.irna.ir/news/86358441/Iran-Army-shoots-down-US-MQM-170-drone-over-Strait-of-Hormuz",
+      "lat": 26.57,
+      "lng": 56.25,
+      "coordsNote": "Headline gazetteer match: \"Strait of Hormuz\" (region); verify via source article."
+    },
     {
       "id": "news-evlxyx",
       "kind": "news",
@@ -180,25 +203,6 @@
       "locationStr": "IRNA English",
       "source": "IRNA English",
       "sourceUrl": "https://en.irna.ir/news/86358375/Araghchi-No-justification-can-exempt-those-responsible-for-Minab"
-    },
-    {
-      "id": "news-19whzgo",
-      "kind": "news",
-      "date": "2026-12-24",
-      "isoDate": "2026-12-24T19:52:45.000Z",
-      "description": "Infighting intensifies in Iran as top officials close ranks around Khamenei - Rudaw (Rudaw, 2026-12-24. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Rudaw",
-      "axis": "Other",
-      "tags": [
-        "Rudaw",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Rudaw",
-      "source": "Rudaw",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOc3J4RVJnS0pjZ1BzRGVQRDQyNkpXS0o4aFF5aTc2ZzA5SWp4ZHdob3lvbTJfNnQ1YjRLeFhsSDRfVFRwcll1NmRGOWYzZWpjV0thMTAzMTZGbk5PbjFaX2FhTld0aVJIb00tSUpHMEtoclpiV08zcTByNmhiM3d6VWZpaGdobExwLWxJOXotcjhxNGF0ajJXbXh0eUdONG9CcGdHSUlfOWYxZ1k2NWY3WGJ4ZEZnZUtyaS05SzVqdklybnE3ZEhMUA?oc=5"
     },
     {
       "id": "news-h5sk9v",
@@ -374,6 +378,25 @@
       "locationStr": "The Jerusalem Post",
       "source": "The Jerusalem Post",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fS3hSWHdwUG5MTlhmYmtpOEFiU3Q0YXEyRmY0cXJCYm44cDRsb3ktY2xjcUVLSmVTUE5KY1RvaXRRZGI0WERwZDl2RXBOUHhaeF96blpqMVFRd0txSlgtZ3U3NUlCUkdVa1E?oc=5"
+    },
+    {
+      "id": "news-19whzgo",
+      "kind": "news",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T16:00:35.000Z",
+      "description": "Infighting intensifies in Iran as top officials close ranks around Khamenei - Rudaw (Rudaw, 2026-12-24. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Rudaw",
+      "axis": "Other",
+      "tags": [
+        "Rudaw",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Rudaw",
+      "source": "Rudaw",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOc3J4RVJnS0pjZ1BzRGVQRDQyNkpXS0o4aFF5aTc2ZzA5SWp4ZHdob3lvbTJfNnQ1YjRLeFhsSDRfVFRwcll1NmRGOWYzZWpjV0thMTAzMTZGbk5PbjFaX2FhTld0aVJIb00tSUpHMEtoclpiV08zcTByNmhiM3d6VWZpaGdobExwLWxJOXotcjhxNGF0ajJXbXh0eUdONG9CcGdHSUlfOWYxZ1k2NWY3WGJ4ZEZnZUtyaS05SzVqdklybnE3ZEhMUA?oc=5"
     },
     {
       "id": "news-1qn6t3a",
@@ -18425,6 +18448,414 @@
         "goldstein": -10,
         "tone": -5.23,
         "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339603808",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T22:45:00.000Z",
+      "description": "Disapproval — Unspecified → The Us near Tehran, Tehran, Iran. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 35.75,
+      "lng": 51.5148,
+      "action": "Disapproval (GDELT 1123)",
+      "actor": "Unspecified",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Tehran, Tehran, Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq",
+      "gdelt": {
+        "globalEventId": "1339603808",
+        "eventCode": "1123",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -5.29,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339603930",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T22:45:00.000Z",
+      "description": "Fight — Iran → United States near Tehran, Tehran, Iran. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 35.75,
+      "lng": 51.5148,
+      "action": "Fight (GDELT 190)",
+      "actor": "Iran",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Tehran, Tehran, Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq",
+      "gdelt": {
+        "globalEventId": "1339603930",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -5.29,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339603932",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T22:45:00.000Z",
+      "description": "Fight — Iraq → Reuters near Tehran, Tehran, Iran. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 35.75,
+      "lng": 51.5148,
+      "action": "Fight (GDELT 190)",
+      "actor": "Iraq",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Tehran, Tehran, Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq",
+      "gdelt": {
+        "globalEventId": "1339603932",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -5.29,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339604763",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T23:00:00.000Z",
+      "description": "Disapproval — Iran → United States near Tehran, Tehran, Iran. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 35.75,
+      "lng": 51.5148,
+      "action": "Disapproval (GDELT 1123)",
+      "actor": "Iran",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Tehran, Tehran, Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.almontasaf.net/news156087.html",
+      "gdelt": {
+        "globalEventId": "1339604763",
+        "eventCode": "1123",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -6.54,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339604764",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T23:00:00.000Z",
+      "description": "Disapproval — Iran → United States near Tehran, Tehran, Iran. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 35.75,
+      "lng": 51.5148,
+      "action": "Disapproval (GDELT 1123)",
+      "actor": "Iran",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Tehran, Tehran, Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.almontasaf.net/news156087.html",
+      "gdelt": {
+        "globalEventId": "1339604764",
+        "eventCode": "1123",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -6.54,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339604876",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T23:00:00.000Z",
+      "description": "Rejection — Reformist → Unspecified near Tehran, Tehran, Iran. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 35.75,
+      "lng": 51.5148,
+      "action": "Rejection (GDELT 120)",
+      "actor": "Reformist",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Rejection"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Tehran, Tehran, Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://antonyloewenstein.com/dark-days-ahead/",
+      "gdelt": {
+        "globalEventId": "1339604876",
+        "eventCode": "120",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4,
+        "tone": -1.39,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339605403",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T23:15:00.000Z",
+      "description": "Protest — Prime Minister → Israel near Iran. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 32,
+      "lng": 53,
+      "action": "Protest (GDELT 141)",
+      "actor": "Prime Minister",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Protest"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.clevelandjewishnews.com/jta/shin-bet-warns-iran-inciting-violence-at-anti-government-protests/article_832632fe-c4d1-5351-ad27-e42de2bf7ec9.html",
+      "gdelt": {
+        "globalEventId": "1339605403",
+        "eventCode": "141",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -6.5,
+        "tone": -10.67,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339605437",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T23:15:00.000Z",
+      "description": "Protest — Israel → Unspecified near Iran. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 32,
+      "lng": 53,
+      "action": "Protest (GDELT 141)",
+      "actor": "Israel",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Protest"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.clevelandjewishnews.com/jta/shin-bet-warns-iran-inciting-violence-at-anti-government-protests/article_832632fe-c4d1-5351-ad27-e42de2bf7ec9.html",
+      "gdelt": {
+        "globalEventId": "1339605437",
+        "eventCode": "141",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -6.5,
+        "tone": -10.67,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339606153",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T23:30:00.000Z",
+      "description": "Disapproval — Iran → United States near Iran. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 32,
+      "lng": 53,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "Iran",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.thehindu.com/news/international/five-killed-in-iraq-militia-incident-cause-disputed/article71854620.ece",
+      "gdelt": {
+        "globalEventId": "1339606153",
+        "eventCode": "112",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -7.6,
+        "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339606154",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T23:30:00.000Z",
+      "description": "Disapproval — Iran → United States near Iran. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 32,
+      "lng": 53,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "Iran",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.thehindu.com/news/international/five-killed-in-iraq-militia-incident-cause-disputed/article71854620.ece",
+      "gdelt": {
+        "globalEventId": "1339606154",
+        "eventCode": "112",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -7.6,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339606279",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T23:30:00.000Z",
+      "description": "Disapproval — The Us → Iran near Iran. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 32,
+      "lng": 53,
+      "action": "Disapproval (GDELT 110)",
+      "actor": "The Us",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "http://www.bignewsnetwork.com/news/279523707/yemen-houthis-claim-strikes-on-saudi-refineries-power-plant",
+      "gdelt": {
+        "globalEventId": "1339606279",
+        "eventCode": "110",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -6.88,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339606281",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T23:30:00.000Z",
+      "description": "Fight — The Us → Israel near Iran. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 32,
+      "lng": 53,
+      "action": "Fight (GDELT 190)",
+      "actor": "The Us",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Iran",
+      "source": "GDELT 2.1",
+      "sourceUrl": "http://www.bignewsnetwork.com/news/279523707/yemen-houthis-claim-strikes-on-saudi-refineries-power-plant",
+      "gdelt": {
+        "globalEventId": "1339606281",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -6.88,
+        "mentions": 8,
         "sources": 1
       }
     },
@@ -48343,269 +48774,6 @@
       "locationStr": "Iran International",
       "source": "Iran International",
       "sourceUrl": "https://www.iranintl.com/en/202612218615"
-    },
-    {
-      "id": "news-1x8vy1j",
-      "kind": "news",
-      "date": "2026-12-22",
-      "isoDate": "2026-12-22T08:29:44.000Z",
-      "description": "Iran's FM denounces US killing of 3 of its citizens in Iraq (Mehr News English, 2026-12-22. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Mehr News English",
-      "axis": "Other",
-      "tags": [
-        "Mehr News English",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Mehr News English",
-      "source": "Mehr News English",
-      "sourceUrl": "https://en.mehrnews.com/news/250289/Iran-s-FM-denounces-US-killing-of-3-Iranian-citizens-in-Iraq"
-    },
-    {
-      "id": "news-1oni6pe",
-      "kind": "news",
-      "date": "2026-12-22",
-      "isoDate": "2026-12-22T08:28:31.000Z",
-      "description": "IRGC Targets US Base in Kuwait after Jask Attack as US-Israeli Strike Kills Four in Iraq - Palestine Chronicle (Palestine Chronicle, 2026-12-22. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Palestine Chronicle",
-      "axis": "Other",
-      "tags": [
-        "Palestine Chronicle",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Palestine Chronicle",
-      "source": "Palestine Chronicle",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOXp0TWJ0OUNlUkJPWHQ3TGd3QUZHOXdBbG05Tks5cWJMR2NvT28xZm1JYnljamd2d24xWkd0cEhKMDBwV1pJSl9GU0xOQVJQVUN3c3FmNzZYdW5jdkVucUhsLVNFMnQzYy1kOUdGQ2JMSkd5Ti14ek91R3ZiUkRFdnBKbkRKM0kzNzlhdko5NWhTdGJyTEtZeVJfUE5TSGRPSWgzV2RkTTVGRHYzSDB4XzNsWEthRUJGWURqenFHdVM3QQ?oc=5"
-    },
-    {
-      "id": "news-d7t2eh",
-      "kind": "news",
-      "date": "2026-12-22",
-      "isoDate": "2026-12-22T08:09:58.000Z",
-      "description": "Iran war updates: CENTCOM ‘disables’ vessel; Iran says tanker hit sea mine - Al Jazeera (Al Jazeera, 2026-12-22. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Al Jazeera",
-      "axis": "Other",
-      "tags": [
-        "Al Jazeera",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Al Jazeera",
-      "source": "Al Jazeera",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWWdjR1NRZEFfWUYyNnMya2xQYnllNFZlN0FQaTFtTEdPVWZDRjNLcGpmX0IyWUl4V0FJenBLTXduTHlNRkFRQS14SGVWVnQyVjVpSXdMVlFoVE1JeUhXaFl3bWFoeDN5WjZ0eXlDQ2NKSlFXZGRUR0hmYjVmMUZxZXdSTk1NMHFBWU1ROTZsa3gydFp2QzRVX0kyVmlZRm5HQmFRTDVyZDA5LXRTZ2JJTmNZaGJHcEo3ZEpwLTRBOEfSAcYBQVVfeXFMTmVVQ1NScl85OEczaUQwQk1HQV9LRFVzeXJpdVAycWl1bC0tYkhISUtwVXVYbU5tRlZRNUdVeG9RTUpaTVc3Rm5DSzdrSTEtaVVFd1Q3MzJZOU9YbEo2bTdSSVRxbG1JM3NfWmZldG1EMFhOeXhSTmpTZ2twOXZ4S1N1alFRMnpwaVU1RVQ2SVdlTzVndVp2UHFNdWswUjVrM1dmdEowNFNXZElOTXFJRlFHSmNzbUVESWI4YXJMX1drYmpsckp3?oc=5"
-    },
-    {
-      "id": "news-1h1x365",
-      "kind": "news",
-      "date": "2026-12-22",
-      "isoDate": "2026-12-22T08:09:17.000Z",
-      "description": "Iran strongly condemns attack on Pakistani nationals (IRNA English, 2026-12-22. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "IRNA English",
-      "axis": "Other",
-      "tags": [
-        "IRNA English",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "IRNA English",
-      "source": "IRNA English",
-      "sourceUrl": "https://en.irna.ir/news/86356493/Iran-strongly-condemns-attack-on-Pakistani-nationals"
-    },
-    {
-      "id": "news-fdorh0",
-      "kind": "news",
-      "date": "2026-12-22",
-      "isoDate": "2026-12-22T08:00:00.000Z",
-      "description": "2026 Iran war | Oil, Explained, United States, Israel, Strait of Hormuz, Map, & Conflict - Britannica (Britannica, 2026-12-22. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Britannica",
-      "axis": "Other",
-      "tags": [
-        "Britannica",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Strait of Hormuz",
-      "source": "Britannica",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nTzlhOGZTS180cWNtVG91c2VWRVJFYlk0cW5Ba1RHUEFOSEtldU15QktQT0EzRVY1ZVdZZ0VTRHVWTVhyN1IzeU1wbmlDMUhrQ3Roc1YxcmdMUQ?oc=5",
-      "lat": 26.57,
-      "lng": 56.25,
-      "coordsNote": "Headline gazetteer match: \"Strait of Hormuz\" (region); verify via source article."
-    },
-    {
-      "id": "news-rsthpt",
-      "kind": "news",
-      "date": "2026-12-22",
-      "isoDate": "2026-12-22T07:54:50.000Z",
-      "description": "Bodies of martyrs of terrorist act in Iraq arrive in Iran (Mehr News English, 2026-12-22. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Mehr News English",
-      "axis": "Other",
-      "tags": [
-        "Mehr News English",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Mehr News English",
-      "source": "Mehr News English",
-      "sourceUrl": "https://en.mehrnews.com/news/250287/Bodies-of-martyrs-of-terrorist-act-in-Iraq-arrive-in-Iran"
-    },
-    {
-      "id": "news-1vwxhlb",
-      "kind": "news",
-      "date": "2026-12-22",
-      "isoDate": "2026-12-22T07:23:29.000Z",
-      "description": "Iran targets US Patriot system in Kuwait in response to US aggression in Jask (IRNA English, 2026-12-22. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "IRNA English",
-      "axis": "Other",
-      "tags": [
-        "IRNA English",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Jask",
-      "source": "IRNA English",
-      "sourceUrl": "https://en.irna.ir/news/86356496/Iran-targets-US-Patriot-system-in-Kuwait-in-response-to-US-aggression",
-      "lat": 25.64362,
-      "lng": 57.77456,
-      "coordsNote": "OSM geocode: matched \"Jask\" → Bandar-e Jask, دهستان جاسک, بخش مرکزی شهرستان جاسک; © OpenStreetMap contributors."
-    },
-    {
-      "id": "news-urifq0",
-      "kind": "news",
-      "date": "2026-12-22",
-      "isoDate": "2026-12-22T06:16:43.000Z",
-      "description": "Knesset defense panel head denies Netanyahu claim of canceled Iran attack: 'Simply not true' - The Times of Israel (The Times of Israel, 2026-12-22. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Times of Israel",
-      "axis": "Other",
-      "tags": [
-        "The Times of Israel",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Times of Israel",
-      "source": "The Times of Israel",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbGUwVzJvb01ON3I3RFFGYzh1Tl96UkZUZ1BQdEJPYnowYmNBLVVlRXdiYUota0F2ZmhweTQzQ053STIwN1RCTVpmaFJtWU9HWDhvX0FNVHZkbDYwWTZDbzhBeE1hYm5oTE92Ql8wNzRiQ1o1akdYSHVyMmNnUWFtb3BRZjNOSzRwR2lJYVdGLUs5ZC1OTGNELUtHeXBKY3liOHczSUlaMk5pbldsakFFVG5sSVhjT1VCSWZ6eVYtbUxOSmYzMzIxMnZCUTZWYU5t?oc=5"
-    },
-    {
-      "id": "news-rzka3v",
-      "kind": "news",
-      "date": "2026-12-22",
-      "isoDate": "2026-12-22T06:12:57.000Z",
-      "description": "US/Israel-Iran peace deal possible? What UAE residents need to know today (Dec. 22) - Gulf News (Gulf News, 2026-12-22. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Gulf News",
-      "axis": "Other",
-      "tags": [
-        "Gulf News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Gulf News",
-      "source": "Gulf News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUDJBa0JYdzlMRkV3bXQxX0NCa1M0b05UOTBhNW40S1hobXotc3BseG52Vi1CSWpuQlVxVHNyZ2NaM213YWRCYjRTT1lHd01mNFVPcWdZSjFneEtXdGs3T28xQTV1WGtMNVlVUnpJel9pTDNmN2d6UXZpMjl6VGJrSVRaMUFVYzZVc3dYNTg2YV9Hc1V1SVR3bEF1TVAxVXNfQlFtbzBraFNaaFd2QUJGa2Z6dXhyTnllSHRyY1k5YmnSAdMBQVVfeXFMTng4emVqRGpIMngxZlpNUnU3V1dxd1Q3ZnlFaTBZMnhfZVN3NWo5VUJsb3BJbkVUV3Y3blBuREh6bTBBTTZYMkxvT2loWWt2Q2ZNcmFPaHQwZDByQ1JHMklGQy1HX0YxajNLQ1pyUkJyT3lVRlhnQVZrcUF3ZTdzSVRmWjNfcGYtLVJPa2l3SE5waTlHQXJEVmFjaWh3NzJ4YURhVTFJYWkxS09BdTdEaGxWVGxWWnVfZElPVGJBY0NOTDdEd1F0ZmpxUWRlWTFzLVRETQ?oc=5"
-    },
-    {
-      "id": "news-1m9vlp8",
-      "kind": "news",
-      "date": "2026-12-22",
-      "isoDate": "2026-12-22T06:07:50.000Z",
-      "description": "Iran Army shoots down US MQ-1 drone over Strait of Hormuz (IRNA English, 2026-12-22. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "IRNA English",
-      "axis": "Other",
-      "tags": [
-        "IRNA English",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Strait of Hormuz",
-      "source": "IRNA English",
-      "sourceUrl": "https://en.irna.ir/news/86356552/Iran-Army-shoots-down-US-MQ-1-drone-over-Strait-of-Hormuz",
-      "lat": 26.57,
-      "lng": 56.25,
-      "coordsNote": "Headline gazetteer match: \"Strait of Hormuz\" (region); verify via source article."
-    },
-    {
-      "id": "news-dgb7pk",
-      "kind": "news",
-      "date": "2026-12-22",
-      "isoDate": "2026-12-22T05:51:00.000Z",
-      "description": "Bombs can hit Iran, but can't topple its regime, Israel PM to tell Trump - The Times of India (The Times of India, 2026-12-22. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Times of India",
-      "axis": "Other",
-      "tags": [
-        "The Times of India",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Times of India",
-      "source": "The Times of India",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNcmZQUU5zSGt0cGZQdFlXbkpDckJ1RTkyVkpFcmdqenp6V1pUS2NaR1c4b29rb0VfQjFDbkZrMkcxTkZMTTlmTkljQ21kV21qeDNlVHlZZDNBZzRZUzAtbUJYX1RBbGpEM3FjY2ZsZE9LSlRHVkV0ZV9kcno2TEFRSzZKRGVLZXFWcmxUTHhhOEJ4elkzRUdvaEdjNllmMURkUVlLNkRlVWJBMWVWVm9HSk1YRk4yNmRGbzhDMWtOSHVhR0g2UlFrWmwxMlR1NXZnbmFwcGhjVmZ6djMtOEhpaGJ3QdIB6AFBVV95cUxOc3gyOG9FRUZIN2YtbktuYUMzYk5HbEYzTl9YWmNZbnhSZko2MHBrRWNweTFyaldJVHNEZjJkc1Z4SF90U1JGeFl1ZG9NeVNGdWxjRUJOeGZfeGxmUjFJWGFCYWw3Y0RTdUFUVVRucm9QOE5lZHZURGxVckVSSHl4dXlYV2pEQl9kVWJtTldVZi1EZVNaOGZaRE1FRG9HdnhhczMydmdjcWdGZU5yUDN5TnFMTkw1RUxuRldob1djZTIzdjVaM3lybngtYWtoVU5uaWNYclF4SHZzdE96NGFTd1VrYmNHNElH?oc=5"
-    },
-    {
-      "id": "news-1f3xzc4",
-      "kind": "news",
-      "date": "2026-12-22",
-      "isoDate": "2026-12-22T05:46:53.000Z",
-      "description": "Iran's Guards claim missile strike on US military base in Kuwait - Africanews (Africanews, 2026-12-22. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Africanews",
-      "axis": "Other",
-      "tags": [
-        "Africanews",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Africanews",
-      "source": "Africanews",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQclVOQU1xY2hOcm5Cc2JJNHBydDZQV2tTeEVUN0w0QktpeEtBbE1Zd091T0JTUXZZeHh2Zk5aT1BUYUpMUkFOZTE4a2JCV1p2a0Q5Q0tkX21FTi1WT3ZmTkl6emJUa2NJOEVHNkJwYjQ5em5UbGZ5NHVnT3NFTXVWV1RvTUVfdWNXMS1UV3hqZ1ZwVG02TjVBWmVsVkRBRE5ZRmhYMNIBqgFBVV95cUxOQTMtYW1iU1BwTExZWTRUUndSYnN0d3plQWpSaXdjR0txVXM4aXJxT04yOE42ajJnenpDaUxsdFRETURrSzRaX1VuN0h2VEp5ajRvU1c4Vjh0bktRUTM2bmpNd2Q5UlNHUHZUNjUzbUlWNEI0bkRiZmtGVlBibFhxYzFrb1ZkUkoxUTYyZEJpSUUzWTRRV0plbzA1bUZkS3EwRnM1dXlnUVRqZw?oc=5"
-    },
-    {
-      "id": "news-uywkut",
-      "kind": "news",
-      "date": "2026-12-22",
-      "isoDate": "2026-12-22T05:45:00.000Z",
-      "description": "Iranian scientist assassinated near Tehran was leading Iran's chemical weapons project - report - i24NEWS (i24NEWS, 2026-12-22. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "i24NEWS",
-      "axis": "Other",
-      "tags": [
-        "i24NEWS",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Tehran",
-      "source": "i24NEWS",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNV0oyakd0OGJOdjBKbXZmTFFSSnNqYzZmNUFrWkNwV3NHRTktY1c3ckdWNjQyZnRteXFCMUdGUFRSZVdKcWtvQ1NWUTJqcFJPV0tZa092bmhuWmJaeWZMeFh0bS11OWdhR3M5SVRGNG5VcFhVWUtCSzdDeG04U1R4OFJ2LUdYNVBaRmFxdkNOX05CSDZCUHlvOWxUWDU3V09JeTA3eWZLVC01cE1hRjVMbXhFN3BxcjRQZnVyOTFTRzRITEtRVXk0YlV0dTNxenhGdnZwc0QyT1dEczFmSmN2RG9CZDhHNVQ4ZjlzcV90T3B2cjg?oc=5",
-      "lat": 35.69,
-      "lng": 51.39,
-      "coordsNote": "Headline gazetteer match: \"Tehran\" (city); verify via source article."
     }
   ]
 }
