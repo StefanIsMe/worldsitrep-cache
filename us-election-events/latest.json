@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "us-election",
-  "collectedAt": "2026-12-24T03:28:28.530Z",
+  "collectedAt": "2026-12-24T04:58:31.039Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -26,9 +26,9 @@
     {
       "id": "gnews-election",
       "url": "https://news.google.com/rss/search?q=US%20election%20Trump%202028&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-election request failed with HTTP 429"
+      "status": "ok",
+      "count": 44,
+      "filtered": 6
     },
     {
       "id": "gnews-policy",
@@ -101,8 +101,69 @@
       "note": "no single-country filter for this theatre"
     }
   ],
-  "count": 283,
+  "count": 284,
   "events": [
+    {
+      "id": "news-19593et",
+      "kind": "news",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T03:59:09.000Z",
+      "description": "Trump, Kushner, Witkoff commemorate start of first Russia-Ukraine holiday ceasefire (The Hill, 2026-12-24. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/policy/international/6300825-trump-administration-commemorate-ceasefire/"
+    },
+    {
+      "id": "news-rpdpba",
+      "kind": "news",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T03:37:00.000Z",
+      "description": "John McEntee: Meet the former Trump aide touted as a ‘dark horse’ for 2028 presidential election - The News International (The News International, 2026-12-24. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The News International",
+      "axis": "Other",
+      "tags": [
+        "The News International",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The News International",
+      "source": "The News International",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMkpyNEVwRm9nZ1pzUURqaUR4aDlNM01OZUZMZ3VsendHVVFnbkZFN1Z4TmFGQUlJS1JycFVULVN6UFJKbW5Pd0pmdm9EcENsVTZWeUN2SDVCRVEyZGplMmVwcFNlN3Bzc0VldUtYVGpOeEZacVlWdjJycWJQcE5YbFZWa1ZRbVBjTEt1WkVUUmZHbGl5dnh3dHN0dHlLSTV5MzkwOGo0dThBVHNNT2o4c2tpNGtiaGp2TVVtSV8yOXA1WXU5LTVXZkh4RGdHVTNV0gHMAUFVX3lxTE9wZEoyRG9iN01FWUVJcWoySnBuYVpuSkxsZnY2cC1YMjQ2NG85WkZLMDlZRndIQWFJWTBfblloV3AzT2xNM1NwVUhtYjQ4U1RRUmZxTWJWenRuREJsRGtXanUxb2JlVnNPTDc0MDdGY0lKdWREbTF0MXFQcGVnZDNOd3JWdUlGWXRCYjFhTHlnZzgxZXV1Y1FnSF9SUWU1ZDZDVDEzZWpMUWw4N01zeXZUMEZrWk9OaWJXWXJlZ0IwTUMzRDctU0VfNlB3Zw?oc=5"
+    },
+    {
+      "id": "news-b3xfro",
+      "kind": "news",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T03:27:29.000Z",
+      "description": "Judge Dismisses Lawsuit Against Trump Presidential Library - The New York Times (The New York Times, 2026-12-24. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The New York Times",
+      "axis": "Other",
+      "tags": [
+        "The New York Times",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "New York",
+      "source": "The New York Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNX3NLQm9LTHBUSTdCLThjMncyT0FPQkZhOWJQdll2Z2h1M2V6dG5JMGE5dUlWMllUZ1p1RWNpeUQ1V0RpSEp3Rm01dUswR1F6Sl9lVnlsM3poaDRLeWRBelhFYjNCOFpIdjdpNGNfdktnemRaU0ZRTmdNMGhpdG1OQ3hMSk1MaUpOdzlTUGJuYw?oc=5",
+      "lat": 40.71,
+      "lng": -74,
+      "coordsNote": "Headline gazetteer match: \"New York\" (city); verify via source article."
+    },
     {
       "id": "news-1mp8rb3",
       "kind": "news",
@@ -121,25 +182,6 @@
       "locationStr": "The Hill",
       "source": "The Hill",
       "sourceUrl": "https://thehill.com/homenews/administration/6300815-trump-blames-fed-interest-rates/"
-    },
-    {
-      "id": "news-16xp91v",
-      "kind": "news",
-      "date": "2026-12-24",
-      "isoDate": "2026-12-24T01:12:15.000Z",
-      "description": "US judge temporarily blocks Trump effort to deport Somali refugees - Reuters (Reuters, 2026-12-24. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Reuters",
-      "axis": "Other",
-      "tags": [
-        "Reuters",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Reuters",
-      "source": "Reuters",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS0t1S3dFQm4xQ01WMkhqRWhrbTdqY3JxMHViN3R6Mk1sUkdsbFpOV0lQdDlDSlF4UjNTdGdwSW1odDBPcnRiT2dOTFF5bW50UlVjZktVYmZYYkxTdm1wSmJOV0dweWk0ZWFVWjhHMkRBSUZ5RmtTRVBOSzhxb3R5MlpBa092aXdKaTNRSkRXcFFHLUdLc0xxSHpZR3ZLVjlDVXFCU2h6eGM?oc=5"
     },
     {
       "id": "news-1jlktpr",
@@ -235,6 +277,25 @@
       "locationStr": "The Hill",
       "source": "The Hill",
       "sourceUrl": "https://thehill.com/policy/defense/6300698-pentagon-deliberates-cuba-military-options/"
+    },
+    {
+      "id": "news-16xp91v",
+      "kind": "news",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T23:07:12.000Z",
+      "description": "US judge temporarily blocks Trump effort to deport Somali refugees - Reuters (Reuters, 2026-12-23. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Reuters",
+      "axis": "Other",
+      "tags": [
+        "Reuters",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Reuters",
+      "source": "Reuters",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS0t1S3dFQm4xQ01WMkhqRWhrbTdqY3JxMHViN3R6Mk1sUkdsbFpOV0lQdDlDSlF4UjNTdGdwSW1odDBPcnRiT2dOTFF5bW50UlVjZktVYmZYYkxTdm1wSmJOV0dweWk0ZWFVWjhHMkRBSUZ5RmtTRVBOSzhxb3R5MlpBa092aXdKaTNRSkRXcFFHLUdLc0xxSHpZR3ZLVjlDVXFCU2h6eGM?oc=5"
     },
     {
       "id": "news-12olopt",
@@ -5489,44 +5550,6 @@
       "locationStr": "Firstpost",
       "source": "Firstpost",
       "sourceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbFVpT0ROMng2ODQ0NHFuc3pUVm9TRS1oQ3RqaDR6S0c2Nlc4cm9QbExVNGNLVk00VFV4V1U4NWpaSWxDcW4zVENMMVc0UkRKQS12TEVreUI5OEM4TEZtU2FEZFhYUm9qbF85RE9OeGJTOVpwc2xnOTMxUnVWckdLZFVaaGw5cmZqREdWTUV6WnhGaGxRZXpjOUFVa0JoSjlVeFhLcDk0MGtMOWctdWg3Tlg4a1YzMFRnNUJyZEFvRi1pMkdoNXE3d1E4VzJrRVo5Z2szT0hDMDZQa2lvMXRR0gHkAUFVX3lxTFBsRTdfbDZfdWktNWxtY0h2Q2VWbVY0LUlDdlpMNzFRMWUzRHp3dG5LV1Q4ZW1YdHdqUlV4cFY3V0FRM2xheVpCamowYlNWMG9JN3F1amQ5ZmV4ZU1ET0YxTHpTNkcxaTh6YTE2Ymo3VGhYSkNsaVVLLVQtVzVUNFJ4WTYzZkhSYjdSZTAzbmhoUldCazBRQ2UzN2N6Q0c3emE5YzhWV0wtYzFBNG9iZmVyTUJEQ25mUFNlMFd0SFY0cW5lQkdXQXl2T2kwbHd1dzVyQzlWZVJxX2lnS2dUYmVfeXNnaQ?oc=5"
-    },
-    {
-      "id": "news-1rrt8mr",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T04:42:05.000Z",
-      "description": "Analysis | Sizing up the wide-open 2028 Democratic presidential field - The Washington Post (The Washington Post, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Washington Post",
-      "axis": "Other",
-      "tags": [
-        "The Washington Post",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Washington Post",
-      "source": "The Washington Post",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcnFGMmR5d1JWdGZ4YmR0X0NlVkt1eTdsbEswVTQ1anJXRHpqWjBFcHZ4d1BnLWpFalJkRTI2bjBpdFlqWTRpRElCY1h5X0U1bS0yWG9KbkE0UTBIYUZzREg5Q0hJdVg3aS1kV2R5UUduc01faGJraF9MNWJJMHRkcjg2OFd2U0hwbXVpUDhxcnpLdXhNVWhza3YyNDhyTWxScVdmLUdB?oc=5"
-    },
-    {
-      "id": "news-93ekfa",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T03:57:05.000Z",
-      "description": "Trump calls lame-duck period one of history&#8217;s &#8216;most productive Legislative Sessions&#8217; (The Hill, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/homenews/administration/6293927-trump-lame-duck-period-most-productive-legislative-sessions/"
     }
   ]
 }

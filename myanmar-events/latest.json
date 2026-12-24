@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "myanmar",
-  "collectedAt": "2026-12-24T03:28:28.530Z",
+  "collectedAt": "2026-12-24T04:58:31.039Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 5
+      "count": 0
     },
     {
       "id": "irrawaddy",
@@ -40,9 +40,9 @@
     {
       "id": "gnews-myanmar",
       "url": "https://news.google.com/rss/search?q=Myanmar&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-myanmar request failed with HTTP 429"
     },
     {
       "id": "gnews-war",
@@ -66,8 +66,31 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 170,
+  "count": 167,
   "events": [
+    {
+      "id": "news-1qx9q0d",
+      "kind": "news",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T04:36:40.000Z",
+      "description": "Thailand acts to curb toxic runoff from rare earth mines in Myanmar - kens5.com (kens5.com, 2026-12-24. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "kens5.com",
+      "axis": "Other",
+      "tags": [
+        "kens5.com",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Myanmar",
+      "source": "kens5.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOeEFPUjlWUVk5NW43ejhuUDVIR3lzM0ppZzkyTHZGSlRRQUZhR3VMOU93MGdDNXlEWFctRG8yS2RnOS1uc1VkTGxLa01IanZ4WGhrYWpYeko1aFd2STVYWVg2WEZfMTFhT1NwYXctUjFUS3d4Tks3Z1BERm5qSmRtdHZIVl9xSHFINTdJVy15bGRZdzRnbkNLZ01NLWVPR2NwSmtYVVVpc29HbnBQYVdob1FhNjBrOUp2dlJ1aUxMLUh6b3JlM2YtU21JOXpadUtmVjVEeE1iaDltZzZBbzYzRmdwTDR4Q0o2MTRidkIzVjZ5VVlGU2hGYnJn?oc=5",
+      "lat": 17.17505,
+      "lng": 95.99997,
+      "coordsNote": "OSM geocode: matched \"Myanmar\" → Myanmar; © OpenStreetMap contributors."
+    },
     {
       "id": "news-1y7yl2q",
       "kind": "news",
@@ -3783,82 +3806,6 @@
       "locationStr": "The Irrawaddy",
       "source": "The Irrawaddy",
       "sourceUrl": "https://www.irrawaddy.com/news/myanmars-crisis-the-world/over-120-migrants-from-myanmar-bangladesh-found-on-thai-island.html"
-    },
-    {
-      "id": "news-10j93vh",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T04:57:16.000Z",
-      "description": "Over 120 migrants from Myanmar, Bangladesh found on Thai island (Myanmar Now, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Myanmar Now",
-      "axis": "Other",
-      "tags": [
-        "Myanmar Now",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Myanmar Now",
-      "source": "Myanmar Now",
-      "sourceUrl": "https://myanmar-now.org/en/news/over-120-migrants-from-myanmar-bangladesh-found-on-thai-island/"
-    },
-    {
-      "id": "news-cbeo67",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T04:10:17.000Z",
-      "description": "Over 120 migrants from Bangladesh and Myanmar found on uninhabited Thai Island - South China Morning Post (South China Morning Post, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "South China Morning Post",
-      "axis": "Other",
-      "tags": [
-        "South China Morning Post",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "South China Morning Post",
-      "source": "South China Morning Post",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWk1JMDQ0SUYyRjJQbV9EQlBnUndvR3g1aGJqWGM0Mzd2YW5WQlhvYkdFYTd0QzdwNDRVRGV2b1paOHp0V2lfdERmWXRNMkFmekxiSFRHUkctdkpnY2JzcjE2enF5RzFhMHBNVklOTGtETGphMUQ0Y0x1dmJBeTlZQUJ3eFAwcmJUclVJQTVxajV5X1RKN3V5blJiX0t2a3FhUDVsSHo1NWVYVmF0ZkZiVA?oc=5"
-    },
-    {
-      "id": "news-1f7sg6j",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T03:54:00.000Z",
-      "description": "Myanmar junta is ‘deliberately destroying’ houses of worship - ucanews.com (ucanews.com, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "ucanews.com",
-      "axis": "Other",
-      "tags": [
-        "ucanews.com",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "ucanews.com",
-      "source": "ucanews.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT19OMTMzMTg0bUx6Q0RJUGpIaDIxQjQzS1p4ckNFVlVKempiYkxzWnlMX09mN0UyTnhPTUwzdDhic3dPTXVwNWJKZEpIV3Q4LVI5aEw1QUI0Nldpd1dXLUs4XzNjaG5qM3dKSVdvSjh4djlsV205eUtRUmdVQnRmMGJkdVJCc1VPNUI1eHY0V1NCZ3phV3JsUzNR0gGYAUFVX3lxTE5sYWNPc2U0UW95NXJtaE1GM2YzbXpyblFjVEIyc2hEdXVKRXp4YkNESTFiaDFnRk9UREkwb2F6Y3VGa0xxTnJLNnlIclFMLXA2c0hqZnYyNUtYdXIxbF9yQU5JVlVPb296ZHN4UjBjUFlHbXBTcWlFYVB4bVV4OEhGYzhJMWNrNTFKMjhJcW1xNWozaTRkQ2dG?oc=5"
-    },
-    {
-      "id": "news-1f58qkn",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T03:42:11.000Z",
-      "description": "Thailand’s National Security Council weighs new rules for Myanmar nationals after Arakan Army leader’s detention - Asia News Network (Asia News Network, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Asia News Network",
-      "axis": "Other",
-      "tags": [
-        "Asia News Network",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Asia News Network",
-      "source": "Asia News Network",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTU1GYzJrVVpLSllLZzVXRXA1d0FYSGdIMm15VkhxUXhkVU9KSm50WVdUek1wandlU1E1TW1ZQzl3S0JOWUVFal96ZnRxZnlqSlF6Q0NRek5RX251RW04aUJZTkFjejNfOU8zUE5lZDl1VWZfV2tpazNoTkdzMnZVLXVPNWtQTHlqWFRHU0RUZEZQS25GZzc5TG5mM0R2YVU5Rzl3RE55N0M4LVlLNVM2NWR3RWFneHJtOUJCNDAxMzVBd2dfYVZGQUhkRkFrTGVCUEE?oc=5"
     }
   ]
 }
