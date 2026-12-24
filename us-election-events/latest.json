@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "us-election",
-  "collectedAt": "2026-12-24T18:59:50.907Z",
+  "collectedAt": "2026-12-24T20:00:07.040Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -26,9 +26,9 @@
     {
       "id": "gnews-election",
       "url": "https://news.google.com/rss/search?q=US%20election%20Trump%202028&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-election request failed with HTTP 429"
+      "status": "ok",
+      "count": 42,
+      "filtered": 8
     },
     {
       "id": "gnews-policy",
@@ -41,8 +41,8 @@
       "id": "thehill",
       "url": "https://thehill.com/feed/",
       "status": "ok",
-      "count": 31,
-      "filtered": 19
+      "count": 33,
+      "filtered": 17
     },
     {
       "id": "politico-congress",
@@ -101,8 +101,84 @@
       "note": "no single-country filter for this theatre"
     }
   ],
-  "count": 268,
+  "count": 267,
   "events": [
+    {
+      "id": "news-q729w3",
+      "kind": "news",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T19:51:30.000Z",
+      "description": "Trump says he'll sign chips export bill after announcing extension of trade truce with China (PBS NewsHour, 2026-12-24. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "PBS NewsHour",
+      "axis": "Other",
+      "tags": [
+        "PBS NewsHour",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "PBS NewsHour",
+      "source": "PBS NewsHour",
+      "sourceUrl": "https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china"
+    },
+    {
+      "id": "news-5jpw5u",
+      "kind": "news",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T19:33:30.000Z",
+      "description": "Pentagon names director of its new Office of Religious Affairs (The Hill, 2026-12-24. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/policy/defense/6301643-ryan-higgins-military-religious-affairs/"
+    },
+    {
+      "id": "news-c37jhr",
+      "kind": "news",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T19:16:21.000Z",
+      "description": "Who will succeed Trump? US President says JD Vance endorsement is 'a way off' - India Today (India Today, 2026-12-24. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "India Today",
+      "axis": "Other",
+      "tags": [
+        "India Today",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "India Today",
+      "source": "India Today",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdjJYcFBQWnNQZmNRQlhqMHV4UWlEYXRDT1RLUFE2YXFuYkRNTlM3TFVpQU9KejJqZFQtVElQR0xTNE9qSlA1cWNkWkJyQzVVUzJ4QXpyUW5CYm41bU5vdzViSHdvVmhPdnRCU1dQMjR6SUVqbjZOTU52Vi1hU254QzFCQllLdG5KZl9OTmd0MDZVWEJqZXZOQWdHRGo2b2JJNUU5ZXJqUjhQZS02Y3NrRjNnLXhmMS1pUkFtUm83TjlPb1pTQVA3aFdTNlE0OWlQY2FaampLLXZ4aDZNQlHSAeMBQVVfeXFMTjdDbk1pbm01ZlFpUDRhRkl1LVdIUEIxM3NVdkNpN0FRNndMY2xlbUtLZkJWZ3RXN3ZPOGZmUlJPOTNpUU9xaXFDVE5jVDFFNl93QzZ3dkZXc1VxUU5mVmlWNF9VRGNYaUh0RklSemNmNzhWeTliM1p6Tm5CM3ItZHl2M3Ruc3JIN1Z4RFlQZG9TWFd4NHJPUkRFQlVZLTVvWlRTY3NKMS1Ud3JFcUIzQWJTZGc2R2tseEt3eU5CdkhYMWwxTkMwUTBYUTgyNnQwTEZBc1JzMnFfVFdkalRyRlZnYnM?oc=5"
+    },
+    {
+      "id": "news-15fq6qn",
+      "kind": "news",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T19:05:29.000Z",
+      "description": "Jeffries speaks with Israel’s Eisenkot following criticism of weapons transfers (The Hill, 2026-12-24. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/homenews/house/6301609-jeffries-slams-trump-weapons-transfer/"
+    },
     {
       "id": "news-1govvok",
       "kind": "news",
@@ -220,25 +296,6 @@
       "locationStr": "Hindustan Times",
       "source": "Hindustan Times",
       "sourceUrl": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOMzZENTFoaXFWMzVmQWJQWmdpWU4ySmRXWDFqek5XRGdmRjB0bml4cjBRNEFsY2dkSUxNQkplMjQtVlExU1hCR3VDaDNwU2owNDdmcXhwM20wMmVRMW1WSXR0X0dDYU5pdlNGanlyU3pXdUlrYll6WkhkQ292SnVuQnRnME9yV3BtZGFoQzZFSVUyUDFLR0hDbUlCTU1YR29nemRKa1RZVkJDeVlyYzBRVXZkR0lZalI1R2swdjlocHZKY0RCeUp5WVUtbVNyWEtzZDl1bGdiMzgydzgtYTRXMEZUVnBQdU5xVnU0UWFBOUZyMWdNT0tFaHMya2zSAYICQVVfeXFMTk5ILXdRTUI0NHY1YzlLZGtOWU5ORFVQNDlTaHR3NVZrcmgydmlCYVNXU3BWVXByM09oTVVER09jUUFaeHNyczBfbHZZcm9vRWZkcTJ0Z3hlcGJQR3ZCUkpzMEJpX1BEaWtoaXM4Q0R6Zm1HLVdpVVRGOEtBYnNqZnZJVDFZRmdsbkZVZTF4Qy1MQWZEc3dCRjFHY1FjdTUyZUdzTHdPaXY2WjlKbWtndEpDMU9FMU1ENlJQVFRCQTJENEhzN0oteFVMc3JxdjhraWJDTTBYcnNXRkszT2VlckRZNkFRZDVPQ056NUk0NlVLYVhKd1F0VW5SNWNWalhRMHRB?oc=5"
-    },
-    {
-      "id": "news-12olopt",
-      "kind": "news",
-      "date": "2026-12-24",
-      "isoDate": "2026-12-24T15:30:21.000Z",
-      "description": "Tracking the 2026 Early Vote: Midterm Election Results - NBC News (NBC News, 2026-12-24. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "NBC News",
-      "axis": "Other",
-      "tags": [
-        "NBC News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "NBC News",
-      "source": "NBC News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CNDhGdFFLbHU0dnFMZGZ5T2Z4LVNzYk5Mb0lHNXZhQW56U09sX1RmWmRLZmlvRnQtOHNHUlZlS3NZckF2WHF0LXVZOHROTTBCMnQzbkM2X1JCYkY5RGpwamRubEc4M3lPaFE?oc=5"
     },
     {
       "id": "news-9ls8ce",
@@ -662,6 +719,25 @@
       "lat": 27.75677,
       "lng": -81.46398,
       "coordsNote": "OSM geocode: matched \"Florida\" → Florida, United States; © OpenStreetMap contributors."
+    },
+    {
+      "id": "news-12olopt",
+      "kind": "news",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T07:00:21.000Z",
+      "description": "Tracking the 2026 Early Vote: Midterm Election Results - NBC News (NBC News, 2026-12-24. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "NBC News",
+      "axis": "Other",
+      "tags": [
+        "NBC News",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "NBC News",
+      "source": "NBC News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CNDhGdFFLbHU0dnFMZGZ5T2Z4LVNzYk5Mb0lHNXZhQW56U09sX1RmWmRLZmlvRnQtOHNHUlZlS3NZckF2WHF0LXVZOHROTTBCMnQzbkM2X1JCYkY5RGpwamRubEc4M3lPaFE?oc=5"
     },
     {
       "id": "news-16xp91v",
@@ -1590,6 +1666,25 @@
       "locationStr": "Politico",
       "source": "Politico",
       "sourceUrl": "https://www.politico.com/live-updates/2026/12/23/congress/democrats-house-counsel-01226087"
+    },
+    {
+      "id": "news-11lybz6",
+      "kind": "news",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T17:52:00.000Z",
+      "description": "BREAKING: Judge Blocks Trump Admin’s Somali Deportation Plan - Mediaite (Mediaite, 2026-12-23. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Mediaite",
+      "axis": "Other",
+      "tags": [
+        "Mediaite",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Mediaite",
+      "source": "Mediaite",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVUJPbmczN0JUX2xaLU1xbjBGQmZGMWFXcGhWWVo1blpKYWh5WTlpR2Z1YWctYWVzN21XRDNJRENneUZVVXV6a1N6WklERS1PMWhqb1k1RG9iVFk4NnhOVmQ4UTdFTlpwLXhQTmhNeTh4WkloSlZRTHU5QXhFVUt3MHhCYk5JeGVrS090N3IwdFdKSW04aDYwUE5ZUQ?oc=5"
     },
     {
       "id": "news-150pmem",
@@ -5152,120 +5247,6 @@
       "locationStr": "Politico",
       "source": "Politico",
       "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZmc5VkhsYXRoemo4N2xURUNMNHlJOEs0Q0gwVzB0aVJsVFJVZkJoaFk1WUNqdm4xQnNJQ0dNeF9rUUJjSGpnVXhWVjF2SmRYTHNKbzFlbUVfVms1RlNQdXFZLW0yeVF2UWphVllZUnBfajFVLUdETUFmVFFtbU9EZkc1U2RIdw?oc=5"
-    },
-    {
-      "id": "news-l70b5r",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T19:42:07.000Z",
-      "description": "Democratic Voters Are Still Angry - Political Wire (Political Wire, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Political Wire",
-      "axis": "Other",
-      "tags": [
-        "Political Wire",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Political Wire",
-      "source": "Political Wire",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9DZ21STkVsM1FQZHBQZVRtcXNKS29NS3pwRV90S0FTQVI3Ym03TFV2QXdVTXRqUjFnUURsb2ZDNXM4THlCd3RrZVZVdEljMUwxRl8zdVdEQlhzenJoOEdvNVFiV1JBcnY3aWJHX3k5OWZKbmxKVy0yZFlqYw?oc=5"
-    },
-    {
-      "id": "news-gh6uxn",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T19:27:18.000Z",
-      "description": "Who is John McEntee, the Maga dark horse for 2028? - The Times (The Times, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Times",
-      "axis": "Other",
-      "tags": [
-        "The Times",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Times",
-      "source": "The Times",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWTVoWEs2bFljaUtkbHlCUTNlQUtNcTVnRHdHYUhDUnhUc3RaNldyc2owZ2JDNG1LVWN2ejFiMGZ5NFBoemotUUVpVHozY043MmJRN1ZIR2ZrR3E1OWpMQVVtMFRVU0hNQ1pvUjV4TWgyaVZZektPc2ZURS0tRDRsX3FEbUkzeHM5bl9Ka3g2eXZ5UHRBOGlBNTF0bm1wZHU1b0lWN25GRQ?oc=5"
-    },
-    {
-      "id": "news-140ilyl",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T19:14:51.000Z",
-      "description": "Spencer Pratt blames &#8216;old guard&#8217; for GOP midterm losses (The Hill, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/homenews/campaign/6295235-spencer-pratt-tpusa-speech/"
-    },
-    {
-      "id": "news-1ghsycq",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T19:07:27.000Z",
-      "description": "Olympian seeks more than $3M from Trump administration after failed Reflecting Pool case (The Hill, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/regulation/court-battles/6295280-david-hearn-trump-reflecting-pool-case-damages/"
-    },
-    {
-      "id": "news-sni24j",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T19:02:27.000Z",
-      "description": "Minnesota Gov.-elect Klobuchar names Rep. Kelly Morrison to replace her in the Senate (PBS NewsHour, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "PBS NewsHour",
-      "axis": "Other",
-      "tags": [
-        "PBS NewsHour",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "PBS NewsHour",
-      "source": "PBS NewsHour",
-      "sourceUrl": "https://www.pbs.org/newshour/politics/minnesota-gov-elect-klobuchar-names-rep-kelly-morrison-to-replace-her-in-the-senate"
-    },
-    {
-      "id": "news-gp04pe",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T19:00:57.000Z",
-      "description": "Poll: Dem voters are still angry - Politico (Politico, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Politico",
-      "axis": "Other",
-      "tags": [
-        "Politico",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Politico",
-      "source": "Politico",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQazFjbk9fanJEdlRNVVpzcUpVOXBTZ2xsTExheEpYRnFXVWY4aDZ4WGJuUXBUczVfaEdIMTBWM2lQdkROX21BeFQtTU1ZaFBMRjh6dFFvNmc1Yi1JajJRZmxrTzdUOXZHWk9lTUQwbEYtS2J3RWw1MmctLTN4M3QwVHZIc3ByWGVQcUNzOHBsSDFwa0R2QjRXVFRQVF9ZSHdGNFE?oc=5"
     }
   ]
 }
