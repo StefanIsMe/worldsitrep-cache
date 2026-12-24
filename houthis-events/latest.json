@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "houthis",
-  "collectedAt": "2026-12-24T07:28:55.945Z",
+  "collectedAt": "2026-12-24T08:29:28.286Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -21,7 +21,7 @@
       "url": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
       "status": "ok",
       "count": 6,
-      "filtered": 24
+      "filtered": 22
     },
     {
       "id": "gnews-houthis",
@@ -40,9 +40,9 @@
     {
       "id": "splash247",
       "url": "https://splash247.com/feed/",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS splash247 request failed with HTTP 415"
+      "status": "ok",
+      "count": 4,
+      "filtered": 6
     },
     {
       "id": "loadstar",
@@ -68,9 +68,9 @@
     {
       "id": "gnews-mandeb",
       "url": "https://news.google.com/rss/search?q=Bab%20el-Mandeb%20vessel%20drone%20attack&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-mandeb request failed with HTTP 429"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "reliefweb",
@@ -899,6 +899,108 @@
         "goldstein": -10,
         "tone": -5.41,
         "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339514217",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T08:00:00.000Z",
+      "description": "Fight — Unspecified → Saudi Arabia near Yemen. Machine-coded by GDELT 2.1 (7 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Fight (GDELT 190)",
+      "actor": "Unspecified",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.thenationalnews.com/news/mena/2026/12/24/saudi-defence-minister-visits-china-as-houthi-attacks-intensify/",
+      "gdelt": {
+        "globalEventId": "1339514217",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -2.43,
+        "mentions": 7,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339514566",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T08:00:00.000Z",
+      "description": "Disapproval — The Eu → Unspecified near Yemen. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Disapproval (GDELT 111)",
+      "actor": "The Eu",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://english.aawsat.com/arab-world/5356308-eu-urges-houthis-immediately-end-siege-taiz",
+      "gdelt": {
+        "globalEventId": "1339514566",
+        "eventCode": "111",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -5.3,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339514724",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T08:00:00.000Z",
+      "description": "Fight — Worker → Unspecified near Yemen. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Fight (GDELT 191)",
+      "actor": "Worker",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://english.aawsat.com/arab-world/5356308-eu-urges-houthis-immediately-end-siege-taiz",
+      "gdelt": {
+        "globalEventId": "1339514724",
+        "eventCode": "191",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -9.5,
+        "tone": -5.3,
+        "mentions": 5,
         "sources": 1
       }
     },
@@ -10364,63 +10466,6 @@
       "locationStr": "MiGFlug",
       "source": "MiGFlug",
       "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOR05xWVhScmZIRmdiUTM1c3NfcVQtZmlXUlhwMTF0ME1MRGZNaGZLa01WbmlPTk82bnVWci0tWUdUZkw4djAycDVuQVMwemw4RXZENXByelBpOEJhM0lXNnQ3aGRRSFRrcGVIU09IWUVRM2NyUVZrdEZsQ1hva2FQZGFSM19pVzI5LW9OWkd5M05QUHRMLTFjTHNrZ2M?oc=5"
-    },
-    {
-      "id": "news-1y2yd6x",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T08:29:24.000Z",
-      "description": "Houthi drone strikes Jeddah LPG facility, Saudi-led coalition says - Baird Maritime (Baird Maritime, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Baird Maritime",
-      "axis": "Other",
-      "tags": [
-        "Baird Maritime",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Baird Maritime",
-      "source": "Baird Maritime",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc0dXcGV5c2lJVHZvOERCUGs1RHdoZ3JGWGkzc09CT3BFWS1GNnJ2ZUZkbEZHWHc0YUpUMEdUYVpaS3BWVFpvcjFBdVdzOHNwbTZoZHVPZVFEQml1dHA2Q1BNUWh5SGxYUGtFUDdMdHo3Sm1fVXJJSHpOeTJwbDFVNm1LNjBxLWRNQzFueEI1NUxXdFFBaFHSAaMBQVVfeXFMTjB5NUExdFhsMkhmUGhGS1VUTDdEcXZPbnRxaEVyZ3JyZXViT3FuclZwSDE2YUZ0Uy1QdklOTkpOTVpKZTFpR0FtWWpWSXdkRm4wMTRGNVZ1eGhma1h2TERleTN0RTBhMXl6Q1JfMERZMTJWcEVUNU9rTTBWOFgtZVppY0tnR0thYTJqN0hrZnY3bzcyVTNUREZkR1o5MmRBbnpvRQ?oc=5"
-    },
-    {
-      "id": "news-1uiv1sr",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T08:27:54.000Z",
-      "description": "Ship ablaze at Yemeni port after reported Saudi-led strike - Al Jazeera (Al Jazeera, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Al Jazeera",
-      "axis": "Other",
-      "tags": [
-        "Al Jazeera",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Al Jazeera",
-      "source": "Al Jazeera",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaFNQWTFteThNM1ctQ2pSUTNNdURJYVl6SnlDc1gtUmtQcENYaG90WkdHT3Ixd0tjVDFZeUhpdmZiU25sU05QcXFFMDZ3VzlaYlVhMW9PUkN2akZjS3Q1QkZrN1hpWGM4bWN1QXg2c196VDZTM3dRZjNJVmtFUTFxdTViSXR1RVdaVVJwZXBTdjIxYlNKWGppaFh5alE0eUJVb0NrcV9waGZlM3ltV3A00gG0AUFVX3lxTE9sSk1PYnhMeDJXTVZoZGZnMzRfbmVWblNsWVJKQ0UtUkd3dk9FTnJsQjM4dFZjNWZ3MHQ3ckJGQ2Q3YjFzUnhXUlZCaTlfUWR4ZzV3RjFKWmZJQUU4NFJtMVdiX1hfbWFrWVE2MW4xLWxyaW5ORXVBZDhQWHo3bU14eWpKYVRHcXY2ejMyemUxbXQ2cmNvNF9kZEFWVVBlWk00Tk44VmlCaHEtZXAyVS1za1hqbA?oc=5"
-    },
-    {
-      "id": "news-h1scf1",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T07:54:00.000Z",
-      "description": "Oil Extends Advance as Iran Steps Up Tanker Attacks in Mideast - Bloomberg.com (Bloomberg.com, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Bloomberg.com",
-      "axis": "Other",
-      "tags": [
-        "Bloomberg.com",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Bloomberg.com",
-      "source": "Bloomberg.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZFI1WWpPRFdlck92bE1ZUktoMEZjY2s4ckNEMmZsR1JLRFBVbVpRVlNGTFlsYm44ZGhoVTFLSTZzcWI4NVg2Q0swdTdVb2xKNWNZZzhscldPbXRNTllJcEFuaG5IRTVMN3puaWNzbGZVcjM0djdTYmRMTEpUMG5iZXU2Q1BlS2s0YXMtT0tscGNQNG81SlBLWkNXNXNEdw?oc=5"
     }
   ]
 }
