@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "france",
-  "collectedAt": "2026-12-24T20:00:07.040Z",
+  "collectedAt": "2026-12-24T21:09:25.926Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 6
+      "count": 18
     },
     {
       "id": "gnews-france-protests",
@@ -20,15 +20,15 @@
       "id": "gnews-lycees",
       "url": "https://news.google.com/rss/search?q=France%20lyc%C3%A9es%20blockades&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "count": 38,
+      "count": 37,
       "filtered": 0
     },
     {
       "id": "france24-en",
       "url": "https://www.france24.com/en/rss",
-      "status": "ok",
+      "status": "failed",
       "count": 0,
-      "filtered": 24
+      "error": "RSS france24-en request failed with HTTP 403"
     },
     {
       "id": "bbc-france",
@@ -40,9 +40,9 @@
     {
       "id": "rfi-en",
       "url": "https://www.rfi.fr/en/rss",
-      "status": "ok",
+      "status": "failed",
       "count": 0,
-      "filtered": 22
+      "error": "RSS rfi-en request failed with HTTP 403"
     },
     {
       "id": "reliefweb",
@@ -52,7 +52,7 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 685,
+  "count": 697,
   "events": [
     {
       "id": "news-htrz3y",
@@ -4984,6 +4984,414 @@
         "quadClass": 3,
         "goldstein": -5,
         "tone": -2.16,
+        "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339592701",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T20:15:00.000Z",
+      "description": "Assault — Producer → French near Paris, France (general), France. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "strike",
+      "lat": 48.8667,
+      "lng": 2.33333,
+      "action": "Assault (GDELT 186)",
+      "actor": "Producer",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Assault"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Paris, France (general), France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.hollywoodreporter.com/tv/tv-news/emily-in-paris-end-darren-star-lucas-bravo-minnie-driver-1236783695/",
+      "gdelt": {
+        "globalEventId": "1339592701",
+        "eventCode": "186",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": 3.16,
+        "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339593168",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T20:15:00.000Z",
+      "description": "Assault — United States → France near Paris, France (general), France. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "strike",
+      "lat": 48.8667,
+      "lng": 2.33333,
+      "action": "Assault (GDELT 186)",
+      "actor": "United States",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Assault"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Paris, France (general), France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.hollywoodreporter.com/tv/tv-news/emily-in-paris-end-darren-star-lucas-bravo-minnie-driver-1236783695/",
+      "gdelt": {
+        "globalEventId": "1339593168",
+        "eventCode": "186",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": 3.16,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339593949",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T20:30:00.000Z",
+      "description": "Fight — Village → Rwanda near France. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 46,
+      "lng": 2,
+      "action": "Fight (GDELT 190)",
+      "actor": "Village",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.riotimesonline.com/runingu-drone-strikes-ruzizi-plain-south-kivu/",
+      "gdelt": {
+        "globalEventId": "1339593949",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -4.13,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339593951",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T20:30:00.000Z",
+      "description": "Fight — Village → Rwanda near France. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 46,
+      "lng": 2,
+      "action": "Fight (GDELT 190)",
+      "actor": "Village",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.riotimesonline.com/runingu-drone-strikes-ruzizi-plain-south-kivu/",
+      "gdelt": {
+        "globalEventId": "1339593951",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -4.13,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339594389",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T20:30:00.000Z",
+      "description": "Fight — Rwanda → Democratic Republic Of Congo near France. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 46,
+      "lng": 2,
+      "action": "Fight (GDELT 190)",
+      "actor": "Rwanda",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.riotimesonline.com/runingu-drone-strikes-ruzizi-plain-south-kivu/",
+      "gdelt": {
+        "globalEventId": "1339594389",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -4.13,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339594390",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T20:30:00.000Z",
+      "description": "Fight — Rwanda → Democratic Republic Of Congo near France. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 46,
+      "lng": 2,
+      "action": "Fight (GDELT 190)",
+      "actor": "Rwanda",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.riotimesonline.com/runingu-drone-strikes-ruzizi-plain-south-kivu/",
+      "gdelt": {
+        "globalEventId": "1339594390",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -4.13,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339595525",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T20:45:00.000Z",
+      "description": "Protest — France → Government near France. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 46,
+      "lng": 2,
+      "action": "Protest (GDELT 140)",
+      "actor": "France",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Protest"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.gdnonline.com:443/Details/1416779",
+      "gdelt": {
+        "globalEventId": "1339595525",
+        "eventCode": "140",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -6.5,
+        "tone": -3.37,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339595691",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T20:45:00.000Z",
+      "description": "Assault — Iran → Israel near Paris, France (general), France. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "strike",
+      "lat": 48.8667,
+      "lng": 2.33333,
+      "action": "Assault (GDELT 186)",
+      "actor": "Iran",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Assault"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Paris, France (general), France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.jpost.com/israel-news/defense-news/article-919321",
+      "gdelt": {
+        "globalEventId": "1339595691",
+        "eventCode": "186",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -2.41,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339595703",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T20:45:00.000Z",
+      "description": "Disapproval — Iran → France near France. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 46,
+      "lng": 2,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "Iran",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-president-strongly-rejects-french-cyberattack-accusations",
+      "gdelt": {
+        "globalEventId": "1339595703",
+        "eventCode": "112",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -7.32,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339596732",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T21:00:00.000Z",
+      "description": "Fight — Unspecified → Paris near Paris, France (general), France. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 48.8667,
+      "lng": 2.33333,
+      "action": "Fight (GDELT 193)",
+      "actor": "Unspecified",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Paris, France (general), France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://screenrant.com/emily-in-paris-season-6-emily-gabriel-ending-status-darren-star/",
+      "gdelt": {
+        "globalEventId": "1339596732",
+        "eventCode": "193",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": 4.16,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339597143",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T21:00:00.000Z",
+      "description": "Fight — Netflix → Paris near Paris, France (general), France. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 48.8667,
+      "lng": 2.33333,
+      "action": "Fight (GDELT 190)",
+      "actor": "Netflix",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Paris, France (general), France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://screenrant.com/emily-in-paris-season-6-emily-gabriel-ending-status-darren-star/",
+      "gdelt": {
+        "globalEventId": "1339597143",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": 4.16,
+        "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339597144",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T21:00:00.000Z",
+      "description": "Fight — Netflix → Paris near Paris, France (general), France. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 48.8667,
+      "lng": 2.33333,
+      "action": "Fight (GDELT 193)",
+      "actor": "Netflix",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Paris, France (general), France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://screenrant.com/emily-in-paris-season-6-emily-gabriel-ending-status-darren-star/",
+      "gdelt": {
+        "globalEventId": "1339597144",
+        "eventCode": "193",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": 4.16,
         "mentions": 8,
         "sources": 1
       }
