@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "taiwan",
-  "collectedAt": "2026-12-24T13:29:08.916Z",
+  "collectedAt": "2026-12-24T14:59:46.946Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -68,9 +68,9 @@
     {
       "id": "gnews-hankuang",
       "url": "https://news.google.com/rss/search?q=Taiwan%20Han%20Kuang%20military%20drills&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-hankuang request failed with HTTP 429"
     },
     {
       "id": "reliefweb",
@@ -80,8 +80,27 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 264,
+  "count": 263,
   "events": [
+    {
+      "id": "news-1m1rbm7",
+      "kind": "news",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T13:59:06.000Z",
+      "description": "‘Very difficult’ Miami talks – and the US-China trade truce that nearly unravelled (SCMP, 2026-12-24. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "SCMP",
+      "axis": "Other",
+      "tags": [
+        "SCMP",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "SCMP",
+      "source": "SCMP",
+      "sourceUrl": "https://www.scmp.com/news/china/diplomacy/article/3379280/very-difficult-miami-talks-and-us-china-trade-truce-nearly-unravelled"
+    },
     {
       "id": "news-1kbfyyx",
       "kind": "news",
@@ -7157,44 +7176,6 @@
       "locationStr": "Straits Times",
       "source": "Straits Times",
       "sourceUrl": "https://www.straitstimes.com/asia/putin-praise-for-giant-arctic-gasfield-once-slated-for-exports-to-china"
-    },
-    {
-      "id": "news-1bnbir4",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T14:46:14.000Z",
-      "description": "Trump’s ‘made in China’ comments on Taiwanese chips raise questions about U.S. policy - PBS (PBS, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "PBS",
-      "axis": "Other",
-      "tags": [
-        "PBS",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "PBS",
-      "source": "PBS",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNR0dqR3ZMY1JSZFllYzEyQzRMdE1nYmdyWmNrNklvaHU1TU5OMUQyM2F2RzBvd3llUUdTTEFlNEZ0NzlldWFad2w3SmNjd3JzcHVHc1JYbkxXNGxDRHlJVXUzbWZBbU82ZjhuQlozNFN0M09mMjBLeWloV1NOVExzTk1xSkF3dGVJTzdfQVg4TmVlQlpOd3AwdU55WlF0R3NBaGVibGRmOTIyRmx1OE9XUmdNbEpSSVV2VVRB?oc=5"
-    },
-    {
-      "id": "news-182wzwk",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T14:00:08.000Z",
-      "description": "Japan eyes deterrence and nuclear submarines, but its defence overhaul faces limits (SCMP, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "SCMP",
-      "axis": "Other",
-      "tags": [
-        "SCMP",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "SCMP",
-      "source": "SCMP",
-      "sourceUrl": "https://www.scmp.com/news/china/diplomacy/article/3378852/japan-eyes-deterrence-and-nuclear-submarines-its-defence-overhaul-faces-limits"
     }
   ]
 }
