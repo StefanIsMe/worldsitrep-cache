@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "us-election",
-  "collectedAt": "2026-12-24T12:29:07.865Z",
+  "collectedAt": "2026-12-24T13:29:08.916Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -26,9 +26,9 @@
     {
       "id": "gnews-election",
       "url": "https://news.google.com/rss/search?q=US%20election%20Trump%202028&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-election request failed with HTTP 429"
+      "status": "ok",
+      "count": 43,
+      "filtered": 7
     },
     {
       "id": "gnews-policy",
@@ -41,8 +41,8 @@
       "id": "thehill",
       "url": "https://thehill.com/feed/",
       "status": "ok",
-      "count": 35,
-      "filtered": 15
+      "count": 36,
+      "filtered": 14
     },
     {
       "id": "politico-congress",
@@ -75,23 +75,23 @@
     {
       "id": "gnews-protest",
       "url": "https://news.google.com/rss/search?q=Trump%20protest%20National%20Guard%20deployment&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-protest request failed with HTTP 429"
+      "status": "ok",
+      "count": 49,
+      "filtered": 1
     },
     {
       "id": "gnews-courts",
       "url": "https://news.google.com/rss/search?q=federal%20judge%20blocks%20executive%20order%20ruling&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-courts request failed with HTTP 429"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "gnews-midterms",
       "url": "https://news.google.com/rss/search?q=US%20midterm%20elections%202026%20polls&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-midterms request failed with HTTP 429"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "reliefweb",
@@ -101,8 +101,65 @@
       "note": "no single-country filter for this theatre"
     }
   ],
-  "count": 282,
+  "count": 280,
   "events": [
+    {
+      "id": "news-1bykg3h",
+      "kind": "news",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T13:00:00.000Z",
+      "description": "Capitol agenda: These states are up and down on the Hill (Politico, 2026-12-24. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Politico",
+      "axis": "Other",
+      "tags": [
+        "Politico",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Politico",
+      "source": "Politico",
+      "sourceUrl": "https://www.politico.com/live-updates/2026/12/24/congress/these-states-are-up-and-down-on-the-hill-01227441"
+    },
+    {
+      "id": "news-8i5r4b",
+      "kind": "news",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T13:00:00.000Z",
+      "description": "Trump is repeating America’s oldest China mistake (The Hill, 2026-12-24. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/opinion/international/6294116-trump-china-policy-failure/"
+    },
+    {
+      "id": "news-sgrn4g",
+      "kind": "news",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T12:41:42.000Z",
+      "description": "Senate Democrats question &#8216;sudden, secretive &#038; unprecedented&#8217; Red Cross headquarters deal (The Hill, 2026-12-24. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/homenews/senate/6300975-senators-question-red-cross-headquarters-deal/"
+    },
     {
       "id": "news-kbtjo5",
       "kind": "news",
@@ -283,6 +340,25 @@
       "coordsNote": "OSM geocode: matched \"Florida\" → Florida, United States; © OpenStreetMap contributors."
     },
     {
+      "id": "news-12olopt",
+      "kind": "news",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T07:00:21.000Z",
+      "description": "Tracking the 2026 Early Vote: Midterm Election Results - NBC News (NBC News, 2026-12-24. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "NBC News",
+      "axis": "Other",
+      "tags": [
+        "NBC News",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "NBC News",
+      "source": "NBC News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CNDhGdFFLbHU0dnFMZGZ5T2Z4LVNzYk5Mb0lHNXZhQW56U09sX1RmWmRLZmlvRnQtOHNHUlZlS3NZckF2WHF0LXVZOHROTTBCMnQzbkM2X1JCYkY5RGpwamRubEc4M3lPaFE?oc=5"
+    },
+    {
       "id": "news-16xp91v",
       "kind": "news",
       "date": "2026-12-24",
@@ -405,25 +481,6 @@
       "sourceUrl": "https://thehill.com/homenews/administration/6300815-trump-blames-fed-interest-rates/"
     },
     {
-      "id": "news-1pruufa",
-      "kind": "news",
-      "date": "2026-12-24",
-      "isoDate": "2026-12-24T02:40:00.000Z",
-      "description": "US midterms 2026: live results - The Economist (The Economist, 2026-12-24. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Economist",
-      "axis": "Other",
-      "tags": [
-        "The Economist",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Economist",
-      "source": "The Economist",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5veVBJOU1BQW5yR0p6MVlhaEMxZkZCQnVqNjZQemw4M0VJMEpsdmZnWWdmLW9EbWtyUUhFNjJrNnlWU3R4NGZOLWR6blp6RGlfby1QRzQ3UFlfNGNXNG9raWw2Rm95UXctMkN0UGM1c2FLQnZ3bVJhNnNR?oc=5"
-    },
-    {
       "id": "news-1jlktpr",
       "kind": "news",
       "date": "2026-12-24",
@@ -517,25 +574,6 @@
       "locationStr": "The Hill",
       "source": "The Hill",
       "sourceUrl": "https://thehill.com/policy/defense/6300698-pentagon-deliberates-cuba-military-options/"
-    },
-    {
-      "id": "news-12olopt",
-      "kind": "news",
-      "date": "2026-12-23",
-      "isoDate": "2026-12-23T23:00:21.000Z",
-      "description": "Tracking the 2026 Early Vote: Midterm Election Results - NBC News (NBC News, 2026-12-23. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "NBC News",
-      "axis": "Other",
-      "tags": [
-        "NBC News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "NBC News",
-      "source": "NBC News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CNDhGdFFLbHU0dnFMZGZ5T2Z4LVNzYk5Mb0lHNXZhQW56U09sX1RmWmRLZmlvRnQtOHNHUlZlS3NZckF2WHF0LXVZOHROTTBCMnQzbkM2X1JCYkY5RGpwamRubEc4M3lPaFE?oc=5"
     },
     {
       "id": "news-m58zhy",
@@ -2011,6 +2049,25 @@
       "locationStr": "AP News",
       "source": "AP News",
       "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBXZmpsZ3hhUzB4QUo1cVdmaGFCWTZTR2lhN3NRNzFFZDNaSXI2RGJxYzBwTy1SYVNFZ3VKUFZnMS1RSE9rTG01dkZFY1R4dHNHU2VLUTVCeHJYM1J4d2FBS1g3VGxySklybkZv?oc=5"
+    },
+    {
+      "id": "news-1pruufa",
+      "kind": "news",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T06:29:00.000Z",
+      "description": "US midterms 2026: live results - The Economist (The Economist, 2026-12-23. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Economist",
+      "axis": "Other",
+      "tags": [
+        "The Economist",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Economist",
+      "source": "The Economist",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5veVBJOU1BQW5yR0p6MVlhaEMxZkZCQnVqNjZQemw4M0VJMEpsdmZnWWdmLW9EbWtyUUhFNjJrNnlWU3R4NGZOLWR6blp6RGlfby1QRzQ3UFlfNGNXNG9raWw2Rm95UXctMkN0UGM1c2FLQnZ3bVJhNnNR?oc=5"
     },
     {
       "id": "news-1tpxzgt",
@@ -3967,6 +4024,25 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBod0VRa1dmNlQ0czl5V3RwU2huZnpzSTZjUl9ZT0ZsNjltUURVOUxuVHpEbGltRzVxQ0JuOWJpZ09XQWJvNGk2cGZ3V0dMM05fR1pkZ3Fn?oc=5"
     },
     {
+      "id": "news-gsnslp",
+      "kind": "news",
+      "date": "2026-12-22",
+      "isoDate": "2026-12-22T08:00:00.000Z",
+      "description": "2026 Midterm Election Results: Senate, House and Governor Races - AP News (AP News, 2026-12-22. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "AP News",
+      "axis": "Other",
+      "tags": [
+        "AP News",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "AP News",
+      "source": "AP News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9EUEZoM3MzbXBaSnZQREppaHRmbDRQWnNQbUdhNFVqNi1qdHUtT01SWHJKTnE0MDU1aHE1dWhya1BWbGg0NWxJRzF1aktwbjVFVUpEaC1R?oc=5"
+    },
+    {
       "id": "news-v3k22y",
       "kind": "news",
       "date": "2026-12-22",
@@ -5406,124 +5482,6 @@
       "locationStr": "USA Today",
       "source": "USA Today",
       "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTGRrRVprRnhMQkJUcnJmMEJoYnJudHNFY1hXQ2JzRmVJd09SZzJmOFcyXzBzaVRoUzNoN2Q3M1pKTkVMRHZ4NG5OM1pFTy1VQjYxWVFEZ3ZoX2hOd2w4LW9UWC1LVVIzcXRUel9rQU5jaGZINWNoYUQ3Um14clZQNkV4eDVDQmNXUF81UHRGc1lyRHpUS3owMW9oMWVxUkJZQXM3cmUtNGFHd18wZ2tqSjJ6bjE4WFNWaVRFT0lKdHVDRWxiYWc?oc=5"
-    },
-    {
-      "id": "news-l6te2s",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T13:28:39.000Z",
-      "description": "Incoming House Republican challenges Massie to boxing match over Melania Trump remarks (The Hill, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/homenews/house/6294089-anthony-constantino-thomas-massie-melania-trump-epstein-files/"
-    },
-    {
-      "id": "news-xgic3z",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T13:26:00.000Z",
-      "description": "New name jumps up list of bettors’ picks for Republicans in 2028 – and you’ve probably never heard of him - The Independent (The Independent, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Independent",
-      "axis": "Other",
-      "tags": [
-        "The Independent",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Independent",
-      "source": "The Independent",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQd2JLU1NmVXhhNWZSbnQ3LTFtZkxfNGdkWDR6RkIyNHpJSEsyak4zWjVRd3pYWDNSQmF6SFVTYk5jRWVvR3Y1ZU1BVkVOcVZqbVBZTFpEWlhFZlVFd3hDbWVjbm9WUGVkdTU4aHdRbEI3ZXdxeWRFWnFsSjY2bGhxamZFTGJ0TzVlR1BpZ0xjVmxEWER2TDdUZ29oZXgtMXNQMDhtc2xNaG84elBpVHdPM19OV3VRYU5zRzF4bjhRZ3AzclhZaDUw?oc=5"
-    },
-    {
-      "id": "news-vt0da",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T13:19:24.000Z",
-      "description": "JD Vance wins Turning Point USA AmericaFest 2028 straw poll despite staged hecklers — as Marco Rubio surges - New York Post (New York Post, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "New York Post",
-      "axis": "Other",
-      "tags": [
-        "New York Post",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "New York",
-      "source": "New York Post",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWlNEcUl3akdhWEc2bVZGUjFUZFdpZTNZMTB3a1V3YlJycnFlNWhrS1Z6dEt0a2VqTTdocnhIWTJfNUlUUzQwai1INTRXbjlwbTUyQWREcFlmdVRCeHpicVBLZGg3ZElhdmRnblJZN2hXRkU3eWxvTnhMWkNyNERmRGs2OXhzUzY4amxNOUd1OGpDUE40Ul9yOExjLWYxam4ya2xGeVpqSDR2NVgtU0ZFTTNjRTJrOFZVaDhyMlZrTHk?oc=5",
-      "lat": 40.71,
-      "lng": -74,
-      "coordsNote": "Headline gazetteer match: \"New York\" (city); verify via source article."
-    },
-    {
-      "id": "news-q3noc5",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T13:00:00.000Z",
-      "description": "Capitol agenda: House GOP turns to chip curbs on way out (Politico, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Politico",
-      "axis": "Other",
-      "tags": [
-        "Politico",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Politico",
-      "source": "Politico",
-      "sourceUrl": "https://www.politico.com/live-updates/2026/12/21/congress/house-gop-turns-to-chip-curbs-on-way-out-01222649"
-    },
-    {
-      "id": "news-1i5pehp",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T12:58:00.000Z",
-      "description": "Massie jabs Trump over veto override (The Hill, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/homenews/house/6294055-thomas-massie-donald-trump-jeffrey-epstein-files-veto-override/"
-    },
-    {
-      "id": "news-1hjjgf7",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T12:30:00.000Z",
-      "description": "I was Chuck Schumer&#8217;s finance chair. Trump&#8217;s First Step Act changed my life. (The Hill, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/opinion/criminal-justice/6277132-nemazee-thanks-trump-reform/"
     }
   ]
 }

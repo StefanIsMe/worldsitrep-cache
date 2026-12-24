@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "houthis",
-  "collectedAt": "2026-12-24T12:29:07.865Z",
+  "collectedAt": "2026-12-24T13:29:08.916Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 5
+      "count": 6
     },
     {
       "id": "gcaptain",
@@ -61,9 +61,9 @@
     {
       "id": "gnews-hodeidah",
       "url": "https://news.google.com/rss/search?q=Hodeidah%20Sanaa%20airstrike%20Houthi&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-hodeidah request failed with HTTP 429"
     },
     {
       "id": "gnews-mandeb",
@@ -82,6 +82,25 @@
   ],
   "count": 363,
   "events": [
+    {
+      "id": "news-zz9qgj",
+      "kind": "news",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T12:10:04.000Z",
+      "description": "3 Oil Tankers Hit By Drones Off Iraq’s Basra Port In A Single Day - Marine Insight (Marine Insight, 2026-12-24. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Marine Insight",
+      "axis": "Other",
+      "tags": [
+        "Marine Insight",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Marine Insight",
+      "source": "Marine Insight",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Nc0Qtd0lLV2lJeFBKdWxNX083cWU3VlVfRzFSRzF5SEEyai04RHFiRDFiZXk3LXlDSVVNakhiQTNQa1lEakxFYmlRWENCZVJmaFg3YlAtSTYtOVA0enJwNzNheXdvb1ZsdDh4WWNEYXM3MDlfc0E?oc=5"
+    },
     {
       "id": "news-1t606zg",
       "kind": "news",
@@ -1840,6 +1859,210 @@
         "goldstein": -10,
         "tone": -1.73,
         "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339544040",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T12:30:00.000Z",
+      "description": "Force posture — Residents → News Agency near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Force posture (GDELT 151)",
+      "actor": "Residents",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Force posture"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.prokerala.com/news/articles/a1853094.html",
+      "gdelt": {
+        "globalEventId": "1339544040",
+        "eventCode": "151",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -7.2,
+        "tone": -5.17,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339545931",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T12:45:00.000Z",
+      "description": "Fight — The Un → Civilian near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Fight (GDELT 190)",
+      "actor": "The Un",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.thenationalnews.com/news/mena/2026/12/24/one-million-trapped-by-fighting-in-yemens-taiz-says-un-chief/",
+      "gdelt": {
+        "globalEventId": "1339545931",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -10.28,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339549194",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T13:15:00.000Z",
+      "description": "Fight — Civilian → Yemen near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Fight (GDELT 190)",
+      "actor": "Civilian",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.middleeasteye.net/news/attacks-yemen-houthis-injure-civilians-taiz-clashes-continue-saudi-led-coalition",
+      "gdelt": {
+        "globalEventId": "1339549194",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -7.21,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339549772",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T13:15:00.000Z",
+      "description": "Disapproval — Yemen → Civilian near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.middleeasteye.net/news/attacks-yemen-houthis-injure-civilians-taiz-clashes-continue-saudi-led-coalition",
+      "gdelt": {
+        "globalEventId": "1339549772",
+        "eventCode": "112",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -7.21,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339549773",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T13:15:00.000Z",
+      "description": "Fight — Yemen → Civilian near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Fight (GDELT 190)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.middleeasteye.net/news/attacks-yemen-houthis-injure-civilians-taiz-clashes-continue-saudi-led-coalition",
+      "gdelt": {
+        "globalEventId": "1339549773",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -7.21,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339549774",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T13:15:00.000Z",
+      "description": "Fight — Yemen → Military near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (3 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Fight (GDELT 190)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.middleeasteye.net/news/attacks-yemen-houthis-injure-civilians-taiz-clashes-continue-saudi-led-coalition",
+      "gdelt": {
+        "globalEventId": "1339549774",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -7.21,
+        "mentions": 3,
         "sources": 1
       }
     },
@@ -11031,143 +11254,6 @@
       "locationStr": "TradeWinds News",
       "source": "TradeWinds News",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdjhwVEszcmEwbDROUE9fbGt5XzRiUmU4TjljYnF5Rko4MWNmZ2lUdVRTRDJRUFVQRjJlOTRRd1JDR3dDbkNwbGRzdVNnbE10TEgyMkhCSWpJbzVlaGZHQnhKWllJa1c1MjM5SHNlWnZTSVlMZ3BheTRrbHFCNVo1ampSRGFKaTVjUlFOQW9oMjVwWnhoQ1pwaW1JYW9zVXVkNnpSNjhXZVVRQWhXTGRhVEhJYUNZbzJwbnYzNFF0MGFrdw?oc=5"
-    },
-    {
-      "id": "news-1foosvd",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T13:27:25.000Z",
-      "description": "Houthis threaten Saudi ports following coalition operation in Yemen - safety4sea (safety4sea, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "safety4sea",
-      "axis": "Other",
-      "tags": [
-        "safety4sea",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Yemen",
-      "source": "safety4sea",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRUdzNldldktBUDl1aUd3UE5XTHY5b1pJaTI2S2o4ZXZoTE9FTUdyZGwyczBmd3BVS3FjbElhT2NnLXN6bk1pZkpBYU14c2RTSWNYZ1NZMDUxd1dFbEhCTUFPQUlkWVRENVNoZDFYN0hNbENmbzBEVzIwRjc5aVVDUjIweDF6aTRkVHlRcEZKbWxTVGZQOXc?oc=5",
-      "lat": 16.34712,
-      "lng": 47.89153,
-      "coordsNote": "OSM geocode: matched \"Yemen\" → Yemen; © OpenStreetMap contributors."
-    },
-    {
-      "id": "news-jypa2g",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T13:25:09.000Z",
-      "description": "Gulf stocks mixed as attacks, US rate hike concerns weigh - Reuters (Reuters, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Reuters",
-      "axis": "Other",
-      "tags": [
-        "Reuters",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Reuters",
-      "source": "Reuters",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd3JFNHRNQV9FbWVLUFRFRTRqaXlXbU1PY0FWR1UwODlvWVhNamdYOUpFUXZZeFZmTzZzdEItbnNtQ0tTRjRsSGZnLWFic0VSQnhzZjN3aEtPenU3N1k3bk5GanRENlllX3FrZ0RHcF95dVRJekIxTTdOLXVzN3duVW1ZQU5BTDhUZjlEeHRGM1lmOVhFNUZxV2ZYdU5rcnAtd2hQMjgtY3F5cWdzd0E?oc=5"
-    },
-    {
-      "id": "news-57up6h",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T13:24:25.000Z",
-      "description": "Jeddah Gas Facility: Saudi Coalition Claims Houthi Drone Strike - MiGFlug (MiGFlug, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "MiGFlug",
-      "axis": "Other",
-      "tags": [
-        "MiGFlug",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "MiGFlug",
-      "source": "MiGFlug",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVlBzUVIwNWtjc1lvVWVDUHEyYUZleUZ4YW40ZFdJalRscXB6clhNSTA3OXBJVzA1NG1WMmQ0RTVMZWFQcEZBMWJ5Z2RYZVp5Mlg1bVJUb1FMN0x5Z2RTQ2xIVlNudEV2YVZ0UEF0RlBIMlp5RFBpc2t0T2FmM2RmX2I2Q2lyc1k3dWZkUEFKNy1ONWVGMVJRZmtyMnA?oc=5"
-    },
-    {
-      "id": "news-1x9jnz1",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T13:03:00.000Z",
-      "description": "Iran live updates: Tankers hit by projectiles in Strait of Hormuz, UKMTO says - ABC News - Breaking News, Latest News and Videos (ABC News - Breaking News, Latest News and Videos, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "ABC News - Breaking News, Latest News and Videos",
-      "axis": "Other",
-      "tags": [
-        "ABC News - Breaking News, Latest News and Videos",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "ABC News - Breaking News, Latest News and Videos",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUkNjdXg4VGxtZDRoaGRIY1BVVkdpcnJQMUM0a2JRZTE5Y2N5RmtuSTFfbmFFX0tkUkt5Ymx4eUZwcTJIaUtrN0F5ZEFwWVI4VG5WVVpvMmVmeTZqWjJ1NVR5eTJ4SHhMcEVjMUlKN1ZwN2FtdjRuRmVob1Zod1I3V2JKaTBWa21uTUl2cTNla1hNaGRuTGJWNFpHY002QnpZcTBmTWhkS2c4T1FpdmNqR0lFONIBuAFBVV95cUxOVVV6ZFJOS3kzdEZkc245Z2xWa0lrNXEtclNOWF9oeXU3S3VtSXZrbml5SjU5S0ZPaTZmWVljWkJoSWhBR2tpa1k1MW1xUW5QYmg4SjRlNy1FTjlRYmFjZ2JTd1d5UFNjRDFQUHBqaldZdDY4TEFENGVzWWNzZTVVYkxjYkZEaVl6TXl0VUhqbUpkNlNZMnZlOGZNRVZfeFVrVFI1YmVYUnBreWh0NzdrZ3BFVnFGOW13?oc=5"
-    },
-    {
-      "id": "news-17z4j0s",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T13:02:00.000Z",
-      "description": "Iran live updates: Tankers hit by projectiles in Strait of Hormuz, UKMTO says - ABC News - Breaking News, Latest News and Videos (ABC News - Breaking News, Latest News and Videos, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "ABC News - Breaking News, Latest News and Videos",
-      "axis": "Other",
-      "tags": [
-        "ABC News - Breaking News, Latest News and Videos",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "ABC News - Breaking News, Latest News and Videos",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUkNjdXg4VGxtZDRoaGRIY1BVVkdpcnJQMUM0a2JRZTE5Y2N5RmtuSTFfbmFFX0tkUkt5Ymx4eUZwcTJIaUtrN0F5ZEFwWVI4VG5WVVpvMmVmeTZqWjJ1NVR5eTJ4SHhMcEVjMUlKN1ZwN2FtdjRuRmVob1Zod1I3V2JKaTBWa21uTUl2cTNla1hNaGRuTGJWNFpHY002QnpZcTBmTWhkS2c4T1FpdmNqR0lFOA?oc=5"
-    },
-    {
-      "id": "news-1wka73o",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T13:00:15.000Z",
-      "description": "A Houthi Weapons Route in the US Military’s African Backyard - Bloomberg.com (Bloomberg.com, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Bloomberg.com",
-      "axis": "Other",
-      "tags": [
-        "Bloomberg.com",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Bloomberg.com",
-      "source": "Bloomberg.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMVZjQ2tMV09IT3F2UFNnYzN4ckgxUklzbWkyZlctYWdRQ1ZTWHYzbVF3SEhOVFR0S3pwWURHWFp2Y0w3OVJPblh5Wl8zSnhweExuZngwd0E1M05wejROeUgtMmhBMnFvMDJiVlR3UFRKWkh2dUItci1EMkR4c1RaTzBfNTNMam9TYmh4ZmdxVm9uTkw3enlUT1dKbXlOVndfOGJMdGVMOUd6ZFB4X3pfa0hNZ0h5N21MM3c?oc=5"
-    },
-    {
-      "id": "news-18fi7g",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T12:54:02.000Z",
-      "description": "Houthis hit Saudi's Jazan port as Gulf attacks spread - Quantum Commodity Intelligence (Quantum Commodity Intelligence, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Quantum Commodity Intelligence",
-      "axis": "Other",
-      "tags": [
-        "Quantum Commodity Intelligence",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Quantum Commodity Intelligence",
-      "source": "Quantum Commodity Intelligence",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMXRNblNOOGdVcFl6WktPWFUtcU5iSVVJWm9QeFFieWV4QlFENDZaVGYzNXhsdXVLdC03UFhuWUVzazc0ZjEzZGJPTnBGY0xwLWlHYWhBNjVjenFsYlVKQnBpaVdXQ0Y4RWV2Tjh2b3FlY3hTT0dxU1J0ZjloU2h6dUl1V3RNdTd3dnlPc3MxVmdFVW1lRVFPRFFSWXQ?oc=5"
     }
   ]
 }
