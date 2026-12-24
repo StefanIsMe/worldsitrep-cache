@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "arctic",
-  "collectedAt": "2026-12-24T09:30:23.000Z",
+  "collectedAt": "2026-12-24T10:59:37.937Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 25
+      "count": 34
     },
     {
       "id": "rci-arctic",
@@ -19,9 +19,9 @@
     {
       "id": "gnews-arctic",
       "url": "https://news.google.com/rss/search?q=Arctic%20Greenland&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-arctic request failed with HTTP 429"
     },
     {
       "id": "guardian-arctic",
@@ -73,7 +73,7 @@
       "note": "no single-country filter for this theatre"
     }
   ],
-  "count": 479,
+  "count": 486,
   "events": [
     {
       "id": "news-z0s15w",
@@ -1795,6 +1795,142 @@
       }
     },
     {
+      "id": "gdelt-1339521970",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T09:15:00.000Z",
+      "description": "Fight — Unspecified → Air Force near Pihtipudas, Keski-Suomi, Finland. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 63.3833,
+      "lng": 25.5667,
+      "action": "Fight (GDELT 190)",
+      "actor": "Unspecified",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Pihtipudas, Keski-Suomi, Finland",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.ibtimes.com.au/finland-fighter-jet-shoots-down-unidentified-object-1881763",
+      "gdelt": {
+        "globalEventId": "1339521970",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -4.94,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339522120",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T09:15:00.000Z",
+      "description": "Fight — Police → Military near Pihtipudas, Keski-Suomi, Finland. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 63.3833,
+      "lng": 25.5667,
+      "action": "Fight (GDELT 192)",
+      "actor": "Police",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Pihtipudas, Keski-Suomi, Finland",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.ibtimes.com.au/finland-fighter-jet-shoots-down-unidentified-object-1881763",
+      "gdelt": {
+        "globalEventId": "1339522120",
+        "eventCode": "192",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -9.5,
+        "tone": -4.94,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339522210",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T09:15:00.000Z",
+      "description": "Rejection — Finland → Unspecified near Pihtipudas, Keski-Suomi, Finland. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 63.3833,
+      "lng": 25.5667,
+      "action": "Rejection (GDELT 128)",
+      "actor": "Finland",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Rejection"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Pihtipudas, Keski-Suomi, Finland",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.ibtimes.com.au/finland-fighter-jet-shoots-down-unidentified-object-1881763",
+      "gdelt": {
+        "globalEventId": "1339522210",
+        "eventCode": "128",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -5,
+        "tone": -4.94,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339522211",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T09:15:00.000Z",
+      "description": "Fight — Finland → Air Force near Pihtipudas, Keski-Suomi, Finland. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 63.3833,
+      "lng": 25.5667,
+      "action": "Fight (GDELT 190)",
+      "actor": "Finland",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Pihtipudas, Keski-Suomi, Finland",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.ibtimes.com.au/finland-fighter-jet-shoots-down-unidentified-object-1881763",
+      "gdelt": {
+        "globalEventId": "1339522211",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -4.94,
+        "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
       "id": "gdelt-1339524124",
       "kind": "event",
       "date": "2026-12-24",
@@ -1859,6 +1995,176 @@
         "goldstein": -5,
         "tone": -0.46,
         "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339528195",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T10:15:00.000Z",
+      "description": "Disapproval — Unspecified → Company near Shetland Islands, Shetland Islands, United Kingdom. Machine-coded by GDELT 2.1 (6 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 60.3333,
+      "lng": -1.33333,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "Unspecified",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 5); verify via source article.",
+      "locationStr": "Shetland Islands, Shetland Islands, United Kingdom",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.shetlandtimes.co.uk/news/how-shetland-s-booming-seafood-exports-help-keep-the-cost-of-453449/",
+      "gdelt": {
+        "globalEventId": "1339528195",
+        "eventCode": "112",
+        "geoType": 5,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": 1.49,
+        "mentions": 6,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339528442",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T10:15:00.000Z",
+      "description": "Disapproval — United Kingdom → Company near Shetland Islands, Shetland Islands, United Kingdom. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 60.3333,
+      "lng": -1.33333,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "United Kingdom",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 5); verify via source article.",
+      "locationStr": "Shetland Islands, Shetland Islands, United Kingdom",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.shetlandtimes.co.uk/news/how-shetland-s-booming-seafood-exports-help-keep-the-cost-of-453449/",
+      "gdelt": {
+        "globalEventId": "1339528442",
+        "eventCode": "112",
+        "geoType": 5,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": 1.49,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339528461",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T10:15:00.000Z",
+      "description": "Coercion — United Kingdom → European near Sweden. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 62,
+      "lng": 15,
+      "action": "Coercion (GDELT 174)",
+      "actor": "United Kingdom",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Sweden",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://engineeringevil.com/2012/09/08/eu-funding-orwellian-artificial-intelligence-plan-to-monitor-public-for-abnormal-behaviour-project-indect/",
+      "gdelt": {
+        "globalEventId": "1339528461",
+        "eventCode": "174",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -3.44,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339532197",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T10:45:00.000Z",
+      "description": "Disapproval — Norway → Unspecified near Norway. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 62,
+      "lng": 10,
+      "action": "Disapproval (GDELT 111)",
+      "actor": "Norway",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Norway",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://royalcentral.co.uk/royal-news/royal-christmas-card-220201/",
+      "gdelt": {
+        "globalEventId": "1339532197",
+        "eventCode": "111",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": 3.21,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339532198",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T10:45:00.000Z",
+      "description": "Rejection — Norway → Unspecified near Stockholm, Stockholm, Sweden. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 59.3333,
+      "lng": 18.05,
+      "action": "Rejection (GDELT 120)",
+      "actor": "Norway",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Rejection"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Stockholm, Stockholm, Sweden",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://royalcentral.co.uk/royal-news/royal-christmas-card-220201/",
+      "gdelt": {
+        "globalEventId": "1339532198",
+        "eventCode": "120",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4,
+        "tone": 3.21,
+        "mentions": 4,
         "sources": 1
       }
     },
@@ -15754,48 +16060,6 @@
       "lat": 64.98418,
       "lng": -18.1059,
       "coordsNote": "OSM geocode: matched \"Iceland\" → Iceland; © OpenStreetMap contributors."
-    },
-    {
-      "id": "news-c0ch9p",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T10:43:47.000Z",
-      "description": "Beneath Greenland’s Ice, a Forgotten Cold War Sample Reveals an Ancient Landscape - Arctic Portal (Arctic Portal, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Arctic Portal",
-      "axis": "Other",
-      "tags": [
-        "Arctic Portal",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Greenland",
-      "source": "Arctic Portal",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWHFaeTEwbXFCWjVRRmYyV3QxNF96dnF1OHRDX01YZlpZYnNTMlYxeGdCRjhUNEVuOUp1U2hNLW1OQVVfalJMYnhLNDZFcnAxRlFpdkV4TjZVV1VkWUtGNW5oaFNhOUE0TVpPd3JQb2hqdG01U0lRUi1IZXJtVGU0UjJzYlBOQ0ZfZnlBNHAzUHJ5ZHoxQ0hrM0dtT1RfcFZsYUV1VTJscjFfa2FNYkFyRlFqaldSeE9PaHV3VjloVGdleTlO?oc=5",
-      "lat": 72,
-      "lng": -40,
-      "coordsNote": "Headline gazetteer match: \"Greenland\" (region); verify via source article."
-    },
-    {
-      "id": "news-jceh94",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T10:36:07.000Z",
-      "description": "Russia Aims to Triple Arctic Shipping Traffic – Researchers to Investigate the Funding - High North News (High North News, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "High North News",
-      "axis": "Other",
-      "tags": [
-        "High North News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "High North News",
-      "source": "High North News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcU9ESkJTaF9ackR2dnhHWXBicDk5bUNwckE3S3NjVGVwbTE1SlUwRGI3YU0zU3dEcjNCZ0QzbWhwdlFHUVhXblM0UWZPMERtQXNWZ0gtQWUyRlZvbGduZ3RiTWc2WUF5VHBSTlB4bW03VlZuS1lNc2xaaVUxXzkxU1c0RFlmcTBqcjluRDdoQm1FbnN4WVlfcjdKSjhIMEJzM3dfMDlqZjctbWdBZlpZVFE3MVFINU9wSjNKdlNNcmRtSHpiT1BPNTkzN0s3UHo2T0VuSXB3?oc=5"
     }
   ]
 }
