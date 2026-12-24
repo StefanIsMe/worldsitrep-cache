@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "korea",
-  "collectedAt": "2026-12-24T16:53:01.712Z",
+  "collectedAt": "2026-12-24T17:59:47.147Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 3
+      "count": 0
     },
     {
       "id": "yna-nk",
@@ -20,15 +20,15 @@
       "id": "yna-news",
       "url": "https://en.yna.co.kr/RSS/news.xml",
       "status": "ok",
-      "count": 23,
-      "filtered": 27
+      "count": 24,
+      "filtered": 26
     },
     {
       "id": "korea-times",
       "url": "https://feed.koreatimes.co.kr/k/allnews.xml",
       "status": "ok",
-      "count": 3,
-      "filtered": 3
+      "count": 4,
+      "filtered": 5
     },
     {
       "id": "gnews-korea",
@@ -68,9 +68,9 @@
     {
       "id": "gnews-missile",
       "url": "https://news.google.com/rss/search?q=North%20Korea%20missile%20launch&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-missile request failed with HTTP 429"
     },
     {
       "id": "gnews-nkru",
@@ -94,13 +94,13 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 794,
+  "count": 799,
   "events": [
     {
       "id": "news-13586jb",
       "kind": "news",
       "date": "2026-12-24",
-      "isoDate": "2026-12-24T16:52:03.000Z",
+      "isoDate": "2026-12-24T17:57:02.000Z",
       "description": "Int'l humanitarian funding for N. Korea falls 10% on-year in 2026: UN data (Korea Times, 2026-12-24. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -116,10 +116,29 @@
       "sourceUrl": "https://www.koreatimes.co.kr/world/20261225/intl-humanitarian-funding-for-n-korea-falls-10-on-year-in-2026-un-data?utm_source=rss"
     },
     {
+      "id": "news-16h1uh9",
+      "kind": "news",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T17:57:02.000Z",
+      "description": "Rubio reaffirms 'ironclad commitment' to S. Korea alliance in call with Lim (Korea Times, 2026-12-24. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Korea Times",
+      "axis": "Other",
+      "tags": [
+        "Korea Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Korea Times",
+      "source": "Korea Times",
+      "sourceUrl": "https://www.koreatimes.co.kr/foreignaffairs/20261225/rubio-reaffirms-ironclad-commitment-to-s-korea-alliance-in-call-with-lim?utm_source=rss"
+    },
+    {
       "id": "news-1blh9hx",
       "kind": "news",
       "date": "2026-12-24",
-      "isoDate": "2026-12-24T16:52:03.000Z",
+      "isoDate": "2026-12-24T17:57:02.000Z",
       "description": "Family-run winery captures Yeongdong terroir in award-winning Korean wines (Korea Times, 2026-12-24. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -138,7 +157,7 @@
       "id": "news-9uizbj",
       "kind": "news",
       "date": "2026-12-24",
-      "isoDate": "2026-12-24T16:52:03.000Z",
+      "isoDate": "2026-12-24T17:57:02.000Z",
       "description": "Seoul's sanitation workers struggle with health hazards, late hours (Korea Times, 2026-12-24. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -152,6 +171,44 @@
       "locationStr": "Korea Times",
       "source": "Korea Times",
       "sourceUrl": "https://www.koreatimes.co.kr/southkorea/20261225/seouls-sanitation-workers-struggle-with-health-hazards-late-hours?utm_source=rss"
+    },
+    {
+      "id": "news-141t081",
+      "kind": "news",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T17:20:32.000Z",
+      "description": "Rubio reaffirms 'ironclad commitment' to alliance with S. Korea in phone talks with Lim (Yonhap, 2026-12-24. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Yonhap",
+      "axis": "Other",
+      "tags": [
+        "Yonhap",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Yonhap",
+      "source": "Yonhap",
+      "sourceUrl": "https://en.yna.co.kr/view/AEN20261225000300315"
+    },
+    {
+      "id": "news-10g298d",
+      "kind": "news",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T16:53:00.000Z",
+      "description": "Kim’s arms pipeline to Putin dries up as Ukraine war shifts - TheDailyNewsOnline.com (TheDailyNewsOnline.com, 2026-12-24. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "TheDailyNewsOnline.com",
+      "axis": "Other",
+      "tags": [
+        "TheDailyNewsOnline.com",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "TheDailyNewsOnline.com",
+      "source": "TheDailyNewsOnline.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNLWswNXFYUENZTFQ1WnYtVWJ6REtseWprNndDamN5WWtleUpNQnlQV19QcWtIVzdtRDl1SXBVNHIxMUlxOGIxMG1lck15clVxX0Q1V1U1NXQzclNxOGtwTE1JQ1ItckxiSkJTbHNfMkxTcGhKbDhLMnV0dmJrdlg0dGVCZS1VN2tISWpsLWhSTDJhMlZPVW9WWXkybldIS2Z4MmMyY3Z0dFNLTzNVY3VSWms2TXJBVVViSVFnczFCcncxVzVyU1gzZHQyalppanNkTlRMWl9EWDh3Tzh1b3JtX2U4cw?oc=5"
     },
     {
       "id": "news-1u0509n",
@@ -209,6 +266,25 @@
       "locationStr": "The Daily Beast",
       "source": "The Daily Beast",
       "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObzNaTGRNSDFyeGpZOGFudHZEVllTR1UyREpXeWQ2YmtYZF9WTVhDMnBWWmE4anl2WVhRTWhqWWIwMFA0dVpwZWV0YXlLaVpNN0xla3FxYTlpMzVzTTBZc1FxcjhTV3UxY3dMU0pqUlBTc0lsc01JWU15T3hKZkVWeDJOSTVueWlBX09DQkpHQ0plU3VmQWF2WDdKMG1Ic3lna2t4d0NpTTkyU3hLWVE?oc=5"
+    },
+    {
+      "id": "news-1b5nthf",
+      "kind": "news",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T14:11:16.000Z",
+      "description": "North Korea’s Arms Pipeline to Russia Nearly Dries Up After Delivering Millions of Shells - UNITED24 Media (UNITED24 Media, 2026-12-24. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "UNITED24 Media",
+      "axis": "Other",
+      "tags": [
+        "UNITED24 Media",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "UNITED24 Media",
+      "source": "UNITED24 Media",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPV1p6VWtHcWJPZDZfMWg0TFBaS2FWNlczaXRNXzBnYUg4QnJuMk9MMlJQSnJYTEJZWEF0Z2NYcDdOTXoyaW91VUk1aFZVQWJBZ3VOTmZvdDRNX0tPRWs0YWQteEZmRzlfNEtnank4LWhLMFdXVUcxOGd2YXRacmJUenZna2I2WlZ2ekpvWWowMndLTUFTQjB0ZEdHMXdLZ2hsVVowaWZUa0JPblZBcF85OXBjYWJWX1QtZzI0MVBlc2xZSjV6WVcyZVg3R1lraHQ1?oc=5"
     },
     {
       "id": "news-1gmtuyy",
@@ -997,6 +1073,25 @@
       "locationStr": "Korea Times",
       "source": "Korea Times",
       "sourceUrl": "https://www.koreatimes.co.kr/southkorea/law-crime/20261224/police-raid-seoul-hospital-over-2024-death-of-hyosung-honorary-chairman-sources?utm_source=rss"
+    },
+    {
+      "id": "news-xm683y",
+      "kind": "news",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T07:15:00.000Z",
+      "description": "Ukrainian veterans affairs minister of Korean descent to enlist in military - Hankyoreh : English Edition (Hankyoreh : English Edition, 2026-12-24. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Hankyoreh : English Edition",
+      "axis": "Other",
+      "tags": [
+        "Hankyoreh : English Edition",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Hankyoreh : English Edition",
+      "source": "Hankyoreh : English Edition",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOGZNQnB6azhKRWQ4SVY4bUZjQmE4OW1oN2E5ZXhZVWdIRllWNTZMbEV0TWZ6aXV5S1F3UFRvaUFXM3RVakZTRzJBTDJ0cGgyV1FfZHR0cU13OGI2c3FHaGVFdnpuLXZWZ0FfdFJVZ3pUdTctZG5SNzFqMUJIc0lMZTZn?oc=5"
     },
     {
       "id": "news-5p75yi",
