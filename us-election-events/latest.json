@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "us-election",
-  "collectedAt": "2026-12-23T22:58:09.406Z",
+  "collectedAt": "2026-12-24T00:28:18.713Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -75,9 +75,9 @@
     {
       "id": "gnews-protest",
       "url": "https://news.google.com/rss/search?q=Trump%20protest%20National%20Guard%20deployment&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 49,
-      "filtered": 1
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-protest request failed with HTTP 429"
     },
     {
       "id": "gnews-courts",
@@ -101,8 +101,84 @@
       "note": "no single-country filter for this theatre"
     }
   ],
-  "count": 279,
+  "count": 283,
   "events": [
+    {
+      "id": "news-81esn6",
+      "kind": "news",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T23:40:03.000Z",
+      "description": "The security challenges of Trump's 23-day stay at Mar-a-Lago (PBS NewsHour, 2026-12-23. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "PBS NewsHour",
+      "axis": "Other",
+      "tags": [
+        "PBS NewsHour",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "PBS NewsHour",
+      "source": "PBS NewsHour",
+      "sourceUrl": "https://www.pbs.org/newshour/show/the-security-challenges-of-trumps-23-day-stay-at-mar-a-lago"
+    },
+    {
+      "id": "news-qffsjp",
+      "kind": "news",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T23:36:02.000Z",
+      "description": "Red Cross HQ deal puts Trump's presidential library foundation in the spotlight (NPR, 2026-12-23. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "NPR",
+      "axis": "Other",
+      "tags": [
+        "NPR",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "NPR",
+      "source": "NPR",
+      "sourceUrl": "https://www.npr.org/2026/12/23/nx-s1-6089965/red-cross-hq-deal-puts-trumps-presidential-library-foundation-in-the-spotlight"
+    },
+    {
+      "id": "news-dp7czi",
+      "kind": "news",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T23:35:18.000Z",
+      "description": "Moskowitz says Trump &#8216;trying to draw&#8217; Democrats into early impeachment to unite GOP (The Hill, 2026-12-23. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/homenews/administration/6300696-moskowitz-trump-impeachment-strategy/"
+    },
+    {
+      "id": "news-mv2dtc",
+      "kind": "news",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T23:21:05.000Z",
+      "description": "Pentagon deliberates Cuba military options as signs of action multiply (The Hill, 2026-12-23. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/policy/defense/6300698-pentagon-deliberates-cuba-military-options/"
+    },
     {
       "id": "news-m58zhy",
       "kind": "news",
@@ -4708,6 +4784,25 @@
       "coordsNote": "OSM geocode: matched \"China'\" → China, Jefferson County, Texas; © OpenStreetMap contributors."
     },
     {
+      "id": "news-1ghjel3",
+      "kind": "news",
+      "date": "2026-12-21",
+      "isoDate": "2026-12-21T14:37:55.000Z",
+      "description": "Vance's Prospects - Reason Magazine (Reason Magazine, 2026-12-21. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Reason Magazine",
+      "axis": "Other",
+      "tags": [
+        "Reason Magazine",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Reason Magazine",
+      "source": "Reason Magazine",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CZ0dzTjhoV3pVczhXYmdrWnExWXp2UHZpYTd5WDlpVjdCTnJUMmQxZ1RjaVdHME9LUHJDVW1jTldyT0hKSm5pUnBWcm5zTHdkaUZrR29nWnpmWjg?oc=5"
+    },
+    {
       "id": "news-18wgxz4",
       "kind": "news",
       "date": "2026-12-21",
@@ -5436,25 +5531,6 @@
       "locationStr": "Chosunbiz",
       "source": "Chosunbiz",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa1NGMnI2VEFkMGRtallMejZvNWJaeUM1azkzUE1yY1dKbVRnS2Q0ejFJTksweC1zcmp5N2pmMF9iaGRybnlkSlRIbDhvZmI3VzBBMGlsZjJ4elh4dXZKMlM1RkFCMUFoMHZUV1ZwQmRMNXA4QVpGaDZrOTR3bllNelpnR2xDbFI10gGcAUFVX3lxTFB0U0loSktnQXZFa21NVEJwWVBOLU9XY2hWN3hDNXpnRkNJb0V5TDBhdmQyMTNNZ2RGTnNVRWJJbVYxMEJEQWJrT2daN3ZZVGJoZFYxRWF1anN6bmlJMzBhNExVdUFudDMtWGxzUGthQUk2LXpMVDJsNDZiQjY1M3liaXR4a0p4eERyWHRXQjhrdTRKOXd6d1h1aUZxSA?oc=5"
-    },
-    {
-      "id": "news-wyvm4h",
-      "kind": "news",
-      "date": "2026-12-20",
-      "isoDate": "2026-12-20T23:13:31.000Z",
-      "description": "Trump celebrates political defeats of GOP critics: ‘THE TRUMP GRAVEYARD’ (The Hill, 2026-12-20. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/homenews/administration/6293790-trump-celebrates-impeachment-vote-ouster/"
     }
   ]
 }
