@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "houthis",
-  "collectedAt": "2026-12-24T06:28:35.449Z",
+  "collectedAt": "2026-12-24T07:28:55.945Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 13
+      "count": 3
     },
     {
       "id": "gcaptain",
@@ -40,9 +40,9 @@
     {
       "id": "splash247",
       "url": "https://splash247.com/feed/",
-      "status": "ok",
-      "count": 4,
-      "filtered": 6
+      "status": "failed",
+      "count": 0,
+      "error": "RSS splash247 request failed with HTTP 415"
     },
     {
       "id": "loadstar",
@@ -68,9 +68,9 @@
     {
       "id": "gnews-mandeb",
       "url": "https://news.google.com/rss/search?q=Bab%20el-Mandeb%20vessel%20drone%20attack&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-mandeb request failed with HTTP 429"
     },
     {
       "id": "reliefweb",
@@ -80,14 +80,14 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 341,
+  "count": 344,
   "events": [
     {
       "id": "news-1737pl2",
       "kind": "news",
       "date": "2026-12-24",
-      "isoDate": "2026-12-24T05:58:07.000Z",
-      "description": "Iran war live: Saudi Arabia downs Houthi missile, drones as fighting rages - Al Jazeera (Al Jazeera, 2026-12-24. Headline + link only.)",
+      "isoDate": "2026-12-24T06:52:50.000Z",
+      "description": "Iran war live: Saudi-led coalition says it downed Houthi missile, drones - Al Jazeera (Al Jazeera, 2026-12-24. Headline + link only.)",
       "type": "other",
       "action": "News report",
       "actor": "Al Jazeera",
@@ -797,6 +797,108 @@
         "goldstein": -10,
         "tone": -7.48,
         "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339508785",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T07:00:00.000Z",
+      "description": "Fight — Civilian → School near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Fight (GDELT 190)",
+      "actor": "Civilian",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.presstv.co.uk/Detail/2026/12/24/783928/yemeni-armed-forces-carry-out-three-operations-against-saudi-energy-facilities",
+      "gdelt": {
+        "globalEventId": "1339508785",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -5.41,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339509337",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T07:00:00.000Z",
+      "description": "Fight — Yemen → Saudi Arabia near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (9 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Fight (GDELT 190)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.presstv.co.uk/Detail/2026/12/24/783928/yemeni-armed-forces-carry-out-three-operations-against-saudi-energy-facilities",
+      "gdelt": {
+        "globalEventId": "1339509337",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -5.41,
+        "mentions": 9,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339509338",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T07:00:00.000Z",
+      "description": "Fight — Yemen → Saudi Arabia near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Fight (GDELT 190)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.presstv.co.uk/Detail/2026/12/24/783928/yemeni-armed-forces-carry-out-three-operations-against-saudi-energy-facilities",
+      "gdelt": {
+        "globalEventId": "1339509338",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -5.41,
+        "mentions": 1,
         "sources": 1
       }
     },
@@ -4844,6 +4946,25 @@
       "locationStr": "Al Jazeera",
       "source": "Al Jazeera",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWWdjR1NRZEFfWUYyNnMya2xQYnllNFZlN0FQaTFtTEdPVWZDRjNLcGpmX0IyWUl4V0FJenBLTXduTHlNRkFRQS14SGVWVnQyVjVpSXdMVlFoVE1JeUhXaFl3bWFoeDN5WjZ0eXlDQ2NKSlFXZGRUR0hmYjVmMUZxZXdSTk1NMHFBWU1ROTZsa3gydFp2QzRVX0kyVmlZRm5HQmFRTDVyZDA5LXRTZ2JJTmNZaGJHcEo3ZEpwLTRBOEfSAcYBQVVfeXFMTmVVQ1NScl85OEczaUQwQk1HQV9LRFVzeXJpdVAycWl1bC0tYkhISUtwVXVYbU5tRlZRNUdVeG9RTUpaTVc3Rm5DSzdrSTEtaVVFd1Q3MzJZOU9YbEo2bTdSSVRxbG1JM3NfWmZldG1EMFhOeXhSTmpTZ2twOXZ4S1N1alFRMnpwaVU1RVQ2SVdlTzVndVp2UHFNdWswUjVrM1dmdEowNFNXZElOTXFJRlFHSmNzbUVESWI4YXJMX1drYmpsckp3?oc=5"
+    },
+    {
+      "id": "news-zh1bce",
+      "kind": "news",
+      "date": "2026-12-22",
+      "isoDate": "2026-12-22T06:45:00.000Z",
+      "description": "Filipino worker killed in Houthi attack on Saudi port of Jazan - www.thenationalnews.com (www.thenationalnews.com, 2026-12-22. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "www.thenationalnews.com",
+      "axis": "Other",
+      "tags": [
+        "www.thenationalnews.com",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "www.thenationalnews.com",
+      "source": "www.thenationalnews.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQy1TSlVkaHJNN01UVDhtcWFuQ0draDNxcXJrSXJfVm9yOEs1WUVuQ21mNHo0dVRZa1FvTW9NQ1hDcHRqVGJlWVFkVXRXcTU2YUZ1QU9XdGtZdlgwU0JRQW1fc2pPd3RtR25DRTZXWGpIYklrQXRWUUVqRC0zWXpvaUN5cko3S3dJM3lwbXVfdjZsWHJ5bVAwYUxjMUZlTUNMUUF6OGY1enQ2dWx1YWRXbWhPdGVqZVU?oc=5"
     },
     {
       "id": "news-hf4mar",
@@ -10300,29 +10421,6 @@
       "locationStr": "Bloomberg.com",
       "source": "Bloomberg.com",
       "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZFI1WWpPRFdlck92bE1ZUktoMEZjY2s4ckNEMmZsR1JLRFBVbVpRVlNGTFlsYm44ZGhoVTFLSTZzcWI4NVg2Q0swdTdVb2xKNWNZZzhscldPbXRNTllJcEFuaG5IRTVMN3puaWNzbGZVcjM0djdTYmRMTEpUMG5iZXU2Q1BlS2s0YXMtT0tscGNQNG81SlBLWkNXNXNEdw?oc=5"
-    },
-    {
-      "id": "news-ajgh1n",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T06:35:50.000Z",
-      "description": "Houthis strike Saudi gas plant, target Red Sea ports - Ahmedabad Mirror (Ahmedabad Mirror, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Ahmedabad Mirror",
-      "axis": "Other",
-      "tags": [
-        "Ahmedabad Mirror",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Red Sea",
-      "source": "Ahmedabad Mirror",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ2lFTVVpQTlWaGlVX0E2ZWVfRW1TUUFibWc2VGJIR085U3AwYTh3VGZ5bGU1ZXp1SUJ5d0ZLY1FJeGs5OXdsWGRxNmR4ZW5EZk1Ia3hpWHZhZG9PQzNHTDFSUHBqU0NoN1BSLUdKQmF5c0xnbXM4YndFT2NUR09QVGIzdE1mNkZ0ajJlUzlzQlFKcExuOGtCcWJKX2tpQQ?oc=5",
-      "lat": 15.5,
-      "lng": 41.5,
-      "coordsNote": "Headline gazetteer match: \"Red Sea\" (region); verify via source article."
     }
   ]
 }
