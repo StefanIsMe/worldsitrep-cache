@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "houthis",
-  "collectedAt": "2026-12-24T21:09:25.926Z",
+  "collectedAt": "2026-12-24T22:13:59.528Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 12
+      "count": 5
     },
     {
       "id": "gcaptain",
@@ -40,9 +40,9 @@
     {
       "id": "splash247",
       "url": "https://splash247.com/feed/",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS splash247 request failed with HTTP 415"
+      "status": "ok",
+      "count": 4,
+      "filtered": 6
     },
     {
       "id": "loadstar",
@@ -54,9 +54,9 @@
     {
       "id": "france24-me",
       "url": "https://www.france24.com/en/middle-east/rss",
-      "status": "failed",
+      "status": "ok",
       "count": 0,
-      "error": "RSS france24-me request failed with HTTP 403"
+      "filtered": 30
     },
     {
       "id": "gnews-hodeidah",
@@ -80,7 +80,7 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 408,
+  "count": 419,
   "events": [
     {
       "id": "news-4h9qbk",
@@ -144,6 +144,29 @@
       "coordsNote": "Headline gazetteer match: \"Sanaa\" (city); verify via source article."
     },
     {
+      "id": "news-c8fjw5",
+      "kind": "news",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T13:18:50.000Z",
+      "description": "Yemen: Fierce Clashes Erupt in Taiz as Saudi Airstrikes Hit Sanaa , Houthis Claim Attack on Saudi Gas Facility - Yemen Online (Yemen Online, 2026-12-24. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Yemen Online",
+      "axis": "Other",
+      "tags": [
+        "Yemen Online",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Sanaa",
+      "source": "Yemen Online",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAxTDljUVdhRG1vY0lNelVvb3ZIV3h1NElwMjdXcVdLMl92ZFpxRlluSERTbWxfTlc2R193bjhMaDh5YVZXbG4wc3BkYXpCX29LVm00M2dZdE0?oc=5",
+      "lat": 15.35,
+      "lng": 44.21,
+      "coordsNote": "Headline gazetteer match: \"Sanaa\" (city); verify via source article."
+    },
+    {
       "id": "news-qv632x",
       "kind": "news",
       "date": "2026-12-24",
@@ -180,6 +203,29 @@
       "locationStr": "Marine Insight",
       "source": "Marine Insight",
       "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Nc0Qtd0lLV2lJeFBKdWxNX083cWU3VlVfRzFSRzF5SEEyai04RHFiRDFiZXk3LXlDSVVNakhiQTNQa1lEakxFYmlRWENCZVJmaFg3YlAtSTYtOVA0enJwNzNheXdvb1ZsdDh4WWNEYXM3MDlfc0E?oc=5"
+    },
+    {
+      "id": "news-1kn0at9",
+      "kind": "news",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T11:30:00.000Z",
+      "description": "Yemen Government Urges UN Intervention as Taiz Siege Tightens and Sanaa Strike Kills 17 - Mereja (Mereja, 2026-12-24. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Mereja",
+      "axis": "Other",
+      "tags": [
+        "Mereja",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Taiz",
+      "source": "Mereja",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBUWlJEc0JCaHZ3bldWS3dmTmxyMXpBbktrMHRPV2lIbHh6SXYtdjFBczJDTUZVRmpSSE1VdUs4OERLUnFRZFE?oc=5",
+      "lat": 13.58,
+      "lng": 44.02,
+      "coordsNote": "Headline gazetteer match: \"Taiz\" (city); verify via source article."
     },
     {
       "id": "news-de1ccq",
@@ -243,7 +289,7 @@
       "kind": "news",
       "date": "2026-12-24",
       "isoDate": "2026-12-24T09:10:42.000Z",
-      "description": "Iran war live: Vessel hits mine in Hormuz as Iran claims downed US drones - Al Jazeera (Al Jazeera, 2026-12-24. Headline + link only.)",
+      "description": "Iran war live: 3 vessels explode in Hormuz as Iran claims downed US drones - Al Jazeera (Al Jazeera, 2026-12-24. Headline + link only.)",
       "type": "other",
       "action": "News report",
       "actor": "Al Jazeera",
@@ -277,6 +323,29 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMjBUTzJpMWtWWEVEUFNldHVERU1JTnA2dk5JMk1mNEFEVkQ4V241RWlUSEJiRjZ0aFh1dVJIbm1kek5fcWpPa0FiQkExbFE0TzQ4YVBBMXN3Uk9IMW9BQWZtNFpITk83dzRqY1JTTkdadkdFUGxOdWtuNmNzYXdVYi1keHUzdkxNMWhzalVQRnNXWGc5RXppeQ?oc=5"
     },
     {
+      "id": "news-1vigaf3",
+      "kind": "news",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T07:30:08.000Z",
+      "description": "Houthis say one killed, 11 wounded in Saudi strikes on Yemen - The Siasat Daily (The Siasat Daily, 2026-12-24. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Siasat Daily",
+      "axis": "Other",
+      "tags": [
+        "The Siasat Daily",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Yemen",
+      "source": "The Siasat Daily",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWEd5S0JTOGYwcUUwdGZwYnRVdXJwNEx2c3kySkxxQmVGREYydjhWXzNCTU9NZGhybG9iVEpJX3NkbEJQMm5iOVJNM0I1Tklab2ZmR1RaNWFYMmpldDRYNG1lYV85T3hValJnUXJoZzZjWUpVWk5fN3JlNWZCYUpfYXRvNnRRaEtadndoNHN4ZlVDNEZibUHSAZsBQVVfeXFMUE5UMDYxdzVHalQwd3QyV2hSREdFX1cteWpRa2RXdzBWREEtUmdzc2ZHaGVFX3RKR01rUXVqZFNoZEVnX0NpV2R3VGRabk9xd1RMM2UxaEpZWUMtWnhDdGNidzEyNURuUjV2RG1LZ082bmlvblEwSU9vbU5Za1ZLRE8zSVVzUTJvaEJ0cWpHenZEcXN2cXFwLUUzc1E?oc=5",
+      "lat": 16.34712,
+      "lng": 47.89153,
+      "coordsNote": "OSM geocode: matched \"Yemen\" → Yemen; © OpenStreetMap contributors."
+    },
+    {
       "id": "news-4voehu",
       "kind": "news",
       "date": "2026-12-24",
@@ -294,6 +363,25 @@
       "locationStr": "The Avenue Mail",
       "source": "The Avenue Mail",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbjBXVHhJU3JwXzUzYWJtemI5V1RXQWs4cmdCMkRFR21Cem81RDFqYWZ6VmVtWEpsa0pyZm9tbXR3cmF5SVlvbTVTdTdqOW8tUlMzVWlHUkhoQ3VDRzJDRUpGVDN3TlNwX2F2N3k2cXNYd0VzSmVnQXkwYk54el9SWE95MlNOS29qdDhz?oc=5"
+    },
+    {
+      "id": "news-2y61hq",
+      "kind": "news",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T04:56:52.000Z",
+      "description": "Houthis Blame Saudi Arabia for Camp Strike That Killed 19 as Yemen's Government Disagrees - Latin Times (Latin Times, 2026-12-24. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Latin Times",
+      "axis": "Other",
+      "tags": [
+        "Latin Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Latin Times",
+      "source": "Latin Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5fODRTUHFYUHFBNVRqN2VmZ0hjUjBxbVR2VXZTSjFuNTBVUTN4a1d6RjRfZlF3cmlRdVBWSkN0Y2Jpc0NzejB1dU1NYjRMNExONUxobFJJZThocFpaZW9JOXhldmItbVdWNU0zNkZWMWZqQnFTT250OTFoWG53QQ?oc=5"
     },
     {
       "id": "news-kma7n",
@@ -3647,6 +3735,176 @@
       }
     },
     {
+      "id": "gdelt-1339597802",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T21:15:00.000Z",
+      "description": "Disapproval — Unspecified → Policewoman near Yemen. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Disapproval (GDELT 110)",
+      "actor": "Unspecified",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.thedailystar.net/slow-reads/geopolitical-insights/news/the-unfinished-struggle-the-arab-spring-4368861",
+      "gdelt": {
+        "globalEventId": "1339597802",
+        "eventCode": "110",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -5.79,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339599231",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T21:30:00.000Z",
+      "description": "Fight — Saudi Arabia → Yemen near Yemen. Machine-coded by GDELT 2.1 (2 mentions, 2 sources); open the source article for details.",
+      "type": "combat",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Fight (GDELT 195)",
+      "actor": "Saudi Arabia",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.thecourier.com.au/story/9414055/yemens-houthis-claim-new-attacks-against-saudi-arabia/",
+      "gdelt": {
+        "globalEventId": "1339599231",
+        "eventCode": "195",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -5.15,
+        "mentions": 2,
+        "sources": 2
+      }
+    },
+    {
+      "id": "gdelt-1339599402",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T21:30:00.000Z",
+      "description": "Assault — Yemen → Saudi Arabia near Yemen. Machine-coded by GDELT 2.1 (12 mentions, 2 sources); open the source article for details.",
+      "type": "strike",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Assault (GDELT 182)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Assault"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.thecourier.com.au/story/9414055/yemens-houthis-claim-new-attacks-against-saudi-arabia/",
+      "gdelt": {
+        "globalEventId": "1339599402",
+        "eventCode": "182",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -9.5,
+        "tone": -5.15,
+        "mentions": 12,
+        "sources": 2
+      }
+    },
+    {
+      "id": "gdelt-1339599403",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T21:30:00.000Z",
+      "description": "Assault — Yemen → Saudi Arabia near Yemen. Machine-coded by GDELT 2.1 (8 mentions, 2 sources); open the source article for details.",
+      "type": "strike",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Assault (GDELT 182)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Assault"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.thecourier.com.au/story/9414055/yemens-houthis-claim-new-attacks-against-saudi-arabia/",
+      "gdelt": {
+        "globalEventId": "1339599403",
+        "eventCode": "182",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -9.5,
+        "tone": -5.15,
+        "mentions": 8,
+        "sources": 2
+      }
+    },
+    {
+      "id": "gdelt-1339600724",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T21:45:00.000Z",
+      "description": "Assault — Yemen → Civilian near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "strike",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Assault (GDELT 180)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Assault"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.presstv.co.uk/Detail/2026/12/24/783980/press-tvs-news-headlines",
+      "gdelt": {
+        "globalEventId": "1339600724",
+        "eventCode": "180",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -9,
+        "tone": -7.11,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
       "id": "news-3v5k1b",
       "kind": "news",
       "date": "2026-12-23",
@@ -4041,6 +4299,29 @@
       "lat": 15.5,
       "lng": 41.5,
       "coordsNote": "Headline gazetteer match: \"Red Sea\" (region); verify via source article."
+    },
+    {
+      "id": "news-17b3j7z",
+      "kind": "news",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T06:17:10.000Z",
+      "description": "Multiple strikes in Yemen's Sanaa leave at least 20 dead, dozens injured - 巴士的報 (巴士的報, 2026-12-23. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "巴士的報",
+      "axis": "Other",
+      "tags": [
+        "巴士的報",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Yemen's Sanaa",
+      "source": "巴士的報",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcnNfbWJKV0NVUUMzQWFOTkF0OVVSWF82SWJGNGt1SFRJVnJTU2Nfb1Q0OEpKTnlOS2R4Zkl5TC0wX3prNXNBXzlEaUN5bVZndVYxM19GdVd5OUNscFNQNDZYX25ObE9QQV9qblZpTmV6NkZhNk1TRTVKNmdnYnRickE4OF9tUzRWaV9mU1JsMVItT2lFcTdHUWZ4c3ZidUtsRnBjTjBJTUUwUklRV0k1bzJPNTY3MzJRWi1ZOGJqWQ?oc=5",
+      "lat": 15.35386,
+      "lng": 44.20588,
+      "coordsNote": "OSM geocode: matched \"Yemen's Sanaa\" → Sana'a, At Tahrir District, Amanat Al Asimah; © OpenStreetMap contributors."
     },
     {
       "id": "news-6x7gx9",
@@ -7387,6 +7668,52 @@
       "coordsNote": "Headline gazetteer match: \"Sanaa\" (city); verify via source article."
     },
     {
+      "id": "news-19w2spp",
+      "kind": "news",
+      "date": "2026-12-22",
+      "isoDate": "2026-12-22T15:34:52.000Z",
+      "description": "Yemen's Houthis say 17 killed in Saudi strike on Sanaa outskirts - NST Online (NST Online, 2026-12-22. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "NST Online",
+      "axis": "Other",
+      "tags": [
+        "NST Online",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Sanaa",
+      "source": "NST Online",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeUlFU0I2NDZSQWhZaWV3Z2NrR0llUUJhWWNrV1R5dXR2VWFPTzBaejR6OXNpdWRWZk40azV2RktneEhJNlJrSnBiMk81cGNiZzRMRVBNRFdtX2JYdXcwazR6RThub0R0OWVsY08tTW90RHdxNmpDSXAyMUFoQmtRSHIzenBOeVh2NS03V3JaQm5xNmtMUnVlaXhGZ3p4X2pFd0xmQUJkT1pfQzNw0gGyAUFVX3lxTE9ySktQd1RxZ192NVp6d0daZnRZaU85NGxnbUExRzgwQ1YtT2JpNlNCN1ZUMzVOelBfSElDVEo4VE56NjN1TXFiMXNKSVVIVHZISHBDNHNUZk5NVE0xaFRJeDRHUE5BWEl2ZXEtc2ZqUDZjNjk4QXVUaEZKWGtjc0d2azdOM21fVXdMZXVMVnM1b2hwVnVnRUw2SEZMNEh2RUp0OFd1aDNvczBianlTNE1GS0E?oc=5",
+      "lat": 15.35,
+      "lng": 44.21,
+      "coordsNote": "Headline gazetteer match: \"Sanaa\" (city); verify via source article."
+    },
+    {
+      "id": "news-1j44j44",
+      "kind": "news",
+      "date": "2026-12-22",
+      "isoDate": "2026-12-22T15:18:00.000Z",
+      "description": "Attack in Sanaa kills 17, Houthis and Saudi-backed Yemeni government trade blame - The Straits Times (The Straits Times, 2026-12-22. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Straits Times",
+      "axis": "Other",
+      "tags": [
+        "The Straits Times",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Sanaa",
+      "source": "The Straits Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQc2ljQlhSejBrNU5XOURmWEh4c2RnSEF5T3M5SGlOZHdHV2FxTFo5OGJzOVEzZV9wS3BXRFQ0N1hBNXFWbDMxWFNxRzVXYndtdV9ldlVhemFlNkNYMnJIeHpMZ2dVR3NYeDRUZng3TjZ5ODlJU2R4cXpjSDZ5amNhdkM1dzA2MHoyajE3Y0xwQWZXMVdYeTFRd2tqMkh3QU02WGpnSzg1WjBZTXh2R1M4LU9DOVRJQnloTXBXb2RSMWZQUWd1?oc=5",
+      "lat": 15.35,
+      "lng": 44.21,
+      "coordsNote": "Headline gazetteer match: \"Sanaa\" (city); verify via source article."
+    },
+    {
       "id": "news-1t0v1kd",
       "kind": "news",
       "date": "2026-12-22",
@@ -7509,6 +7836,29 @@
       "coordsNote": "Headline gazetteer match: \"Red Sea\" (region); verify via source article."
     },
     {
+      "id": "news-941xvi",
+      "kind": "news",
+      "date": "2026-12-22",
+      "isoDate": "2026-12-22T13:55:44.000Z",
+      "description": "17 killed, 30 injured in Saudi strike on Yemen camp housing black minority group, Houthis claim - Firstpost (Firstpost, 2026-12-22. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Firstpost",
+      "axis": "Other",
+      "tags": [
+        "Firstpost",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Yemen",
+      "source": "Firstpost",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQS1VlSThsN3lEQ05BOHJJdno4WHVXQVdiMlVVN3pXRllra0tpM3JqTXhDa2NuNTV0UVlzbDk3bW0tZ0xIU2dhTF8tR1VDUXJnQzVNWHdvcTNwT2tUbXNTLS1RS2xGZWh4MWtKS00zUFhacVlaUEJETGEtSHA0di1ZT2dnY3YzMzQtVDZtV0JjRW1nQUZ0dkY5bVJSeU8zSFVOSi1LVzhXQTYxSlVhYkhGbzk3S1lndWtnOUF1Zzd5aV9PV1h0aUF1MWotQWxzcGkzZTR6czN30gHbAUFVX3lxTE04bzhKd3RXQk91LXJQS3Jpd09ncXhhN295LURQRTFIbXpMS3oxTlpXWmlDbnM3UXhBODVfMTNXT2twcXdmMWFSN01qMDFIMzA0WnhyekhzMmZNNUlRdWhnZWh6UHB4eTJVNkJxeDNLNjF2WUd1TjRXMDgzNFFQRl9lQlhWSXdpUGZjdjlrRHRJZ3RabTZTWXpzbjhfOFJuRlhlenZhSzFqd1dvemhfUTloZWlJSnVRRTYtVzJYSmo3a0swamxrcWNYM1ZmWDhPS0N3VUZnaU4zaFZTNA?oc=5",
+      "lat": 16.34712,
+      "lng": 47.89153,
+      "coordsNote": "OSM geocode: matched \"Yemen\" → Yemen; © OpenStreetMap contributors."
+    },
+    {
       "id": "news-eudvdm",
       "kind": "news",
       "date": "2026-12-22",
@@ -7591,6 +7941,29 @@
       "locationStr": "Jagonews24",
       "source": "Jagonews24",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ySzBXeDBEeXJya1pVYkJFZ3VOb3VBSDU1ejlwVE9JR1N0VGpWdEFUYlJYbXdfMEs1VEp5WWNHRV9DT0xvTFc3N2JyTkhqclpKdUN2U0ZBdFBubUd5T0NGUFhQU0Q?oc=5"
+    },
+    {
+      "id": "news-1e8stj8",
+      "kind": "news",
+      "date": "2026-12-22",
+      "isoDate": "2026-12-22T12:08:00.000Z",
+      "description": "Yemen's Houthis say 13 killed in Saudi strike on Sanaa outskirts - Middle East Eye (Middle East Eye, 2026-12-22. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Middle East Eye",
+      "axis": "Other",
+      "tags": [
+        "Middle East Eye",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Sanaa",
+      "source": "Middle East Eye",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQenRsZ0Q4Y3pGY1NaUWNyMUFGQ3NwclFPRnU5ZUg3S3V6NkM1cl9wS190R1B4QVhwX0gzaks1dkxNTUxackFTd29nUVRsemVwVFF2M1h3Z2RfTTRkWkZLZ3JlMGJlZFh3bnMxV2FIeTlDSjlmQzYwVy12WFgxWFMxZUc1blczTHNoVU5GRTJBYklTMWQ1eHZsV2tPbkRPanI3YjVORjRNakNtLVByRHl1dTlsUHo?oc=5",
+      "lat": 15.35,
+      "lng": 44.21,
+      "coordsNote": "Headline gazetteer match: \"Sanaa\" (city); verify via source article."
     },
     {
       "id": "news-1rici95",
@@ -12697,67 +13070,6 @@
       "locationStr": "BBC",
       "source": "BBC",
       "sourceUrl": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "news-imghub",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T22:07:49.000Z",
-      "description": "Another Hormuz? What to Know About the Houthi Threat to the Red Sea - Council on Foreign Relations (Council on Foreign Relations, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Council on Foreign Relations",
-      "axis": "Other",
-      "tags": [
-        "Council on Foreign Relations",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Red Sea",
-      "source": "Council on Foreign Relations",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVGJwUm9MbzR1RUREblM3dEQxcEVsSG11NGVPN1JTczJwY1JhNlIwaDE4MVFrTWo2WWZ6RTI0SlBwNGNEV1pjWlJPZmZLUHZpd3RpWjJZWnJRdlV3akNLR2lrS0N0VlFPRWg5OHc1bVhFdWE1NUhzQW8zRVRVdW1fd1J0bWxtdGFTeVNCV1RR?oc=5",
-      "lat": 15.5,
-      "lng": 41.5,
-      "coordsNote": "Headline gazetteer match: \"Red Sea\" (region); verify via source article."
-    },
-    {
-      "id": "news-17emqdr",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T21:43:00.000Z",
-      "description": "Houthi Strike Kills One Worker at Saudi Port of Jazan - The Maritime Executive (The Maritime Executive, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Maritime Executive",
-      "axis": "Other",
-      "tags": [
-        "The Maritime Executive",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Maritime Executive",
-      "source": "The Maritime Executive",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQTBLZWMyeVdnT1hvRUU5RV92dk1QUy1kcWtxUVNFWHM3NzFWMndkeTFsZndwdFQxSDlzb2J1dW1Ud2o4SDFSMFFHTWxqb29ZWFJid1NBWDhwMTdOQnBmcVF0RHNEbFRXcGlOTTloRGtSY09JSWZUVEViZE5xUkx3TWpxaGE1TFphd21CMnpfbTlVLW9ydzVJ?oc=5"
-    },
-    {
-      "id": "news-4nzbg7",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T21:15:34.000Z",
-      "description": "Middle East latest: Kuwait responding to hostile missile and drone threats - The National (The National, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The National",
-      "axis": "Other",
-      "tags": [
-        "The National",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The National",
-      "source": "The National",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTWNvd0tXb2ZKbVJnQ3FvcUFoa0ZsN0JjbHRYbWhqd0c3cmNvX2lmaDhZT0wzNklBT2hRMFZ0c0huRWh4SEVqYTRiaHBRc256NUU3cWNmd1NuQ2JXdG9xWGtySkd1N1VldlJQekdIcUs5eUVpZWNFZjh6bFk2bU9COTBnQnFtUQ?oc=5"
     }
   ]
 }
