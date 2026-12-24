@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "us-election",
-  "collectedAt": "2026-12-24T10:59:37.937Z",
+  "collectedAt": "2026-12-24T12:29:07.865Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -26,9 +26,9 @@
     {
       "id": "gnews-election",
       "url": "https://news.google.com/rss/search?q=US%20election%20Trump%202028&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 43,
-      "filtered": 7
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-election request failed with HTTP 429"
     },
     {
       "id": "gnews-policy",
@@ -41,8 +41,8 @@
       "id": "thehill",
       "url": "https://thehill.com/feed/",
       "status": "ok",
-      "count": 33,
-      "filtered": 17
+      "count": 35,
+      "filtered": 15
     },
     {
       "id": "politico-congress",
@@ -75,23 +75,23 @@
     {
       "id": "gnews-protest",
       "url": "https://news.google.com/rss/search?q=Trump%20protest%20National%20Guard%20deployment&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 49,
-      "filtered": 1
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-protest request failed with HTTP 429"
     },
     {
       "id": "gnews-courts",
       "url": "https://news.google.com/rss/search?q=federal%20judge%20blocks%20executive%20order%20ruling&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-courts request failed with HTTP 429"
     },
     {
       "id": "gnews-midterms",
       "url": "https://news.google.com/rss/search?q=US%20midterm%20elections%202026%20polls&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-midterms request failed with HTTP 429"
     },
     {
       "id": "reliefweb",
@@ -101,8 +101,46 @@
       "note": "no single-country filter for this theatre"
     }
   ],
-  "count": 287,
+  "count": 282,
   "events": [
+    {
+      "id": "news-kbtjo5",
+      "kind": "news",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T11:00:00.000Z",
+      "description": "House GOP fumes at Ted Cruz’s hardball tactics (The Hill, 2026-12-24. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/homenews/house/6299972-ted-cruz-house-gop-tension/"
+    },
+    {
+      "id": "news-wd2gyh",
+      "kind": "news",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T11:00:00.000Z",
+      "description": "GOP aides predict Republicans will back Democrats in blocking Trump’s Red Cross deal (The Hill, 2026-12-24. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/homenews/senate/6300600-gop-to-block-trump-red-cross-sale/"
+    },
     {
       "id": "news-1p5q07q",
       "kind": "news",
@@ -5486,139 +5524,6 @@
       "locationStr": "The Hill",
       "source": "The Hill",
       "sourceUrl": "https://thehill.com/opinion/criminal-justice/6277132-nemazee-thanks-trump-reform/"
-    },
-    {
-      "id": "news-ikdu6t",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T12:10:21.000Z",
-      "description": "GOP-led Congress tackles its last priorities. And, Israel's protests turn violent (NPR, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "NPR",
-      "axis": "Other",
-      "tags": [
-        "NPR",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "NPR",
-      "source": "NPR",
-      "sourceUrl": "https://www.npr.org/2026/12/21/g-s1-160662/gop-led-congress-tackles-its-last-priorities-and-israels-protests-turn-violent"
-    },
-    {
-      "id": "news-1kpx44q",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T12:10:20.000Z",
-      "description": "Trump faces pushback from his own party on major issues (NPR, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "NPR",
-      "axis": "Other",
-      "tags": [
-        "NPR",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "NPR",
-      "source": "NPR",
-      "sourceUrl": "https://www.npr.org/2026/12/21/nx-s1-6087142/as-congressional-term-ended-trump-faced-pushback-from-his-own-party-on-major-issues"
-    },
-    {
-      "id": "news-16qzhmo",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T12:10:08.000Z",
-      "description": "GOP strategist on how Trump might adjust as Democrats take control of Congress (NPR, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "NPR",
-      "axis": "Other",
-      "tags": [
-        "NPR",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "NPR",
-      "source": "NPR",
-      "sourceUrl": "https://www.npr.org/2026/12/21/nx-s1-6085238/gop-strategist-on-how-trump-might-adjust-as-democrats-take-control-of-congress"
-    },
-    {
-      "id": "news-zwpk6u",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T12:10:05.000Z",
-      "description": "Turning Point USA event reveals division over the GOP's future (NPR, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "NPR",
-      "axis": "Other",
-      "tags": [
-        "NPR",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "NPR",
-      "source": "NPR",
-      "sourceUrl": "https://www.npr.org/2026/12/21/nx-s1-6087146/vice-president-jd-vance-faces-jeers-at-turning-point-usa-event"
-    },
-    {
-      "id": "news-15fjkrl",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T12:00:07.000Z",
-      "description": "What Are Americans Looking for in Their Next President? Here’s What Polls Say - Time Magazine (Time Magazine, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Time Magazine",
-      "axis": "Other",
-      "tags": [
-        "Time Magazine",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Time Magazine",
-      "source": "Time Magazine",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNGRZVFMzLVdxSTduRHpXdGF5Rk5NRGdudUpIMHZudWxZS2ZpbDRyeGFrX3ZUOEpmQkhwZm1KRkxaWnZ5OGlXQVcwbDl2bzlsaFp1YzNySTNiSy1LUTBWWDBaLTlvY0dzN01sY2FSUlpxV0FpanJDWEk3eWZEb2RucGd4Vi1QaUl1WEgwSkhYcThhSHFhRE1TS2tyem1hdw?oc=5"
-    },
-    {
-      "id": "news-7whiqb",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T11:46:20.000Z",
-      "description": "Trump slaps 100% tariff on some pharmaceutical drugs via executive order - ABC News - Breaking News, Latest News and Videos (ABC News - Breaking News, Latest News and Videos, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "ABC News - Breaking News, Latest News and Videos",
-      "axis": "Other",
-      "tags": [
-        "ABC News - Breaking News, Latest News and Videos",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "ABC News - Breaking News, Latest News and Videos",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVHNjYmZWRzV1Rno1QnBJdlAxR1Jjd1dGLTdTRHlUQnRUQmpCOUFJSDc0cFdCSy1heGE1SUc5R1k3WWJkZGFKZ01vYUQyaTM0bzgxSWJ5R2RVYjdQNjU2NjhVZ2lUZGtUM1Ffa0RQRjFPb2tvOFFCVXN1M1pPUnN1UTYwZVlWdXZWSkppX014QkJPQ0U4VDAzMzJGYnlKRURCemFWMVd6SVZTVGfSAbABQVVfeXFMT3pWWlhKeVJ4NHJNZ3Y4TWNzT0RTYi1UajFQcnJlVDUxLWpOY0N4bTFNWVlRaDVnRjYxaS1tMVVMNkZUYlhmTFJlT1BvSmpEMWVvelhIRXhIeUQtS0d2V2NlZ3ZLTXFpYXlDT0VPQkRLRjA5eXNKZnlzSGRrajJUeEtUUWRYNnhlRHVXYldaU3NBdG1VTVBqcXRtY3ViMHQ1MjJzVlhIRzNFNHhUeVI3dWI?oc=5"
-    },
-    {
-      "id": "news-1ts8hyj",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T11:00:00.000Z",
-      "description": "Republicans fear Trump will keep Hegseth, Lutnick in place with Dem Senate (The Hill, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/homenews/senate/6292217-gop-fear-democrat-senate-control/"
     }
   ]
 }
