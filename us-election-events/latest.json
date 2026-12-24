@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "us-election",
-  "collectedAt": "2026-12-24T01:59:53.040Z",
+  "collectedAt": "2026-12-24T03:28:28.530Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -26,9 +26,9 @@
     {
       "id": "gnews-election",
       "url": "https://news.google.com/rss/search?q=US%20election%20Trump%202028&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 45,
-      "filtered": 5
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-election request failed with HTTP 429"
     },
     {
       "id": "gnews-policy",
@@ -89,9 +89,9 @@
     {
       "id": "gnews-midterms",
       "url": "https://news.google.com/rss/search?q=US%20midterm%20elections%202026%20polls&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-midterms request failed with HTTP 429"
     },
     {
       "id": "reliefweb",
@@ -101,8 +101,46 @@
       "note": "no single-country filter for this theatre"
     }
   ],
-  "count": 284,
+  "count": 283,
   "events": [
+    {
+      "id": "news-1mp8rb3",
+      "kind": "news",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T02:56:22.000Z",
+      "description": "Trump calls the Fed the ‘Biggest Problem&#8217; (The Hill, 2026-12-24. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/homenews/administration/6300815-trump-blames-fed-interest-rates/"
+    },
+    {
+      "id": "news-16xp91v",
+      "kind": "news",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T01:12:15.000Z",
+      "description": "US judge temporarily blocks Trump effort to deport Somali refugees - Reuters (Reuters, 2026-12-24. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Reuters",
+      "axis": "Other",
+      "tags": [
+        "Reuters",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Reuters",
+      "source": "Reuters",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS0t1S3dFQm4xQ01WMkhqRWhrbTdqY3JxMHViN3R6Mk1sUkdsbFpOV0lQdDlDSlF4UjNTdGdwSW1odDBPcnRiT2dOTFF5bW50UlVjZktVYmZYYkxTdm1wSmJOV0dweWk0ZWFVWjhHMkRBSUZ5RmtTRVBOSzhxb3R5MlpBa092aXdKaTNRSkRXcFFHLUdLc0xxSHpZR3ZLVjlDVXFCU2h6eGM?oc=5"
+    },
     {
       "id": "news-1jlktpr",
       "kind": "news",
@@ -197,25 +235,6 @@
       "locationStr": "The Hill",
       "source": "The Hill",
       "sourceUrl": "https://thehill.com/policy/defense/6300698-pentagon-deliberates-cuba-military-options/"
-    },
-    {
-      "id": "news-16xp91v",
-      "kind": "news",
-      "date": "2026-12-23",
-      "isoDate": "2026-12-23T23:07:12.000Z",
-      "description": "US judge temporarily blocks Trump effort to deport Somali refugees - Reuters (Reuters, 2026-12-23. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Reuters",
-      "axis": "Other",
-      "tags": [
-        "Reuters",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Reuters",
-      "source": "Reuters",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS0t1S3dFQm4xQ01WMkhqRWhrbTdqY3JxMHViN3R6Mk1sUkdsbFpOV0lQdDlDSlF4UjNTdGdwSW1odDBPcnRiT2dOTFF5bW50UlVjZktVYmZYYkxTdm1wSmJOV0dweWk0ZWFVWjhHMkRBSUZ5RmtTRVBOSzhxb3R5MlpBa092aXdKaTNRSkRXcFFHLUdLc0xxSHpZR3ZLVjlDVXFCU2h6eGM?oc=5"
     },
     {
       "id": "news-12olopt",
@@ -1383,6 +1402,25 @@
       "locationStr": "NPR",
       "source": "NPR",
       "sourceUrl": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel"
+    },
+    {
+      "id": "news-1fwmar1",
+      "kind": "news",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T12:09:00.000Z",
+      "description": "Federal judge temporarily blocks Trump administration’s effort to deport Somali refugees – live - The Guardian (The Guardian, 2026-12-23. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Guardian",
+      "axis": "Other",
+      "tags": [
+        "The Guardian",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Guardian",
+      "source": "The Guardian",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNZjVZRlBWbnNfa2hYOFRyOEFGTGd4VTk5cVVvdjg1ODVnaHRNS0pCWUdtYUVuY0tLeE54VnNSaUpLV1VFZlN3ZFVEdDZrOUtRcDJsUE5jbDdEbzZiWlV2YWw1aWpqeFFteHdsSHRfZnROQ2h5UEk3c1RRYVdOblh1VnJvUUlkbVBvcmxLRWdUT1hodGQ4NWJnbFBmQ0N2VWVrTE51akFzdHFHSmtPNlI3LTFwWmFuTFhtTTRDLTJPVUhERERTMmJ3VkhQRHpIQXBkLUg1eFo5YmM4dG5wN1pld3BWZjZUYzQyTGhpR0xpQ3hCU0Z4UmhSNVkyeXZhOWxm?oc=5"
     },
     {
       "id": "news-1uwm07k",
@@ -5489,67 +5527,6 @@
       "locationStr": "The Hill",
       "source": "The Hill",
       "sourceUrl": "https://thehill.com/homenews/administration/6293927-trump-lame-duck-period-most-productive-legislative-sessions/"
-    },
-    {
-      "id": "news-12a3v4s",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T03:14:31.000Z",
-      "description": "U.S. Health and Human Services Secretary Kennedy Leans Against 2028 Run, Likely to Back Vance - 뉴스1 (뉴스1, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "뉴스1",
-      "axis": "Other",
-      "tags": [
-        "뉴스1",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "뉴스1",
-      "source": "뉴스1",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE50aHFibG14MHRJRXhBNE1yOG1JRmE3eFl0SnlSX1BkdnZtM1RMLWdHYUJYeXZlSGxhXzNqNDlteWtvM0RyekVCZGcxaXhRR20xNEE?oc=5"
-    },
-    {
-      "id": "news-1p1ozzp",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T02:42:21.000Z",
-      "description": "GOP rep on potential US operations in Cuba: &#8216;I&#8217;ll leave that to Marco Rubio&#8217; (The Hill, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Cuba",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/homenews/house/6293911-mike-haridopolos-cuba-marco-rubio/",
-      "lat": 39.80278,
-      "lng": -97.45587,
-      "coordsNote": "OSM geocode: matched \"Cuba\" → Cuba, Republic County, Kansas; © OpenStreetMap contributors."
-    },
-    {
-      "id": "news-1ofn0wp",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T02:19:00.000Z",
-      "description": "Young Republicans remain undecided on Vance as 2028 contender - Chosunbiz (Chosunbiz, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Chosunbiz",
-      "axis": "Other",
-      "tags": [
-        "Chosunbiz",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Chosunbiz",
-      "source": "Chosunbiz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa1NGMnI2VEFkMGRtallMejZvNWJaeUM1azkzUE1yY1dKbVRnS2Q0ejFJTksweC1zcmp5N2pmMF9iaGRybnlkSlRIbDhvZmI3VzBBMGlsZjJ4elh4dXZKMlM1RkFCMUFoMHZUV1ZwQmRMNXA4QVpGaDZrOTR3bllNelpnR2xDbFI10gGcAUFVX3lxTFB0U0loSktnQXZFa21NVEJwWVBOLU9XY2hWN3hDNXpnRkNJb0V5TDBhdmQyMTNNZ2RGTnNVRWJJbVYxMEJEQWJrT2daN3ZZVGJoZFYxRWF1anN6bmlJMzBhNExVdUFudDMtWGxzUGthQUk2LXpMVDJsNDZiQjY1M3liaXR4a0p4eERyWHRXQjhrdTRKOXd6d1h1aUZxSA?oc=5"
     }
   ]
 }

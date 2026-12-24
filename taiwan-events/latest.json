@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "taiwan",
-  "collectedAt": "2026-12-24T01:44:08.052Z",
+  "collectedAt": "2026-12-24T03:28:28.530Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 1
+      "count": 2
     },
     {
       "id": "taipei-times",
@@ -34,8 +34,8 @@
       "id": "scmp-china",
       "url": "https://www.scmp.com/rss/4/feed",
       "status": "ok",
-      "count": 45,
-      "filtered": 5
+      "count": 46,
+      "filtered": 4
     },
     {
       "id": "dw-asia",
@@ -48,8 +48,8 @@
       "id": "st-asia",
       "url": "https://www.straitstimes.com/news/asia/rss.xml",
       "status": "ok",
-      "count": 12,
-      "filtered": 38
+      "count": 13,
+      "filtered": 37
     },
     {
       "id": "gnews-arms",
@@ -80,8 +80,69 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 251,
+  "count": 253,
   "events": [
+    {
+      "id": "news-rt9nvw",
+      "kind": "news",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T03:10:30.000Z",
+      "description": "Secondary explosions risk after at least 2 killed in chemical plant blast in Shanxi, China (SCMP, 2026-12-24. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "SCMP",
+      "axis": "Other",
+      "tags": [
+        "SCMP",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Shanxi",
+      "source": "SCMP",
+      "sourceUrl": "https://www.scmp.com/news/china/politics/article/3379195/secondary-explosions-risk-after-least-2-killed-chemical-plant-blast-shanxi-china",
+      "lat": 24.8949,
+      "lng": 118.26484,
+      "coordsNote": "OSM geocode: matched \"Shanxi\" → Shanxi, Nan'an City, Quanzhou; © OpenStreetMap contributors."
+    },
+    {
+      "id": "news-12q9obc",
+      "kind": "news",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T02:58:07.000Z",
+      "description": "Japan defends 'bold' pivot to drones as navy shrinks (Straits Times, 2026-12-24. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Straits Times",
+      "axis": "Other",
+      "tags": [
+        "Straits Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Straits Times",
+      "source": "Straits Times",
+      "sourceUrl": "https://www.straitstimes.com/asia/japan-defends-bold-pivot-to-drones-as-navy-shrinks"
+    },
+    {
+      "id": "news-1hjl002",
+      "kind": "news",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T02:11:38.000Z",
+      "description": "Data breach at South Korean power corp leads to leak of classified military documents (Straits Times, 2026-12-24. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Straits Times",
+      "axis": "Other",
+      "tags": [
+        "Straits Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Straits Times",
+      "source": "Straits Times",
+      "sourceUrl": "https://www.straitstimes.com/asia/east-asia/data-breach-at-south-korean-power-corp-leads-to-leak-of-classified-military-documents"
+    },
     {
       "id": "news-11blo06",
       "kind": "news",
@@ -131,6 +192,74 @@
         "quadClass": 3,
         "goldstein": -4.4,
         "tone": -1.12,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339487234",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T02:15:00.000Z",
+      "description": "Disapproval — Company → Indonesia near Taiwan. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 24,
+      "lng": 121,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "Company",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://asianews.network/us-chip-blacklist-widens-to-second-tier-firms-testing-asias-data-centre-hubs/",
+      "gdelt": {
+        "globalEventId": "1339487234",
+        "eventCode": "112",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -1.43,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339488211",
+      "kind": "event",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T00:00:00.000Z",
+      "observedAt": "2026-12-24T02:15:00.000Z",
+      "description": "Demand — United States → Kuala Lumpur near Taiwan. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 24,
+      "lng": 121,
+      "action": "Demand (GDELT 100)",
+      "actor": "United States",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Demand"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://asianews.network/us-chip-blacklist-widens-to-second-tier-firms-testing-asias-data-centre-hubs/",
+      "gdelt": {
+        "globalEventId": "1339488211",
+        "eventCode": "100",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -5,
+        "tone": -1.43,
         "mentions": 2,
         "sources": 1
       }
@@ -6662,63 +6791,6 @@
       "locationStr": "SCMP",
       "source": "SCMP",
       "sourceUrl": "https://www.scmp.com/news/china/politics/article/3378796/beijing-sees-stalled-us14b-taiwan-arms-sale-test-us-sincerity-former-official"
-    },
-    {
-      "id": "news-1vfow0d",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T03:20:08.000Z",
-      "description": "15 scientists and experts who left the United States to pursue careers in China in 2026 (SCMP, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "SCMP",
-      "axis": "Other",
-      "tags": [
-        "SCMP",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "SCMP",
-      "source": "SCMP",
-      "sourceUrl": "https://www.scmp.com/news/china/science/article/3377402/15-scientists-and-experts-who-left-united-states-pursue-careers-china-2026"
-    },
-    {
-      "id": "news-8tzqyu",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T02:30:04.000Z",
-      "description": "Chinese researcher cracks bitcoin maths; Eileen Gu’s milestone: 5 weekend reads you missed (SCMP, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "SCMP",
-      "axis": "Other",
-      "tags": [
-        "SCMP",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "SCMP",
-      "source": "SCMP",
-      "sourceUrl": "https://www.scmp.com/news/world/article/3378786/chinese-researcher-cracks-bitcoin-maths-eileen-gus-milestone-5-weekend-reads-you-missed"
-    },
-    {
-      "id": "news-1eq6nx2",
-      "kind": "news",
-      "date": "2026-12-21",
-      "isoDate": "2026-12-21T02:29:19.000Z",
-      "description": "Russian, Chinese scientists exchange fire over milestone superconductor material discovery (SCMP, 2026-12-21. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "SCMP",
-      "axis": "Other",
-      "tags": [
-        "SCMP",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "SCMP",
-      "source": "SCMP",
-      "sourceUrl": "https://www.scmp.com/news/china/science/article/3378789/russian-chinese-scientists-exchange-fire-over-milestone-superconductor-material-discovery"
     }
   ]
 }
