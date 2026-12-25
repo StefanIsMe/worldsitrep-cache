@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "arctic",
-  "collectedAt": "2026-12-25T00:30:16.269Z",
+  "collectedAt": "2026-12-25T01:30:19.102Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 4
+      "count": 2
     },
     {
       "id": "rci-arctic",
@@ -19,9 +19,9 @@
     {
       "id": "gnews-arctic",
       "url": "https://news.google.com/rss/search?q=Arctic%20Greenland&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-arctic request failed with HTTP 429"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "guardian-arctic",
@@ -73,7 +73,7 @@
       "note": "no single-country filter for this theatre"
     }
   ],
-  "count": 409,
+  "count": 411,
   "events": [
     {
       "id": "gdelt-1339607451",
@@ -207,6 +207,74 @@
         "quadClass": 4,
         "goldstein": -5,
         "tone": -6.25,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339611279",
+      "kind": "event",
+      "date": "2026-12-25",
+      "isoDate": "2026-12-25T00:00:00.000Z",
+      "observedAt": "2026-12-25T00:45:00.000Z",
+      "description": "Fight — Air Force → Finland near Pyhajarvi, Landskapet Sodra Savolax, Finland. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 62.2833,
+      "lng": 26.7333,
+      "action": "Fight (GDELT 194)",
+      "actor": "Air Force",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Pyhajarvi, Landskapet Sodra Savolax, Finland",
+      "source": "GDELT 2.1",
+      "sourceUrl": "http://www.kenyastar.com/news/279523566/nato-state-scrambles-fighter-jets-to-down-suspected-ukrainian-drone-media",
+      "gdelt": {
+        "globalEventId": "1339611279",
+        "eventCode": "194",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -6.58,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339613242",
+      "kind": "event",
+      "date": "2026-12-25",
+      "isoDate": "2026-12-25T00:00:00.000Z",
+      "observedAt": "2026-12-25T01:15:00.000Z",
+      "description": "Coercion — Norway → Unspecified near Norway. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 62,
+      "lng": 10,
+      "action": "Coercion (GDELT 172)",
+      "actor": "Norway",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Norway",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.newsminer.com/standing-up-to-ai-big-tech-in-2026/article_12124d56-4727-4ddd-8119-215c303297db.html",
+      "gdelt": {
+        "globalEventId": "1339613242",
+        "eventCode": "172",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -4.69,
         "mentions": 10,
         "sources": 1
       }
