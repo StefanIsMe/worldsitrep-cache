@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "us-election",
-  "collectedAt": "2026-12-25T21:28:38.041Z",
+  "collectedAt": "2026-12-25T22:13:40.449Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -33,9 +33,9 @@
     {
       "id": "gnews-policy",
       "url": "https://news.google.com/rss/search?q=Trump%20tariffs%20executive%20order&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-policy request failed with HTTP 429"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "thehill",
@@ -75,9 +75,9 @@
     {
       "id": "gnews-protest",
       "url": "https://news.google.com/rss/search?q=Trump%20protest%20National%20Guard%20deployment&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-protest request failed with HTTP 429"
+      "status": "ok",
+      "count": 49,
+      "filtered": 1
     },
     {
       "id": "gnews-courts",
@@ -101,8 +101,46 @@
       "note": "no single-country filter for this theatre"
     }
   ],
-  "count": 209,
+  "count": 203,
   "events": [
+    {
+      "id": "news-sisdlf",
+      "kind": "news",
+      "date": "2026-12-25",
+      "isoDate": "2026-12-25T22:09:10.000Z",
+      "description": "U.S. wildlife officials were left in the dark when Trump upended the Endangered Species Act (PBS NewsHour, 2026-12-25. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "PBS NewsHour",
+      "axis": "Other",
+      "tags": [
+        "PBS NewsHour",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "PBS NewsHour",
+      "source": "PBS NewsHour",
+      "sourceUrl": "https://www.pbs.org/newshour/nation/u-s-wildlife-officials-were-left-in-the-dark-when-trump-upended-the-endangered-species-act"
+    },
+    {
+      "id": "news-14te64f",
+      "kind": "news",
+      "date": "2026-12-25",
+      "isoDate": "2026-12-25T21:56:44.000Z",
+      "description": "Incoming Democrats &mdash; Muslims, Sikhs, Jains and more &mdash; raise religious diversity at all levels U.S. politics (PBS NewsHour, 2026-12-25. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "PBS NewsHour",
+      "axis": "Other",
+      "tags": [
+        "PBS NewsHour",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "PBS NewsHour",
+      "source": "PBS NewsHour",
+      "sourceUrl": "https://www.pbs.org/newshour/politics/incoming-democrats-muslims-sikhs-jains-and-more-raise-religious-diversity-at-all-levels-u-s-politics"
+    },
     {
       "id": "news-1fxgedl",
       "kind": "news",
@@ -351,6 +389,29 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5"
     },
     {
+      "id": "news-1r0g5jv",
+      "kind": "news",
+      "date": "2026-12-25",
+      "isoDate": "2026-12-25T12:16:06.000Z",
+      "description": "Latest Polls: 2026 Elections, Trump Approval and More - The New York Times (The New York Times, 2026-12-25. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The New York Times",
+      "axis": "Other",
+      "tags": [
+        "The New York Times",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "New York",
+      "source": "The New York Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE13dUthYmI5ZUtKY2YzQ2F6Z1RUVHhzXzRwcGdZN3ktUDdmQTNXY0xOR2FFbEZSSzhvMTRZNWNfS1Y2NGs2eV9WNmhPa0Q5UkU3WE1WQUZTendZcjNOQ0JGYlU2VHdMaTd3MXI0?oc=5",
+      "lat": 40.71,
+      "lng": -74,
+      "coordsNote": "Headline gazetteer match: \"New York\" (city); verify via source article."
+    },
+    {
       "id": "news-1gvnbh5",
       "kind": "news",
       "date": "2026-12-25",
@@ -406,29 +467,6 @@
       "locationStr": "NPR",
       "source": "NPR",
       "sourceUrl": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
-    },
-    {
-      "id": "news-1r0g5jv",
-      "kind": "news",
-      "date": "2026-12-25",
-      "isoDate": "2026-12-25T10:42:25.000Z",
-      "description": "Latest Polls: 2026 Elections, Trump Approval and More - The New York Times (The New York Times, 2026-12-25. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The New York Times",
-      "axis": "Other",
-      "tags": [
-        "The New York Times",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "New York",
-      "source": "The New York Times",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE13dUthYmI5ZUtKY2YzQ2F6Z1RUVHhzXzRwcGdZN3ktUDdmQTNXY0xOR2FFbEZSSzhvMTRZNWNfS1Y2NGs2eV9WNmhPa0Q5UkU3WE1WQUZTendZcjNOQ0JGYlU2VHdMaTd3MXI0?oc=5",
-      "lat": 40.71,
-      "lng": -74,
-      "coordsNote": "Headline gazetteer match: \"New York\" (city); verify via source article."
     },
     {
       "id": "news-xooiip",
@@ -2711,6 +2749,29 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTU1qZXNuQVZKZEVldzRPcWhJWWZwTlV6ZW9jck5DU0xRVnNjeGNGYk5UQ2N4amxibGQ2OGZWODk4TldGRXBOYlpydjNTcllHZnFva3o3el9QTTkweFNTVGZVY0xnanNvWVB1bnJpVnRTOWRMYldEaVRiRXVFMFY1T1R0X2Q2em9idWpyWFpfMERjemtsMUl30gGcAUFVX3lxTFBZaGZXTVkzdUNlSFlxS2xCQzR5V0lmR0FEV1ZMNlRtQ2xlS1hGOGVnQmVCZ0NGUlA2MjdEeVdDV1lxRXJsaVRhYkpmeWhWOUlGbmphLUFUN2RfV0VkVEdlbXFrVkU0Vjl1NUt0aDQyQzR1YndkQm12MDZITm1kdUhIc094R18wWVMzek5kcXZHbll4YllXSl8yT1NfWQ?oc=5"
     },
     {
+      "id": "news-1xma21",
+      "kind": "news",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T18:39:00.000Z",
+      "description": "US judge temporarily blocks Trump effort to deport Somali refugees - The Detroit News (The Detroit News, 2026-12-23. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Detroit News",
+      "axis": "Other",
+      "tags": [
+        "The Detroit News",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Detroit",
+      "source": "The Detroit News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZS02bWlHUkpCekpuVWx3dTk0aDJtNVVYeGZvQWJLYVdwd3NidkY1ak44a1dMbk5yQXZMRGJGXzFJTXo1Y0pkZFJMSE9VaDBxU3ZVN1l5ZGIxLW9JLVdkUmtFUm5nSGtBNGJUYWp2RzJMZHdKMF9weGRBVWNrdFF0aWxmNjJvZEY1NzFjUS02MjZpZG4xM2dOYnZRSUZSbS13STJtNGpyamNVUGkxaVp1cGZ3bko1YjNlSFRheUF3LUo4TjJfSXZmSUVXd0EzZw?oc=5",
+      "lat": 42.33,
+      "lng": -83.05,
+      "coordsNote": "Headline gazetteer match: \"Detroit\" (city); verify via source article."
+    },
+    {
       "id": "news-1gmxj40",
       "kind": "news",
       "date": "2026-12-23",
@@ -3990,177 +4051,6 @@
       "locationStr": "Bloomberg Law News",
       "source": "Bloomberg Law News",
       "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYktXdElrMS1xbE9hTGNtbDNGMUd1Q3pIaGppWDF3ZVNmUFpjek5EekpxOFQyX2g3bFBNdG1mTE9RakxGS0ZfTzhPVTFYbDlyOVhsZ0h1YlJUMXNXZWt6R2ZiOFVpcVdUbElLN2E0b3hDNWFvVnIxYjRxR1Y3YTJRSzRGYnd5V0NfcXNfSEl0V2RMNDZqUW5SUGFDR2JtNGVWNUt1cng1OE9CN0NTNFE?oc=5"
-    },
-    {
-      "id": "news-1jy5n9c",
-      "kind": "news",
-      "date": "2026-12-22",
-      "isoDate": "2026-12-22T22:06:33.000Z",
-      "description": "Trump’s planned purchase of Red Cross complex sparks widespread outrage (The Hill, 2026-12-22. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/homenews/administration/6298255-trump-red-cross-sale-backlash/"
-    },
-    {
-      "id": "news-ndhzm5",
-      "kind": "news",
-      "date": "2026-12-22",
-      "isoDate": "2026-12-22T22:05:41.000Z",
-      "description": "Democrats plan to fight Red Cross building sale (NPR, 2026-12-22. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "NPR",
-      "axis": "Other",
-      "tags": [
-        "NPR",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "NPR",
-      "source": "NPR",
-      "sourceUrl": "https://www.npr.org/2026/12/22/nx-s1-6088900/democrats-plan-to-fight-red-cross-building-sale"
-    },
-    {
-      "id": "news-qzjlar",
-      "kind": "news",
-      "date": "2026-12-22",
-      "isoDate": "2026-12-22T21:52:15.000Z",
-      "description": "Trump administration limits tax credits for some immigrants (The Hill, 2026-12-22. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/business/6298227-irs-restricts-migrant-tax-credits/"
-    },
-    {
-      "id": "news-13z8v0b",
-      "kind": "news",
-      "date": "2026-12-22",
-      "isoDate": "2026-12-22T21:45:14.000Z",
-      "description": "FCC appeals order blocking early review of ABC licenses (The Hill, 2026-12-22. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/regulation/court-battles/6298214-fcc-abc-early-license-review-appeal/"
-    },
-    {
-      "id": "news-y5e8ho",
-      "kind": "news",
-      "date": "2026-12-22",
-      "isoDate": "2026-12-22T21:44:04.000Z",
-      "description": "Watch live: Trump meets with new Israeli Prime Minister Gadi Eisenkot (The Hill, 2026-12-22. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/policy/international/6297883-watch-live-donald-trump-mar-a-lago-gadi-eisenkot-working-lunch/"
-    },
-    {
-      "id": "news-1apnfgr",
-      "kind": "news",
-      "date": "2026-12-22",
-      "isoDate": "2026-12-22T21:35:50.000Z",
-      "description": "After an eligibility challenge, Georgia judge overturns victory of Democratic state House candidate (PBS NewsHour, 2026-12-22. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "PBS NewsHour",
-      "axis": "Other",
-      "tags": [
-        "PBS NewsHour",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "PBS NewsHour",
-      "source": "PBS NewsHour",
-      "sourceUrl": "https://www.pbs.org/newshour/politics/after-an-eligibility-challenge-georgia-judge-overturns-victory-of-democratic-state-house-candidate"
-    },
-    {
-      "id": "news-13nhjds",
-      "kind": "news",
-      "date": "2026-12-22",
-      "isoDate": "2026-12-22T21:32:27.000Z",
-      "description": "Top Senate Democrat requests feedback on spending billions for public health funding (The Hill, 2026-12-22. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/policy/healthcare/6298142-murray-bill-cdc-funding/"
-    },
-    {
-      "id": "news-1mu3sb0",
-      "kind": "news",
-      "date": "2026-12-22",
-      "isoDate": "2026-12-22T21:32:00.000Z",
-      "description": "How popular is Donald Trump? - Silver Bulletin (Silver Bulletin, 2026-12-22. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Silver Bulletin",
-      "axis": "Other",
-      "tags": [
-        "Silver Bulletin",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Silver Bulletin",
-      "source": "Silver Bulletin",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBYVUpnUy1YUjZ5TG1McTZxWTFEOXpjWmFqRjB6ZXg3VlRaMVp4aEI1WWtPSWJhRlRQdG9WV1h4S2loTWkwUnhNWGFmdHNCalE2VjUtVE9GcVlhZ3g5T0t2UFdmRlk0WU9xRDl4MjE5M1BOY0dzUGNqcERyTVc?oc=5"
-    },
-    {
-      "id": "news-lmxbmi",
-      "kind": "news",
-      "date": "2026-12-22",
-      "isoDate": "2026-12-22T21:30:02.000Z",
-      "description": "Polymarket bans GOP congressional candidate for betting on his own race (The Hill, 2026-12-22. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/business/6298001-polymarket-bans-jeff-frese/"
     }
   ]
 }
