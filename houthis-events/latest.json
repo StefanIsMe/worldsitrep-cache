@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "houthis",
-  "collectedAt": "2026-12-25T18:01:42.882Z",
+  "collectedAt": "2026-12-25T19:01:57.927Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 7
+      "count": 0
     },
     {
       "id": "gcaptain",
@@ -40,9 +40,9 @@
     {
       "id": "splash247",
       "url": "https://splash247.com/feed/",
-      "status": "ok",
-      "count": 4,
-      "filtered": 6
+      "status": "failed",
+      "count": 0,
+      "error": "RSS splash247 request failed with HTTP 415"
     },
     {
       "id": "loadstar",
@@ -80,8 +80,27 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 313,
+  "count": 316,
   "events": [
+    {
+      "id": "news-1xtypo7",
+      "kind": "news",
+      "date": "2026-12-25",
+      "isoDate": "2026-12-25T18:04:16.000Z",
+      "description": "Air attack kills two at Yemen fuel port - Al Jazeera (Al Jazeera, 2026-12-25. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Al Jazeera",
+      "axis": "Other",
+      "tags": [
+        "Al Jazeera",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Al Jazeera",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSXk1a0VISGlFZjhNYjFTaW54aXQwanVDVVFqZW04UHFpUng3dnlvaC1FSHJVTm5rQUJTTlM0ZVJSVmpqOFhaX0FzTWtBSUlwc1M5dENBSmVuMWhFbXhILUF3czBiQlNpUkYwX2VNOG03MTl6em1OWVR1dzdSTkE4ZkhPTVkxZnB60gGOAUFVX3lxTE9Qa0JidzBLQzhDYTNZYVBULUh0U2xiZy1hcTc2ZFdDeW0zSE11cm5lenc1X0NjdDNKQ1hQTGdkeDlXRlF6VklHaWZzVlVoWmRoMUNEQXlfMVM3ejhibkxfbERWbWtIa2RhY2Exc0xmRlB3M1hFNmtJSC02ZHdkX21TTTNJa3U2dllRd1NOUEE?oc=5"
+    },
     {
       "id": "news-tpgmsh",
       "kind": "news",
@@ -102,11 +121,30 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdXN2M3V3VTBJNHJUamlIZV9VTGplQkhkMlNuT0JJN1ZuQUZjMS1kQmxZZlMwYzUyZ196aGhzU1hHZm90Z3RiQVREWnVyQXdZTG1xRUtUMXRaV3JTdnBXdmp2VlNDdHVvcHpRUmozb2g1NFpUNUVhSlhCMTVsZ0s1bU43SGptUGkzR3FV?oc=5"
     },
     {
+      "id": "news-1wzzzg3",
+      "kind": "news",
+      "date": "2026-12-25",
+      "isoDate": "2026-12-25T17:10:49.000Z",
+      "description": "Yemen Seeks EU Support as Houthi Attacks Escalate - Yahoo (Yahoo, 2026-12-25. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Yahoo",
+      "axis": "Other",
+      "tags": [
+        "Yahoo",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Yahoo",
+      "source": "Yahoo",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQd1M2ZXVOQUdDX2ZkaWsxdVFJNzE5akZoc2hmX0JZWS1IOU41c01UckEyMmg1MEdyRTZsb1o0elFZUUFySE0tQnRYeTBDN0MzTUtEY3cxdzJiSGlpRERKOVVzUEVxb3A1cFVPWVd4LU41QzdKRWdCZDBzeFhQajRnVmZBLVB1T2dGVlNSa05mQQ?oc=5"
+    },
+    {
       "id": "news-8j3i90",
       "kind": "news",
       "date": "2026-12-25",
       "isoDate": "2026-12-25T16:32:54.000Z",
-      "description": "Yemen's Ras Isa port hit in air attack, Houthis say two killed in Saudi strike - The Jerusalem Post (The Jerusalem Post, 2026-12-25. Headline + link only.)",
+      "description": "Houthis say Saudi attack on Yemen's Ras Isa port killed two, vessel struck off Saudi Arabia - The Jerusalem Post (The Jerusalem Post, 2026-12-25. Headline + link only.)",
       "type": "other",
       "action": "News report",
       "actor": "The Jerusalem Post",
@@ -2658,6 +2696,25 @@
       "locationStr": "Al Jazeera",
       "source": "Al Jazeera",
       "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNjMwenUwdjlxckc2UjRuUldjNFl4WTI4VjltX3ptVHg5QW9SN255X0VvR0pBdUU1OGVJVmg1XzF5bTlkSjF4RzVLU1VuN3M4aHhsRjVaTnVrLUlabUpraTIwTE9rU2YtVGoxT280UWI1eFpmLXJQVDRwNl91NW51TUswVmRiNmE4YVRXRkJRdFpldVc3czA2RkNNTFVnQWVObkJ6TGlyVjFTTFFvN25ZMXR30gG3AUFVX3lxTE1QT2RNVmNoN2Nnc0taTWRlVHBWV194MjFQRldOWHNUR1NUWnM1UnYxcGhjVGtpTlJxWWJzOWpJWHllV2htVk9PaXBtSWdGemgxXzR5cEV6SVF3SV85TmU5Yi0tODBmTTF3dlZNc1Fva1VFUV9qZ1c4SGotenQtSGNnTzhMYmdUX1ozNnlxaUdGTTFLcmMwb0F1MWVzTDFYVFdqUDBZN2lOZ01HdFNUQklvSl96UXQ1RQ?oc=5"
+    },
+    {
+      "id": "news-9c6wsh",
+      "kind": "news",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T04:09:12.000Z",
+      "description": "Two Seafarers Injured in Houthi Strike on Jizan - The Maritime Executive (The Maritime Executive, 2026-12-24. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Maritime Executive",
+      "axis": "Other",
+      "tags": [
+        "The Maritime Executive",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Maritime Executive",
+      "source": "The Maritime Executive",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVWlRREhtNmZuZFlPbkpLSW9Ma0pVWV9UQVo4eTF5UWVSV0g3SUJ2S05TU0ZIX09lX0h5NWMxRkdHX1VQQ3B2QklaQ0VPbFpaRHg4Wjl5d1h5WXAySzNTcndsVmVSQ19uWXNNaWV0VmJvZDlIdFduMUpmTE1EZ3FiWWFSYVRyYi02WFAtTXpsaw?oc=5"
     },
     {
       "id": "gdelt-1339476472",
