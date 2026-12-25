@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "us-election",
-  "collectedAt": "2026-12-25T20:02:10.095Z",
+  "collectedAt": "2026-12-25T21:28:38.041Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -27,22 +27,22 @@
       "id": "gnews-election",
       "url": "https://news.google.com/rss/search?q=US%20election%20Trump%202028&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "count": 43,
-      "filtered": 7
+      "count": 42,
+      "filtered": 8
     },
     {
       "id": "gnews-policy",
       "url": "https://news.google.com/rss/search?q=Trump%20tariffs%20executive%20order&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-policy request failed with HTTP 429"
     },
     {
       "id": "thehill",
       "url": "https://thehill.com/feed/",
       "status": "ok",
-      "count": 26,
-      "filtered": 24
+      "count": 25,
+      "filtered": 25
     },
     {
       "id": "politico-congress",
@@ -75,16 +75,16 @@
     {
       "id": "gnews-protest",
       "url": "https://news.google.com/rss/search?q=Trump%20protest%20National%20Guard%20deployment&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 49,
-      "filtered": 1
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-protest request failed with HTTP 429"
     },
     {
       "id": "gnews-courts",
       "url": "https://news.google.com/rss/search?q=federal%20judge%20blocks%20executive%20order%20ruling&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "count": 48,
-      "filtered": 2
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "gnews-midterms",
@@ -101,7 +101,7 @@
       "note": "no single-country filter for this theatre"
     }
   ],
-  "count": 217,
+  "count": 209,
   "events": [
     {
       "id": "news-1fxgedl",
@@ -408,29 +408,10 @@
       "sourceUrl": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
     },
     {
-      "id": "news-xooiip",
-      "kind": "news",
-      "date": "2026-12-25",
-      "isoDate": "2026-12-25T10:00:40.000Z",
-      "description": "Five big questions looming over the 2028 battle for the Senate - NBC News (NBC News, 2026-12-25. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "NBC News",
-      "axis": "Other",
-      "tags": [
-        "NBC News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "NBC News",
-      "source": "NBC News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZkVmYVZYWTlYUjNwaTRIcVUzVnU0dENudDBTbHFpOXZpcUU2Q0c1dlRSbmlqY3ZIVHlqaTgyQVpoQ2pmdkZBWTM1SklQU1ZEa0t5NFJxSWRlWmpJSHFFNFF2dzYzTVNhWmd5eVlSWFFqSGkzdUlpZjh2MGt1SjFicG9QdlBWWGJxRHZIRzFlQkQyMnBxMDYxUGNEWkdOTzZSOTFLZXV3?oc=5"
-    },
-    {
       "id": "news-1r0g5jv",
       "kind": "news",
       "date": "2026-12-25",
-      "isoDate": "2026-12-25T08:39:09.000Z",
+      "isoDate": "2026-12-25T10:42:25.000Z",
       "description": "Latest Polls: 2026 Elections, Trump Approval and More - The New York Times (The New York Times, 2026-12-25. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -448,6 +429,25 @@
       "lat": 40.71,
       "lng": -74,
       "coordsNote": "Headline gazetteer match: \"New York\" (city); verify via source article."
+    },
+    {
+      "id": "news-xooiip",
+      "kind": "news",
+      "date": "2026-12-25",
+      "isoDate": "2026-12-25T10:00:40.000Z",
+      "description": "Five big questions looming over the 2028 battle for the Senate - NBC News (NBC News, 2026-12-25. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "NBC News",
+      "axis": "Other",
+      "tags": [
+        "NBC News",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "NBC News",
+      "source": "NBC News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZkVmYVZYWTlYUjNwaTRIcVUzVnU0dENudDBTbHFpOXZpcUU2Q0c1dlRSbmlqY3ZIVHlqaTgyQVpoQ2pmdkZBWTM1SklQU1ZEa0t5NFJxSWRlWmpJSHFFNFF2dzYzTVNhWmd5eVlSWFFqSGkzdUlpZjh2MGt1SjFicG9QdlBWWGJxRHZIRzFlQkQyMnBxMDYxUGNEWkdOTzZSOTFLZXV3?oc=5"
     },
     {
       "id": "news-12ewalq",
@@ -4161,158 +4161,6 @@
       "locationStr": "The Hill",
       "source": "The Hill",
       "sourceUrl": "https://thehill.com/business/6298001-polymarket-bans-jeff-frese/"
-    },
-    {
-      "id": "news-a1o6nb",
-      "kind": "news",
-      "date": "2026-12-22",
-      "isoDate": "2026-12-22T21:11:06.000Z",
-      "description": "Cruz calls Trump ‘the greatest civil rights president of the 21st century’ (The Hill, 2026-12-22. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/homenews/administration/6297918-cruz-lauds-trump-civil-rights/"
-    },
-    {
-      "id": "news-wvu5c2",
-      "kind": "news",
-      "date": "2026-12-22",
-      "isoDate": "2026-12-22T20:54:04.000Z",
-      "description": "Hochul pardons 50 Cent in old drug case (The Hill, 2026-12-22. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/homenews/state-watch/6298059-hochul-pardons-50-cent/"
-    },
-    {
-      "id": "news-w1k9gu",
-      "kind": "news",
-      "date": "2026-12-22",
-      "isoDate": "2026-12-22T20:48:42.000Z",
-      "description": "Federal judge blocks Somali refugee deportation policy through Jan. 8 - Fox News (Fox News, 2026-12-22. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Fox News",
-      "axis": "Other",
-      "tags": [
-        "Fox News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Fox News",
-      "source": "Fox News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZUhQWFBnT19VRjhETnNEUGVxNWg5TEtDbFZfOFFmVE1GQXZwRnF1amJsRE9Od3o0cnh6eGhtSEcwcTFGRFloeVdPT0ZuYVdxRG5lVVRrMldhLW8zNFdqcDJUOHNIX1NZSkZ1dW9YU1BCb3paVDRnWXJvd1JYbXF6TlN1eC1PTTI4VldWRFJBZUlqRy1qTnpLTUM2TF9ReXBuMkE?oc=5"
-    },
-    {
-      "id": "news-ns38ug",
-      "kind": "news",
-      "date": "2026-12-22",
-      "isoDate": "2026-12-22T20:29:54.000Z",
-      "description": "Georgia judge overturns state House Democrat&#8217;s victory, narrowing party majority (The Hill, 2026-12-22. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/homenews/state-watch/6297993-georgia-judge-overturns-house-election/"
-    },
-    {
-      "id": "news-1j1ct3n",
-      "kind": "news",
-      "date": "2026-12-22",
-      "isoDate": "2026-12-22T20:24:39.000Z",
-      "description": "Democrats plan to call Hegseth, other Pentagon officials to testify about the Iran war (PBS NewsHour, 2026-12-22. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "PBS NewsHour",
-      "axis": "Other",
-      "tags": [
-        "PBS NewsHour",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "PBS NewsHour",
-      "source": "PBS NewsHour",
-      "sourceUrl": "https://www.pbs.org/newshour/politics/democrats-plan-to-call-hegseth-other-pentagon-officials-to-testify-about-the-iran-war"
-    },
-    {
-      "id": "news-1oyrq8f",
-      "kind": "news",
-      "date": "2026-12-22",
-      "isoDate": "2026-12-22T20:23:55.000Z",
-      "description": "Ernst: &#8216;I bit my tongue&#8217; when it came to Trump many times while in office (The Hill, 2026-12-22. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/homenews/senate/6297936-jonni-ernst-trump-defense-tariffs/"
-    },
-    {
-      "id": "news-x2evom",
-      "kind": "news",
-      "date": "2026-12-22",
-      "isoDate": "2026-12-22T20:17:52.000Z",
-      "description": "Federal Judge Blocks Key DEI Executive Order Provisions - Legal 500 (Legal 500, 2026-12-22. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Legal 500",
-      "axis": "Other",
-      "tags": [
-        "Legal 500",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Legal 500",
-      "source": "Legal 500",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVW02QmVRVXEyOVhLdTFjTE1JMmN5Y3Z0T2d3ZkpfLXNudGNHQ1oxWDN3eFFaQ0dDZTlSMW9IVXJEU2l1U1NrNUhVV2R3cUlJSTdHcThYYXlBcmRHalhBaEp3RTZfRk1vMTJORHVtV3ZIQTRXejdtOERFSTMyNHNwajNVQnN6Smo3MldBcVdxMlVmV1RZU21tMUhNU1M1WjlmQzlOOE01ODFaY0Z0T2VOUzAwSVk2ZVJLaUEta244Y3A0ZTQ?oc=5"
-    },
-    {
-      "id": "news-123dx48",
-      "kind": "news",
-      "date": "2026-12-22",
-      "isoDate": "2026-12-22T20:07:00.000Z",
-      "description": "Who is John McEntee? Ex-Trump aide draws 2028 buzz after Turning Point USA speech - Spectrum News (Spectrum News, 2026-12-22. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Spectrum News",
-      "axis": "Other",
-      "tags": [
-        "Spectrum News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Spectrum News",
-      "source": "Spectrum News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcnhSdGlCSk5EN1RqOTFCRktpclRuMzBoSGVadEFscDJMZDhmWVhqNFpUVjFUVUFsWUJOSm9FNVZWTHdtMmRsbXBwdW9JcVRSakRza25fNGJSMm9OcE9weWptNTBodDFlV2drU1o4R29uMmcxYTNVTERZVzl2XzJaSmtkdFd2Zk4xTEozeW1R?oc=5"
     }
   ]
 }
