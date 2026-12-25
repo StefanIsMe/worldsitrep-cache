@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "gaza",
-  "collectedAt": "2026-12-25T08:30:50.626Z",
+  "collectedAt": "2026-12-25T09:31:11.531Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 32
+      "count": 13
     },
     {
       "id": "bbc-me",
@@ -26,16 +26,16 @@
     {
       "id": "gnews-gaza",
       "url": "https://news.google.com/rss/search?q=Gaza%20Israel%20Hamas&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-gaza request failed with HTTP 429"
     },
     {
       "id": "gnews-ceasefire",
       "url": "https://news.google.com/rss/search?q=Gaza%20ceasefire%20hostages%20aid&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-ceasefire request failed with HTTP 429"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "aljazeera",
@@ -89,6 +89,44 @@
   ],
   "count": 1500,
   "events": [
+    {
+      "id": "news-1ami9xw",
+      "kind": "news",
+      "date": "2026-12-25",
+      "isoDate": "2026-12-25T09:09:09.000Z",
+      "description": "Israel Police to enforce mask ban during right-wing protests from Saturday, police chief confirms (Jerusalem Post, 2026-12-25. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Jerusalem Post",
+      "axis": "Other",
+      "tags": [
+        "Jerusalem Post",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Jerusalem Post",
+      "source": "Jerusalem Post",
+      "sourceUrl": "https://www.jpost.com/israel-news/article-919350"
+    },
+    {
+      "id": "news-1m2fpv5",
+      "kind": "news",
+      "date": "2026-12-25",
+      "isoDate": "2026-12-25T09:00:52.000Z",
+      "description": "Syrians celebrate Christmas amid instability (Al Jazeera, 2026-12-25. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Al Jazeera",
+      "axis": "Other",
+      "tags": [
+        "Al Jazeera",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Al Jazeera",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/25/syrians-celebrate-christmas-amid-instability?traffic_source=rss"
+    },
     {
       "id": "news-uz0ye2",
       "kind": "news",
@@ -7624,6 +7662,448 @@
         "goldstein": -2,
         "tone": -4.64,
         "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339638004",
+      "kind": "event",
+      "date": "2026-12-25",
+      "isoDate": "2026-12-25T00:00:00.000Z",
+      "observedAt": "2026-12-25T08:30:00.000Z",
+      "description": "Assault — King → Unspecified near Jerusalem, Israel (general), Israel. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "strike",
+      "lat": 31.7667,
+      "lng": 35.2333,
+      "action": "Assault (GDELT 182)",
+      "actor": "King",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Assault"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Jerusalem, Israel (general), Israel",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://pcusa.org/daily/devotion/2026/12/26",
+      "gdelt": {
+        "globalEventId": "1339638004",
+        "eventCode": "182",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -9.5,
+        "tone": 1.49,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339638089",
+      "kind": "event",
+      "date": "2026-12-25",
+      "isoDate": "2026-12-25T00:00:00.000Z",
+      "observedAt": "2026-12-25T08:30:00.000Z",
+      "description": "Fight — Israel → Palestinians near Gaza, Israel (general), Israel. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 31.4167,
+      "lng": 34.3333,
+      "action": "Fight (GDELT 191)",
+      "actor": "Israel",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Gaza, Israel (general), Israel",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://aa.com.tr/en/middle-east/jerusalems-top-catholic-cleric-says-belief-that-force-brings-peace-is-an-illusion/4170596",
+      "gdelt": {
+        "globalEventId": "1339638089",
+        "eventCode": "191",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -9.5,
+        "tone": -3.02,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339638207",
+      "kind": "event",
+      "date": "2026-12-25",
+      "isoDate": "2026-12-25T00:00:00.000Z",
+      "observedAt": "2026-12-25T08:30:00.000Z",
+      "description": "Coercion — West Bank → Unspecified near Holy Family Church, West Bank (general), West Bank. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 31.9062,
+      "lng": 35.2163,
+      "action": "Coercion (GDELT 1712)",
+      "actor": "West Bank",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Holy Family Church, West Bank (general), West Bank",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://aa.com.tr/en/middle-east/jerusalems-top-catholic-cleric-says-belief-that-force-brings-peace-is-an-illusion/4170596",
+      "gdelt": {
+        "globalEventId": "1339638207",
+        "eventCode": "1712",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -9.2,
+        "tone": -3.02,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339638208",
+      "kind": "event",
+      "date": "2026-12-25",
+      "isoDate": "2026-12-25T00:00:00.000Z",
+      "observedAt": "2026-12-25T08:30:00.000Z",
+      "description": "Coercion — West Bank → Unspecified near Gaza, Israel (general), Israel. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 31.4167,
+      "lng": 34.3333,
+      "action": "Coercion (GDELT 1712)",
+      "actor": "West Bank",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Gaza, Israel (general), Israel",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://aa.com.tr/en/middle-east/jerusalems-top-catholic-cleric-says-belief-that-force-brings-peace-is-an-illusion/4170596",
+      "gdelt": {
+        "globalEventId": "1339638208",
+        "eventCode": "1712",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -9.2,
+        "tone": -3.02,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339638980",
+      "kind": "event",
+      "date": "2026-12-25",
+      "isoDate": "2026-12-25T00:00:00.000Z",
+      "observedAt": "2026-12-25T08:45:00.000Z",
+      "description": "Disapproval — Unspecified → Israel near Jerusalem, Israel (general), Israel. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 31.7667,
+      "lng": 35.2333,
+      "action": "Disapproval (GDELT 1124)",
+      "actor": "Unspecified",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Jerusalem, Israel (general), Israel",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.israelnationalnews.com/news/439532",
+      "gdelt": {
+        "globalEventId": "1339638980",
+        "eventCode": "1124",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -4.53,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339639086",
+      "kind": "event",
+      "date": "2026-12-25",
+      "isoDate": "2026-12-25T00:00:00.000Z",
+      "observedAt": "2026-12-25T08:45:00.000Z",
+      "description": "Threat — Organized Crime → Unspecified near Jerusalem, Israel (general), Israel. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 31.7667,
+      "lng": 35.2333,
+      "action": "Threat (GDELT 130)",
+      "actor": "Organized Crime",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Jerusalem, Israel (general), Israel",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.israelnationalnews.com/news/439532",
+      "gdelt": {
+        "globalEventId": "1339639086",
+        "eventCode": "130",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -4.53,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339639157",
+      "kind": "event",
+      "date": "2026-12-25",
+      "isoDate": "2026-12-25T00:00:00.000Z",
+      "observedAt": "2026-12-25T08:45:00.000Z",
+      "description": "Fight — Government → Unspecified near Jerusalem, Israel (general), Israel. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 31.7667,
+      "lng": 35.2333,
+      "action": "Fight (GDELT 190)",
+      "actor": "Government",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Jerusalem, Israel (general), Israel",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.israelnationalnews.com/news/439532",
+      "gdelt": {
+        "globalEventId": "1339639157",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -4.53,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339639428",
+      "kind": "event",
+      "date": "2026-12-25",
+      "isoDate": "2026-12-25T00:00:00.000Z",
+      "observedAt": "2026-12-25T08:45:00.000Z",
+      "description": "Fight — United States → Congress near Gaza, Israel (general), Israel. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 31.4167,
+      "lng": 34.3333,
+      "action": "Fight (GDELT 192)",
+      "actor": "United States",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Gaza, Israel (general), Israel",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://tribune.com.pk/story/2647362/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-to-reset-ties",
+      "gdelt": {
+        "globalEventId": "1339639428",
+        "eventCode": "192",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -9.5,
+        "tone": -1.56,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339640291",
+      "kind": "event",
+      "date": "2026-12-25",
+      "isoDate": "2026-12-25T00:00:00.000Z",
+      "observedAt": "2026-12-25T09:00:00.000Z",
+      "description": "Protest — Iran → Iraq near Gaza, Israel (general), Israel. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 31.4167,
+      "lng": 34.3333,
+      "action": "Protest (GDELT 143)",
+      "actor": "Iran",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Protest"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Gaza, Israel (general), Israel",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://ktbb.com/post/?p=1570963",
+      "gdelt": {
+        "globalEventId": "1339640291",
+        "eventCode": "143",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -6.5,
+        "tone": -7.64,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339640452",
+      "kind": "event",
+      "date": "2026-12-25",
+      "isoDate": "2026-12-25T00:00:00.000Z",
+      "observedAt": "2026-12-25T09:00:00.000Z",
+      "description": "Fight — Palestinians → Israel near Gaza, Israel (general), Israel. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 31.4167,
+      "lng": 34.3333,
+      "action": "Fight (GDELT 190)",
+      "actor": "Palestinians",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Gaza, Israel (general), Israel",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://ktbb.com/post/?p=1570963",
+      "gdelt": {
+        "globalEventId": "1339640452",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -7.64,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339641575",
+      "kind": "event",
+      "date": "2026-12-25",
+      "isoDate": "2026-12-25T00:00:00.000Z",
+      "observedAt": "2026-12-25T09:15:00.000Z",
+      "description": "Fight — Israel → Unspecified near Israel. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 31.5,
+      "lng": 34.75,
+      "action": "Fight (GDELT 194)",
+      "actor": "Israel",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Israel",
+      "source": "GDELT 2.1",
+      "sourceUrl": "http://www.bignewsnetwork.com/news/279524435/iranian-french-presidents-discuss-regional-crisis-by-phone",
+      "gdelt": {
+        "globalEventId": "1339641575",
+        "eventCode": "194",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -3.83,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339641579",
+      "kind": "event",
+      "date": "2026-12-25",
+      "isoDate": "2026-12-25T00:00:00.000Z",
+      "observedAt": "2026-12-25T09:15:00.000Z",
+      "description": "Fight — Israel → Tehran near Israel. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 31.5,
+      "lng": 34.75,
+      "action": "Fight (GDELT 190)",
+      "actor": "Israel",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Israel",
+      "source": "GDELT 2.1",
+      "sourceUrl": "http://www.bignewsnetwork.com/news/279524435/iranian-french-presidents-discuss-regional-crisis-by-phone",
+      "gdelt": {
+        "globalEventId": "1339641579",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -3.83,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339641857",
+      "kind": "event",
+      "date": "2026-12-25",
+      "isoDate": "2026-12-25T00:00:00.000Z",
+      "observedAt": "2026-12-25T09:15:00.000Z",
+      "description": "Fight — United States → Tehran near Israel. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 31.5,
+      "lng": 34.75,
+      "action": "Fight (GDELT 190)",
+      "actor": "United States",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Israel",
+      "source": "GDELT 2.1",
+      "sourceUrl": "http://www.bignewsnetwork.com/news/279524435/iranian-french-presidents-discuss-regional-crisis-by-phone",
+      "gdelt": {
+        "globalEventId": "1339641857",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -3.83,
+        "mentions": 1,
         "sources": 1
       }
     },
@@ -49013,307 +49493,6 @@
       "lat": 31.5,
       "lng": 34.47,
       "coordsNote": "Headline gazetteer match: \"Gaza\" (city); verify via source article."
-    },
-    {
-      "id": "news-qjzdfr",
-      "kind": "news",
-      "date": "2026-12-23",
-      "isoDate": "2026-12-23T19:14:12.000Z",
-      "description": "Eisenkot, UK's Burnham discuss bilateral relations, issues incl. Gaza, West Bank, Iran, Lebanon (Jerusalem Post, 2026-12-23. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Jerusalem Post",
-      "axis": "Other",
-      "tags": [
-        "Jerusalem Post",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "West Bank",
-      "source": "Jerusalem Post",
-      "sourceUrl": "https://www.jpost.com/international/article-919184",
-      "lat": 31.9,
-      "lng": 35.25,
-      "coordsNote": "Headline gazetteer match: \"West Bank\" (region); verify via source article."
-    },
-    {
-      "id": "news-1x29y4s",
-      "kind": "news",
-      "date": "2026-12-23",
-      "isoDate": "2026-12-23T19:10:14.000Z",
-      "description": "The ‘Arab Hunt’: Palestinians targeted amid pro-Netanyahu protests (Al Jazeera, 2026-12-23. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Al Jazeera",
-      "axis": "Other",
-      "tags": [
-        "Al Jazeera",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Al Jazeera",
-      "source": "Al Jazeera",
-      "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/23/the-arab-hunt-palestinians-targeted-amid-pro-netanyahu-protests?traffic_source=rss"
-    },
-    {
-      "id": "news-1ami8bg",
-      "kind": "news",
-      "date": "2026-12-23",
-      "isoDate": "2026-12-23T19:02:53.000Z",
-      "description": "Israeli bus drivers threaten strike, demand greater protection amid surge in racist attacks (Jerusalem Post, 2026-12-23. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Jerusalem Post",
-      "axis": "Other",
-      "tags": [
-        "Jerusalem Post",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Jerusalem Post",
-      "source": "Jerusalem Post",
-      "sourceUrl": "https://www.jpost.com/israel-news/article-919178"
-    },
-    {
-      "id": "news-1yu4g5p",
-      "kind": "news",
-      "date": "2026-12-23",
-      "isoDate": "2026-12-23T18:54:05.000Z",
-      "description": "Ex-Syrian military police chief sentenced to death over Saydnaya prison torture (BBC, 2026-12-23. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "BBC",
-      "axis": "Other",
-      "tags": [
-        "BBC",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "BBC",
-      "source": "BBC",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cqz00m7vnzl1o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "news-1ami8c6",
-      "kind": "news",
-      "date": "2026-12-23",
-      "isoDate": "2026-12-23T18:46:00.000Z",
-      "description": "Israeli tourism ad aimed at Spanish Catholics taken off air days before Christmas (Jerusalem Post, 2026-12-23. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Jerusalem Post",
-      "axis": "Other",
-      "tags": [
-        "Jerusalem Post",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Jerusalem Post",
-      "source": "Jerusalem Post",
-      "sourceUrl": "https://www.jpost.com/israel-news/article-919181"
-    },
-    {
-      "id": "news-1ami8bh",
-      "kind": "news",
-      "date": "2026-12-23",
-      "isoDate": "2026-12-23T18:45:51.000Z",
-      "description": "Israel Railways files complaints over illegal track entry, vandalism during Tel Aviv protests (Jerusalem Post, 2026-12-23. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Jerusalem Post",
-      "axis": "Other",
-      "tags": [
-        "Jerusalem Post",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Tel Aviv",
-      "source": "Jerusalem Post",
-      "sourceUrl": "https://www.jpost.com/israel-news/article-919179",
-      "lat": 32.08,
-      "lng": 34.78,
-      "coordsNote": "Headline gazetteer match: \"Tel Aviv\" (city); verify via source article."
-    },
-    {
-      "id": "news-1o101xm",
-      "kind": "news",
-      "date": "2026-12-23",
-      "isoDate": "2026-12-23T18:28:13.000Z",
-      "description": "Background: Journalists, Security Guards and Hospitals: Examining Hamas' Use of Civilian Cover - את\"צ (את\"צ, 2026-12-23. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "את\"צ",
-      "axis": "Other",
-      "tags": [
-        "את\"צ",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "את\"צ",
-      "source": "את\"צ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQSGo0WmdzUHQ0TkU0ZksxenlVZmtsdldBZWRXMXZSREFrZEZabGJMSnhtd0gyZ3UzTlJ5ZG9nNFF0c1BxVmpxSEt3MG5vVHdhMV9ZcWlteXdpRzNfemdXSW15S0x3OEdXelUyN3N4RG51ekpFZm93ZGxPcVZuRlpjQmxmWjdMeTJ0aV9xS0Z4ZFRLeUFscjRkckUzSm9XYUwxSGxkT0hoc0ZHak8wQWdwUVZ6dmpUVzlFd1ZLX2JTam1YbVNCNzRfbjZMOFV5U3BIQVhIMmNvLTBrUjRzU01tektLaTcyRVNGQnRqUVVzNjRGZzFNOHlhNWt3?oc=5"
-    },
-    {
-      "id": "news-1ydnvns",
-      "kind": "news",
-      "date": "2026-12-23",
-      "isoDate": "2026-12-23T18:23:03.000Z",
-      "description": "Hamas slams Board of Peace over alignment with Israel, turning blind eye to killings in Gaza - PressTV (PressTV, 2026-12-23. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "PressTV",
-      "axis": "Other",
-      "tags": [
-        "PressTV",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Gaza City",
-      "source": "PressTV",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTUR5U3ZtalU1ak5QeEpnRzNyalpBVXU1Vk5Kb3JjZWRRUVZKVllEaUR0bUlXeDVSQ29BUVhLcGx6cUFrQUx5MnJKUDNMNkQxRmtYblM4cWhoY2xmMGkwdlk0VFJfRlB0SjE4WnJLd09Sb0o1enhSckxSRG9WRW5TUFFNc09pWmNfNmN2VnRaQ3BhMWpZVFI5TEJONDdYeXdleEd0UjFuWFQ5LTZaNmYtcWFvOENKeUEycEVFWU56MnNwQUk?oc=5",
-      "lat": 31.5,
-      "lng": 34.47,
-      "coordsNote": "Headline gazetteer match: \"Gaza\" (city); verify via source article."
-    },
-    {
-      "id": "news-uz0ws5",
-      "kind": "news",
-      "date": "2026-12-23",
-      "isoDate": "2026-12-23T18:06:17.000Z",
-      "description": "Eisenkot: Israel does not want to turn Turkey into an enemy, needs to Syria becoming client state (Jerusalem Post, 2026-12-23. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Jerusalem Post",
-      "axis": "Other",
-      "tags": [
-        "Jerusalem Post",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Jerusalem Post",
-      "source": "Jerusalem Post",
-      "sourceUrl": "https://www.jpost.com/middle-east/article-919172"
-    },
-    {
-      "id": "news-7fo41q",
-      "kind": "news",
-      "date": "2026-12-23",
-      "isoDate": "2026-12-23T17:41:19.000Z",
-      "description": "Netanyahu still has access to Washington, but does he still have influence? - analysis (Jerusalem Post, 2026-12-23. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Jerusalem Post",
-      "axis": "Other",
-      "tags": [
-        "Jerusalem Post",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Jerusalem Post",
-      "source": "Jerusalem Post",
-      "sourceUrl": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919175"
-    },
-    {
-      "id": "news-wnutv1",
-      "kind": "news",
-      "date": "2026-12-23",
-      "isoDate": "2026-12-23T17:25:34.000Z",
-      "description": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government (NYT Middle East, 2026-12-23. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "NYT Middle East",
-      "axis": "Other",
-      "tags": [
-        "NYT Middle East",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "NYT Middle East",
-      "source": "NYT Middle East",
-      "sourceUrl": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html"
-    },
-    {
-      "id": "news-7fo41o",
-      "kind": "news",
-      "date": "2026-12-23",
-      "isoDate": "2026-12-23T17:17:16.000Z",
-      "description": "Trump admin. concerned over Netanyahu’s role in protests, efforts to destabilize Israeli government (Jerusalem Post, 2026-12-23. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Jerusalem Post",
-      "axis": "Other",
-      "tags": [
-        "Jerusalem Post",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Jerusalem Post",
-      "source": "Jerusalem Post",
-      "sourceUrl": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919173"
-    },
-    {
-      "id": "news-1tvlm24",
-      "kind": "news",
-      "date": "2026-12-23",
-      "isoDate": "2026-12-23T17:05:47.000Z",
-      "description": "Israel’s New PM Rules Out Iran Regime Change, Insists Hamas Must Disarm - Kyiv Post (Kyiv Post, 2026-12-23. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Kyiv Post",
-      "axis": "Other",
-      "tags": [
-        "Kyiv Post",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Kyiv Post",
-      "source": "Kyiv Post",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE14ZkZJbjByMmtRY2Izak9rZXJxcGtNdUdaSGJWMU4tejVwR0lsc1RzUTNiR1hfUVlCandrQ3pHYWpuN1NvNW1pZmY2OA?oc=5"
-    },
-    {
-      "id": "news-1ami8b8",
-      "kind": "news",
-      "date": "2026-12-23",
-      "isoDate": "2026-12-23T17:01:13.000Z",
-      "description": "Hind Rajab Foundation targets Israeli tourist in Argentina over IDF service in Lebanon (Jerusalem Post, 2026-12-23. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Jerusalem Post",
-      "axis": "Other",
-      "tags": [
-        "Jerusalem Post",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Argentina",
-      "source": "Jerusalem Post",
-      "sourceUrl": "https://www.jpost.com/israel-news/article-919170",
-      "lat": 31.95138,
-      "lng": 34.86097,
-      "coordsNote": "OSM geocode: matched \"Argentina\" → Nir Tzvi, Sdot Dan Regional Council, Ramla Subdistrict; © OpenStreetMap contributors."
-    },
-    {
-      "id": "news-1ynxki1",
-      "kind": "news",
-      "date": "2026-12-23",
-      "isoDate": "2026-12-23T16:56:28.000Z",
-      "description": "Hezbollah supporters disrupt Beirut airport access as protests intensify (BBC, 2026-12-23. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "BBC",
-      "axis": "Other",
-      "tags": [
-        "BBC",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "BBC",
-      "source": "BBC",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
