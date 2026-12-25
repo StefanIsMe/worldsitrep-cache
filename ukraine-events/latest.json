@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "ukraine",
-  "collectedAt": "2026-12-25T02:30:22.451Z",
+  "collectedAt": "2026-12-25T03:30:37.443Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 40
+      "count": 15
     },
     {
       "id": "kyiv-independent",
@@ -78,8 +78,9 @@
     {
       "id": "gnews-peace",
       "url": "https://news.google.com/rss/search?q=Ukraine%20peace%20talks%20ceasefire%20negotiations&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-peace request failed with HTTP 429"
     },
     {
       "id": "isw-assessments",
@@ -99,6 +100,63 @@
   "count": 1500,
   "events": [
     {
+      "id": "news-7pjokw",
+      "kind": "news",
+      "date": "2026-12-25",
+      "isoDate": "2026-12-25T03:03:16.000Z",
+      "description": "Russia and Ukraine say Christmas ceasefire mostly holding: Live - The Independent (The Independent, 2026-12-25. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Independent",
+      "axis": "Other",
+      "tags": [
+        "The Independent",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Independent",
+      "source": "The Independent",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZk1DdzNJLUtsQ3ZOdTRQeENrcHNuVmhXRFc3ZFhCZHFabUxpaFRUTmFPTzJNSEtHdHM1R0Q0NkNaUG9pNF91SmI3OHNiWTdzX1FjbzN2SDM1TXlnU3QxdTdKWlBtR3hucmplMDhHX25MYXRtWkxpSHhVQWY3b0dGNXN2MkhYU1FHN1JZaDFQYklfOUU2aG84UnZibWlOWXNxNy1XbkRvdGh5Vmdia1FkZGY0MEZyZkItMzNNUE1DcW9WMWt0OU11NnN2WFB0VVpsbEwwNnlWdw?oc=5"
+    },
+    {
+      "id": "news-a9e6n3",
+      "kind": "news",
+      "date": "2026-12-25",
+      "isoDate": "2026-12-25T02:47:05.000Z",
+      "description": "Russia-Ukraine Cease-Fire Mostly Holding As Kremlin Rebuffs Calls For Extension (RFE/RL, 2026-12-25. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "RFE/RL",
+      "axis": "Other",
+      "tags": [
+        "RFE/RL",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "RFE/RL",
+      "source": "RFE/RL",
+      "sourceUrl": "https://www.rferl.org/a/ukraine-russia--putin-zelenskyy-ceasefire-christmas-kyiv/33927380.html"
+    },
+    {
+      "id": "news-jx3lll",
+      "kind": "news",
+      "date": "2026-12-25",
+      "isoDate": "2026-12-25T02:26:00.000Z",
+      "description": "Moldova’s President launches fundraiser to support Ukrainians (Ukrinform, 2026-12-25. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Ukrinform",
+      "axis": "Other",
+      "tags": [
+        "Ukrinform",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Ukrinform",
+      "source": "Ukrinform",
+      "sourceUrl": "https://www.ukrinform.net/rubric-polytics/4198603-moldovas-president-launches-fundraiser-to-support-ukrainians.html"
+    },
+    {
       "id": "news-3lj7mz",
       "kind": "news",
       "date": "2026-12-25",
@@ -116,6 +174,25 @@
       "locationStr": "Bloomberg.com",
       "source": "Bloomberg.com",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYmdhbThULU1NMU9HSjZCUW16aHRaQURPVW55bGxmcTJlXzdJYTgyTVYxTFR2SVdob2twQmxmYXdwRGdZWXh1SWdNbkJzazVqMjVqUHRqaGpObzU1cUg4eDlyQUw2RWRUTTRkUlAwR2hUdHR5c2Zwdm9RS2pyQmVRVVNfVU40QWJqblM2SVhXSlZvbGc1U1ZoS3RJZ2dRRFpVNklUbXE2c0NkVjNkcnV5ejk5SnlLNHN3WU1BYk9DY3JVR3c?oc=5"
+    },
+    {
+      "id": "news-1l4c8ii",
+      "kind": "news",
+      "date": "2026-12-25",
+      "isoDate": "2026-12-25T01:55:00.000Z",
+      "description": "Russia and Ukraine accuse each other of violating Christmas ceasefire - AP News (AP News, 2026-12-25. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "AP News",
+      "axis": "Other",
+      "tags": [
+        "AP News",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "AP News",
+      "source": "AP News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWExiMkVzX2tRZE9URlFLT0RISzlCQUdKZ2RaNF9wS1pqeE0yQkxEVl9PR01fWE9jbTljSWx3d2RET2FyWDVCaHZpTXZDeE83YXZGWHQ5eU5VMjNGS2JmOXJ6cE1BR1NGTmlSVUMzMVlQd1huMW4yLTE4Z19Lc3l4S05iZ2tVOFdPMFI5by1OcVZBVTJzSUpTZGxn?oc=5"
     },
     {
       "id": "news-1k9qbpk",
@@ -2933,6 +3010,59 @@
       }
     },
     {
+      "id": "gdelt-1339621212",
+      "kind": "event",
+      "date": "2026-12-25",
+      "isoDate": "2026-12-25T00:00:00.000Z",
+      "observedAt": "2026-12-25T03:30:00.000Z",
+      "description": "Disapproval — Serbia → Russian forces near Ukraine. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 49,
+      "lng": 32,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "Serbia",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Ukraine",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.freemalaysiatoday.com/category/world/2026/12/25/trump-says-we-will-find-out-cause-of-deadly-serbia-blast",
+      "gdelt": {
+        "globalEventId": "1339621212",
+        "eventCode": "112",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -7.77,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "news-16798rq",
+      "kind": "news",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T23:57:18.000Z",
+      "description": "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters (Reuters, 2026-12-24. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Reuters",
+      "axis": "Other",
+      "tags": [
+        "Reuters",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Reuters",
+      "source": "Reuters",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5"
+    },
+    {
       "id": "news-zf4el3",
       "kind": "news",
       "date": "2026-12-24",
@@ -2950,25 +3080,6 @@
       "locationStr": "PBS",
       "source": "PBS",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMmdPSXBpWjAwQ3lYeEhpMzRITzA0WnhmNS1JUGgtUTZOeHNOM25IeklVN3pVMGJWUmk3TGhYUFpDVnF2MEJObHlhbHVkSVRZWW90YmFGUVhmZUptVDFlYlJHZF9KNWVoeHA5RVcyYS1vN2dOVG1iLURXUmxXaFJFMEtsOUtRMDhSRW80YnRleGR5TDVZa01iVlUtWDdFbEJRWGcw?oc=5"
-    },
-    {
-      "id": "news-16798rq",
-      "kind": "news",
-      "date": "2026-12-24",
-      "isoDate": "2026-12-24T23:41:37.000Z",
-      "description": "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters (Reuters, 2026-12-24. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Reuters",
-      "axis": "Other",
-      "tags": [
-        "Reuters",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Reuters",
-      "source": "Reuters",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5"
     },
     {
       "id": "news-12hirt2",
@@ -3026,25 +3137,6 @@
       "locationStr": "Bloomberg.com",
       "source": "Bloomberg.com",
       "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbWVDZldBOGFfTlN0ZHRTOEY3amxDUEx2ak82b1Y4UnZNU0xVaDNsY1NSN3Z2SEtzV0JkbW1fbFotbXRfbmxoMUVEYmJvYkR1WVVZVGJpMEx1cFYxOHVhYmVramN0M2pPQW1QOWJvX2JmdGdwM0xDRzVOZkVJQnBseUZFdjVGeGJ2OC1DNWE5RFBDbXY2Zlg0ejUwS1A1NHRid2lyakRWU0s0ajFnR3ZJ?oc=5"
-    },
-    {
-      "id": "news-1l4c8ii",
-      "kind": "news",
-      "date": "2026-12-24",
-      "isoDate": "2026-12-24T23:03:00.000Z",
-      "description": "Russia and Ukraine accuse each other of violating Christmas ceasefire - AP News (AP News, 2026-12-24. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "AP News",
-      "axis": "Other",
-      "tags": [
-        "AP News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "AP News",
-      "source": "AP News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWExiMkVzX2tRZE9URlFLT0RISzlCQUdKZ2RaNF9wS1pqeE0yQkxEVl9PR01fWE9jbTljSWx3d2RET2FyWDVCaHZpTXZDeE83YXZGWHQ5eU5VMjNGS2JmOXJ6cE1BR1NGTmlSVUMzMVlQd1huMW4yLTE4Z19Lc3l4S05iZ2tVOFdPMFI5by1OcVZBVTJzSUpTZGxn?oc=5"
     },
     {
       "id": "news-qx6z51",
@@ -4455,6 +4547,25 @@
       "sourceUrl": "https://www.rferl.org/a/russia-shadow-fleet-smyrtos-captain-court-trial-sanctions/33923407.html"
     },
     {
+      "id": "news-1un5bkc",
+      "kind": "news",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T15:35:45.000Z",
+      "description": "Ukrainians doubtful of lasting ceasefire, but it provides a glimmer of hope - CNN (CNN, 2026-12-24. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "CNN",
+      "axis": "Other",
+      "tags": [
+        "CNN",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "CNN",
+      "source": "CNN",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA2OWktTklMNWhZY2ZrTVdwTERLS2xjR0lLSFhtcHJGendDVjg3eG4yZnpmem5RWlRqbnJwZXlIdTl4d3hvYWlGVVd5TmF5Tm5JMjQzbG8wTWdHcXdRSkNfNHUzSERvOTBDaE5Za1VselFHS0RFUFNGc001VkU?oc=5"
+    },
+    {
       "id": "news-7dh5ot",
       "kind": "news",
       "date": "2026-12-24",
@@ -5286,25 +5397,6 @@
       "locationStr": "Interfax-Ukraine",
       "source": "Interfax-Ukraine",
       "sourceUrl": "https://en.interfax.com.ua/news/press-release/1256484.html"
-    },
-    {
-      "id": "news-7pjokw",
-      "kind": "news",
-      "date": "2026-12-24",
-      "isoDate": "2026-12-24T13:10:34.000Z",
-      "description": "Ukraine live: Kyiv accuses Moscow of violating Christmas ceasefire ‘over 100 times’ - The Independent (The Independent, 2026-12-24. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Independent",
-      "axis": "Other",
-      "tags": [
-        "The Independent",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Independent",
-      "source": "The Independent",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZk1DdzNJLUtsQ3ZOdTRQeENrcHNuVmhXRFc3ZFhCZHFabUxpaFRUTmFPTzJNSEtHdHM1R0Q0NkNaUG9pNF91SmI3OHNiWTdzX1FjbzN2SDM1TXlnU3QxdTdKWlBtR3hucmplMDhHX25MYXRtWkxpSHhVQWY3b0dGNXN2MkhYU1FHN1JZaDFQYklfOUU2aG84UnZibWlOWXNxNy1XbkRvdGh5Vmdia1FkZGY0MEZyZkItMzNNUE1DcW9WMWt0OU11NnN2WFB0VVpsbEwwNnlWdw?oc=5"
     },
     {
       "id": "news-10sk651",
@@ -41105,142 +41197,6 @@
         "goldstein": -5,
         "tone": -8.54,
         "mentions": 3,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1339360023",
-      "kind": "event",
-      "date": "2026-12-23",
-      "isoDate": "2026-12-23T00:00:00.000Z",
-      "observedAt": "2026-12-23T08:15:00.000Z",
-      "description": "Disapproval — Ukraine → Unspecified near Kyiv, Kyyiv, Misto, Ukraine. Machine-coded by GDELT 2.1 (3 mentions, 1 source); open the source article for details.",
-      "type": "other",
-      "lat": 50.4333,
-      "lng": 30.5167,
-      "action": "Disapproval (GDELT 112)",
-      "actor": "Ukraine",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Disapproval"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
-      "locationStr": "Kyiv, Kyyiv, Misto, Ukraine",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://www.aol.co.uk/articles/zelensky-picks-former-foreign-minister-070144000.html",
-      "gdelt": {
-        "globalEventId": "1339360023",
-        "eventCode": "112",
-        "geoType": 4,
-        "quadClass": 3,
-        "goldstein": -2,
-        "tone": 0.44,
-        "mentions": 3,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1339360029",
-      "kind": "event",
-      "date": "2026-12-23",
-      "isoDate": "2026-12-23T00:00:00.000Z",
-      "observedAt": "2026-12-23T08:15:00.000Z",
-      "description": "Rejection — Ukraine → Ukraine near Kyiv, Kyyiv, Misto, Ukraine. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
-      "type": "other",
-      "lat": 50.4333,
-      "lng": 30.5167,
-      "action": "Rejection (GDELT 1246)",
-      "actor": "Ukraine",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Rejection"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
-      "locationStr": "Kyiv, Kyyiv, Misto, Ukraine",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://www.dailymail.com/news/article-16390353/Putin-unleashes-deadly-missile-barrage-Kyiv-plunging-city-darkness-hours-Christmas-ceasefire.html",
-      "gdelt": {
-        "globalEventId": "1339360029",
-        "eventCode": "1246",
-        "geoType": 4,
-        "quadClass": 3,
-        "goldstein": -4,
-        "tone": -8.54,
-        "mentions": 2,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1339360035",
-      "kind": "event",
-      "date": "2026-12-23",
-      "isoDate": "2026-12-23T00:00:00.000Z",
-      "observedAt": "2026-12-23T08:15:00.000Z",
-      "description": "Rejection — Ukraine → Ukraine near Kyiv, Kyyiv, Misto, Ukraine. Machine-coded by GDELT 2.1 (6 mentions, 1 source); open the source article for details.",
-      "type": "other",
-      "lat": 50.4333,
-      "lng": 30.5167,
-      "action": "Rejection (GDELT 1246)",
-      "actor": "Ukraine",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Rejection"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
-      "locationStr": "Kyiv, Kyyiv, Misto, Ukraine",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://www.dailymail.com/news/article-16390353/Putin-unleashes-deadly-missile-barrage-Kyiv-plunging-city-darkness-hours-Christmas-ceasefire.html",
-      "gdelt": {
-        "globalEventId": "1339360035",
-        "eventCode": "1246",
-        "geoType": 4,
-        "quadClass": 3,
-        "goldstein": -4,
-        "tone": -8.54,
-        "mentions": 6,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1339361200",
-      "kind": "event",
-      "date": "2026-12-23",
-      "isoDate": "2026-12-23T00:00:00.000Z",
-      "observedAt": "2026-12-23T08:30:00.000Z",
-      "description": "Disapproval — Unspecified → Russian forces near Ukraine. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
-      "type": "other",
-      "lat": 49,
-      "lng": 32,
-      "action": "Disapproval (GDELT 112)",
-      "actor": "Unspecified",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Disapproval"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
-      "locationStr": "Ukraine",
-      "source": "GDELT 2.1",
-      "sourceUrl": "http://www.tnledger.com/editorial/Article.aspx?id=211547",
-      "gdelt": {
-        "globalEventId": "1339361200",
-        "eventCode": "112",
-        "geoType": 1,
-        "quadClass": 3,
-        "goldstein": -2,
-        "tone": -4.2,
-        "mentions": 2,
         "sources": 1
       }
     }
