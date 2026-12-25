@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "france",
-  "collectedAt": "2026-12-25T05:00:39.775Z",
+  "collectedAt": "2026-12-25T06:01:18.048Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -19,9 +19,9 @@
     {
       "id": "gnews-lycees",
       "url": "https://news.google.com/rss/search?q=France%20lyc%C3%A9es%20blockades&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 38,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-lycees request failed with HTTP 429"
     },
     {
       "id": "france24-en",
@@ -52,7 +52,7 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 376,
+  "count": 378,
   "events": [
     {
       "id": "gdelt-1339607459",
@@ -935,6 +935,74 @@
         "goldstein": -4,
         "tone": 0.99,
         "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339625975",
+      "kind": "event",
+      "date": "2026-12-25",
+      "isoDate": "2026-12-25T00:00:00.000Z",
+      "observedAt": "2026-12-25T05:15:00.000Z",
+      "description": "Reduced relations — Residents → Unspecified near Paris, France (general), France. Machine-coded by GDELT 2.1 (16 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 48.8667,
+      "lng": 2.33333,
+      "action": "Reduced relations (GDELT 160)",
+      "actor": "Residents",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Reduced relations"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Paris, France (general), France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.nzherald.co.nz/world/paris-suburb-in-shock-after-man-throws-twin-babies-from-third-floor-apartment/MTJFNYPRWRDTBEUK7LK3G6ZTNI/",
+      "gdelt": {
+        "globalEventId": "1339625975",
+        "eventCode": "160",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -4,
+        "tone": -6.68,
+        "mentions": 16,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339626018",
+      "kind": "event",
+      "date": "2026-12-25",
+      "isoDate": "2026-12-25T00:00:00.000Z",
+      "observedAt": "2026-12-25T05:15:00.000Z",
+      "description": "Reduced relations — France → Residents near Paris, France (general), France. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 48.8667,
+      "lng": 2.33333,
+      "action": "Reduced relations (GDELT 160)",
+      "actor": "France",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Reduced relations"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Paris, France (general), France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.nzherald.co.nz/world/paris-suburb-in-shock-after-man-throws-twin-babies-from-third-floor-apartment/MTJFNYPRWRDTBEUK7LK3G6ZTNI/",
+      "gdelt": {
+        "globalEventId": "1339626018",
+        "eventCode": "160",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -4,
+        "tone": -6.68,
+        "mentions": 4,
         "sources": 1
       }
     },
