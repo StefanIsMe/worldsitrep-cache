@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "gaza",
-  "collectedAt": "2026-12-25T02:30:53.558Z",
+  "collectedAt": "2026-12-25T02:48:18.282Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 36
+      "count": 25
     },
     {
       "id": "bbc-me",
@@ -26,9 +26,9 @@
     {
       "id": "gnews-gaza",
       "url": "https://news.google.com/rss/search?q=Gaza%20Israel%20Hamas&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-gaza request failed with HTTP 429"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "gnews-ceasefire",
@@ -45122,6 +45122,25 @@
       "sourceUrl": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html"
     },
     {
+      "id": "news-1i5giox",
+      "kind": "news",
+      "date": "2026-12-23",
+      "isoDate": "2026-12-23T12:37:40.000Z",
+      "description": "Trump backs Israel against Hamas, expects Israeli pullback from Syria - Reuters (Reuters, 2026-12-23. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Reuters",
+      "axis": "Other",
+      "tags": [
+        "Reuters",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Reuters",
+      "source": "Reuters",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2dqRmlUbzh4NGtxTjllM1ZWSV9xc2ZTN0FBVEJCb21BWWo5OGhsNFlRY1BYUjRnb0I4WlQtTEhSQ0hiNkUtZUc3S3hsaE0wbnNoTnRncXQySkt5alcwYzFwaFJpV2FWcEZ2NXBtcGtZMlRrNFdHT0FPcEhVQjZybUU5RGx2YnI0NHFNak8zNnYwVkxqUm1BSVNOeG9aTlB0aXNLdmFfZ1c2STZZVVQ0NkdpT3Q?oc=5"
+    },
+    {
       "id": "news-1ami87s",
       "kind": "news",
       "date": "2026-12-23",
@@ -48024,40 +48043,6 @@
         "goldstein": -6.5,
         "tone": -3.16,
         "mentions": 4,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1339314830",
-      "kind": "event",
-      "date": "2026-12-23",
-      "isoDate": "2026-12-23T00:00:00.000Z",
-      "observedAt": "2026-12-23T00:30:00.000Z",
-      "description": "Protest — Demonstrator → Prime Minister near Tel Aviv, Tel Aviv, Israel. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
-      "type": "other",
-      "lat": 32.0667,
-      "lng": 34.7667,
-      "action": "Protest (GDELT 141)",
-      "actor": "Demonstrator",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Protest"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
-      "locationStr": "Tel Aviv, Tel Aviv, Israel",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://www.cp24.com/news/world/2026/12/22/trump-says-he-and-new-israeli-leader-eisenkot-have-no-immediate-plan-to-take-new-military-action-against-iran/",
-      "gdelt": {
-        "globalEventId": "1339314830",
-        "eventCode": "141",
-        "geoType": 4,
-        "quadClass": 3,
-        "goldstein": -6.5,
-        "tone": -3.16,
-        "mentions": 2,
         "sources": 1
       }
     }
