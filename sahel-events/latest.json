@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "sahel",
-  "collectedAt": "2026-12-25T15:01:33.820Z",
+  "collectedAt": "2026-12-25T16:01:35.178Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 1
+      "count": 6
     },
     {
       "id": "aa-mali",
@@ -47,9 +47,9 @@
     {
       "id": "france24-africa",
       "url": "https://www.france24.com/en/africa/rss",
-      "status": "ok",
+      "status": "failed",
       "count": 0,
-      "filtered": 30
+      "error": "RSS france24-africa request failed with HTTP 403"
     },
     {
       "id": "bbc-africa",
@@ -90,7 +90,7 @@
       "id": "gnews-niger",
       "url": "https://news.google.com/rss/search?q=Niger%20Niamey%20AES%20junta&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "count": 48,
+      "count": 49,
       "filtered": 0
     },
     {
@@ -274,6 +274,40 @@
         "goldstein": -10,
         "tone": -2.99,
         "mentions": 3,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339673758",
+      "kind": "event",
+      "date": "2026-12-25",
+      "isoDate": "2026-12-25T00:00:00.000Z",
+      "observedAt": "2026-12-25T15:30:00.000Z",
+      "description": "Reduced relations — Niger → Niger near Niger. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 16,
+      "lng": 8,
+      "action": "Reduced relations (GDELT 160)",
+      "actor": "Niger",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Reduced relations"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Niger",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.ncnewsonline.com/news/national/nigeria-closes-border-crossings-with-niger-after-an-influx-of-arab-nomads/article_61f9f41c-e370-578f-82eb-1f2d47e6fee8.html",
+      "gdelt": {
+        "globalEventId": "1339673758",
+        "eventCode": "160",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -4,
+        "tone": -2.26,
+        "mentions": 10,
         "sources": 1
       }
     },
@@ -8570,25 +8604,6 @@
       "locationStr": "BBC Africa",
       "source": "BBC Africa",
       "sourceUrl": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "news-1yyxy4e",
-      "kind": "news",
-      "date": "2026-12-22",
-      "isoDate": "2026-12-22T15:58:21.000Z",
-      "description": "'They Are Already Communicating With Terrorists' - - FG Raises Alarm Over 20,000 Nigerien Migrants (AllAfrica Niger, 2026-12-22. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "AllAfrica Niger",
-      "axis": "Other",
-      "tags": [
-        "AllAfrica Niger",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "AllAfrica Niger",
-      "source": "AllAfrica Niger",
-      "sourceUrl": "https://allafrica.com/stories/202612220520.html"
     }
   ]
 }
