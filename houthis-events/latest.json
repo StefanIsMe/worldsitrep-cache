@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "houthis",
-  "collectedAt": "2026-12-26T05:02:48.612Z",
+  "collectedAt": "2026-12-26T06:32:37.364Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 3
+      "count": 7
     },
     {
       "id": "gcaptain",
@@ -40,9 +40,9 @@
     {
       "id": "splash247",
       "url": "https://splash247.com/feed/",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS splash247 request failed with HTTP 415"
+      "status": "ok",
+      "count": 4,
+      "filtered": 6
     },
     {
       "id": "loadstar",
@@ -80,8 +80,31 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 249,
+  "count": 252,
   "events": [
+    {
+      "id": "news-hsvrrv",
+      "kind": "news",
+      "date": "2026-12-26",
+      "isoDate": "2026-12-26T06:18:58.000Z",
+      "description": "Houthis report airstrikes on 2 Red Sea ports in western Yemen - Anadolu Ajansı (Anadolu Ajansı, 2026-12-26. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Anadolu Ajansı",
+      "axis": "Other",
+      "tags": [
+        "Anadolu Ajansı",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Red Sea",
+      "source": "Anadolu Ajansı",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWTBLTDZkWVFCU1RtTFpLWGpPMjhuUGRZb3N4S1EzdzZhOHpBUWQ2X0xxQjZoZ3RkVHZNNDZveFVZcW42TkJ4MnlvYWdwMGpoclpNbnc2ZjlRT2dockE1M1RmNllBT0dQUzJaUGwzbzFoangwZlZDN3lYaGZQNllTZzUyYTkyU1FfTU85YVpoRDBwY3p3eThOeTUzazZKd0pQRmhmNnd3RTVKdw?oc=5",
+      "lat": 15.5,
+      "lng": 41.5,
+      "coordsNote": "Headline gazetteer match: \"Red Sea\" (region); verify via source article."
+    },
     {
       "id": "news-1l1ck6l",
       "kind": "news",
@@ -238,6 +261,142 @@
         "goldstein": -2,
         "tone": -5.43,
         "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339721411",
+      "kind": "event",
+      "date": "2026-12-26",
+      "isoDate": "2026-12-26T00:00:00.000Z",
+      "observedAt": "2026-12-26T05:15:00.000Z",
+      "description": "Threat — Unspecified → Civilian near Yemen. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Threat (GDELT 130)",
+      "actor": "Unspecified",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.business-standard.com/world-news/fuel-vessel-struck-at-yemen-s-ras-isa-port-amid-ongoing-houthi-conflict-126122600058_1.html",
+      "gdelt": {
+        "globalEventId": "1339721411",
+        "eventCode": "130",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -7.1,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339721653",
+      "kind": "event",
+      "date": "2026-12-26",
+      "isoDate": "2026-12-26T00:00:00.000Z",
+      "observedAt": "2026-12-26T05:15:00.000Z",
+      "description": "Threat — Saudi Arabia → Civilian near Yemen. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Threat (GDELT 130)",
+      "actor": "Saudi Arabia",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.business-standard.com/world-news/fuel-vessel-struck-at-yemen-s-ras-isa-port-amid-ongoing-houthi-conflict-126122600058_1.html",
+      "gdelt": {
+        "globalEventId": "1339721653",
+        "eventCode": "130",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -7.1,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339721709",
+      "kind": "event",
+      "date": "2026-12-26",
+      "isoDate": "2026-12-26T00:00:00.000Z",
+      "observedAt": "2026-12-26T05:15:00.000Z",
+      "description": "Threat — Yemen → Civilian near Yemen. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Threat (GDELT 130)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.business-standard.com/world-news/fuel-vessel-struck-at-yemen-s-ras-isa-port-amid-ongoing-houthi-conflict-126122600058_1.html",
+      "gdelt": {
+        "globalEventId": "1339721709",
+        "eventCode": "130",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -7.1,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339722499",
+      "kind": "event",
+      "date": "2026-12-26",
+      "isoDate": "2026-12-26T00:00:00.000Z",
+      "observedAt": "2026-12-26T05:30:00.000Z",
+      "description": "Threat — Yemen → Unspecified near Yemen. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Threat (GDELT 130)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://bdnews24.com/world/middle-east/6lb1lpeh1k",
+      "gdelt": {
+        "globalEventId": "1339722499",
+        "eventCode": "130",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -7.49,
+        "mentions": 1,
         "sources": 1
       }
     },
@@ -7694,52 +7853,6 @@
       "locationStr": "gCaptain",
       "source": "gCaptain",
       "sourceUrl": "https://gcaptain.com/two-lng-tanker-attacks-near-hormuz-jolt-european-gas-market/"
-    },
-    {
-      "id": "news-1s6hu89",
-      "kind": "news",
-      "date": "2026-12-23",
-      "isoDate": "2026-12-23T06:24:46.000Z",
-      "description": "Yemen's Houthis claim attacks on Saudi gas plant, Aramco and Red Sea port - chinadailyhk (chinadailyhk, 2026-12-23. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "chinadailyhk",
-      "axis": "Other",
-      "tags": [
-        "chinadailyhk",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Red Sea",
-      "source": "chinadailyhk",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Nd3VQLXYySVZRUnZPR0JMSHM5d2oyMjF5VGRKTE9BU3V0M3pOT05fY1FfYnViR3hOcy1QamZhN2ZlNEJ4X0xROEE5bS03RUNDS1U5eklCYTE?oc=5",
-      "lat": 15.5,
-      "lng": 41.5,
-      "coordsNote": "Headline gazetteer match: \"Red Sea\" (region); verify via source article."
-    },
-    {
-      "id": "news-17b3j7z",
-      "kind": "news",
-      "date": "2026-12-23",
-      "isoDate": "2026-12-23T06:17:10.000Z",
-      "description": "Multiple strikes in Yemen's Sanaa leave at least 20 dead, dozens injured - 巴士的報 (巴士的報, 2026-12-23. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "巴士的報",
-      "axis": "Other",
-      "tags": [
-        "巴士的報",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Yemen's Sanaa",
-      "source": "巴士的報",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcnNfbWJKV0NVUUMzQWFOTkF0OVVSWF82SWJGNGt1SFRJVnJTU2Nfb1Q0OEpKTnlOS2R4Zkl5TC0wX3prNXNBXzlEaUN5bVZndVYxM19GdVd5OUNscFNQNDZYX25ObE9QQV9qblZpTmV6NkZhNk1TRTVKNmdnYnRickE4OF9tUzRWaV9mU1JsMVItT2lFcTdHUWZ4c3ZidUtsRnBjTjBJTUUwUklRV0k1bzJPNTY3MzJRWi1ZOGJqWQ?oc=5",
-      "lat": 15.35386,
-      "lng": 44.20588,
-      "coordsNote": "OSM geocode: matched \"Yemen's Sanaa\" → Sana'a, At Tahrir District, Amanat Al Asimah; © OpenStreetMap contributors."
     }
   ]
 }
