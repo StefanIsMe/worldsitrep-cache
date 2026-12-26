@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "houthis",
-  "collectedAt": "2026-12-26T13:03:19.726Z",
+  "collectedAt": "2026-12-26T14:33:16.329Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 36
+      "count": 52
     },
     {
       "id": "gcaptain",
@@ -26,9 +26,9 @@
     {
       "id": "gnews-houthis",
       "url": "https://news.google.com/rss/search?q=Houthis%20Yemen%20Red%20Sea&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-houthis request failed with HTTP 429"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "gnews-shipping",
@@ -40,9 +40,9 @@
     {
       "id": "splash247",
       "url": "https://splash247.com/feed/",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS splash247 request failed with HTTP 415"
+      "status": "ok",
+      "count": 4,
+      "filtered": 6
     },
     {
       "id": "loadstar",
@@ -54,9 +54,9 @@
     {
       "id": "france24-me",
       "url": "https://www.france24.com/en/middle-east/rss",
-      "status": "failed",
+      "status": "ok",
       "count": 0,
-      "error": "RSS france24-me request failed with HTTP 403"
+      "filtered": 30
     },
     {
       "id": "gnews-hodeidah",
@@ -80,7 +80,7 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 279,
+  "count": 293,
   "events": [
     {
       "id": "news-q1088",
@@ -1490,6 +1490,550 @@
         "goldstein": -9.5,
         "tone": -5.51,
         "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339757215",
+      "kind": "event",
+      "date": "2026-12-26",
+      "isoDate": "2026-12-26T00:00:00.000Z",
+      "observedAt": "2026-12-26T14:00:00.000Z",
+      "description": "Coercion — Neighborhood → Unspecified near Yemen. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Coercion (GDELT 175)",
+      "actor": "Neighborhood",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://aa.com.tr/en/middle-east/7-civilians-killed-60-injured-in-houthi-attack-on-school-in-yemen-s-taiz-army/4171823",
+      "gdelt": {
+        "globalEventId": "1339757215",
+        "eventCode": "175",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -9,
+        "tone": -7.06,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339757224",
+      "kind": "event",
+      "date": "2026-12-26",
+      "isoDate": "2026-12-26T00:00:00.000Z",
+      "observedAt": "2026-12-26T14:00:00.000Z",
+      "description": "Fight — Civilian → Yemen near Yemen. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Fight (GDELT 190)",
+      "actor": "Civilian",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://aa.com.tr/en/middle-east/7-civilians-killed-60-injured-in-houthi-attack-on-school-in-yemen-s-taiz-army/4171823",
+      "gdelt": {
+        "globalEventId": "1339757224",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -7.06,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339757242",
+      "kind": "event",
+      "date": "2026-12-26",
+      "isoDate": "2026-12-26T00:00:00.000Z",
+      "observedAt": "2026-12-26T14:00:00.000Z",
+      "description": "Fight — School → Civilian near Yemen. Machine-coded by GDELT 2.1 (3 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Fight (GDELT 190)",
+      "actor": "School",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://aa.com.tr/en/middle-east/7-civilians-killed-60-injured-in-houthi-attack-on-school-in-yemen-s-taiz-army/4171823",
+      "gdelt": {
+        "globalEventId": "1339757242",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -7.06,
+        "mentions": 3,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339757651",
+      "kind": "event",
+      "date": "2026-12-26",
+      "isoDate": "2026-12-26T00:00:00.000Z",
+      "observedAt": "2026-12-26T14:00:00.000Z",
+      "description": "Disapproval — Army → Neighborhood near Yemen. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "Army",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://aa.com.tr/en/middle-east/7-civilians-killed-60-injured-in-houthi-attack-on-school-in-yemen-s-taiz-army/4171823",
+      "gdelt": {
+        "globalEventId": "1339757651",
+        "eventCode": "112",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -7.06,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339757957",
+      "kind": "event",
+      "date": "2026-12-26",
+      "isoDate": "2026-12-26T00:00:00.000Z",
+      "observedAt": "2026-12-26T14:00:00.000Z",
+      "description": "Threat — The Us → School near Yemen. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Threat (GDELT 130)",
+      "actor": "The Us",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://aa.com.tr/en/middle-east/7-civilians-killed-60-injured-in-houthi-attack-on-school-in-yemen-s-taiz-army/4171823",
+      "gdelt": {
+        "globalEventId": "1339757957",
+        "eventCode": "130",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -7.06,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339757958",
+      "kind": "event",
+      "date": "2026-12-26",
+      "isoDate": "2026-12-26T00:00:00.000Z",
+      "observedAt": "2026-12-26T14:00:00.000Z",
+      "description": "Threat — The Us → School near Yemen. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Threat (GDELT 130)",
+      "actor": "The Us",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://aa.com.tr/en/middle-east/7-civilians-killed-60-injured-in-houthi-attack-on-school-in-yemen-s-taiz-army/4171823",
+      "gdelt": {
+        "globalEventId": "1339757958",
+        "eventCode": "130",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -7.06,
+        "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339759008",
+      "kind": "event",
+      "date": "2026-12-26",
+      "isoDate": "2026-12-26T00:00:00.000Z",
+      "observedAt": "2026-12-26T14:15:00.000Z",
+      "description": "Fight — Militia → Unspecified near Kahlan, ?ajjah, Yemen. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.9995,
+      "lng": 43.1983,
+      "action": "Fight (GDELT 190)",
+      "actor": "Militia",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Kahlan, ?ajjah, Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.arabnews.com/middle-east/yemeni-forces-hit-houthi-elements-positions-in-723-targeting-operations-3017847",
+      "gdelt": {
+        "globalEventId": "1339759008",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -7.4,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339759098",
+      "kind": "event",
+      "date": "2026-12-26",
+      "isoDate": "2026-12-26T00:00:00.000Z",
+      "observedAt": "2026-12-26T14:15:00.000Z",
+      "description": "Fight — Reuters → Yemen near Yemen. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Fight (GDELT 190)",
+      "actor": "Reuters",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.hindustantimes.com/world-news/seven-killed-in-strike-on-school-in-yemens-taiz-medical-sources-say-report-101798291635601.html",
+      "gdelt": {
+        "globalEventId": "1339759098",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -13.04,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339759101",
+      "kind": "event",
+      "date": "2026-12-26",
+      "isoDate": "2026-12-26T00:00:00.000Z",
+      "observedAt": "2026-12-26T14:15:00.000Z",
+      "description": "Fight — Yemen → Militia near Yemen. Machine-coded by GDELT 2.1 (3 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Fight (GDELT 194)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.siasat.com/saudi-arabia-shoot-down-houthi-cruise-missile-bound-for-riyadh-3608562/",
+      "gdelt": {
+        "globalEventId": "1339759101",
+        "eventCode": "194",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -3.62,
+        "mentions": 3,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339759102",
+      "kind": "event",
+      "date": "2026-12-26",
+      "isoDate": "2026-12-26T00:00:00.000Z",
+      "observedAt": "2026-12-26T14:15:00.000Z",
+      "description": "Fight — Yemen → Yemen near Yemen. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Fight (GDELT 190)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.hindustantimes.com/world-news/seven-killed-in-strike-on-school-in-yemens-taiz-medical-sources-say-report-101798291635601.html",
+      "gdelt": {
+        "globalEventId": "1339759102",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -13.04,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339759104",
+      "kind": "event",
+      "date": "2026-12-26",
+      "isoDate": "2026-12-26T00:00:00.000Z",
+      "observedAt": "2026-12-26T14:15:00.000Z",
+      "description": "Fight — Yemen → Reuters near Yemen. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Fight (GDELT 190)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.hindustantimes.com/world-news/seven-killed-in-strike-on-school-in-yemens-taiz-medical-sources-say-report-101798291635601.html",
+      "gdelt": {
+        "globalEventId": "1339759104",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -13.04,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339759105",
+      "kind": "event",
+      "date": "2026-12-26",
+      "isoDate": "2026-12-26T00:00:00.000Z",
+      "observedAt": "2026-12-26T14:15:00.000Z",
+      "description": "Fight — Yemen → Yemen near Yemen. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Fight (GDELT 190)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.hindustantimes.com/world-news/seven-killed-in-strike-on-school-in-yemens-taiz-medical-sources-say-report-101798291635601.html",
+      "gdelt": {
+        "globalEventId": "1339759105",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -13.04,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339760286",
+      "kind": "event",
+      "date": "2026-12-26",
+      "isoDate": "2026-12-26T00:00:00.000Z",
+      "observedAt": "2026-12-26T14:30:00.000Z",
+      "description": "Threat — Saudi Arabia → Military near Yemen. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Threat (GDELT 130)",
+      "actor": "Saudi Arabia",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://english.news.cn/20261226/f14eef142af94944ae409bb1198c04b5/c.html",
+      "gdelt": {
+        "globalEventId": "1339760286",
+        "eventCode": "130",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -5.13,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339760287",
+      "kind": "event",
+      "date": "2026-12-26",
+      "isoDate": "2026-12-26T00:00:00.000Z",
+      "observedAt": "2026-12-26T14:30:00.000Z",
+      "description": "Threat — Saudi Arabia → Military near Yemen. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Threat (GDELT 130)",
+      "actor": "Saudi Arabia",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://english.news.cn/20261226/f14eef142af94944ae409bb1198c04b5/c.html",
+      "gdelt": {
+        "globalEventId": "1339760287",
+        "eventCode": "130",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -5.13,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339760288",
+      "kind": "event",
+      "date": "2026-12-26",
+      "isoDate": "2026-12-26T00:00:00.000Z",
+      "observedAt": "2026-12-26T14:30:00.000Z",
+      "description": "Threat — Saudi Arabia → Military near Yemen. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Threat (GDELT 130)",
+      "actor": "Saudi Arabia",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://english.news.cn/20261226/f14eef142af94944ae409bb1198c04b5/c.html",
+      "gdelt": {
+        "globalEventId": "1339760288",
+        "eventCode": "130",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -5.13,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339760461",
+      "kind": "event",
+      "date": "2026-12-26",
+      "isoDate": "2026-12-26T00:00:00.000Z",
+      "observedAt": "2026-12-26T14:30:00.000Z",
+      "description": "Threat — Yemen → Saudi Arabia near Yemen. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Threat (GDELT 130)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://english.news.cn/20261226/f14eef142af94944ae409bb1198c04b5/c.html",
+      "gdelt": {
+        "globalEventId": "1339760461",
+        "eventCode": "130",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -5.13,
+        "mentions": 4,
         "sources": 1
       }
     },
@@ -8775,44 +9319,6 @@
       "locationStr": "Yahoo",
       "source": "Yahoo",
       "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTWZLVjBfeTJOYW1KdF9KSkdWUHJTMTAtMWtsNVZqSHp1RjdOLUZ2MHU2Y3JSR2tRZkNmeDhLZEpUWjctbGZXTGdMcFQ5MUc3dHZYR1duVjdHdFJ2SVo1RGRNVlFCMGJ0MGZkVkxYOXRUUU1CdEJ4bjkwNjZhSE9lcFF3ckhhWHltblN3WVZkTUUtUDQ?oc=5"
-    },
-    {
-      "id": "news-11edm8m",
-      "kind": "news",
-      "date": "2026-12-23",
-      "isoDate": "2026-12-23T14:02:36.000Z",
-      "description": "‘Iraqi livelihoods a red line’: Al Zaidi orders inquiry into drone attacks on tankers - The National (The National, 2026-12-23. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The National",
-      "axis": "Other",
-      "tags": [
-        "The National",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The National",
-      "source": "The National",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUnV1dDlXNFpFd05VSGV1MFB3ODBycFZGZzdyY01KNjJWdUlEbHRtTERjUnprZVNXbDZZdmxpUGVzVU5HSUtURTdrVGExdWJuelZ2NTNIbFk2TkhaenZYRzh0Q1NMSEUwbGg3Q0JZT29VUlZ0NlFLRnBEazZDSzNXR3VmMUxXUkw5TGp0eHZTYjZYbjlSdFhlenBNc1JCN2RXZGc4NzFTU3JMRjRWUnJiSm80MmFFU29ZWUJ6WlVRSkRsUmdnZ2lNUXdiUDVTNjR4dmc?oc=5"
-    },
-    {
-      "id": "news-22wz1h",
-      "kind": "news",
-      "date": "2026-12-23",
-      "isoDate": "2026-12-23T13:18:44.000Z",
-      "description": "Asian port congestion restricts capacity released by Suez transit returns (The Loadstar, 2026-12-23. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Loadstar",
-      "axis": "Other",
-      "tags": [
-        "The Loadstar",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Loadstar",
-      "source": "The Loadstar",
-      "sourceUrl": "https://theloadstar.com/asian-port-congestion-restricts-capacity-released-by-suez-transit-returns/"
     }
   ]
 }
