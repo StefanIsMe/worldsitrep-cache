@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "taiwan",
-  "collectedAt": "2026-12-26T19:36:31.130Z",
+  "collectedAt": "2026-12-26T20:31:21.141Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 0
+      "count": 1
     },
     {
       "id": "taipei-times",
@@ -61,9 +61,9 @@
     {
       "id": "gnews-kinmen",
       "url": "https://news.google.com/rss/search?q=Kinmen%20Matsu%20Taiwan%20coast%20guard&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-kinmen request failed with HTTP 429"
     },
     {
       "id": "gnews-hankuang",
@@ -80,7 +80,7 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 170,
+  "count": 171,
   "events": [
     {
       "id": "news-16qablx",
@@ -2652,6 +2652,40 @@
         "quadClass": 3,
         "goldstein": -2,
         "tone": 3.33,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339783075",
+      "kind": "event",
+      "date": "2026-12-25",
+      "isoDate": "2026-12-25T00:00:00.000Z",
+      "observedAt": "2026-12-26T20:00:00.000Z",
+      "description": "Disapproval — Taichung → Taichung near Taipei, T'ai-pei, Taiwan. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 25.0478,
+      "lng": 121.532,
+      "action": "Disapproval (GDELT 110)",
+      "actor": "Taichung",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Taipei, T'ai-pei, Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://news.ltn.com.tw/news/focus/breakingnews/5684697",
+      "gdelt": {
+        "globalEventId": "1339783075",
+        "eventCode": "110",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": 2.7,
         "mentions": 1,
         "sources": 1
       }
