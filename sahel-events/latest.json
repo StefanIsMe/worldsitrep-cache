@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "sahel",
-  "collectedAt": "2026-12-26T14:33:16.329Z",
+  "collectedAt": "2026-12-26T15:33:20.419Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 44
+      "count": 47
     },
     {
       "id": "aa-mali",
@@ -101,8 +101,31 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 173,
+  "count": 176,
   "events": [
+    {
+      "id": "news-plgrcn",
+      "kind": "news",
+      "date": "2026-12-26",
+      "isoDate": "2026-12-26T15:19:58.000Z",
+      "description": "Boko Haram kills 56 Chad soldiers near Niger border, army says (BBC Africa, 2026-12-26. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "BBC Africa",
+      "axis": "Other",
+      "tags": [
+        "BBC Africa",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Niger",
+      "source": "BBC Africa",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "lat": 17.73562,
+      "lng": 9.32384,
+      "coordsNote": "OSM geocode: matched \"Niger\" → Niger; © OpenStreetMap contributors."
+    },
     {
       "id": "news-vt6sd1",
       "kind": "news",
@@ -140,29 +163,6 @@
       "locationStr": "DW Africa",
       "source": "DW Africa",
       "sourceUrl": "https://www.dw.com/en/boko-haram-attack-kills-56-chadian-soldiers-army-says/a-80297108?maca=en-rss-en-africa-8291-xml-mrss"
-    },
-    {
-      "id": "news-plgrcn",
-      "kind": "news",
-      "date": "2026-12-26",
-      "isoDate": "2026-12-26T08:34:20.000Z",
-      "description": "Boko Haram kills 56 Chad soldiers near Niger border, army says (BBC Africa, 2026-12-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "BBC Africa",
-      "axis": "Other",
-      "tags": [
-        "BBC Africa",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Niger",
-      "source": "BBC Africa",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-      "lat": 17.73562,
-      "lng": 9.32384,
-      "coordsNote": "OSM geocode: matched \"Niger\" → Niger; © OpenStreetMap contributors."
     },
     {
       "id": "news-vgx776",
@@ -1797,6 +1797,108 @@
         "goldstein": -2,
         "tone": -3.34,
         "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339761299",
+      "kind": "event",
+      "date": "2026-12-26",
+      "isoDate": "2026-12-26T00:00:00.000Z",
+      "observedAt": "2026-12-26T14:45:00.000Z",
+      "description": "Fight — Military Base → Chadian near Niger. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 16,
+      "lng": 8,
+      "action": "Fight (GDELT 190)",
+      "actor": "Military Base",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Niger",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.euronews.com/2026/12/26/boko-haram-attack-killed-56-chadian-soldiers-145-wounded",
+      "gdelt": {
+        "globalEventId": "1339761299",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -7.55,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339761353",
+      "kind": "event",
+      "date": "2026-12-26",
+      "isoDate": "2026-12-26T00:00:00.000Z",
+      "observedAt": "2026-12-26T14:45:00.000Z",
+      "description": "Fight — Chadian → Unspecified near Niger. Machine-coded by GDELT 2.1 (6 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 16,
+      "lng": 8,
+      "action": "Fight (GDELT 190)",
+      "actor": "Chadian",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Niger",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.euronews.com/2026/12/26/boko-haram-attack-killed-56-chadian-soldiers-145-wounded",
+      "gdelt": {
+        "globalEventId": "1339761353",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -7.55,
+        "mentions": 6,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339765055",
+      "kind": "event",
+      "date": "2026-12-26",
+      "isoDate": "2026-12-26T00:00:00.000Z",
+      "observedAt": "2026-12-26T15:30:00.000Z",
+      "description": "Assault — Niger → Fighter near Niger. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "strike",
+      "lat": 16,
+      "lng": 8,
+      "action": "Assault (GDELT 180)",
+      "actor": "Niger",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Assault"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Niger",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.cp24.com/news/world/2026/12/26/a-boko-haram-raid-kills-56-chadian-soldiers/",
+      "gdelt": {
+        "globalEventId": "1339765055",
+        "eventCode": "180",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -9,
+        "tone": -10.71,
+        "mentions": 1,
         "sources": 1
       }
     },
