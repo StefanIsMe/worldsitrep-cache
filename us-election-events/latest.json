@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "us-election",
-  "collectedAt": "2026-12-26T10:33:01.513Z",
+  "collectedAt": "2026-12-26T12:03:04.592Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -27,8 +27,8 @@
       "id": "gnews-election",
       "url": "https://news.google.com/rss/search?q=US%20election%20Trump%202028&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "count": 42,
-      "filtered": 8
+      "count": 43,
+      "filtered": 7
     },
     {
       "id": "gnews-policy",
@@ -69,22 +69,22 @@
       "id": "axios",
       "url": "https://api.axios.com/feed/",
       "status": "ok",
-      "count": 22,
-      "filtered": 28
+      "count": 21,
+      "filtered": 29
     },
     {
       "id": "gnews-protest",
       "url": "https://news.google.com/rss/search?q=Trump%20protest%20National%20Guard%20deployment&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 49,
-      "filtered": 1
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-protest request failed with HTTP 429"
     },
     {
       "id": "gnews-courts",
       "url": "https://news.google.com/rss/search?q=federal%20judge%20blocks%20executive%20order%20ruling&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "count": 49,
-      "filtered": 1
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "gnews-midterms",
@@ -101,8 +101,46 @@
       "note": "no single-country filter for this theatre"
     }
   ],
-  "count": 190,
+  "count": 188,
   "events": [
+    {
+      "id": "news-762px9",
+      "kind": "news",
+      "date": "2026-12-26",
+      "isoDate": "2026-12-26T12:00:12.000Z",
+      "description": "How AI is \"dramatically\" redefining the way Congress does its work (Axios, 2026-12-26. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Axios",
+      "axis": "Other",
+      "tags": [
+        "Axios",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Axios",
+      "source": "Axios",
+      "sourceUrl": "https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt"
+    },
+    {
+      "id": "news-1hzgh0c",
+      "kind": "news",
+      "date": "2026-12-26",
+      "isoDate": "2026-12-26T11:00:00.000Z",
+      "description": "Trump and Federal Reserve set for confrontation in 2027 (The Hill, 2026-12-26. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/business/6297114-trump-fed-interest-rate-collision/"
+    },
     {
       "id": "news-1u529lk",
       "kind": "news",
@@ -3728,82 +3766,6 @@
       "locationStr": "The Guardian",
       "source": "The Guardian",
       "sourceUrl": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQck1YVDFjdnQ5cHNtNlZ2OGtGNWtRTmtIelc3Um1zV0g4MWRqcjV4UmtEWmdDdjA4RlBZQU5oUnR5WWJjV0xrdWFRV2FsTUo1cVg4anlBQ180U3FROE1ZVE1Cck8td0k3MHRmUW9GT2VxMjlaUmJiSDNlOFczQW9PM2xHTFF6dEJhQkNRejBqREZ2V29BajJhazE4TVY2UURiaWZOSFRKSkNuV0ZUcU1vSk9DanpBeVQ5VnlJV0lkVHJ2LUowaHRvTWFQcEhETjlVY0owSHpja2QwanVXOTllVWRlWUg4OGtFU3R2TWpxMWR5Z09vSFBvbE5vVDM3NzlT?oc=5"
-    },
-    {
-      "id": "news-1ikekz3",
-      "kind": "news",
-      "date": "2026-12-23",
-      "isoDate": "2026-12-23T11:41:50.000Z",
-      "description": "Groups raise concerns about Trump's plan to sell Red Cross building to his foundation (NPR, 2026-12-23. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "NPR",
-      "axis": "Other",
-      "tags": [
-        "NPR",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "NPR",
-      "source": "NPR",
-      "sourceUrl": "https://www.npr.org/2026/12/23/nx-s1-6088918/groups-raise-concerns-about-trumps-plan-to-sell-red-cross-building-to-his-foundation"
-    },
-    {
-      "id": "news-1t3z3lt",
-      "kind": "news",
-      "date": "2026-12-23",
-      "isoDate": "2026-12-23T11:41:43.000Z",
-      "description": "Rep. Rick Larsen on whether Democrats can stop Trump's plan to sell Red Cross HQ (NPR, 2026-12-23. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "NPR",
-      "axis": "Other",
-      "tags": [
-        "NPR",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "NPR",
-      "source": "NPR",
-      "sourceUrl": "https://www.npr.org/2026/12/23/nx-s1-6088890/rep-rick-larsen-on-whether-democrats-can-stop-trumps-plan-to-sell-red-cross-hq"
-    },
-    {
-      "id": "news-19dry10",
-      "kind": "news",
-      "date": "2026-12-23",
-      "isoDate": "2026-12-23T11:19:52.000Z",
-      "description": "‘The process is the punishment’: Former Trump officials apply lessons of Jan. 6 fallout to coming oversight (Politico, 2026-12-23. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Politico",
-      "axis": "Other",
-      "tags": [
-        "Politico",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Politico",
-      "source": "Politico",
-      "sourceUrl": "https://www.politico.com/news/2026/12/23/the-process-is-the-punishment-former-trump-officials-apply-lessons-of-jan-6-fallout-to-coming-oversight-01223677"
-    },
-    {
-      "id": "news-14wt3e0",
-      "kind": "news",
-      "date": "2026-12-23",
-      "isoDate": "2026-12-23T11:00:00.000Z",
-      "description": "Vance faces hurdles to winning Rupert Murdoch media primary (The Hill, 2026-12-23. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/homenews/administration/6297974-fox-wall-street-journal-vance/"
     }
   ]
 }
