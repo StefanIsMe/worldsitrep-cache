@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "ukraine",
-  "collectedAt": "2026-12-26T01:41:27.775Z",
+  "collectedAt": "2026-12-26T03:02:26.351Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 52
+      "count": 6
     },
     {
       "id": "kyiv-independent",
@@ -30,8 +30,9 @@
     {
       "id": "gnews-strikes",
       "url": "https://news.google.com/rss/search?q=Ukraine%20drones%20OR%20missiles%20OR%20Kyiv%20strike&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-strikes request failed with HTTP 429"
     },
     {
       "id": "kyiv-post",
@@ -98,6 +99,86 @@
   ],
   "count": 1500,
   "events": [
+    {
+      "id": "news-v2js8v",
+      "kind": "news",
+      "date": "2026-12-26",
+      "isoDate": "2026-12-26T02:30:00.000Z",
+      "description": "Pope mentions Ukraine in Christmas message (Ukrinform, 2026-12-26. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Ukrinform",
+      "axis": "Other",
+      "tags": [
+        "Ukrinform",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Ukrinform",
+      "source": "Ukrinform",
+      "sourceUrl": "https://www.ukrinform.net/rubric-polytics/4198943-pope-mentions-ukraine-in-christmas-message.html"
+    },
+    {
+      "id": "news-1mdjkkm",
+      "kind": "news",
+      "date": "2026-12-26",
+      "isoDate": "2026-12-26T02:21:08.000Z",
+      "description": "Far-right wave, Ukraine war and extreme weather: How 2027 could be a turning point for Europe - Sky News (Sky News, 2026-12-26. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Sky News",
+      "axis": "Other",
+      "tags": [
+        "Sky News",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Sky News",
+      "source": "Sky News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZWx0NjZScU4wN3A0R2dIR1g2dlFNZFZVYXl6Z1lXTUllTWdLUkNmbGR4QWhMOWJnWERHVDkwVzFZa3RmemhzWDQtY0xEUDNUWW9EODhWbC1MZ29CejJic2VkMDk0cEZ0R1lPQTJ4Zy13Y2xzTDY3a1U4M2luSlhPLWlxVjg2MVlOWXdtY2MtYTlZcS1nRmdDb1RWN1B4NC0tRWdSZG5QMnJHUk9MdUlKeFYwb1NsSUZEc3pSUWlIeDBvZGVic1E?oc=5"
+    },
+    {
+      "id": "news-z72f8k",
+      "kind": "news",
+      "date": "2026-12-26",
+      "isoDate": "2026-12-26T01:54:56.000Z",
+      "description": "Suspected Russian military plane enters Finnish airspace days after ‘missile’ downed - The Independent (The Independent, 2026-12-26. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Independent",
+      "axis": "Other",
+      "tags": [
+        "The Independent",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Independent",
+      "source": "The Independent",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPc3ZzSm42bnRSVm81Tk4zZnItTXhqd0FkdFdQRDBIYjltbzlSbFZ1X21XVUtaZmhRSVNEdGJCOVltRGVrU0FkZ1RvZWZ1ZHNCTGxHQlZLM2czaXZ1YmRrM0dpWTRrYjhOMFBESkd3QW9vcG9UWHl3V2ZwV0JLVWV2V1VWWHdZanV6cVplYU12NkxMdVEzUmdLZlZMSzNIMXZ3Qkg2T2tPaDJrcHNyRGd5cDRpcndxRk8tOVRhcVhEdTl0eV9YYnFBNUFSTUd5V3Zha0NWTmRldw?oc=5"
+    },
+    {
+      "id": "news-t1cjky",
+      "kind": "news",
+      "date": "2026-12-26",
+      "isoDate": "2026-12-26T01:37:00.000Z",
+      "description": "Russian occupation authorities ‘nationalise’ three wineries, vineyards and unfinished production facility in Crimea (Ukrinform, 2026-12-26. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Ukrinform",
+      "axis": "Other",
+      "tags": [
+        "Ukrinform",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Crimea",
+      "source": "Ukrinform",
+      "sourceUrl": "https://www.ukrinform.net/rubric-society/4198907-russian-occupation-authorities-nationalise-three-wineries-vineyards-and-unfinished-production-facility-in-crimea.html",
+      "lat": 45.3,
+      "lng": 34.4,
+      "coordsNote": "Headline gazetteer match: \"Crimea\" (region); verify via source article."
+    },
     {
       "id": "news-c9kj1b",
       "kind": "news",
@@ -191,23 +272,42 @@
       "coordsNote": "Headline gazetteer match: \"Kyiv\" (city); verify via source article."
     },
     {
-      "id": "news-z72f8k",
+      "id": "news-ube94p",
       "kind": "news",
       "date": "2026-12-26",
-      "isoDate": "2026-12-26T00:24:56.000Z",
-      "description": "Suspected Russian military plane enters Finnish airspace days after ‘missile’ downed - The Independent (The Independent, 2026-12-26. Headline + link only.)",
+      "isoDate": "2026-12-26T00:10:31.000Z",
+      "description": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation - Reuters (Reuters, 2026-12-26. Headline + link only.)",
       "type": "other",
       "action": "News report",
-      "actor": "The Independent",
+      "actor": "Reuters",
       "axis": "Other",
       "tags": [
-        "The Independent",
+        "Reuters",
         "headline"
       ],
       "coordsTier": "unplaced",
-      "locationStr": "The Independent",
-      "source": "The Independent",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPc3ZzSm42bnRSVm81Tk4zZnItTXhqd0FkdFdQRDBIYjltbzlSbFZ1X21XVUtaZmhRSVNEdGJCOVltRGVrU0FkZ1RvZWZ1ZHNCTGxHQlZLM2czaXZ1YmRrM0dpWTRrYjhOMFBESkd3QW9vcG9UWHl3V2ZwV0JLVWV2V1VWWHdZanV6cVplYU12NkxMdVEzUmdLZlZMSzNIMXZ3Qkg2T2tPaDJrcHNyRGd5cDRpcndxRk8tOVRhcVhEdTl0eV9YYnFBNUFSTUd5V3Zha0NWTmRldw?oc=5"
+      "locationStr": "Reuters",
+      "source": "Reuters",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5"
+    },
+    {
+      "id": "news-x0hgjk",
+      "kind": "news",
+      "date": "2026-12-26",
+      "isoDate": "2026-12-26T00:01:20.000Z",
+      "description": "Russia launches new attack on Ukraine as Christmas ceasefire expires - NBC News (NBC News, 2026-12-26. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "NBC News",
+      "axis": "Other",
+      "tags": [
+        "NBC News",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "NBC News",
+      "source": "NBC News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNTRwbktUcGw1V0FpU05fSTJyMHlNVnRIWGNEMDFsa1dfQnVfZm9iajVtVkVUZUtSd2VfM1MzV0JHVFRYNTlpajNpMGNiVnE2UkxUVHBZbTJBZlZiYUVXWjdseXgtOTYzUHNubmdHcXFIVXp1bUhGdTh6dmR3cl94TVdNNHA3WlUyRWtZYThhRXRENDFBSy1Bbk9qcTdHYVVhM0lEajRuaFRCRm5xSEtOYjV0dWxhWEV2UHF1TjY4dnBBQQ?oc=5"
     },
     {
       "id": "gdelt-1339706374",
@@ -3134,6 +3234,210 @@
       }
     },
     {
+      "id": "gdelt-1339712684",
+      "kind": "event",
+      "date": "2026-12-26",
+      "isoDate": "2026-12-26T00:00:00.000Z",
+      "observedAt": "2026-12-26T01:45:00.000Z",
+      "description": "Rejection — Russian forces → European near Kyiv, Kyyiv, Misto, Ukraine. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 50.4333,
+      "lng": 30.5167,
+      "action": "Rejection (GDELT 120)",
+      "actor": "Russian forces",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Rejection"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Kyiv, Kyyiv, Misto, Ukraine",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.thehindu.com/news/international/russian-missiles-target-kyiv-after-christmas-truce-ends/article71858317.ece",
+      "gdelt": {
+        "globalEventId": "1339712684",
+        "eventCode": "120",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4,
+        "tone": -4.87,
+        "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339712690",
+      "kind": "event",
+      "date": "2026-12-26",
+      "isoDate": "2026-12-26T00:00:00.000Z",
+      "observedAt": "2026-12-26T01:45:00.000Z",
+      "description": "Disapproval — Russian forces → Nato near Izmail, Odes'ka Oblast, Ukraine. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 45.3493,
+      "lng": 28.8408,
+      "action": "Disapproval (GDELT 110)",
+      "actor": "Russian forces",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Izmail, Odes'ka Oblast, Ukraine",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://redstate.com/streiff/2026/12/25/putins-black-sea-drone-campaign-poses-a-question-nato-cant-duck-act-or-kowtow-n2210889",
+      "gdelt": {
+        "globalEventId": "1339712690",
+        "eventCode": "110",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -5.97,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339713623",
+      "kind": "event",
+      "date": "2026-12-26",
+      "isoDate": "2026-12-26T00:00:00.000Z",
+      "observedAt": "2026-12-26T02:00:00.000Z",
+      "description": "Disapproval — Mark Rutte → Moscow near Kyiv, Kyyiv, Misto, Ukraine. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 50.4333,
+      "lng": 30.5167,
+      "action": "Disapproval (GDELT 111)",
+      "actor": "Mark Rutte",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Kyiv, Kyyiv, Misto, Ukraine",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.rferl.org/a/russia-ukraine-ceasefire-finland-airspace-violation-nato/33927967.html",
+      "gdelt": {
+        "globalEventId": "1339713623",
+        "eventCode": "111",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -5.86,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339714484",
+      "kind": "event",
+      "date": "2026-12-26",
+      "isoDate": "2026-12-26T00:00:00.000Z",
+      "observedAt": "2026-12-26T02:15:00.000Z",
+      "description": "Disapproval — Russian forces → Europe near Ukraine. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 49,
+      "lng": 32,
+      "action": "Disapproval (GDELT 111)",
+      "actor": "Russian forces",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Ukraine",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.viveresanbenedetto.it/altrigiornali/7/239001-2026",
+      "gdelt": {
+        "globalEventId": "1339714484",
+        "eventCode": "111",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -4.19,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339714497",
+      "kind": "event",
+      "date": "2026-12-26",
+      "isoDate": "2026-12-26T00:00:00.000Z",
+      "observedAt": "2026-12-26T02:15:00.000Z",
+      "description": "Fight — Russian forces → Ukraine near Kyiv, Kyyiv, Misto, Ukraine. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 50.4333,
+      "lng": 30.5167,
+      "action": "Fight (GDELT 190)",
+      "actor": "Russian forces",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Kyiv, Kyyiv, Misto, Ukraine",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.jpost.com/international/internationalrussia-ukraine-war/article-919384",
+      "gdelt": {
+        "globalEventId": "1339714497",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -5.53,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339714498",
+      "kind": "event",
+      "date": "2026-12-26",
+      "isoDate": "2026-12-26T00:00:00.000Z",
+      "observedAt": "2026-12-26T02:15:00.000Z",
+      "description": "Fight — Russian forces → Ukraine near Kyiv, Kyyiv, Misto, Ukraine. Machine-coded by GDELT 2.1 (6 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 50.4333,
+      "lng": 30.5167,
+      "action": "Fight (GDELT 190)",
+      "actor": "Russian forces",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Kyiv, Kyyiv, Misto, Ukraine",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.jpost.com/international/internationalrussia-ukraine-war/article-919384",
+      "gdelt": {
+        "globalEventId": "1339714498",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -5.53,
+        "mentions": 6,
+        "sources": 1
+      }
+    },
+    {
       "id": "news-13k34hs",
       "kind": "news",
       "date": "2026-12-25",
@@ -3283,6 +3587,29 @@
       "coordsNote": "Headline gazetteer match: \"Kyiv\" (city); verify via source article."
     },
     {
+      "id": "news-h0di64",
+      "kind": "news",
+      "date": "2026-12-25",
+      "isoDate": "2026-12-25T23:02:21.000Z",
+      "description": "Russian missiles target Kyiv after Christmas truce ends - AFP.com (AFP.com, 2026-12-25. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "AFP.com",
+      "axis": "Other",
+      "tags": [
+        "AFP.com",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Kyiv",
+      "source": "AFP.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ2hxaWR4QzFCdjMtS2ZzZlk1NlF5RndQd1NaaERSR2F3d21tZXdTM0VKZDlvZkZkWUhPeml4enZxakxnSGhhY0NaY1V1OHZRM3FrMmw2U3YxNlU2VGtzX1dTLTh6N0pFMzFFSHBMeHlGOVd2aXoxX1lWcy1mRF9KdkJXN0Q?oc=5",
+      "lat": 50.45,
+      "lng": 30.52,
+      "coordsNote": "Headline gazetteer match: \"Kyiv\" (city); verify via source article."
+    },
+    {
       "id": "news-qx6zz4",
       "kind": "news",
       "date": "2026-12-25",
@@ -3405,7 +3732,7 @@
       "kind": "news",
       "date": "2026-12-25",
       "isoDate": "2026-12-25T22:21:48.000Z",
-      "description": "Russian missiles strike residential building, critical infrastructure in Kyiv shortly after Christmas ceasefire ends (Kyiv Independent, 2026-12-25. Headline + link only.)",
+      "description": "11 injured in Kyiv as Russian missiles strike residential building, critical infrastructure shortly after Christmas ceasefire ends (Kyiv Independent, 2026-12-25. Headline + link only.)",
       "type": "other",
       "action": "News report",
       "actor": "Kyiv Independent",
@@ -3422,25 +3749,6 @@
       "lat": 50.45,
       "lng": 30.52,
       "coordsNote": "Headline gazetteer match: \"Kyiv\" (city); verify via source article."
-    },
-    {
-      "id": "news-ube94p",
-      "kind": "news",
-      "date": "2026-12-25",
-      "isoDate": "2026-12-25T21:40:21.000Z",
-      "description": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation - Reuters (Reuters, 2026-12-25. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Reuters",
-      "axis": "Other",
-      "tags": [
-        "Reuters",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Reuters",
-      "source": "Reuters",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5"
     },
     {
       "id": "news-knn61o",
@@ -3694,6 +4002,25 @@
       "coordsNote": "Headline gazetteer match: \"Zaporizhzhia\" (city); verify via source article."
     },
     {
+      "id": "news-os7j1e",
+      "kind": "news",
+      "date": "2026-12-25",
+      "isoDate": "2026-12-25T20:32:49.000Z",
+      "description": "Ukrainians fear renewed attacks as Christmas ceasefire ends - Al Jazeera (Al Jazeera, 2026-12-25. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Al Jazeera",
+      "axis": "Other",
+      "tags": [
+        "Al Jazeera",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Al Jazeera",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZzBIUlBTemx5X19KaFktVDRNZENOdGpONUJEeUc2ZTY1bGN4cWNCb19JSTJXZHVXejJid2JGRGdmdU1JTlRaeVNEcUJJQ1k1SUVZNERwQklSUDE1Ym9wajB5MkU5ZzRZTG15QjlrOWpkMF81a2pWa1dUOFdhRGlhT1dUamc5SEJHOGV6SlZMbGtscEtvWEdwaERYV1VGYjBLU19OU09mMk1VUjdYSnREUdIBtgFBVV95cUxOYjMwaElwWUlOeFpHMVFURFQ0aXRObVZneFlNSHAtaUhuOU5wdUtxQnU5SFRGTTJ6MlFTLVk0SFB4cHRHQ1pHSFZZcUNiWmJmLU5Oa1RzX210X1p0Y2E2a3d5eWpIN0xaejZMMkJvNTdTYUs1MEc1MWd2VmVZRTNFNGZMV1hOc1RzdUdIazNRRDF5b1VUNGprdDl5UDdQU0laa2gzVDc3bktUbzVvaFZMSG9EZlVGUQ?oc=5"
+    },
+    {
       "id": "news-1jxcq4k",
       "kind": "news",
       "date": "2026-12-25",
@@ -3715,25 +4042,6 @@
       "lat": 47.84,
       "lng": 35.14,
       "coordsNote": "Headline gazetteer match: \"Zaporizhzhia\" (city); verify via source article."
-    },
-    {
-      "id": "news-os7j1e",
-      "kind": "news",
-      "date": "2026-12-25",
-      "isoDate": "2026-12-25T20:25:26.000Z",
-      "description": "Ukrainians fear renewed attacks as Christmas ceasefire ends - Al Jazeera (Al Jazeera, 2026-12-25. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Al Jazeera",
-      "axis": "Other",
-      "tags": [
-        "Al Jazeera",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Al Jazeera",
-      "source": "Al Jazeera",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZzBIUlBTemx5X19KaFktVDRNZENOdGpONUJEeUc2ZTY1bGN4cWNCb19JSTJXZHVXejJid2JGRGdmdU1JTlRaeVNEcUJJQ1k1SUVZNERwQklSUDE1Ym9wajB5MkU5ZzRZTG15QjlrOWpkMF81a2pWa1dUOFdhRGlhT1dUamc5SEJHOGV6SlZMbGtscEtvWEdwaERYV1VGYjBLU19OU09mMk1VUjdYSnREUdIBtgFBVV95cUxOYjMwaElwWUlOeFpHMVFURFQ0aXRObVZneFlNSHAtaUhuOU5wdUtxQnU5SFRGTTJ6MlFTLVk0SFB4cHRHQ1pHSFZZcUNiWmJmLU5Oa1RzX210X1p0Y2E2a3d5eWpIN0xaejZMMkJvNTdTYUs1MEc1MWd2VmVZRTNFNGZMV1hOc1RzdUdIazNRRDF5b1VUNGprdDl5UDdQU0laa2gzVDc3bktUbzVvaFZMSG9EZlVGUQ?oc=5"
     },
     {
       "id": "news-g15xlk",
@@ -6269,7 +6577,7 @@
       "kind": "news",
       "date": "2026-12-25",
       "isoDate": "2026-12-25T09:46:47.000Z",
-      "description": "Putin berates Burnham over Ukraine war remarks at G20 in Xmas rant - Daily Mail (Daily Mail, 2026-12-25. Headline + link only.)",
+      "description": "Putin berates Burnham for bringing up Ukraine war at G20 summit in manic Christmas rant - Daily Mail (Daily Mail, 2026-12-25. Headline + link only.)",
       "type": "other",
       "action": "News report",
       "actor": "Daily Mail",
@@ -7586,7 +7894,7 @@
       "id": "news-jrh4z9",
       "kind": "news",
       "date": "2026-12-25",
-      "isoDate": "2026-12-25T01:09:30.000Z",
+      "isoDate": "2026-12-25T01:12:32.000Z",
       "description": "Russian Offensive Campaign Assessment, December 24, 2026 - Critical Threats (Critical Threats, 2026-12-25. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -25026,6 +25334,25 @@
       "locationStr": "Yahoo",
       "source": "Yahoo",
       "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdFlJX1JzUmhyaDhjUllkeHhwaENtNWNZbDhKN1pEZ0NBWXBLY1dOX2NNaHZyeXloTDFYN3BJbG56bW03Zi1oc0JkSC1jZy05RV9DcVF1Nzkyd0Q0bV9NMUF1SXJjUGQ3XzVIaDFhV0NVRmhVYVJKcS1Qc243OExsMGp6MTVmTkJ6d3Z6Nk9n?oc=5"
+    },
+    {
+      "id": "news-1dmufx2",
+      "kind": "news",
+      "date": "2026-12-24",
+      "isoDate": "2026-12-24T13:34:40.000Z",
+      "description": "Kremlin “Knows Nothing” About US Ceasefire Monitoring Despite Reported Russian Participation - UNITED24 Media (UNITED24 Media, 2026-12-24. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "UNITED24 Media",
+      "axis": "Other",
+      "tags": [
+        "UNITED24 Media",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "UNITED24 Media",
+      "source": "UNITED24 Media",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNOHVWS2Z1eWI4Qm00dFhCTVJueUttNm1YWjJBY0FlV19RUW5qT0JoY2thcXJQaGd2M0xIckROdjNGYWU2TkpqSGMwalRyZ2V1d0pJdWJNR0FvVnFtMlIwY1VDQXl6M2ZoMWt2MUc4YUlMWG9POWljeXNjNGRpcFhQcWdaSzlSVjBKaUFocWFzVkVTQllMN3h6dmgwMC01dHhJUklUekJPak5uUll6S2RBdzJIamJTNGZWNEZxa3hobGVNc1N0Sl9z?oc=5"
     },
     {
       "id": "news-hcyf8p",
@@ -43101,414 +43428,6 @@
         "goldstein": -9.5,
         "tone": -5.14,
         "mentions": 16,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1339564860",
-      "kind": "event",
-      "date": "2026-12-24",
-      "isoDate": "2026-12-24T00:00:00.000Z",
-      "observedAt": "2026-12-24T15:15:00.000Z",
-      "description": "Fight — Russian forces → Ukraine near Ukraine. Machine-coded by GDELT 2.1 (3 mentions, 1 source); open the source article for details.",
-      "type": "combat",
-      "lat": 49,
-      "lng": 32,
-      "action": "Fight (GDELT 196)",
-      "actor": "Russian forces",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Fight"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
-      "locationStr": "Ukraine",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://www.foxnews.com/world/zelenskyy-reports-violations-russian-side-trump-brokered-ukraine-ceasefire-goes-effect",
-      "gdelt": {
-        "globalEventId": "1339564860",
-        "eventCode": "196",
-        "geoType": 1,
-        "quadClass": 4,
-        "goldstein": -9.5,
-        "tone": -6.7,
-        "mentions": 3,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1339564861",
-      "kind": "event",
-      "date": "2026-12-24",
-      "isoDate": "2026-12-24T00:00:00.000Z",
-      "observedAt": "2026-12-24T15:15:00.000Z",
-      "description": "Fight — Russian forces → Ukraine near Ukraine. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
-      "type": "combat",
-      "lat": 49,
-      "lng": 32,
-      "action": "Fight (GDELT 196)",
-      "actor": "Russian forces",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Fight"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
-      "locationStr": "Ukraine",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://english.news.cn/europe/20261224/485efbab8ecd4f709977cbf234730c7f/c.html",
-      "gdelt": {
-        "globalEventId": "1339564861",
-        "eventCode": "196",
-        "geoType": 1,
-        "quadClass": 4,
-        "goldstein": -9.5,
-        "tone": -5.14,
-        "mentions": 4,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1339564908",
-      "kind": "event",
-      "date": "2026-12-24",
-      "isoDate": "2026-12-24T00:00:00.000Z",
-      "observedAt": "2026-12-24T15:15:00.000Z",
-      "description": "Fight — Ukraine → Rostov near Ukraine. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
-      "type": "combat",
-      "lat": 49,
-      "lng": 32,
-      "action": "Fight (GDELT 193)",
-      "actor": "Ukraine",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Fight"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
-      "locationStr": "Ukraine",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://english.news.cn/europe/20261224/485efbab8ecd4f709977cbf234730c7f/c.html",
-      "gdelt": {
-        "globalEventId": "1339564908",
-        "eventCode": "193",
-        "geoType": 1,
-        "quadClass": 4,
-        "goldstein": -10,
-        "tone": -5.14,
-        "mentions": 10,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1339566223",
-      "kind": "event",
-      "date": "2026-12-24",
-      "isoDate": "2026-12-24T00:00:00.000Z",
-      "observedAt": "2026-12-24T15:30:00.000Z",
-      "description": "Coercion — Chelyabinsk → Ireland near Kharkiv, Kharkivs'ka Oblast', Ukraine. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
-      "type": "other",
-      "lat": 49.9808,
-      "lng": 36.2527,
-      "action": "Coercion (GDELT 173)",
-      "actor": "Chelyabinsk",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Coercion"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
-      "locationStr": "Kharkiv, Kharkivs'ka Oblast', Ukraine",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://www.themoscowtimes.com/2026/12/24/russian-irish-dual-citizen-sentenced-to-6-years-over-anti-russian-phone-contents-a812612",
-      "gdelt": {
-        "globalEventId": "1339566223",
-        "eventCode": "173",
-        "geoType": 4,
-        "quadClass": 4,
-        "goldstein": -5,
-        "tone": -7.48,
-        "mentions": 1,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1339566224",
-      "kind": "event",
-      "date": "2026-12-24",
-      "isoDate": "2026-12-24T00:00:00.000Z",
-      "observedAt": "2026-12-24T15:30:00.000Z",
-      "description": "Coercion — Chelyabinsk → Irish near Kharkiv, Kharkivs'ka Oblast', Ukraine. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
-      "type": "other",
-      "lat": 49.9808,
-      "lng": 36.2527,
-      "action": "Coercion (GDELT 173)",
-      "actor": "Chelyabinsk",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Coercion"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
-      "locationStr": "Kharkiv, Kharkivs'ka Oblast', Ukraine",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://www.themoscowtimes.com/2026/12/24/russian-irish-dual-citizen-sentenced-to-6-years-over-anti-russian-phone-contents-a812612",
-      "gdelt": {
-        "globalEventId": "1339566224",
-        "eventCode": "173",
-        "geoType": 4,
-        "quadClass": 4,
-        "goldstein": -5,
-        "tone": -7.48,
-        "mentions": 1,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1339567587",
-      "kind": "event",
-      "date": "2026-12-24",
-      "isoDate": "2026-12-24T00:00:00.000Z",
-      "observedAt": "2026-12-24T15:45:00.000Z",
-      "description": "Rejection — Minist Of Defence → Unspecified near Ukraine. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
-      "type": "other",
-      "lat": 49,
-      "lng": 32,
-      "action": "Rejection (GDELT 120)",
-      "actor": "Minist Of Defence",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Rejection"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
-      "locationStr": "Ukraine",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://www.thenational.scot/news/26845856.32-afghan-resettlement-households-fife-face-homelessness/",
-      "gdelt": {
-        "globalEventId": "1339567587",
-        "eventCode": "120",
-        "geoType": 1,
-        "quadClass": 3,
-        "goldstein": -4,
-        "tone": -0.51,
-        "mentions": 5,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1339567761",
-      "kind": "event",
-      "date": "2026-12-24",
-      "isoDate": "2026-12-24T00:00:00.000Z",
-      "observedAt": "2026-12-24T15:45:00.000Z",
-      "description": "Fight — Russian forces → Catholic near Kyiv, Kyyiv, Misto, Ukraine. Machine-coded by GDELT 2.1 (6 mentions, 1 source); open the source article for details.",
-      "type": "combat",
-      "lat": 50.4333,
-      "lng": 30.5167,
-      "action": "Fight (GDELT 196)",
-      "actor": "Russian forces",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Fight"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
-      "locationStr": "Kyiv, Kyyiv, Misto, Ukraine",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://www.dailymail.com/news/article-16392947/Ukraine-Russia-accused-violating-Christmas-ceasefire-hours-commencing.html",
-      "gdelt": {
-        "globalEventId": "1339567761",
-        "eventCode": "196",
-        "geoType": 4,
-        "quadClass": 4,
-        "goldstein": -9.5,
-        "tone": -6.4,
-        "mentions": 6,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1339567772",
-      "kind": "event",
-      "date": "2026-12-24",
-      "isoDate": "2026-12-24T00:00:00.000Z",
-      "observedAt": "2026-12-24T15:45:00.000Z",
-      "description": "Disapproval — Russian forces → Ukraine near Donbas, Ukraine (general), Ukraine. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
-      "type": "other",
-      "lat": 48.5,
-      "lng": 38.5,
-      "action": "Disapproval (GDELT 112)",
-      "actor": "Russian forces",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Disapproval"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
-      "locationStr": "Donbas, Ukraine (general), Ukraine",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://humanevents.com/news/ukraine-russia-accuse-each-other-violating-christmas-truce",
-      "gdelt": {
-        "globalEventId": "1339567772",
-        "eventCode": "112",
-        "geoType": 4,
-        "quadClass": 3,
-        "goldstein": -2,
-        "tone": -1.61,
-        "mentions": 2,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1339567824",
-      "kind": "event",
-      "date": "2026-12-24",
-      "isoDate": "2026-12-24T00:00:00.000Z",
-      "observedAt": "2026-12-24T15:45:00.000Z",
-      "description": "Fight — Ukraine → Catholic near Kyiv, Kyyiv, Misto, Ukraine. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
-      "type": "combat",
-      "lat": 50.4333,
-      "lng": 30.5167,
-      "action": "Fight (GDELT 196)",
-      "actor": "Ukraine",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Fight"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
-      "locationStr": "Kyiv, Kyyiv, Misto, Ukraine",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://www.dailymail.com/news/article-16392947/Ukraine-Russia-accused-violating-Christmas-ceasefire-hours-commencing.html",
-      "gdelt": {
-        "globalEventId": "1339567824",
-        "eventCode": "196",
-        "geoType": 4,
-        "quadClass": 4,
-        "goldstein": -9.5,
-        "tone": -6.4,
-        "mentions": 4,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1339567826",
-      "kind": "event",
-      "date": "2026-12-24",
-      "isoDate": "2026-12-24T00:00:00.000Z",
-      "observedAt": "2026-12-24T15:45:00.000Z",
-      "description": "Fight — Ukraine → Catholic near Kyiv, Kyyiv, Misto, Ukraine. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
-      "type": "combat",
-      "lat": 50.4333,
-      "lng": 30.5167,
-      "action": "Fight (GDELT 196)",
-      "actor": "Ukraine",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Fight"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
-      "locationStr": "Kyiv, Kyyiv, Misto, Ukraine",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://www.dailymail.com/news/article-16392947/Ukraine-Russia-accused-violating-Christmas-ceasefire-hours-commencing.html",
-      "gdelt": {
-        "globalEventId": "1339567826",
-        "eventCode": "196",
-        "geoType": 4,
-        "quadClass": 4,
-        "goldstein": -9.5,
-        "tone": -6.4,
-        "mentions": 2,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1339567830",
-      "kind": "event",
-      "date": "2026-12-24",
-      "isoDate": "2026-12-24T00:00:00.000Z",
-      "observedAt": "2026-12-24T15:45:00.000Z",
-      "description": "Disapproval — Ukraine → Russian forces near Donbas, Ukraine (general), Ukraine. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
-      "type": "other",
-      "lat": 48.5,
-      "lng": 38.5,
-      "action": "Disapproval (GDELT 112)",
-      "actor": "Ukraine",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Disapproval"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
-      "locationStr": "Donbas, Ukraine (general), Ukraine",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://humanevents.com/news/ukraine-russia-accuse-each-other-violating-christmas-truce",
-      "gdelt": {
-        "globalEventId": "1339567830",
-        "eventCode": "112",
-        "geoType": 4,
-        "quadClass": 3,
-        "goldstein": -2,
-        "tone": -1.61,
-        "mentions": 1,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1339567833",
-      "kind": "event",
-      "date": "2026-12-24",
-      "isoDate": "2026-12-24T00:00:00.000Z",
-      "observedAt": "2026-12-24T15:45:00.000Z",
-      "description": "Disapproval — Ukraine → Russian forces near Dnipro, Ukraine (general), Ukraine. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
-      "type": "other",
-      "lat": 46.4975,
-      "lng": 32.3086,
-      "action": "Disapproval (GDELT 112)",
-      "actor": "Ukraine",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Disapproval"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
-      "locationStr": "Dnipro, Ukraine (general), Ukraine",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://humanevents.com/news/ukraine-russia-accuse-each-other-violating-christmas-truce",
-      "gdelt": {
-        "globalEventId": "1339567833",
-        "eventCode": "112",
-        "geoType": 4,
-        "quadClass": 3,
-        "goldstein": -2,
-        "tone": -1.61,
-        "mentions": 1,
         "sources": 1
       }
     }
