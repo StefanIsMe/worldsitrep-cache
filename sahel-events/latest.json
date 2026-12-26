@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "sahel",
-  "collectedAt": "2026-12-26T12:03:04.592Z",
+  "collectedAt": "2026-12-26T13:03:19.726Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 32
+      "count": 33
     },
     {
       "id": "aa-mali",
@@ -40,16 +40,16 @@
     {
       "id": "rfi-africa",
       "url": "https://www.rfi.fr/en/africa/rss",
-      "status": "ok",
-      "count": 5,
-      "filtered": 25
+      "status": "failed",
+      "count": 0,
+      "error": "RSS rfi-africa request failed with HTTP 403"
     },
     {
       "id": "france24-africa",
       "url": "https://www.france24.com/en/africa/rss",
-      "status": "ok",
-      "count": 1,
-      "filtered": 29
+      "status": "failed",
+      "count": 0,
+      "error": "RSS france24-africa request failed with HTTP 403"
     },
     {
       "id": "bbc-africa",
@@ -70,7 +70,7 @@
       "url": "https://rss.dw.com/xml/rss-en-africa",
       "status": "ok",
       "count": 2,
-      "filtered": 8
+      "filtered": 7
     },
     {
       "id": "gnews-jnim",
@@ -90,7 +90,7 @@
       "id": "gnews-niger",
       "url": "https://news.google.com/rss/search?q=Niger%20Niamey%20AES%20junta&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "count": 49,
+      "count": 48,
       "filtered": 0
     },
     {
@@ -101,7 +101,7 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 161,
+  "count": 162,
   "events": [
     {
       "id": "news-vt6sd1",
@@ -1390,6 +1390,40 @@
         "tone": -7.94,
         "mentions": 10,
         "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339746029",
+      "kind": "event",
+      "date": "2026-12-26",
+      "isoDate": "2026-12-26T00:00:00.000Z",
+      "observedAt": "2026-12-26T11:30:00.000Z",
+      "description": "Fight — Chadian → Militia near Niger. Machine-coded by GDELT 2.1 (10 mentions, 2 sources); open the source article for details.",
+      "type": "combat",
+      "lat": 16,
+      "lng": 8,
+      "action": "Fight (GDELT 190)",
+      "actor": "Chadian",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Niger",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.cbsnews.com/news/boko-haram-attack-chad/",
+      "gdelt": {
+        "globalEventId": "1339746029",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -10.36,
+        "mentions": 10,
+        "sources": 2
       }
     },
     {

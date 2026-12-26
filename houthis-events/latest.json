@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "houthis",
-  "collectedAt": "2026-12-26T12:03:04.592Z",
+  "collectedAt": "2026-12-26T13:03:19.726Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 32
+      "count": 36
     },
     {
       "id": "gcaptain",
@@ -26,9 +26,9 @@
     {
       "id": "gnews-houthis",
       "url": "https://news.google.com/rss/search?q=Houthis%20Yemen%20Red%20Sea&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-houthis request failed with HTTP 429"
     },
     {
       "id": "gnews-shipping",
@@ -40,9 +40,9 @@
     {
       "id": "splash247",
       "url": "https://splash247.com/feed/",
-      "status": "ok",
-      "count": 4,
-      "filtered": 6
+      "status": "failed",
+      "count": 0,
+      "error": "RSS splash247 request failed with HTTP 415"
     },
     {
       "id": "loadstar",
@@ -54,9 +54,9 @@
     {
       "id": "france24-me",
       "url": "https://www.france24.com/en/middle-east/rss",
-      "status": "ok",
+      "status": "failed",
       "count": 0,
-      "filtered": 30
+      "error": "RSS france24-me request failed with HTTP 403"
     },
     {
       "id": "gnews-hodeidah",
@@ -80,7 +80,7 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 275,
+  "count": 279,
   "events": [
     {
       "id": "news-q1088",
@@ -1354,6 +1354,142 @@
         "goldstein": -4.4,
         "tone": 0,
         "mentions": 6,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339746703",
+      "kind": "event",
+      "date": "2026-12-26",
+      "isoDate": "2026-12-26T00:00:00.000Z",
+      "observedAt": "2026-12-26T11:45:00.000Z",
+      "description": "Fight — Unspecified → Yemen near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (15 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Fight (GDELT 195)",
+      "actor": "Unspecified",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/air-strikes-hit-yemeni-capital-sanaa",
+      "gdelt": {
+        "globalEventId": "1339746703",
+        "eventCode": "195",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -1.79,
+        "mentions": 15,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339747199",
+      "kind": "event",
+      "date": "2026-12-26",
+      "isoDate": "2026-12-26T00:00:00.000Z",
+      "observedAt": "2026-12-26T11:45:00.000Z",
+      "description": "Disapproval — Ministry → Saudi Arabia near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (4 mentions, 2 sources); open the source article for details.",
+      "type": "other",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Disapproval (GDELT 1124)",
+      "actor": "Ministry",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.therecord.com/business/israeli-fire-kills-at-least-four-people-in-gaza-and-other-mideast-news/article_7eed704c-f1d7-5742-ab7c-dc50c364f5e9.html",
+      "gdelt": {
+        "globalEventId": "1339747199",
+        "eventCode": "1124",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -5.46,
+        "mentions": 4,
+        "sources": 2
+      }
+    },
+    {
+      "id": "gdelt-1339747806",
+      "kind": "event",
+      "date": "2026-12-26",
+      "isoDate": "2026-12-26T00:00:00.000Z",
+      "observedAt": "2026-12-26T11:45:00.000Z",
+      "description": "Disapproval — Yemen → Saudi Arabia near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.winnipegfreepress.com/arts-and-life/life/faith/2026/12/26/israeli-fire-kills-at-least-four-people-in-gaza-and-other-mideast-news",
+      "gdelt": {
+        "globalEventId": "1339747806",
+        "eventCode": "112",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -3.48,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339749327",
+      "kind": "event",
+      "date": "2026-12-26",
+      "isoDate": "2026-12-26T00:00:00.000Z",
+      "observedAt": "2026-12-26T12:15:00.000Z",
+      "description": "Fight — Unspecified → Yemen near Yemen. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Fight (GDELT 192)",
+      "actor": "Unspecified",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://mobile.naharnet.com/stories/en/324653-yemen-s-houthis-seize-key-peak-overlooking-besieged-city",
+      "gdelt": {
+        "globalEventId": "1339749327",
+        "eventCode": "192",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -9.5,
+        "tone": -5.51,
+        "mentions": 10,
         "sources": 1
       }
     },

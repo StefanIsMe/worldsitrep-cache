@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "us-election",
-  "collectedAt": "2026-12-26T12:03:04.592Z",
+  "collectedAt": "2026-12-26T13:03:19.726Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -27,8 +27,8 @@
       "id": "gnews-election",
       "url": "https://news.google.com/rss/search?q=US%20election%20Trump%202028&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "count": 43,
-      "filtered": 7
+      "count": 44,
+      "filtered": 6
     },
     {
       "id": "gnews-policy",
@@ -75,9 +75,9 @@
     {
       "id": "gnews-protest",
       "url": "https://news.google.com/rss/search?q=Trump%20protest%20National%20Guard%20deployment&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-protest request failed with HTTP 429"
+      "status": "ok",
+      "count": 49,
+      "filtered": 1
     },
     {
       "id": "gnews-courts",
@@ -101,8 +101,46 @@
       "note": "no single-country filter for this theatre"
     }
   ],
-  "count": 188,
+  "count": 182,
   "events": [
+    {
+      "id": "news-yix4yy",
+      "kind": "news",
+      "date": "2026-12-26",
+      "isoDate": "2026-12-26T12:38:21.000Z",
+      "description": "Post-midterms, JD Vance shows slivers of daylight with Trump ahead of 2028 (NPR, 2026-12-26. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "NPR",
+      "axis": "Other",
+      "tags": [
+        "NPR",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "NPR",
+      "source": "NPR",
+      "sourceUrl": "https://www.npr.org/2026/12/26/nx-s1-6081328/post-midterms-jd-vance-shows-slivers-of-daylight-with-trump-ahead-of-2028"
+    },
+    {
+      "id": "news-1efj7pu",
+      "kind": "news",
+      "date": "2026-12-26",
+      "isoDate": "2026-12-26T12:38:18.000Z",
+      "description": "Week in Politics:Congress passes chips export bill; Pelosi and McConnell retire (NPR, 2026-12-26. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "NPR",
+      "axis": "Other",
+      "tags": [
+        "NPR",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "NPR",
+      "source": "NPR",
+      "sourceUrl": "https://www.npr.org/2026/12/26/nx-s1-6088738/week-in-politics-congress-passes-chips-export-bill-pelosi-and-mcconnell-retire"
+    },
     {
       "id": "news-762px9",
       "kind": "news",
@@ -140,6 +178,29 @@
       "locationStr": "The Hill",
       "source": "The Hill",
       "sourceUrl": "https://thehill.com/business/6297114-trump-fed-interest-rate-collision/"
+    },
+    {
+      "id": "news-fnuxhy",
+      "kind": "news",
+      "date": "2026-12-26",
+      "isoDate": "2026-12-26T10:00:02.000Z",
+      "description": "What It’ll Take to Be Trump’s Heir Apparent - New York Magazine (New York Magazine, 2026-12-26. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "New York Magazine",
+      "axis": "Other",
+      "tags": [
+        "New York Magazine",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "New York",
+      "source": "New York Magazine",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUTI4Ml93V0p5TlBLTl82LUJHWXpKVU5yV2pseDB4RzRrU2huRGNEZndBMV9hNEwxMmxrRy1PUmZaOW1TYzQ4RzRQNUJUcThCTU9lR2tNa3FLcnlzdzM0U2pMYjBVakdxb3ZMM21LNWozdUhSaDJRaGdrdjlCVXFQaWlOVGtTNnlhbWI1MmlR?oc=5",
+      "lat": 40.71,
+      "lng": -74,
+      "coordsNote": "Headline gazetteer match: \"New York\" (city); verify via source article."
     },
     {
       "id": "news-1u529lk",
@@ -3595,177 +3656,6 @@
       "locationStr": "The Hill",
       "source": "The Hill",
       "sourceUrl": "https://thehill.com/homenews/administration/6298903-donald-trump-chip-export-restrictions-criticism/"
-    },
-    {
-      "id": "news-gj4ro2",
-      "kind": "news",
-      "date": "2026-12-23",
-      "isoDate": "2026-12-23T13:00:00.000Z",
-      "description": "Capitol agenda: Warren pitches Senate ethics shake-up (Politico, 2026-12-23. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Politico",
-      "axis": "Other",
-      "tags": [
-        "Politico",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Politico",
-      "source": "Politico",
-      "sourceUrl": "https://www.politico.com/live-updates/2026/12/23/congress/warren-pitches-senate-ethics-shake-up-01225767"
-    },
-    {
-      "id": "news-wcx0th",
-      "kind": "news",
-      "date": "2026-12-23",
-      "isoDate": "2026-12-23T13:00:00.000Z",
-      "description": "It&#8217;s a blue Christmas for President Trump (The Hill, 2026-12-23. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/opinion/campaign/6296178-its-a-blue-christmas-for-president-trump/"
-    },
-    {
-      "id": "news-1tsv0ev",
-      "kind": "news",
-      "date": "2026-12-23",
-      "isoDate": "2026-12-23T12:54:05.000Z",
-      "description": "House Democrat: Trump &#8216;got caught&#8217; on Red Cross headquarters deal (The Hill, 2026-12-23. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/homenews/house/6298864-house-democrat-jared-moskowitz-donald-trump-red-cross-headquarters-sale/"
-    },
-    {
-      "id": "news-ifpftl",
-      "kind": "news",
-      "date": "2026-12-23",
-      "isoDate": "2026-12-23T12:34:04.000Z",
-      "description": "Trump warns China chip curbs could force trade war, hinting at veto (Axios, 2026-12-23. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Axios",
-      "axis": "Other",
-      "tags": [
-        "Axios",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Axios",
-      "source": "Axios",
-      "sourceUrl": "https://www.axios.com/2026/12/23/trump-china-chips-veto"
-    },
-    {
-      "id": "news-182xkhd",
-      "kind": "news",
-      "date": "2026-12-23",
-      "isoDate": "2026-12-23T12:30:00.000Z",
-      "description": "24 hours&#8217; notice isn&#8217;t due process when you&#8217;re being deported to a third country (The Hill, 2026-12-23. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/opinion/immigration/6295216-scotus-removals-notice-challenge/"
-    },
-    {
-      "id": "news-1a9srlz",
-      "kind": "news",
-      "date": "2026-12-23",
-      "isoDate": "2026-12-23T12:14:37.000Z",
-      "description": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel (NPR, 2026-12-23. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "NPR",
-      "axis": "Other",
-      "tags": [
-        "NPR",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "NPR",
-      "source": "NPR",
-      "sourceUrl": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel"
-    },
-    {
-      "id": "news-1fwmar1",
-      "kind": "news",
-      "date": "2026-12-23",
-      "isoDate": "2026-12-23T12:09:00.000Z",
-      "description": "Federal judge temporarily blocks Trump administration’s effort to deport Somali refugees – live - The Guardian (The Guardian, 2026-12-23. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Guardian",
-      "axis": "Other",
-      "tags": [
-        "The Guardian",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Guardian",
-      "source": "The Guardian",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNZjVZRlBWbnNfa2hYOFRyOEFGTGd4VTk5cVVvdjg1ODVnaHRNS0pCWUdtYUVuY0tLeE54VnNSaUpLV1VFZlN3ZFVEdDZrOUtRcDJsUE5jbDdEbzZiWlV2YWw1aWpqeFFteHdsSHRfZnROQ2h5UEk3c1RRYVdOblh1VnJvUUlkbVBvcmxLRWdUT1hodGQ4NWJnbFBmQ0N2VWVrTE51akFzdHFHSmtPNlI3LTFwWmFuTFhtTTRDLTJPVUhERERTMmJ3VkhQRHpIQXBkLUg1eFo5YmM4dG5wN1pld3BWZjZUYzQyTGhpR0xpQ3hCU0Z4UmhSNVkyeXZhOWxm?oc=5"
-    },
-    {
-      "id": "news-1uwm07k",
-      "kind": "news",
-      "date": "2026-12-23",
-      "isoDate": "2026-12-23T12:09:00.000Z",
-      "description": "Federal judge temporarily blocks Trump administration’s effort to deport Somali refugees – as it happened - The Guardian (The Guardian, 2026-12-23. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Guardian",
-      "axis": "Other",
-      "tags": [
-        "The Guardian",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Guardian",
-      "source": "The Guardian",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMGVJTjFOaFlyLUpuX3JKSU1uTExpR0RkYVk5dmNDd2N4Ump5Q3RDN1NIeGFMZHhZOG04X2hMc0o1bG44ZzFvYjc4Q0ZpbUQtQmRGczR3MkI1U2ttZTJYZ3RWZlIxWHNGM0VPaHA2VzZVc09UQjctc08zNGpXWGNKajBfOWpoRlJXZXpxOUtvcUhOWHpSZGRpckh5dG5pb3FqVWRDMEhtZl9wOGM1OEo5U1ZDZWRBODg2QVpnNWVvV00zczYzWjNz?oc=5"
-    },
-    {
-      "id": "news-dlhdxq",
-      "kind": "news",
-      "date": "2026-12-23",
-      "isoDate": "2026-12-23T12:09:00.000Z",
-      "description": "Federal judge temporarily blocks Trump administration’s effort to deport Somali refugees – live - The Guardian (The Guardian, 2026-12-23. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Guardian",
-      "axis": "Other",
-      "tags": [
-        "The Guardian",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Guardian",
-      "source": "The Guardian",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQck1YVDFjdnQ5cHNtNlZ2OGtGNWtRTmtIelc3Um1zV0g4MWRqcjV4UmtEWmdDdjA4RlBZQU5oUnR5WWJjV0xrdWFRV2FsTUo1cVg4anlBQ180U3FROE1ZVE1Cck8td0k3MHRmUW9GT2VxMjlaUmJiSDNlOFczQW9PM2xHTFF6dEJhQkNRejBqREZ2V29BajJhazE4TVY2UURiaWZOSFRKSkNuV0ZUcU1vSk9DanpBeVQ5VnlJV0lkVHJ2LUowaHRvTWFQcEhETjlVY0owSHpja2QwanVXOTllVWRlWUg4OGtFU3R2TWpxMWR5Z09vSFBvbE5vVDM3NzlT?oc=5"
     }
   ]
 }
