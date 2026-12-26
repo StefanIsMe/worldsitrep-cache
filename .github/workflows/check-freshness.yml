@@ -146,3 +146,9 @@ jobs:
         # Runs after the refresh: a required snapshot that is still stale means a
         # collector is broken or a source is down. Turn the run red so it shows.
         run: node scripts/check-freshness.mjs --strict
+      - name: Fail loudly if the site's automatic briefings are behind
+        if: always()
+        shell: bash
+        run: |
+          body=$(curl -sf --max-time 20 https://worldsitrep.com/api/briefings) || { echo "::error title=Automatic briefings::cannot read the briefings feed"; exit 1; }
+          echo "$body" | node -e 'const d=JSON.parse(require("fs").readFileSync(0));if(!Array.isArray(d.problems))throw new Error("unexpected shape");for(const p of d.problems)console.log("::error title=Automatic briefings::"+p);process.exit(d.problems.length?1:0)'
