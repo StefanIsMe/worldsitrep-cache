@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "taiwan",
-  "collectedAt": "2026-12-27T20:35:40.836Z",
+  "collectedAt": "2026-12-27T21:36:14.471Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 6
+      "count": 8
     },
     {
       "id": "taipei-times",
@@ -62,7 +62,7 @@
       "id": "gnews-kinmen",
       "url": "https://news.google.com/rss/search?q=Kinmen%20Matsu%20Taiwan%20coast%20guard&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "count": 49,
+      "count": 48,
       "filtered": 0
     },
     {
@@ -80,7 +80,7 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 163,
+  "count": 166,
   "events": [
     {
       "id": "news-195qv4l",
@@ -306,6 +306,44 @@
       "locationStr": "Taipei Times",
       "source": "Taipei Times",
       "sourceUrl": "https://www.taipeitimes.com/News/front/archives/2026/12/28/2003870196"
+    },
+    {
+      "id": "news-5ng4d7",
+      "kind": "news",
+      "date": "2026-12-27",
+      "isoDate": "2026-12-27T21:30:08.000Z",
+      "description": "Iran war exposes the fragility of America’s encirclement of China (SCMP, 2026-12-27. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "SCMP",
+      "axis": "Other",
+      "tags": [
+        "SCMP",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "SCMP",
+      "source": "SCMP",
+      "sourceUrl": "https://www.scmp.com/opinion/world-opinion/article/3379001/iran-war-exposes-fragility-americas-encirclement-china"
+    },
+    {
+      "id": "news-4bf9e",
+      "kind": "news",
+      "date": "2026-12-27",
+      "isoDate": "2026-12-27T21:00:00.000Z",
+      "description": "China or Japan? No one in South-east Asia wants to have to choose (Straits Times, 2026-12-27. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Straits Times",
+      "axis": "Other",
+      "tags": [
+        "Straits Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Straits Times",
+      "source": "Straits Times",
+      "sourceUrl": "https://www.straitstimes.com/asia/east-asia/china-or-japan-no-one-in-south-east-asia-wants-to-have-to-choose"
     },
     {
       "id": "news-706uye",
@@ -1390,6 +1428,74 @@
         "goldstein": -5,
         "tone": -4.13,
         "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339881028",
+      "kind": "event",
+      "date": "2026-12-27",
+      "isoDate": "2026-12-27T00:00:00.000Z",
+      "observedAt": "2026-12-27T21:00:00.000Z",
+      "description": "Fight — China → Taiwan near Taiwan. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 24,
+      "lng": 121,
+      "action": "Fight (GDELT 190)",
+      "actor": "China",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.rawstory.com/trump-china-2678863552/",
+      "gdelt": {
+        "globalEventId": "1339881028",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -7.39,
+        "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339881193",
+      "kind": "event",
+      "date": "2026-12-27",
+      "isoDate": "2026-12-27T00:00:00.000Z",
+      "observedAt": "2026-12-27T21:00:00.000Z",
+      "description": "Disapproval — President → Taiwan near Taiwan. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 24,
+      "lng": 121,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "President",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.rawstory.com/trump-china-2678863552/",
+      "gdelt": {
+        "globalEventId": "1339881193",
+        "eventCode": "112",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -7.39,
+        "mentions": 8,
         "sources": 1
       }
     },
@@ -4373,25 +4479,6 @@
       "locationStr": "SCMP",
       "source": "SCMP",
       "sourceUrl": "https://www.scmp.com/news/china/diplomacy/article/3379217/china-must-build-home-grown-ai-ethnic-minority-languages-expert"
-    },
-    {
-      "id": "news-1tzaedp",
-      "kind": "news",
-      "date": "2026-12-24",
-      "isoDate": "2026-12-24T21:07:24.000Z",
-      "description": "Trump says he’ll sign sweeping chip bills as China vows ‘resolute countermeasures’ (SCMP, 2026-12-24. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "SCMP",
-      "axis": "Other",
-      "tags": [
-        "SCMP",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "SCMP",
-      "source": "SCMP",
-      "sourceUrl": "https://www.scmp.com/news/china/diplomacy/article/3379293/trump-says-hell-sign-sweeping-chip-bills-china-vows-resolute-countermeasures"
     }
   ]
 }

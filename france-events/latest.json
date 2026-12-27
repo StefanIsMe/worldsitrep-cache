@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "france",
-  "collectedAt": "2026-12-27T20:35:40.836Z",
+  "collectedAt": "2026-12-27T21:36:14.471Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 2
+      "count": 5
     },
     {
       "id": "gnews-france-protests",
@@ -20,7 +20,7 @@
       "id": "gnews-lycees",
       "url": "https://news.google.com/rss/search?q=France%20lyc%C3%A9es%20blockades&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "count": 38,
+      "count": 37,
       "filtered": 0
     },
     {
@@ -52,7 +52,7 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 331,
+  "count": 334,
   "events": [
     {
       "id": "gdelt-1339796648",
@@ -2907,6 +2907,108 @@
         "goldstein": -9.5,
         "tone": -2.62,
         "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339880520",
+      "kind": "event",
+      "date": "2026-12-27",
+      "isoDate": "2026-12-27T00:00:00.000Z",
+      "observedAt": "2026-12-27T20:45:00.000Z",
+      "description": "Threat — United States → American near Paris, France (general), France. Machine-coded by GDELT 2.1 (4 mentions, 2 sources); open the source article for details.",
+      "type": "other",
+      "lat": 48.8667,
+      "lng": 2.33333,
+      "action": "Threat (GDELT 138)",
+      "actor": "United States",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Paris, France (general), France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "http://www.heraldglobe.com/news/279528374/nato-2026-and-2027-from-proxy-conflict-to-open-war-with-russia",
+      "gdelt": {
+        "globalEventId": "1339880520",
+        "eventCode": "138",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -7,
+        "tone": -4.33,
+        "mentions": 4,
+        "sources": 2
+      }
+    },
+    {
+      "id": "gdelt-1339881312",
+      "kind": "event",
+      "date": "2026-12-27",
+      "isoDate": "2026-12-27T00:00:00.000Z",
+      "observedAt": "2026-12-27T21:00:00.000Z",
+      "description": "Fight — Government Forces → Rebel Group near France. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 46,
+      "lng": 2,
+      "action": "Fight (GDELT 190)",
+      "actor": "Government Forces",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo",
+      "gdelt": {
+        "globalEventId": "1339881312",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -3.89,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339882035",
+      "kind": "event",
+      "date": "2026-12-27",
+      "isoDate": "2026-12-27T00:00:00.000Z",
+      "observedAt": "2026-12-27T21:15:00.000Z",
+      "description": "Disapproval — London → France near Paris, France (general), France. Machine-coded by GDELT 2.1 (3 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 48.8667,
+      "lng": 2.33333,
+      "action": "Disapproval (GDELT 111)",
+      "actor": "London",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Paris, France (general), France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.tvguide.co.uk/articles/a-tale-of-two-cities-filming-locations-bbc-one-adaptation-set-paris-london-but-filmed-another-european-city/",
+      "gdelt": {
+        "globalEventId": "1339882035",
+        "eventCode": "111",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": 0.62,
+        "mentions": 3,
         "sources": 1
       }
     },
