@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "us-election",
-  "collectedAt": "2026-12-27T14:03:14.120Z",
+  "collectedAt": "2026-12-27T15:05:43.552Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -26,9 +26,9 @@
     {
       "id": "gnews-election",
       "url": "https://news.google.com/rss/search?q=US%20election%20Trump%202028&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 41,
-      "filtered": 9
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-election request failed with HTTP 429"
     },
     {
       "id": "gnews-policy",
@@ -41,8 +41,8 @@
       "id": "thehill",
       "url": "https://thehill.com/feed/",
       "status": "ok",
-      "count": 26,
-      "filtered": 24
+      "count": 27,
+      "filtered": 23
     },
     {
       "id": "politico-congress",
@@ -101,8 +101,27 @@
       "note": "no single-country filter for this theatre"
     }
   ],
-  "count": 130,
+  "count": 127,
   "events": [
+    {
+      "id": "news-1szatt8",
+      "kind": "news",
+      "date": "2026-12-27",
+      "isoDate": "2026-12-27T14:08:46.000Z",
+      "description": "Putin says he has ‘a certain chemistry’ with Trump (The Hill, 2026-12-27. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/homenews/administration/6302940-putin-trump-chemistry-peace-deal/"
+    },
     {
       "id": "news-1yrky0j",
       "kind": "news",
@@ -260,44 +279,6 @@
       "sourceUrl": "https://thehill.com/homenews/6298392-schumers-biggest-2027-headache-half-a-dozen-white-house-hopefuls-in-his-caucus/"
     },
     {
-      "id": "news-xqnv3y",
-      "kind": "news",
-      "date": "2026-12-27",
-      "isoDate": "2026-12-27T10:30:24.000Z",
-      "description": "Midterm Elections 2026: Congress Polls, Charts and More - NBC News (NBC News, 2026-12-27. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "NBC News",
-      "axis": "Other",
-      "tags": [
-        "NBC News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "NBC News",
-      "source": "NBC News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5"
-    },
-    {
-      "id": "news-12olopt",
-      "kind": "news",
-      "date": "2026-12-27",
-      "isoDate": "2026-12-27T10:30:21.000Z",
-      "description": "Tracking the 2026 Early Vote: Midterm Election Results - NBC News (NBC News, 2026-12-27. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "NBC News",
-      "axis": "Other",
-      "tags": [
-        "NBC News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "NBC News",
-      "source": "NBC News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CNDhGdFFLbHU0dnFMZGZ5T2Z4LVNzYk5Mb0lHNXZhQW56U09sX1RmWmRLZmlvRnQtOHNHUlZlS3NZckF2WHF0LXVZOHROTTBCMnQzbkM2X1JCYkY5RGpwamRubEc4M3lPaFE?oc=5"
-    },
-    {
       "id": "news-111n7d1",
       "kind": "news",
       "date": "2026-12-27",
@@ -448,6 +429,44 @@
       "locationStr": "The Hill",
       "source": "The Hill",
       "sourceUrl": "https://thehill.com/policy/defense/6302868-trump-signals-cuba-military-action/"
+    },
+    {
+      "id": "news-12olopt",
+      "kind": "news",
+      "date": "2026-12-27",
+      "isoDate": "2026-12-27T03:33:16.000Z",
+      "description": "Tracking the 2026 Early Vote: Midterm Election Results - NBC News (NBC News, 2026-12-27. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "NBC News",
+      "axis": "Other",
+      "tags": [
+        "NBC News",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "NBC News",
+      "source": "NBC News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CNDhGdFFLbHU0dnFMZGZ5T2Z4LVNzYk5Mb0lHNXZhQW56U09sX1RmWmRLZmlvRnQtOHNHUlZlS3NZckF2WHF0LXVZOHROTTBCMnQzbkM2X1JCYkY5RGpwamRubEc4M3lPaFE?oc=5"
+    },
+    {
+      "id": "news-xqnv3y",
+      "kind": "news",
+      "date": "2026-12-27",
+      "isoDate": "2026-12-27T03:00:20.000Z",
+      "description": "Midterm Elections 2026: Congress Polls, Charts and More - NBC News (NBC News, 2026-12-27. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "NBC News",
+      "axis": "Other",
+      "tags": [
+        "NBC News",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "NBC News",
+      "source": "NBC News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5"
     },
     {
       "id": "news-1nqdhph",
@@ -2572,90 +2591,6 @@
       "locationStr": "The Guardian",
       "source": "The Guardian",
       "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaHJId2lrWW1aNW91OWdOcVBhMnRsZTVRNVZxdzBNVFNhSm1JeHVrQzg4NnA1eDVtQlBNYUltX24zVW1iZnJwVXNndnZTLTdjNnZfVnZYUTVGa1ZOcENzMExBM2J0RGZ6eUZnOVRxWDFiY3kxczhjM2VLd043RXp0MW1wQXFMSjg?oc=5"
-    },
-    {
-      "id": "news-ila8f9",
-      "kind": "news",
-      "date": "2026-12-24",
-      "isoDate": "2026-12-24T15:02:44.000Z",
-      "description": "Federal Judge Halts Deportation Policy Affecting 4,400 Somali Refugees: Maine's Somali Community Watches Closely - The Maine Wire (The Maine Wire, 2026-12-24. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Maine Wire",
-      "axis": "Other",
-      "tags": [
-        "The Maine Wire",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Maine Wire",
-      "source": "The Maine Wire",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRVQ2bFRlc2pKdXV6SFU1cTFRQ1FPM0tLdUg4Qkdmck1zQWExOG4yckdqeFdWbldPQlVDbkItSjZ0QkE0OWFZMTJTbk10YzY5aF84Nkg2bENubnJqUmtJeFhPOVJLZEljSmVLWlIwOUV5QUZRWWZWSVBZWExnb0plcmhJd0hhYTNUdTFmeWdpcWRYT0FUUDJPNXpLSl9kbllPbmVOTkRlazlzUDgzNzR6bzNvRzgwSlkybldfOHM5YkNzalhraEtaNzhnOFpkdGNkd2RxTE4xRGFpV1JmRjR0Zg?oc=5"
-    },
-    {
-      "id": "news-1wci0j3",
-      "kind": "news",
-      "date": "2026-12-24",
-      "isoDate": "2026-12-24T15:00:00.000Z",
-      "description": "AI is already fueling human trafficking — Congress must act (The Hill, 2026-12-24. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/opinion/criminal-justice/6280583-ai-is-already-fueling-human-trafficking-congress-must-act/"
-    },
-    {
-      "id": "news-1d0ci85",
-      "kind": "news",
-      "date": "2026-12-24",
-      "isoDate": "2026-12-24T14:25:12.000Z",
-      "description": "Judge dismisses challenge to planned Trump library in Miami (The Hill, 2026-12-24. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Miami",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/regulation/court-battles/6301047-judge-dismisses-trump-library-lawsuit/",
-      "lat": 25.77416,
-      "lng": -80.1936,
-      "coordsNote": "OSM geocode: matched \"Miami\" → Miami, Miami-Dade County, Florida; © OpenStreetMap contributors."
-    },
-    {
-      "id": "news-1dwstun",
-      "kind": "news",
-      "date": "2026-12-24",
-      "isoDate": "2026-12-24T14:25:00.000Z",
-      "description": "Judge dismisses challenge to planned Trump library in Miami - The Hill (The Hill, 2026-12-24. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Miami",
-      "source": "The Hill",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZVIzcXN2YjZRSjNRSkdWNDcwdTU3dVItcXNFaHZyOEY0NjBuNUZHUWFDVGtNVkRzT3o5cUJrdXgxQWtaVlh0aXo1aDNiOXU1elo2VUUxMHpUX1A4dV9TWUVxRFdMLUdNRlJOVGE2am8zN0VuUmw5ZlpOZlhKeVk2aFdiLW8xajF3eEZkTktIX1NweHpVZkHSAZsBQVVfeXFMT1BrVm42S1d4bEYxaWlJZlNxamJ5WE5FMnRQOEtneWFZMDg4S1pYS1dTazYyN21TVkRuRXNzeUNnLUJjYm1qOVcycGZIM2hMNlVyaXRNSVhDajlkNjJRYWZScVNmSFNtTFlZNWtRMkNSUTBxbmJKU3dDNWg3NTRwX3Q4cklnYUZnYlpoRXZuVVRub0thTUdHMzlBTjg?oc=5",
-      "lat": 25.77416,
-      "lng": -80.1936,
-      "coordsNote": "OSM geocode: matched \"Miami\" → Miami, Miami-Dade County, Florida; © OpenStreetMap contributors."
     }
   ]
 }
