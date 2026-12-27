@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "houthis",
-  "collectedAt": "2026-12-27T13:05:12.557Z",
+  "collectedAt": "2026-12-27T14:03:14.120Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 13
+      "count": 14
     },
     {
       "id": "gcaptain",
@@ -80,14 +80,33 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 322,
+  "count": 320,
   "events": [
+    {
+      "id": "news-44yvog",
+      "kind": "news",
+      "date": "2026-12-27",
+      "isoDate": "2026-12-27T13:35:15.000Z",
+      "description": "In Yemen, an Ancient Port City Girds for War - The New York Times (The New York Times, 2026-12-27. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The New York Times",
+      "axis": "Other",
+      "tags": [
+        "The New York Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The New York Times",
+      "source": "The New York Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLVViN2RERnp3M0hGZzlHYjFSdFJnNlo2ejZlQ29kNzBpaUVPbS1ITXZVM0pYOTRFeFo1SEhZdzRfdmg4eEJBNTk2VXFzSGJ1ZmtBUWFxb2dFdmIzOFFQU2RDZ0lCc2dVb0RXc3RCczBIV0JCYVJGSGVuazN6MnFyVQ?oc=5"
+    },
     {
       "id": "news-1qa2vop",
       "kind": "news",
       "date": "2026-12-27",
       "isoDate": "2026-12-27T12:53:59.000Z",
-      "description": "Funeral procession taking place for Hezbollah commander killed in Israeli strike (BBC, 2026-12-27. Headline + link only.)",
+      "description": "Funeral taking place for Hezbollah commander killed in Israeli strike (BBC, 2026-12-27. Headline + link only.)",
       "type": "other",
       "action": "News report",
       "actor": "BBC",
@@ -146,25 +165,6 @@
       "lat": 15.35,
       "lng": 44.21,
       "coordsNote": "Headline gazetteer match: \"Sanaa\" (city); verify via source article."
-    },
-    {
-      "id": "news-44yvog",
-      "kind": "news",
-      "date": "2026-12-27",
-      "isoDate": "2026-12-27T10:01:02.000Z",
-      "description": "In Yemen, an Ancient Port City Girds for War - The New York Times (The New York Times, 2026-12-27. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The New York Times",
-      "axis": "Other",
-      "tags": [
-        "The New York Times",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The New York Times",
-      "source": "The New York Times",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLVViN2RERnp3M0hGZzlHYjFSdFJnNlo2ejZlQ29kNzBpaUVPbS1ITXZVM0pYOTRFeFo1SEhZdzRfdmg4eEJBNTk2VXFzSGJ1ZmtBUWFxb2dFdmIzOFFQU2RDZ0lCc2dVb0RXc3RCczBIV0JCYVJGSGVuazN6MnFyVQ?oc=5"
     },
     {
       "id": "news-w58ssl",
@@ -2483,6 +2483,40 @@
         "goldstein": -5,
         "tone": -3.95,
         "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339846180",
+      "kind": "event",
+      "date": "2026-12-27",
+      "isoDate": "2026-12-27T00:00:00.000Z",
+      "observedAt": "2026-12-27T13:00:00.000Z",
+      "description": "Fight — Iran → Unspecified near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Fight (GDELT 190)",
+      "actor": "Iran",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o",
+      "gdelt": {
+        "globalEventId": "1339846180",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -8.36,
+        "mentions": 1,
         "sources": 1
       }
     },
@@ -10398,71 +10432,6 @@
       "locationStr": "Al-Monitor",
       "source": "Al-Monitor",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX2tEeHl2eUNIejZTY3E1SlU0bnFLbTZTSy1sTXZsVFZYY1o1dzhaX25jSWtJSFBKLVgycDgyWWFvQjhpalhYMWJvZUFoWS0zbVdEZ2I5RWRuOC1xeEJKbjZLMHNIemJkWmRCVG5JeU8xMl9tQW81TjlKZXdHclpLaU1NVzYtcTQ5LTZMSWR6d0NLV2JnS1l2VWhrWTRNLWhJYkE?oc=5"
-    },
-    {
-      "id": "news-1xuvu4t",
-      "kind": "news",
-      "date": "2026-12-24",
-      "isoDate": "2026-12-24T13:18:50.000Z",
-      "description": "Yemen: Fierce Clashes Erupt in Taiz as Saudi Airstrikes Hit Sanaa , Houthis Claim Attack on Saudi Gas Facility - Yemen Online (Yemen Online, 2026-12-24. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yemen Online",
-      "axis": "Other",
-      "tags": [
-        "Yemen Online",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Sanaa",
-      "source": "Yemen Online",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ad2xDTDdOanBtNm1BdDFPR2xHU25ORFBIeXVobm56UWdfdUtlQ29SQUhiTGhqVnM5UHQta2ZNT2JTdklkM2c1UU5yUnJ1S285eHEzWEsxdUJXdw?oc=5",
-      "lat": 15.35,
-      "lng": 44.21,
-      "coordsNote": "Headline gazetteer match: \"Sanaa\" (city); verify via source article."
-    },
-    {
-      "id": "news-c8fjw5",
-      "kind": "news",
-      "date": "2026-12-24",
-      "isoDate": "2026-12-24T13:18:50.000Z",
-      "description": "Yemen: Fierce Clashes Erupt in Taiz as Saudi Airstrikes Hit Sanaa , Houthis Claim Attack on Saudi Gas Facility - Yemen Online (Yemen Online, 2026-12-24. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yemen Online",
-      "axis": "Other",
-      "tags": [
-        "Yemen Online",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Sanaa",
-      "source": "Yemen Online",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAxTDljUVdhRG1vY0lNelVvb3ZIV3h1NElwMjdXcVdLMl92ZFpxRlluSERTbWxfTlc2R193bjhMaDh5YVZXbG4wc3BkYXpCX29LVm00M2dZdE0?oc=5",
-      "lat": 15.35,
-      "lng": 44.21,
-      "coordsNote": "Headline gazetteer match: \"Sanaa\" (city); verify via source article."
-    },
-    {
-      "id": "news-qv632x",
-      "kind": "news",
-      "date": "2026-12-24",
-      "isoDate": "2026-12-24T13:14:33.000Z",
-      "description": "Two Tankers Attacked Off Oman, UKMTO Says (gCaptain, 2026-12-24. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "gCaptain",
-      "axis": "Other",
-      "tags": [
-        "gCaptain",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "gCaptain",
-      "source": "gCaptain",
-      "sourceUrl": "https://gcaptain.com/two-tankers-attacked-off-oman-ukmto-says/"
     }
   ]
 }
