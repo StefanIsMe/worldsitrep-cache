@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "sahel",
-  "collectedAt": "2026-12-27T08:04:40.714Z",
+  "collectedAt": "2026-12-27T09:04:45.802Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 6
+      "count": 0
     },
     {
       "id": "aa-mali",
@@ -33,9 +33,9 @@
     {
       "id": "gnews-sahel",
       "url": "https://news.google.com/rss/search?q=Sahel%20Mali%20Burkina%20Niger&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-sahel request failed with HTTP 429"
     },
     {
       "id": "rfi-africa",
@@ -101,7 +101,7 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 103,
+  "count": 102,
   "events": [
     {
       "id": "gdelt-1339803072",
@@ -3379,25 +3379,6 @@
       "locationStr": "BBC",
       "source": "BBC",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ZbXU4Y19HWUVrZWdhamw1UHpqM3ZRVmNOTjBEdVNHbWlucnRpQVEyRDA2U2o5ZmxmVTBLcVRkclo3bnNLeW5OT1pfdlZvYXJxTmV1amp4U0FrSDBpMXfSAWNBVV95cUxPOWkwbDYyQVhIUjJJSUQ3RE9IMkY5NFJxbXhzbkxkam9JLVdMckdVNzJjZGFhZjFBSlZpanh0NHFuQ0J3ZlpFR3l0bDRXVTdEVV94Nk5oMHlnNTQ4Z3VQam52QlU?oc=5"
-    },
-    {
-      "id": "news-1yr4s26",
-      "kind": "news",
-      "date": "2026-12-24",
-      "isoDate": "2026-12-24T08:06:20.000Z",
-      "description": "Alliance of Sahel States condemn EU's diplomatic and security moves (Africanews, 2026-12-24. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Africanews",
-      "axis": "Other",
-      "tags": [
-        "Africanews",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Africanews",
-      "source": "Africanews",
-      "sourceUrl": "http://www.africanews.com/2026/12/24/alliance-of-sahel-states-condemn-eus-diplomatic-and-security-moves/"
     }
   ]
 }

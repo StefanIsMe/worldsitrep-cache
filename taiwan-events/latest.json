@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "taiwan",
-  "collectedAt": "2026-12-27T08:04:40.714Z",
+  "collectedAt": "2026-12-27T09:04:45.802Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 3
+      "count": 2
     },
     {
       "id": "taipei-times",
@@ -42,7 +42,7 @@
       "url": "https://rss.dw.com/rdf/rss-en-asia",
       "status": "ok",
       "count": 1,
-      "filtered": 9
+      "filtered": 10
     },
     {
       "id": "st-asia",
@@ -54,16 +54,16 @@
     {
       "id": "gnews-arms",
       "url": "https://news.google.com/rss/search?q=Taiwan%20US%20arms%20sale&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-arms request failed with HTTP 429"
     },
     {
       "id": "gnews-kinmen",
       "url": "https://news.google.com/rss/search?q=Kinmen%20Matsu%20Taiwan%20coast%20guard&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 49,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-kinmen request failed with HTTP 429"
     },
     {
       "id": "gnews-hankuang",
@@ -82,6 +82,44 @@
   ],
   "count": 134,
   "events": [
+    {
+      "id": "news-46735m",
+      "kind": "news",
+      "date": "2026-12-27",
+      "isoDate": "2026-12-27T08:59:14.000Z",
+      "description": "Russian court fines Chinese tourist for ‘inciting hatred’ in Vladivostok video (SCMP, 2026-12-27. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "SCMP",
+      "axis": "Other",
+      "tags": [
+        "SCMP",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "SCMP",
+      "source": "SCMP",
+      "sourceUrl": "https://www.scmp.com/news/china/diplomacy/article/3379447/russian-court-fines-chinese-tourist-inciting-hatred-vladivostok-video"
+    },
+    {
+      "id": "news-bynnp5",
+      "kind": "news",
+      "date": "2026-12-27",
+      "isoDate": "2026-12-27T08:30:09.000Z",
+      "description": "How Europe’s 2027 elections could reshape its ties with Moscow and Beijing (SCMP, 2026-12-27. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "SCMP",
+      "axis": "Other",
+      "tags": [
+        "SCMP",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "SCMP",
+      "source": "SCMP",
+      "sourceUrl": "https://www.scmp.com/opinion/world-opinion/article/3379126/how-europes-2027-elections-could-reshape-its-ties-moscow-and-beijing"
+    },
     {
       "id": "news-1emyv9s",
       "kind": "news",
@@ -3517,44 +3555,6 @@
       "locationStr": "SCMP",
       "source": "SCMP",
       "sourceUrl": "https://www.scmp.com/news/china/diplomacy/article/3379263/china-patrols-near-sabina-shoal-push-routine-presence-contested-waters"
-    },
-    {
-      "id": "news-a04k50",
-      "kind": "news",
-      "date": "2026-12-24",
-      "isoDate": "2026-12-24T08:49:25.000Z",
-      "description": "China calls for stronger military ties as Saudi defence minister visits Beijing (Straits Times, 2026-12-24. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Straits Times",
-      "axis": "Other",
-      "tags": [
-        "Straits Times",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Straits Times",
-      "source": "Straits Times",
-      "sourceUrl": "https://www.straitstimes.com/asia/east-asia/china-calls-for-stronger-military-ties-as-saudi-defence-minister-visits-beijing"
-    },
-    {
-      "id": "news-o7en65",
-      "kind": "news",
-      "date": "2026-12-24",
-      "isoDate": "2026-12-24T08:49:25.000Z",
-      "description": "China calls for stronger military ties as Saudi defence minister visits Beijing (Straits Times, 2026-12-24. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Straits Times",
-      "axis": "Other",
-      "tags": [
-        "Straits Times",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Straits Times",
-      "source": "Straits Times",
-      "sourceUrl": "https://www.straitstimes.com/asia/china-calls-for-stronger-military-ties-as-saudi-defence-minister-visits-beijing"
     }
   ]
 }
