@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "korea",
-  "collectedAt": "2026-12-27T15:05:43.552Z",
+  "collectedAt": "2026-12-27T16:35:32.493Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -27,15 +27,15 @@
       "id": "korea-times",
       "url": "https://feed.koreatimes.co.kr/k/allnews.xml",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "filtered": 0
     },
     {
       "id": "gnews-korea",
       "url": "https://news.google.com/rss/search?q=North%20Korea%20missile%20Kim&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-korea request failed with HTTP 429"
     },
     {
       "id": "nknews",
@@ -94,8 +94,27 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 342,
+  "count": 339,
   "events": [
+    {
+      "id": "news-1q75j55",
+      "kind": "news",
+      "date": "2026-12-27",
+      "isoDate": "2026-12-27T16:37:03.000Z",
+      "description": "Families of Jeju Air crash victims mark grim second anniversary at Muan airport (Korea Times, 2026-12-27. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Korea Times",
+      "axis": "Other",
+      "tags": [
+        "Korea Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Korea Times",
+      "source": "Korea Times",
+      "sourceUrl": "https://www.koreatimes.co.kr/southkorea/20261228/families-of-jeju-air-crash-victims-mark-grim-second-anniversary-at-muan-airport?utm_source=rss"
+    },
     {
       "id": "news-14kcgkd",
       "kind": "news",
@@ -9931,82 +9950,6 @@
       "locationStr": "UA.NEWS",
       "source": "UA.NEWS",
       "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS2ZDOGd4Y1Y2NkxYRXJoZDdtb3ZJTnpDQWQ1dGFWMUJaRGFVM3ljaWQzbkp4Tk5MakNqa1ptTzExSjlWOGZLR3pVRXpRc2dsV1h1MEMtZ1o5cE5HTWp5Und6NEFQd2dielRoTVlYd0haZzVzRWVKTTNObG8xTUhNRGNzLVJJSXlJQk9mWm9xOVNaTkk?oc=5"
-    },
-    {
-      "id": "news-13ei75s",
-      "kind": "news",
-      "date": "2026-12-24",
-      "isoDate": "2026-12-24T16:10:22.000Z",
-      "description": "Int'l humanitarian funding for N. Korea falls 10 pct on-year in 2026: U.N. data (Yonhap, 2026-12-24. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yonhap",
-      "axis": "Other",
-      "tags": [
-        "Yonhap",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Yonhap",
-      "source": "Yonhap",
-      "sourceUrl": "https://en.yna.co.kr/view/AEN20261225000200315"
-    },
-    {
-      "id": "news-19g6g41",
-      "kind": "news",
-      "date": "2026-12-24",
-      "isoDate": "2026-12-24T15:27:21.000Z",
-      "description": "True Scale of Putin’s Humiliating Setback Exposed as North Korea Supplies Dry Up - The Daily Beast (The Daily Beast, 2026-12-24. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Daily Beast",
-      "axis": "Other",
-      "tags": [
-        "The Daily Beast",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Daily Beast",
-      "source": "The Daily Beast",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObzNaTGRNSDFyeGpZOGFudHZEVllTR1UyREpXeWQ2YmtYZF9WTVhDMnBWWmE4anl2WVhRTWhqWWIwMFA0dVpwZWV0YXlLaVpNN0xla3FxYTlpMzVzTTBZc1FxcjhTV3UxY3dMU0pqUlBTc0lsc01JWU15T3hKZkVWeDJOSTVueWlBX09DQkpHQ0plU3VmQWF2WDdKMG1Ic3lna2t4d0NpTTkyU3hLWVE?oc=5"
-    },
-    {
-      "id": "news-1qop0a4",
-      "kind": "news",
-      "date": "2026-12-24",
-      "isoDate": "2026-12-24T15:27:21.000Z",
-      "description": "True Scale of Putin’s Humiliating Setback Exposed as North Korea Supplies Dry Up - Yahoo (Yahoo, 2026-12-24. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yahoo",
-      "axis": "Other",
-      "tags": [
-        "Yahoo",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Yahoo",
-      "source": "Yahoo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYWZEaTFFWGVGZUU1WmpnVkJQdS14VGxJNkZGNk5MVENPZGhfMlRFTzBTeHB5TUR2UEhSY3ZHU3lYalhZbW12X1NER2x6M25QcHFDbWU3bm9vSWY1Q1hldU9RVlFSaDlmQzRWSFJOT2xJcmJsUG5xTVhwcFd0V3NlRHV3Q1VrMWhpdm1xcERRUXJLb0pZNWN0Rg?oc=5"
-    },
-    {
-      "id": "news-vbud2y",
-      "kind": "news",
-      "date": "2026-12-24",
-      "isoDate": "2026-12-24T15:27:21.000Z",
-      "description": "True Scale of Putin’s Humiliating Setback Exposed as North Korea Supplies Dry Up - Yahoo News UK (Yahoo News UK, 2026-12-24. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yahoo News UK",
-      "axis": "Other",
-      "tags": [
-        "Yahoo News UK",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Yahoo News UK",
-      "source": "Yahoo News UK",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPS2JqdFp2Rmg1d2ZzSFJYQkVJYzZCZmdHSDlvUGJlZXFGQXdDaDhBcTd6YW1qanY1SE0yQVJibjhNY3V1SzgzMjhscFVtQ0J4aDMxNDZZNkZ1Zl82dHhOVmVaT3lKVTloempCUmo2UzQ5VlBUU3B5NXYyMktmb2Q3cmNHRQ?oc=5"
     }
   ]
 }

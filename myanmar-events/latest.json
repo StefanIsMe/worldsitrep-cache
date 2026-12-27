@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "myanmar",
-  "collectedAt": "2026-12-27T15:05:43.552Z",
+  "collectedAt": "2026-12-27T16:35:32.493Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -54,9 +54,9 @@
     {
       "id": "gnews-rakhine",
       "url": "https://news.google.com/rss/search?q=Rakhine%20Arakan%20Army&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-rakhine request failed with HTTP 429"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "reliefweb",
@@ -66,8 +66,31 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 103,
+  "count": 102,
   "events": [
+    {
+      "id": "news-1hd62i",
+      "kind": "news",
+      "date": "2026-12-27",
+      "isoDate": "2026-12-27T15:55:55.000Z",
+      "description": "Myanmar's Junta Declared a Christmas Truce—Days After Destroying Churches in Chin State - Latin Times (Latin Times, 2026-12-27. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Latin Times",
+      "axis": "Other",
+      "tags": [
+        "Latin Times",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Chin State",
+      "source": "Latin Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZ1EyV0xZbko5eVlGTnY5SDJqMERseG1RQmNCQXNoREdqMm9CSF9mRU1xaWtzNDBfM0Q1a2RrUjdKVmpNVE5OTlM3R21CVGpkNTFUbnVpME5kSkw0STZXODd1aENpMFJqT1NwbGVsWlNQYnBsb3UwVHM3MG9YamlhaW1B?oc=5",
+      "lat": 22.01824,
+      "lng": 93.5038,
+      "coordsNote": "OSM geocode: matched \"Chin State\" → Chin, Myanmar; © OpenStreetMap contributors."
+    },
     {
       "id": "news-6gd8yu",
       "kind": "news",
@@ -1186,25 +1209,6 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYnlFamo0cEZuM0VlVnUxZlZ4UlFKLUZXRTc5ZFRXTHNNVWlpa25EQTcxVjRtUFNfb0VpYnVQVnhDVEV6cWpQaTBsQ2NOdnZCZlJxc1BMaFlNc2hRWGtIdzZROE5fUlQxXzNhQXAzV1F3Q1d5bjhSX25hdGlHSnhfNU5oaXpEVXRTRlFqR2RqcWFpVEszTXlvZ3dlb2VBZ1pmWWNhQ0d6NXQ1X2hxT0o4b3FDclFuLWd5SHdQcHVEU2Z4Wm0y?oc=5"
     },
     {
-      "id": "news-95bjj",
-      "kind": "news",
-      "date": "2026-12-26",
-      "isoDate": "2026-12-26T02:04:58.000Z",
-      "description": "Myanmar's military-backed leader to visit China ahead of peace conference - Reuters (Reuters, 2026-12-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Reuters",
-      "axis": "Other",
-      "tags": [
-        "Reuters",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Reuters",
-      "source": "Reuters",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNEI0VHI1VEJ1YzBoRXJYdDVyUTQ3MXh5NTVyQ2tTM1FjdmtXdHFUSU94V2N5bkdGeUhxX082VEh3NFp0YzdjUEl0WGRsMVdIMkkyN3d5bkF1WTFUcWJkQXJRSVc0RnFtaEpaY0RaVTVKV0xHcmI5c0RuY3FnOGktX193S0Vad044Y2tiem9MSV9Oc3A5WU9RbnNfZ1hjanhmOG1BTU45bFdtRXd0MXZrSTFHakg?oc=5"
-    },
-    {
       "id": "news-1vr9aem",
       "kind": "news",
       "date": "2026-12-26",
@@ -1222,6 +1226,25 @@
       "locationStr": "Internazionale",
       "source": "Internazionale",
       "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbEt6M25ISWRiOEEwbkxwY2JyeVFydHdWVV9wRVR4ajdteVZOSzhTd1pEOE92MXFHVElRREo4NUQwR0xpNWtIMi1DNVVYUElXTE52a3hNdm41dFozajY0NWNaOXhicVFRN3B1VmRNcFJYWWMtTHpoME5aUXYtVm5HNmw2Y2JjRWNSbHZfY3kzV2N4TDBMUVhJU2NVVy1hWnl4ZGdhb1Vuc1ZVcllQNXJXMEtzOGU3eEhHSnBBUlRwNVoyUlBXNFdERl9TTUF0bWNkZDhj?oc=5"
+    },
+    {
+      "id": "news-95bjj",
+      "kind": "news",
+      "date": "2026-12-26",
+      "isoDate": "2026-12-26T02:04:00.000Z",
+      "description": "Myanmar's military-backed leader to visit China ahead of peace conference - Reuters (Reuters, 2026-12-26. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Reuters",
+      "axis": "Other",
+      "tags": [
+        "Reuters",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Reuters",
+      "source": "Reuters",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNEI0VHI1VEJ1YzBoRXJYdDVyUTQ3MXh5NTVyQ2tTM1FjdmtXdHFUSU94V2N5bkdGeUhxX082VEh3NFp0YzdjUEl0WGRsMVdIMkkyN3d5bkF1WTFUcWJkQXJRSVc0RnFtaEpaY0RaVTVKV0xHcmI5c0RuY3FnOGktX193S0Vad044Y2tiem9MSV9Oc3A5WU9RbnNfZ1hjanhmOG1BTU45bFdtRXd0MXZrSTFHakg?oc=5"
     },
     {
       "id": "news-161ceya",
@@ -2399,44 +2422,6 @@
       "locationStr": "Bloomberg.com",
       "source": "Bloomberg.com",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUTQ5TFFaRVdFN2hvYVpZMTM4VFN1RXRCY0VRSGJ5YkNhM2tjSnFyOFowVnk5emxSWUhDbVdLR01MTHdxMDc4WDlodHh5R0VpTk5RbzNLVEVBRWc4SExKbklURmRoZVQyRElscUV6eHNueC1BSWpIU1MyclNjdktDZkZweWpFMkFmRmxIdmxuQUM4UUVBRWE4OVBRbzk5Q1NDZXFLa1phUm41YXA3TmkwdzZhWDZsRzZidUVTM2xyOXNadEU?oc=5"
-    },
-    {
-      "id": "news-1owa6fd",
-      "kind": "news",
-      "date": "2026-12-24",
-      "isoDate": "2026-12-24T16:02:29.000Z",
-      "description": "Nine Myanmar Nationals Charged in Malaysia for Allegedly Funding and Supporting ARSA - Narinjara News (Narinjara News, 2026-12-24. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Narinjara News",
-      "axis": "Other",
-      "tags": [
-        "Narinjara News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Narinjara News",
-      "source": "Narinjara News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02YnVwTlZQZ0FyZVA3a3pzTGtSM1E5ZnFGYTZPaXI1VWttaTBPdGMwS2lHa1JGWnliLVUzS3V2VzZwdER1aWFtcmZfNDFKdlNwTDQ0aV9xTUNEX1FqaU0tQUpteUl6UEIydF9aeHk1QQ?oc=5"
-    },
-    {
-      "id": "news-mrtb2j",
-      "kind": "news",
-      "date": "2026-12-24",
-      "isoDate": "2026-12-24T15:17:29.000Z",
-      "description": "U Kyaw Han, Vice Chairman (2) of the United League of Arakan (ULA), Remains in Custody in Thailand - Narinjara News (Narinjara News, 2026-12-24. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Narinjara News",
-      "axis": "Other",
-      "tags": [
-        "Narinjara News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Narinjara News",
-      "source": "Narinjara News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBWcl9CYVBRSUhaRE8yNTBYYXFJM3gwUXZfR0tzZmc1TmpPVHdJNldrTnJtUDJXZHFDcnZBbXhjSDRKbFRHWG1MSDEtNlZUZkVHU2k1QmwwSk1vdjJIOFFhWktxdzhqaTVWajNmc3M3dw?oc=5"
     }
   ]
 }
