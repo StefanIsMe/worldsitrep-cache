@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "france",
-  "collectedAt": "2026-12-27T09:04:45.802Z",
+  "collectedAt": "2026-12-27T10:35:05.596Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 5
+      "count": 4
     },
     {
       "id": "gnews-france-protests",
@@ -19,9 +19,9 @@
     {
       "id": "gnews-lycees",
       "url": "https://news.google.com/rss/search?q=France%20lyc%C3%A9es%20blockades&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 37,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-lycees request failed with HTTP 429"
     },
     {
       "id": "france24-en",
@@ -52,7 +52,7 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 286,
+  "count": 290,
   "events": [
     {
       "id": "gdelt-1339796648",
@@ -1343,6 +1343,142 @@
         "goldstein": -4.4,
         "tone": -6.16,
         "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339829556",
+      "kind": "event",
+      "date": "2026-12-27",
+      "isoDate": "2026-12-27T00:00:00.000Z",
+      "observedAt": "2026-12-27T09:15:00.000Z",
+      "description": "Rejection — American → Unspecified near Paris, France (general), France. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 48.8667,
+      "lng": 2.33333,
+      "action": "Rejection (GDELT 120)",
+      "actor": "American",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Rejection"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Paris, France (general), France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.texarkanagazette.com/news/2026/dec/26/how-coca-cola-helped-develop-the-modern-image-of/",
+      "gdelt": {
+        "globalEventId": "1339829556",
+        "eventCode": "120",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4,
+        "tone": 3.29,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339830319",
+      "kind": "event",
+      "date": "2026-12-27",
+      "isoDate": "2026-12-27T00:00:00.000Z",
+      "observedAt": "2026-12-27T09:30:00.000Z",
+      "description": "Force posture — French → Africa near France. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 46,
+      "lng": 2,
+      "action": "Force posture (GDELT 150)",
+      "actor": "French",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Force posture"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.newzimbabwe.com/boko-haram-kills-56-chad-soldiers-near-niger-border-army-says/",
+      "gdelt": {
+        "globalEventId": "1339830319",
+        "eventCode": "150",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -7.2,
+        "tone": -5.9,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339830320",
+      "kind": "event",
+      "date": "2026-12-27",
+      "isoDate": "2026-12-27T00:00:00.000Z",
+      "observedAt": "2026-12-27T09:30:00.000Z",
+      "description": "Force posture — French → Africa near France. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 46,
+      "lng": 2,
+      "action": "Force posture (GDELT 150)",
+      "actor": "French",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Force posture"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.newzimbabwe.com/boko-haram-kills-56-chad-soldiers-near-niger-border-army-says/",
+      "gdelt": {
+        "globalEventId": "1339830320",
+        "eventCode": "150",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -7.2,
+        "tone": -5.9,
+        "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339833522",
+      "kind": "event",
+      "date": "2026-12-27",
+      "isoDate": "2026-12-27T00:00:00.000Z",
+      "observedAt": "2026-12-27T10:15:00.000Z",
+      "description": "Disapproval — Opposition Parties → Unspecified near France. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 46,
+      "lng": 2,
+      "action": "Disapproval (GDELT 111)",
+      "actor": "Opposition Parties",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "http://www.irishsun.com/news/279523345/president-connolly-refers-ireland-s-defense-bill-to-supreme-court",
+      "gdelt": {
+        "globalEventId": "1339833522",
+        "eventCode": "111",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": 0.19,
+        "mentions": 1,
         "sources": 1
       }
     },
