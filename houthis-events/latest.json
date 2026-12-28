@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "houthis",
-  "collectedAt": "2026-12-28T20:08:20.925Z",
+  "collectedAt": "2026-12-28T21:08:27.857Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 3
+      "count": 1
     },
     {
       "id": "gcaptain",
@@ -33,9 +33,9 @@
     {
       "id": "gnews-shipping",
       "url": "https://news.google.com/rss/search?q=Red%20Sea%20shipping%20Houthi%20attack&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-shipping request failed with HTTP 429"
     },
     {
       "id": "splash247",
@@ -80,7 +80,7 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 418,
+  "count": 415,
   "events": [
     {
       "id": "news-81g386",
@@ -3915,6 +3915,40 @@
         "goldstein": -10,
         "tone": -6.23,
         "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340029081",
+      "kind": "event",
+      "date": "2026-12-28",
+      "isoDate": "2026-12-28T00:00:00.000Z",
+      "observedAt": "2026-12-28T20:30:00.000Z",
+      "description": "Disapproval — Yemen → The Us near Yemen. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Disapproval (GDELT 111)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.presstv.co.uk/Detail/2026/12/28/784313/press-tvs-news-headlines",
+      "gdelt": {
+        "globalEventId": "1340029081",
+        "eventCode": "111",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -7.91,
+        "mentions": 4,
         "sources": 1
       }
     },
@@ -13449,82 +13483,6 @@
       "locationStr": "يمن مونيتور",
       "source": "يمن مونيتور",
       "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TdFo0OVloNV9yZG8zR2FDZTRYTnBZQnZCRGgyMldCYWNEeG1FOE5pSDdRSjJOcnM2clJ2eHpvNjdxVVNUaktuWGFnUzlmQmtFS09kNlBodW54cjlrVkVHcEh6OXF1SlF5UWFjTXlPN1NPR0NTSWc?oc=5"
-    },
-    {
-      "id": "news-1bp6y4u",
-      "kind": "news",
-      "date": "2026-12-25",
-      "isoDate": "2026-12-25T21:05:00.000Z",
-      "description": "Story of Yemen: Divided lands, sectarian politics and rise of Houthis | Daily Sabah - Daily Sabah (Daily Sabah, 2026-12-25. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Daily Sabah",
-      "axis": "Other",
-      "tags": [
-        "Daily Sabah",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Daily Sabah",
-      "source": "Daily Sabah",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOa2pFaWdwWlFXQnE4WXlHTnFWMlVtZXFHd3lzVFlBUGpWOHFkV2drUVhVRGxrXzZTZzZTM3hyWjFBTGxycXltSTgwVEs4MnhxR2ZmTTdlWGVyNUJaMmxjYVNaeTZ4dmk4ampMaU1EaURRRFE2MXFtRGRZV3RYMEVRc0x3R2pRVFZsX3JfRUk0dXBWaUc4Nno4bmZhZDdnSmtsRzZMZHppRDBoOEJm0gGyAUFVX3lxTFBGUUVJWl92V3V6WWd5NU1YLUZwNlBOWXZZeWYxQTVsdjU3a3E3dTI4cWZLSWRYY1dfUVpZdE5YTWtRVFpjbjJSenFJcUdjVU96ZFNUazhQbWx4dGJoc3lxRHh6NmJWMlNhMEh3ZGxDT2dacDlDNmp3c211T0FBSVhIN19zYTVLX0dDOHdENHVQbi12ZTdyN2dwdlB0OGx0UHppcWxKd2pNTVFSR3JpLWVPVEE?oc=5"
-    },
-    {
-      "id": "news-1uhm4p8",
-      "kind": "news",
-      "date": "2026-12-25",
-      "isoDate": "2026-12-25T20:43:00.000Z",
-      "description": "Houthis accuse Saudi Arabia of killing two in attack on Yemen's Ras Isa port - Middle East Eye (Middle East Eye, 2026-12-25. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Middle East Eye",
-      "axis": "Other",
-      "tags": [
-        "Middle East Eye",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Middle East Eye",
-      "source": "Middle East Eye",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY29JaHBDOXE5dklrc19MME1EdTc2WUp6M3FEQzZOOVNHZVNhVk1ObktZNG5CeDdYcVB4VHo4cEwxLUFiSU5YdTdiVnhmRHBGVlVmbkxLNWp3dURuZnhmV2FYT0kzMXZxb2liMm1JS2dIVC1VamJRQkdwM01kV2VHWmUtVXA1NUNOd1JxODY5MkdHVDNlSjFBYXNUZENTSHFfRGN5N1VTUGhSQUd4UXltdUpKQ2MxYTg4UmZpdFRLQ2w?oc=5"
-    },
-    {
-      "id": "news-8j3i90",
-      "kind": "news",
-      "date": "2026-12-25",
-      "isoDate": "2026-12-25T20:28:15.000Z",
-      "description": "Yemen's Ras Isa port hit in air attack, Houthis say two killed in Saudi strike - The Jerusalem Post (The Jerusalem Post, 2026-12-25. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Jerusalem Post",
-      "axis": "Other",
-      "tags": [
-        "The Jerusalem Post",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Jerusalem Post",
-      "source": "The Jerusalem Post",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CRkVFQ051MWVhMFZqalJsVjVIQTc1ZFFYRjh4dnJrbjJlLWlJWE9NS2FjWVhoajdDdXpOSVJqelZiVDltSXpaZU5Qbml1VEh5dnpYS2lvSU5rbzRz?oc=5"
-    },
-    {
-      "id": "news-1saaxt4",
-      "kind": "news",
-      "date": "2026-12-25",
-      "isoDate": "2026-12-25T20:18:51.000Z",
-      "description": "Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say - Reuters (Reuters, 2026-12-25. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Reuters",
-      "axis": "Other",
-      "tags": [
-        "Reuters",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Reuters",
-      "source": "Reuters",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRUhIMTRiSnZ1OW9yWFpsVWhCQTBqU3NJRHRMVnc2U0c2RVVVWVdySHViQVhDek53Mi1kRHkzX1QxTGV0cXp1cFB3cG1PcTJCVzdfUjRsQUM3dFNDM0RRbTIzRkd5aEtmR01tMHFMc2NVMlhUQ0ZBb3JNM0VzdnAxcUU3Yl9JMVZDeWxYV2otSFFNMW9QZDIwMjVyX3hYLU5DdDlORWNuSXR3MjNN?oc=5"
     }
   ]
 }

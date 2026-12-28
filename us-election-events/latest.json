@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "us-election",
-  "collectedAt": "2026-12-28T20:08:20.925Z",
+  "collectedAt": "2026-12-28T21:08:27.857Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -27,8 +27,8 @@
       "id": "gnews-election",
       "url": "https://news.google.com/rss/search?q=US%20election%20Trump%202028&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "count": 44,
-      "filtered": 6
+      "count": 45,
+      "filtered": 5
     },
     {
       "id": "gnews-policy",
@@ -41,15 +41,15 @@
       "id": "thehill",
       "url": "https://thehill.com/feed/",
       "status": "ok",
-      "count": 33,
-      "filtered": 17
+      "count": 32,
+      "filtered": 18
     },
     {
       "id": "politico-congress",
       "url": "https://rss.politico.com/congress.xml",
       "status": "ok",
-      "count": 27,
-      "filtered": 3
+      "count": 26,
+      "filtered": 4
     },
     {
       "id": "pbs-politics",
@@ -82,9 +82,9 @@
     {
       "id": "gnews-courts",
       "url": "https://news.google.com/rss/search?q=federal%20judge%20blocks%20executive%20order%20ruling&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-courts request failed with HTTP 429"
     },
     {
       "id": "gnews-midterms",
@@ -101,8 +101,122 @@
       "note": "no single-country filter for this theatre"
     }
   ],
-  "count": 148,
+  "count": 154,
   "events": [
+    {
+      "id": "news-1gftmw1",
+      "kind": "news",
+      "date": "2026-12-28",
+      "isoDate": "2026-12-28T20:35:02.000Z",
+      "description": "Reversing Medicaid cuts is first priority, Jeffries says (The Hill, 2026-12-28. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/homenews/house/6304881-jeffries-set-reverse-medicaid-cuts/"
+    },
+    {
+      "id": "news-8gamsu",
+      "kind": "news",
+      "date": "2026-12-28",
+      "isoDate": "2026-12-28T20:34:48.000Z",
+      "description": "The rare Democrat to defend Trump’s Cuba strikes: Haley Stevens (Politico, 2026-12-28. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Politico",
+      "axis": "Other",
+      "tags": [
+        "Politico",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Politico",
+      "source": "Politico",
+      "sourceUrl": "https://www.politico.com/live-updates/2026/12/28/congress/haley-stevens-donald-trump-cuba-strikes-01228766"
+    },
+    {
+      "id": "news-1njj5cb",
+      "kind": "news",
+      "date": "2026-12-28",
+      "isoDate": "2026-12-28T20:30:42.000Z",
+      "description": "Hakeem Jeffries announces Cuba war powers action next week in the House (Politico, 2026-12-28. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Politico",
+      "axis": "Other",
+      "tags": [
+        "Politico",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Politico",
+      "source": "Politico",
+      "sourceUrl": "https://www.politico.com/live-updates/2026/12/28/congress/cuba-war-powers-vote-01228822"
+    },
+    {
+      "id": "news-p9iscx",
+      "kind": "news",
+      "date": "2026-12-28",
+      "isoDate": "2026-12-28T20:16:25.000Z",
+      "description": "GOP senator demands hearings on Cuba strikes immediately after recess (The Hill, 2026-12-28. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/homenews/senate/6304830-young-calls-cuba-strike-hearings/"
+    },
+    {
+      "id": "news-1khrv7l",
+      "kind": "news",
+      "date": "2026-12-28",
+      "isoDate": "2026-12-28T20:16:22.000Z",
+      "description": "Rubio Emerges as 2028 Contender After Cuba Airstrike as Vance Disappears - 조선일보 (조선일보, 2026-12-28. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "조선일보",
+      "axis": "Other",
+      "tags": [
+        "조선일보",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "조선일보",
+      "source": "조선일보",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVGVDM1NJWmphbWdlTkI5VW8zcGhnYm9IeWhJY3hJTzYzWlBSX2xSTTRnSHpuZWxWbV9CbHotNkNpTWhzM2p0c2MwRnpxb3JGMEZNY0xHZjdfRzdId0FjSzd6NUxFbzl4eDQtVE1PcWQ3TXQtZHJqUlhkZDBoT1M4cGE0UlE?oc=5"
+    },
+    {
+      "id": "news-b8tzhp",
+      "kind": "news",
+      "date": "2026-12-28",
+      "isoDate": "2026-12-28T20:10:10.000Z",
+      "description": "Le Pen criticizes Cuba strikes; Trump lashes out at Macron (The Hill, 2026-12-28. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/homenews/administration/6304833-trump-cuba-strikes-criticism/"
+    },
     {
       "id": "news-1f43z4k",
       "kind": "news",
