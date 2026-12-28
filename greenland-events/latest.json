@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "greenland",
-  "collectedAt": "2026-12-28T03:27:10.474Z",
+  "collectedAt": "2026-12-28T06:06:43.894Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -19,9 +19,9 @@
     {
       "id": "gnews-greenland-nuuk",
       "url": "https://news.google.com/rss/search?q=Greenland%20Nuuk%20government&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-greenland-nuuk request failed with HTTP 429"
     },
     {
       "id": "gnews-greenland-security",
@@ -38,8 +38,31 @@
       "note": "no single-country filter for this theatre"
     }
   ],
-  "count": 34,
+  "count": 35,
   "events": [
+    {
+      "id": "news-15fgn2p",
+      "kind": "news",
+      "date": "2026-12-28",
+      "isoDate": "2026-12-28T05:22:47.000Z",
+      "description": "Greenland’s leader turned down talks with Trump four times during crisis - The Copenhagen Post (The Copenhagen Post, 2026-12-28. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Copenhagen Post",
+      "axis": "Other",
+      "tags": [
+        "The Copenhagen Post",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Greenland",
+      "source": "The Copenhagen Post",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdXE5MkQ1aWRESV9NR2RqR1ZQbzdoVUpZcEg2VnlGSTNsX2NJMl9OZmNzR2hmZ1BWa3FTUURBYjctXzZmYmEyRTd6S3ktdk54Z0V3WldubXRYbDl0d1VvODlXTG9nWW5MdW5oMXdrcUJ2Znd5amxBZUs4Q1d1UWVyaG83azRSM1ExQzJzMVEyTkhEWFVXWkk4QzZ2bEptNWM0ZmgtcXhta1BZNUN0VU9VRHFybkdKY2s?oc=5",
+      "lat": 72,
+      "lng": -40,
+      "coordsNote": "Headline gazetteer match: \"Greenland\" (region); verify via source article."
+    },
     {
       "id": "news-uh1qyh",
       "kind": "news",
