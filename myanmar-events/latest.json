@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "myanmar",
-  "collectedAt": "2026-12-28T21:08:27.857Z",
+  "collectedAt": "2026-12-28T22:38:43.968Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 0
+      "count": 1
     },
     {
       "id": "irrawaddy",
@@ -19,9 +19,9 @@
     {
       "id": "myanmar-now",
       "url": "https://myanmar-now.org/en/feed/",
-      "status": "ok",
-      "count": 10,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS myanmar-now request failed with HTTP 403"
     },
     {
       "id": "dvb",
@@ -66,7 +66,7 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 104,
+  "count": 105,
   "events": [
     {
       "id": "news-1phk5b6",
@@ -747,6 +747,40 @@
         "goldstein": -2,
         "tone": -4.31,
         "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340038933",
+      "kind": "event",
+      "date": "2026-12-28",
+      "isoDate": "2026-12-28T00:00:00.000Z",
+      "observedAt": "2026-12-28T22:00:00.000Z",
+      "description": "Coercion — Police → Military Officer near Myanmar. Machine-coded by GDELT 2.1 (15 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 22,
+      "lng": 98,
+      "action": "Coercion (GDELT 173)",
+      "actor": "Police",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Myanmar",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.ghanamma.com/2026/12/28/eastern-south-police-arrest-military-officer-two-others-over-suspected-indian-hemp-impersonation-and-extortion/",
+      "gdelt": {
+        "globalEventId": "1340038933",
+        "eventCode": "173",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -8.21,
+        "mentions": 15,
         "sources": 1
       }
     },
