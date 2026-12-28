@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
   "theatre": "houthis",
-  "collectedAt": "2026-12-28T09:37:25.075Z",
+  "collectedAt": "2026-12-28T11:07:57.651Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 1
+      "count": 2
     },
     {
       "id": "gcaptain",
       "url": "https://gcaptain.com/feed/",
       "status": "ok",
-      "count": 2,
-      "filtered": 10
+      "count": 3,
+      "filtered": 9
     },
     {
       "id": "bbc-yemen",
@@ -40,9 +40,9 @@
     {
       "id": "splash247",
       "url": "https://splash247.com/feed/",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS splash247 request failed with HTTP 415"
+      "status": "ok",
+      "count": 2,
+      "filtered": 8
     },
     {
       "id": "loadstar",
@@ -80,8 +80,46 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 334,
+  "count": 338,
   "events": [
+    {
+      "id": "news-xedl5v",
+      "kind": "news",
+      "date": "2026-12-28",
+      "isoDate": "2026-12-28T11:04:27.000Z",
+      "description": "To Collapse the Houthis, Target Abdul-Malik al-Houthi - Middle East Forum (Middle East Forum, 2026-12-28. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Middle East Forum",
+      "axis": "Other",
+      "tags": [
+        "Middle East Forum",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Middle East Forum",
+      "source": "Middle East Forum",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVDhVbkxQOEVOUlozZElWaXd5ZmoyTGhjckF3RS1WQ3Bad1pLQlNpWHlTcWVkM2hvdDgwRE5XOVNXZTlxeVBpQkxMTFZYYVRZMWV0Q2VqQ3pqenI4b2IxamM4ZEhEUGFyazFTQnlNSnkyOTlTUk43aFdtQUhYTmZEWnJqWkdpY0oyV3gzdDFlenpYLXc?oc=5"
+    },
+    {
+      "id": "news-j1qr7l",
+      "kind": "news",
+      "date": "2026-12-28",
+      "isoDate": "2026-12-28T09:37:21.000Z",
+      "description": "Russian LNG Tankers Race to Beat EU Ban as Yamal Fleet Faces Insurance Disruption (gCaptain, 2026-12-28. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "gCaptain",
+      "axis": "Other",
+      "tags": [
+        "gCaptain",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "gCaptain",
+      "source": "gCaptain",
+      "sourceUrl": "https://gcaptain.com/russian-lng-tankers-race-to-beat-eu-ban-as-yamal-fleet-faces-insurance-disruption/"
+    },
     {
       "id": "news-1p09y79",
       "kind": "news",
@@ -1047,6 +1085,74 @@
         "goldstein": -9.5,
         "tone": -5.82,
         "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339940634",
+      "kind": "event",
+      "date": "2026-12-28",
+      "isoDate": "2026-12-28T00:00:00.000Z",
+      "observedAt": "2026-12-28T10:15:00.000Z",
+      "description": "Threat — Media → Yemen near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Threat (GDELT 130)",
+      "actor": "Media",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://sana.sy/en/international/2372106/",
+      "gdelt": {
+        "globalEventId": "1339940634",
+        "eventCode": "130",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -3.98,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339940637",
+      "kind": "event",
+      "date": "2026-12-28",
+      "isoDate": "2026-12-28T00:00:00.000Z",
+      "observedAt": "2026-12-28T10:15:00.000Z",
+      "description": "Threat — Media → Yemen near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (3 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Threat (GDELT 130)",
+      "actor": "Media",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://sana.sy/en/international/2372106/",
+      "gdelt": {
+        "globalEventId": "1339940637",
+        "eventCode": "130",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -3.98,
+        "mentions": 3,
         "sources": 1
       }
     },
