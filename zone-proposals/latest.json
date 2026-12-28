@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "theatreId": "ukraine",
-  "collectedAt": "2026-12-28T11:07:56.950Z",
+  "collectedAt": "2026-12-28T12:08:05.035Z",
   "windowDays": 7,
   "minEvents": 3,
   "source": "ukraine-events live wire (placed records only)",
-  "coarseGdeltDropped": 127,
-  "outsideTheatreDropped": 8,
+  "coarseGdeltDropped": 128,
+  "outsideTheatreDropped": 9,
   "proposals": [
     {
       "zoneId": "lib-kyiv",
@@ -15,18 +15,23 @@
         "lat": 50.6,
         "lng": 30.2
       },
-      "eventCount": 573,
+      "eventCount": 560,
       "kinds": {
-        "other": 362,
-        "combat": 202,
-        "strike": 9
+        "other": 348,
+        "combat": 201,
+        "strike": 11
       },
       "tierCounts": {
-        "approximate": 573
+        "approximate": 560
       },
-      "combatCount": 211,
-      "newestIsoDate": "2026-12-28T09:59:00.000Z",
+      "combatCount": 212,
+      "newestIsoDate": "2026-12-28T11:09:05.000Z",
       "samples": [
+        {
+          "id": "news-10g8wcc",
+          "isoDate": "2026-12-28T11:09:05.000Z",
+          "sourceUrl": "https://en.interfax.com.ua/news/general/1258617.html"
+        },
         {
           "id": "news-tskdqx",
           "isoDate": "2026-12-28T09:59:00.000Z",
@@ -36,18 +41,54 @@
           "id": "news-15a4594",
           "isoDate": "2026-12-28T09:49:00.000Z",
           "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/28/8069710/"
-        },
-        {
-          "id": "news-15a44la",
-          "isoDate": "2026-12-28T09:36:00.000Z",
-          "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/28/8069707/"
         }
       ],
       "centroid": {
-        "lat": 50.2962,
-        "lng": 29.8644
+        "lat": 50.2876,
+        "lng": 29.8284
       },
       "radiusKm": 80
+    },
+    {
+      "zoneId": "occ-kharkiv",
+      "region": "Kharkiv Oblast",
+      "center": {
+        "lat": 49.8,
+        "lng": 37.6
+      },
+      "eventCount": 78,
+      "kinds": {
+        "other": 30,
+        "combat": 46,
+        "strike": 2
+      },
+      "tierCounts": {
+        "approximate": 78
+      },
+      "combatCount": 48,
+      "newestIsoDate": "2026-12-28T10:40:00.000Z",
+      "samples": [
+        {
+          "id": "news-15a4664",
+          "isoDate": "2026-12-28T10:40:00.000Z",
+          "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/28/8069723/"
+        },
+        {
+          "id": "news-knux7h",
+          "isoDate": "2026-12-28T00:29:00.000Z",
+          "sourceUrl": "https://www.ukrinform.net/rubric-ato/4199306-russian-forces-launch-almost-daily-assaults-on-kharkiv-regions-vovchansk-and-vilkhuvatka-communities.html"
+        },
+        {
+          "id": "gdelt-1339899265",
+          "isoDate": "2026-12-28T00:00:00.000Z",
+          "sourceUrl": "https://japantoday.com/category/world/drone-that-crashed-in-southeastern-poland-was-likely-russian-polish-minister-says"
+        }
+      ],
+      "centroid": {
+        "lat": 49.7008,
+        "lng": 36.782
+      },
+      "radiusKm": 63.6
     },
     {
       "zoneId": "occ-kherson",
@@ -58,14 +99,14 @@
       },
       "eventCount": 78,
       "kinds": {
-        "other": 38,
-        "combat": 29,
-        "strike": 11
+        "other": 36,
+        "combat": 30,
+        "strike": 12
       },
       "tierCounts": {
         "approximate": 78
       },
-      "combatCount": 40,
+      "combatCount": 42,
       "newestIsoDate": "2026-12-28T10:20:02.000Z",
       "samples": [
         {
@@ -91,63 +132,22 @@
       "radiusKm": 60
     },
     {
-      "zoneId": "occ-kharkiv",
-      "region": "Kharkiv Oblast",
-      "center": {
-        "lat": 49.8,
-        "lng": 37.6
-      },
-      "eventCount": 77,
-      "kinds": {
-        "other": 29,
-        "combat": 46,
-        "strike": 2
-      },
-      "tierCounts": {
-        "approximate": 77
-      },
-      "combatCount": 48,
-      "newestIsoDate": "2026-12-28T00:29:00.000Z",
-      "samples": [
-        {
-          "id": "news-knux7h",
-          "isoDate": "2026-12-28T00:29:00.000Z",
-          "sourceUrl": "https://www.ukrinform.net/rubric-ato/4199306-russian-forces-launch-almost-daily-assaults-on-kharkiv-regions-vovchansk-and-vilkhuvatka-communities.html"
-        },
-        {
-          "id": "gdelt-1339899265",
-          "isoDate": "2026-12-28T00:00:00.000Z",
-          "sourceUrl": "https://japantoday.com/category/world/drone-that-crashed-in-southeastern-poland-was-likely-russian-polish-minister-says"
-        },
-        {
-          "id": "gdelt-1339900245",
-          "isoDate": "2026-12-28T00:00:00.000Z",
-          "sourceUrl": "https://www.washingtonexaminer.com/news/world/4845132/russia-strikes-deaths-ukraine-drones-europe/"
-        }
-      ],
-      "centroid": {
-        "lat": 49.6971,
-        "lng": 36.7892
-      },
-      "radiusKm": 63.9
-    },
-    {
       "zoneId": "lib-snake",
       "region": "Snake Island",
       "center": {
         "lat": 45.2551,
         "lng": 30.2033
       },
-      "eventCount": 65,
+      "eventCount": 66,
       "kinds": {
-        "other": 40,
-        "combat": 23,
+        "other": 39,
+        "combat": 25,
         "strike": 2
       },
       "tierCounts": {
-        "approximate": 65
+        "approximate": 66
       },
-      "combatCount": 25,
+      "combatCount": 27,
       "newestIsoDate": "2026-12-28T08:39:00.000Z",
       "samples": [
         {
@@ -167,8 +167,8 @@
         }
       ],
       "centroid": {
-        "lat": 46.4675,
-        "lng": 30.6573
+        "lat": 46.4843,
+        "lng": 30.6873
       },
       "radiusKm": 15
     },
@@ -219,14 +219,14 @@
         "lat": 47.8,
         "lng": 37.5
       },
-      "eventCount": 42,
+      "eventCount": 41,
       "kinds": {
         "combat": 31,
         "strike": 1,
-        "other": 10
+        "other": 9
       },
       "tierCounts": {
-        "approximate": 42
+        "approximate": 41
       },
       "combatCount": 32,
       "newestIsoDate": "2026-12-28T00:00:00.000Z",
@@ -248,10 +248,10 @@
         }
       ],
       "centroid": {
-        "lat": 48.4991,
-        "lng": 37.411
+        "lat": 48.4937,
+        "lng": 37.4074
       },
-      "radiusKm": 40.9
+      "radiusKm": 41.5
     },
     {
       "zoneId": "lib-sumy",
@@ -260,18 +260,23 @@
         "lat": 50.9077,
         "lng": 34.7981
       },
-      "eventCount": 29,
+      "eventCount": 30,
       "kinds": {
+        "other": 15,
         "combat": 14,
-        "other": 14,
         "strike": 1
       },
       "tierCounts": {
-        "approximate": 29
+        "approximate": 30
       },
       "combatCount": 15,
-      "newestIsoDate": "2026-12-28T00:00:00.000Z",
+      "newestIsoDate": "2026-12-28T12:00:00.000Z",
       "samples": [
+        {
+          "id": "news-1ll7j44",
+          "isoDate": "2026-12-28T12:00:00.000Z",
+          "sourceUrl": "https://www.ukrinform.net/rubric-ato/4199588-russian-drone-damages-homes-power-lines-in-poltava-region.html"
+        },
         {
           "id": "gdelt-1339891599",
           "isoDate": "2026-12-28T00:00:00.000Z",
@@ -281,18 +286,13 @@
           "id": "gdelt-1339892091",
           "isoDate": "2026-12-28T00:00:00.000Z",
           "sourceUrl": "https://www.channelnewsasia.com/world/russia-drone-strike-ukraine-kyiv-kill-6738586"
-        },
-        {
-          "id": "gdelt-1339902193",
-          "isoDate": "2026-12-28T00:00:00.000Z",
-          "sourceUrl": "https://www.spokesman.com/stories/2026/dec/27/russian-drone-strikes-on-ukraines-kyiv-kill-one-fo/"
         }
       ],
       "centroid": {
-        "lat": 49.3322,
-        "lng": 33.6177
+        "lat": 49.3407,
+        "lng": 33.6487
       },
-      "radiusKm": 54.2
+      "radiusKm": 56.1
     },
     {
       "zoneId": "occ-luhansk",
@@ -342,15 +342,15 @@
         "lat": 45.3453,
         "lng": 34.4997
       },
-      "eventCount": 13,
+      "eventCount": 12,
       "kinds": {
         "other": 5,
-        "strike": 8
+        "strike": 7
       },
       "tierCounts": {
-        "approximate": 13
+        "approximate": 12
       },
-      "combatCount": 8,
+      "combatCount": 7,
       "newestIsoDate": "2026-12-28T02:59:02.000Z",
       "samples": [
         {
@@ -370,8 +370,8 @@
         }
       ],
       "centroid": {
-        "lat": 44.8055,
-        "lng": 34.9112
+        "lat": 44.7892,
+        "lng": 34.9872
       },
       "radiusKm": 80
     },
