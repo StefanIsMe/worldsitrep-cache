@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "greenland",
-  "collectedAt": "2026-12-28T15:07:46.874Z",
+  "collectedAt": "2026-12-28T16:08:26.534Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 5
+      "count": 2
     },
     {
       "id": "gnews-greenland-us",
@@ -26,9 +26,9 @@
     {
       "id": "gnews-greenland-security",
       "url": "https://news.google.com/rss/search?q=Greenland%20Pituffik%20military&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-greenland-security request failed with HTTP 429"
     },
     {
       "id": "reliefweb",
@@ -38,8 +38,31 @@
       "note": "no single-country filter for this theatre"
     }
   ],
-  "count": 38,
+  "count": 37,
   "events": [
+    {
+      "id": "news-15fgn2p",
+      "kind": "news",
+      "date": "2026-12-28",
+      "isoDate": "2026-12-28T14:51:36.000Z",
+      "description": "Greenland’s leader turned down talks with Trump four times during crisis - The Copenhagen Post (The Copenhagen Post, 2026-12-28. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Copenhagen Post",
+      "axis": "Other",
+      "tags": [
+        "The Copenhagen Post",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Greenland",
+      "source": "The Copenhagen Post",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdXE5MkQ1aWRESV9NR2RqR1ZQbzdoVUpZcEg2VnlGSTNsX2NJMl9OZmNzR2hmZ1BWa3FTUURBYjctXzZmYmEyRTd6S3ktdk54Z0V3WldubXRYbDl0d1VvODlXTG9nWW5MdW5oMXdrcUJ2Znd5amxBZUs4Q1d1UWVyaG83azRSM1ExQzJzMVEyTkhEWFVXWkk4QzZ2bEptNWM0ZmgtcXhta1BZNUN0VU9VRHFybkdKY2s?oc=5",
+      "lat": 72,
+      "lng": -40,
+      "coordsNote": "Headline gazetteer match: \"Greenland\" (region); verify via source article."
+    },
     {
       "id": "news-qecqhz",
       "kind": "news",
@@ -59,29 +82,6 @@
       "locationStr": "Greenland",
       "source": "Latest news from Azerbaijan",
       "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZ2lKWjI1VDRENmlSSXdEdmFwY0lNU3ZYM0hxTlR3Wlp3SWlROVZkSFppRnFteWE0WEU0cVF0czlyZnMwejdSZkpNQUlDNGk0NG9OOWtLYlRfZjhEQ3o4dFR1ZVhZa3JWX2pKNUJCc2IyRXg2QXM0bm1zNGtyVExDdVhadG0wTDQ?oc=5",
-      "lat": 72,
-      "lng": -40,
-      "coordsNote": "Headline gazetteer match: \"Greenland\" (region); verify via source article."
-    },
-    {
-      "id": "news-15fgn2p",
-      "kind": "news",
-      "date": "2026-12-28",
-      "isoDate": "2026-12-28T10:59:05.000Z",
-      "description": "Greenland’s leader turned down talks with Trump four times during crisis - The Copenhagen Post (The Copenhagen Post, 2026-12-28. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Copenhagen Post",
-      "axis": "Other",
-      "tags": [
-        "The Copenhagen Post",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Greenland",
-      "source": "The Copenhagen Post",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdXE5MkQ1aWRESV9NR2RqR1ZQbzdoVUpZcEg2VnlGSTNsX2NJMl9OZmNzR2hmZ1BWa3FTUURBYjctXzZmYmEyRTd6S3ktdk54Z0V3WldubXRYbDl0d1VvODlXTG9nWW5MdW5oMXdrcUJ2Znd5amxBZUs4Q1d1UWVyaG83azRSM1ExQzJzMVEyTkhEWFVXWkk4QzZ2bEptNWM0ZmgtcXhta1BZNUN0VU9VRHFybkdKY2s?oc=5",
       "lat": 72,
       "lng": -40,
       "coordsNote": "Headline gazetteer match: \"Greenland\" (region); verify via source article."
@@ -1184,29 +1184,6 @@
       "locationStr": "Greenland",
       "source": "Aurora Israel",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWEwxTF9uVlUwOVZpeDZSZThIUzFpNlFiNlZlWGt5NlpJdmtXenY2dzRsVW1TYmZIT2dkbVcya0h2czRQU293aXB2N2lnSmw2ODA0LWpuOTdIMkx5MkkwT0ctZ1BpbmFlS0ZuTjBRZE5BQkFsWl9WV2ZyQV8wNWhmWjZzelIzSDI4NHc?oc=5",
-      "lat": 72,
-      "lng": -40,
-      "coordsNote": "Headline gazetteer match: \"Greenland\" (region); verify via source article."
-    },
-    {
-      "id": "news-13qpchf",
-      "kind": "news",
-      "date": "2026-12-25",
-      "isoDate": "2026-12-25T16:02:59.000Z",
-      "description": "Trump: US Has “Full and Permanent Control” Over Greenland - News.by (News.by, 2026-12-25. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "News.by",
-      "axis": "Other",
-      "tags": [
-        "News.by",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Greenland",
-      "source": "News.by",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQm4wX2JjMGR2cWRBU05QRFczZXRzVUV0cmozMFdEeWVPaFh4VUNzSTNlczgxTW9YejZhT3BMZlFpY0VNNGI2SGxibXI1NW0tMWNjRDV0QzFtTzY1WDg0RkpqVGVHVmNIMWJFcmRUX1N5dFdxRE9VVmRHWGM5WFRSek9VQ25leEVIVUYzMlJGTQ?oc=5",
       "lat": 72,
       "lng": -40,
       "coordsNote": "Headline gazetteer match: \"Greenland\" (region); verify via source article."
