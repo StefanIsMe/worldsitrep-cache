@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "france",
-  "collectedAt": "2026-12-28T02:06:15.910Z",
+  "collectedAt": "2026-12-28T03:06:30.038Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 4
+      "count": 2
     },
     {
       "id": "gnews-france-protests",
@@ -19,9 +19,9 @@
     {
       "id": "gnews-lycees",
       "url": "https://news.google.com/rss/search?q=France%20lyc%C3%A9es%20blockades&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 38,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-lycees request failed with HTTP 429"
     },
     {
       "id": "france24-en",

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "us-election",
-  "collectedAt": "2026-12-28T02:06:15.910Z",
+  "collectedAt": "2026-12-28T03:06:30.038Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -75,9 +75,9 @@
     {
       "id": "gnews-protest",
       "url": "https://news.google.com/rss/search?q=Trump%20protest%20National%20Guard%20deployment&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 49,
-      "filtered": 1
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-protest request failed with HTTP 429"
     },
     {
       "id": "gnews-courts",
@@ -90,8 +90,8 @@
       "id": "gnews-midterms",
       "url": "https://news.google.com/rss/search?q=US%20midterm%20elections%202026%20polls&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "count": 49,
-      "filtered": 1
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "reliefweb",
@@ -103,6 +103,25 @@
   ],
   "count": 112,
   "events": [
+    {
+      "id": "news-1m9grrr",
+      "kind": "news",
+      "date": "2026-12-28",
+      "isoDate": "2026-12-28T02:12:00.000Z",
+      "description": "Trump-appointed judge joins unanimous appeals court ruling against Pentagon as trans troops return to work - Yahoo (Yahoo, 2026-12-28. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Yahoo",
+      "axis": "Other",
+      "tags": [
+        "Yahoo",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Yahoo",
+      "source": "Yahoo",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZTZuZnlLT1Q2SGlPOVIzeE9scjJkZjRNeDNNNjg4cEczOGlOZkxiZnJacjl1UGliOEpNaUdCTjBzYnlrT2lsT2VNR2psZzFXWHl2SjZ4YkJXTTQtZ3ZVMGM3NTF3T3ZaVjdiT3E4U013LW9rbV9XblNSREdoRl95T1AzMjgxbEVWVUt4SFFiQUFoa1J2QkViWkZyRzVKUQ?oc=5"
+    },
     {
       "id": "news-1azj6rf",
       "kind": "news",
@@ -410,6 +429,29 @@
       "locationStr": "NBC News",
       "source": "NBC News",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CNDhGdFFLbHU0dnFMZGZ5T2Z4LVNzYk5Mb0lHNXZhQW56U09sX1RmWmRLZmlvRnQtOHNHUlZlS3NZckF2WHF0LXVZOHROTTBCMnQzbkM2X1JCYkY5RGpwamRubEc4M3lPaFE?oc=5"
+    },
+    {
+      "id": "news-yalyaj",
+      "kind": "news",
+      "date": "2026-12-27",
+      "isoDate": "2026-12-27T20:00:00.000Z",
+      "description": "The biggest cowards of 2026 aren’t in Congress - Daily Kos (Daily Kos, 2026-12-27. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Daily Kos",
+      "axis": "Other",
+      "tags": [
+        "Daily Kos",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Congress",
+      "source": "Daily Kos",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYzFCZDNTREJjNXIteXNubTVvRVhEZ3gwUkQ3Wm1XTVppWmhZN2dUVVBCVW5DN3pCQ0NhQlMxdXlxNHQyX0c4cjdGTXU1Yy1jazNtaWc2RFMtajVIeUlHU2xaLUxkamY1UTUyV3ZtQ3RPaWI2ODhrWW1WbHItMVZ5TFFHUmkwbkNpWl8zTExGWGVuTWNjb1pqMS0zNVZnSDlJdUNkaGZtQV93Zk0?oc=5",
+      "lat": 34.15385,
+      "lng": -112.85492,
+      "coordsNote": "OSM geocode: matched \"Congress\" → Congress, Yavapai County, Arizona; © OpenStreetMap contributors."
     },
     {
       "id": "news-1uhbv33",
@@ -1098,6 +1140,25 @@
       "locationStr": "Yahoo",
       "source": "Yahoo",
       "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOU2VIZHFuSlNERXphZDhNSDdaZ3NoUzhTdV9jazJ0bEhBVk1ycll5QzdUWXVvUUctcXBFZjFGdFBhVzVpandjQ1RMb0ZxSld1U0E0NHZnV2tDeDNkZmVudklYTzA3T25rYllENFFodmRuRlJnMDNveFlJWnh2dXNPY25mZ2tCSlhDczk1ODV2bmI3MU16UFZZWmJxMA?oc=5"
+    },
+    {
+      "id": "news-1jenlxd",
+      "kind": "news",
+      "date": "2026-12-26",
+      "isoDate": "2026-12-26T18:06:00.000Z",
+      "description": "‘There Is Nothing to Appeal’: Judge Gives Scathing Rebuke to Trump Administration on Transgender Soldiers Order - Mediaite (Mediaite, 2026-12-26. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Mediaite",
+      "axis": "Other",
+      "tags": [
+        "Mediaite",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Mediaite",
+      "source": "Mediaite",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOLUZCV3JDNEZoV0c4Mi1DcXVMaFFNazJlNnliU01mYUZ2c2FwdXVWdlg5dVRnS1F4WmN3SjdFaHNnSFVGUHVfTU84T3FfZ1p5YjFFb3NaRFBieU5fenhjb1YydUFoRl9XcmpoTVhjQUpyWk01TkpmX01IeVR0d2FHYjRhT3l6bmFpaTNSWUp0UWxjMkR1VHltSkIteGdUX1NaSUx1d1BSc2t3TmxuLVlnQ2J4VVg2UEwxQVo1MWUxRlRaVmVOdGZyZ3k0M3RVVnd6ZU5SQzd2Ym1DLXlYRGc?oc=5"
     },
     {
       "id": "news-1yi38o1",
@@ -2209,63 +2270,6 @@
       "lat": 40.71,
       "lng": -74,
       "coordsNote": "Headline gazetteer match: \"New York\" (city); verify via source article."
-    },
-    {
-      "id": "news-x4latg",
-      "kind": "news",
-      "date": "2026-12-25",
-      "isoDate": "2026-12-25T03:02:17.000Z",
-      "description": "Trump directs administration to explore ways to curb white-collar job offshoring (The Hill, 2026-12-25. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/homenews/administration/6302055-administration-investigates-white-collar-offshoring/"
-    },
-    {
-      "id": "news-di45uo",
-      "kind": "news",
-      "date": "2026-12-25",
-      "isoDate": "2026-12-25T02:36:00.000Z",
-      "description": "Judge blocks Trump administration from deporting more than 4,000 Somali refugees - WUSA9 (WUSA9, 2026-12-25. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "WUSA9",
-      "axis": "Other",
-      "tags": [
-        "WUSA9",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "WUSA9",
-      "source": "WUSA9",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPdlh0TUR3N2FhN2lBU0xOOWlZTzFXbURyMTVFblZFOWdKeWpLTWV4Y3pBOWNUWHhmSFIwU3RuY3FLZGhFMzdYVnEwVlI5ell5cENoakJfZm9YZGdOLTRMODBMODZXOFl5SWdqRzhnZDFZSXFTUERtb0djTHo2dmxHbldaUm5jTlhOS2xFUHNidEJFQW9wNnVYTTBuSzVLZWlMVkxWZHoxaXp2bjhaeHVJSmE3SklnR3F3WkdyNDRPb2J4LVJUNmVDNUFaLWVkTHhvQlZ1SU9RaGQwYVdKclNQVHV3T3EwX3c?oc=5"
-    },
-    {
-      "id": "news-1wxbu8r",
-      "kind": "news",
-      "date": "2026-12-25",
-      "isoDate": "2026-12-25T02:24:00.000Z",
-      "description": "Ex-Trump aide John McEntee tells CNN: ‘There’s no breaking from Trump’ and ‘the young people do have power’ - CNN (CNN, 2026-12-25. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "CNN",
-      "axis": "Other",
-      "tags": [
-        "CNN",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "CNN",
-      "source": "CNN",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeC1UckdhSElPTTRrSU1xU2RMYkNHM2RqckZrelBQcjdtX0VueElMaURPYmVNNkoxMlVSa3BwbjIxQWxoTkM3TlB6aEppUnR5SFdoTlZ4c0t2YUFNUy1nQTkydFp3TDhMR1cwRk9fT3B1QTB3dW1ZZFZxMXNuSXVZVVg0WFZDUUNlUmdyeks2TF9JaVdDbE96amliLWJ3UQ?oc=5"
     }
   ]
 }
