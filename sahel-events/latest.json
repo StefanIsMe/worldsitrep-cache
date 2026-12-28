@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "sahel",
-  "collectedAt": "2026-12-28T08:37:16.445Z",
+  "collectedAt": "2026-12-28T09:37:25.075Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 1
+      "count": 3
     },
     {
       "id": "aa-mali",
@@ -56,7 +56,7 @@
       "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
       "status": "ok",
       "count": 1,
-      "filtered": 31
+      "filtered": 30
     },
     {
       "id": "africanews",
@@ -101,7 +101,7 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 105,
+  "count": 107,
   "events": [
     {
       "id": "news-1tn5aw3",
@@ -628,6 +628,74 @@
         "quadClass": 4,
         "goldstein": -10,
         "tone": -6.89,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339932216",
+      "kind": "event",
+      "date": "2026-12-28",
+      "isoDate": "2026-12-28T00:00:00.000Z",
+      "observedAt": "2026-12-28T09:00:00.000Z",
+      "description": "Fight — Niger → Unspecified near Niamey, Niamey, Niger. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 13.5167,
+      "lng": 2.11667,
+      "action": "Fight (GDELT 190)",
+      "actor": "Niger",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Niamey, Niamey, Niger",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.hngn.com/articles/274255/20261228/boko-haram-kills-56-chadian-soldiers-christmas-eve-attack.htm",
+      "gdelt": {
+        "globalEventId": "1339932216",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -6.8,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1339935346",
+      "kind": "event",
+      "date": "2026-12-28",
+      "isoDate": "2026-12-28T00:00:00.000Z",
+      "observedAt": "2026-12-28T09:30:00.000Z",
+      "description": "Assault — Niger → Chad near Niger. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "strike",
+      "lat": 16,
+      "lng": 8,
+      "action": "Assault (GDELT 180)",
+      "actor": "Niger",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Assault"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Niger",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.theglobeandmail.com/world/article-chad-president-says-boko-haram-militants-who-killed-dozens-of-soldiers/",
+      "gdelt": {
+        "globalEventId": "1339935346",
+        "eventCode": "180",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -9,
+        "tone": -7.99,
         "mentions": 2,
         "sources": 1
       }

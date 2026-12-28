@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "houthis",
-  "collectedAt": "2026-12-28T08:37:16.445Z",
+  "collectedAt": "2026-12-28T09:37:25.075Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 6
+      "count": 1
     },
     {
       "id": "gcaptain",
@@ -40,9 +40,9 @@
     {
       "id": "splash247",
       "url": "https://splash247.com/feed/",
-      "status": "ok",
-      "count": 2,
-      "filtered": 8
+      "status": "failed",
+      "count": 0,
+      "error": "RSS splash247 request failed with HTTP 415"
     },
     {
       "id": "loadstar",
@@ -1232,6 +1232,25 @@
       "lat": 16.34712,
       "lng": 47.89153,
       "coordsNote": "OSM geocode: matched \"Yemen\" → Yemen; © OpenStreetMap contributors."
+    },
+    {
+      "id": "news-glafzv",
+      "kind": "news",
+      "date": "2026-12-27",
+      "isoDate": "2026-12-27T15:41:00.000Z",
+      "description": "Yemen's Houthis claim responsibility for attacks on Saudi power stations, Jeddah port - chinadailyhk (chinadailyhk, 2026-12-27. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "chinadailyhk",
+      "axis": "Other",
+      "tags": [
+        "chinadailyhk",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "chinadailyhk",
+      "source": "chinadailyhk",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94NXZXOFlfQzJrTkdPU0g2RDJoLUR5WGtUcVVsZHh1UEhpamI3NFJoWVdxUGJTQXRwNmppNnA4Z0dCYXVhQm91VTVuLXFldjFWd3REU1o3dmVPQQ?oc=5"
     },
     {
       "id": "news-kugl",
@@ -10695,29 +10714,6 @@
       "locationStr": "Yahoo",
       "source": "Yahoo",
       "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQd1M2ZXVOQUdDX2ZkaWsxdVFJNzE5akZoc2hmX0JZWS1IOU41c01UckEyMmg1MEdyRTZsb1o0elFZUUFySE0tQnRYeTBDN0MzTUtEY3cxdzJiSGlpRERKOVVzUEVxb3A1cFVPWVd4LU41QzdKRWdCZDBzeFhQajRnVmZBLVB1T2dGVlNSa05mQQ?oc=5"
-    },
-    {
-      "id": "news-191i0eb",
-      "kind": "news",
-      "date": "2026-12-25",
-      "isoDate": "2026-12-25T09:00:00.000Z",
-      "description": "Red Sea attack lifts container futures, but oversupply still clouds 2027 outlook - Kuehne+Nagel (Kuehne+Nagel, 2026-12-25. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Kuehne+Nagel",
-      "axis": "Other",
-      "tags": [
-        "Kuehne+Nagel",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Red Sea",
-      "source": "Kuehne+Nagel",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUTZuOWE1ZEFaUmlqQnc5YU1uUjk5WGllR0w1NzJfbkNWSnYwbDZWMGkwRzZtNVJlQlJiV2k5RnJGWjBSNy1XWWtwQXRBLTFZSVEzZXU5S2haOFdpaGswSkJiMi1xWnRSVjVnd2dwZVNNZ1Z0MUtLY0tfUFRBRkRmMV83V1J4YnhJZGFvYXR3?oc=5",
-      "lat": 15.5,
-      "lng": 41.5,
-      "coordsNote": "Headline gazetteer match: \"Red Sea\" (region); verify via source article."
     }
   ]
 }
