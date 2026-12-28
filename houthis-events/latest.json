@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "houthis",
-  "collectedAt": "2026-12-28T17:38:03.106Z",
+  "collectedAt": "2026-12-28T19:08:05.092Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 42
+      "count": 45
     },
     {
       "id": "gcaptain",
@@ -68,9 +68,9 @@
     {
       "id": "gnews-mandeb",
       "url": "https://news.google.com/rss/search?q=Bab%20el-Mandeb%20vessel%20drone%20attack&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-mandeb request failed with HTTP 429"
     },
     {
       "id": "reliefweb",
@@ -80,7 +80,7 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 417,
+  "count": 418,
   "events": [
     {
       "id": "news-81g386",
@@ -3813,6 +3813,108 @@
         "goldstein": -6.5,
         "tone": -8.06,
         "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340006894",
+      "kind": "event",
+      "date": "2026-12-28",
+      "isoDate": "2026-12-28T00:00:00.000Z",
+      "observedAt": "2026-12-28T17:45:00.000Z",
+      "description": "Fight — Syria → Yemen near Yemen. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Fight (GDELT 190)",
+      "actor": "Syria",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.wellandtribune.ca/news/world/12-killed-in-airstrike-at-yemeni-market-and-other-mideast-news/article_a0cbb99f-f744-5eaf-be33-d40c6589f88b.html",
+      "gdelt": {
+        "globalEventId": "1340006894",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -5.68,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340008462",
+      "kind": "event",
+      "date": "2026-12-28",
+      "isoDate": "2026-12-28T00:00:00.000Z",
+      "observedAt": "2026-12-28T18:00:00.000Z",
+      "description": "Demand — Residents → Displaced People near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Demand (GDELT 100)",
+      "actor": "Residents",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Demand"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://aa.com.tr/en/middle-east/yemeni-army-says-it-repels-hours-long-houthi-attack-on-eastern-front-of-taiz/4173904",
+      "gdelt": {
+        "globalEventId": "1340008462",
+        "eventCode": "100",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -5,
+        "tone": -10.9,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340008830",
+      "kind": "event",
+      "date": "2026-12-28",
+      "isoDate": "2026-12-28T00:00:00.000Z",
+      "observedAt": "2026-12-28T18:00:00.000Z",
+      "description": "Fight — Military → Unspecified near Yafa, Dhamar, Yemen. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 14.5632,
+      "lng": 44.3385,
+      "action": "Fight (GDELT 194)",
+      "actor": "Military",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Yafa, Dhamar, Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.arabnews.com/middle-east/yemeni-army-claims-872-houthis-killed-or-wounded-in-more-than-1000-operations-across-front-lines-3018082",
+      "gdelt": {
+        "globalEventId": "1340008830",
+        "eventCode": "194",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -6.23,
+        "mentions": 5,
         "sources": 1
       }
     },
@@ -13423,44 +13525,6 @@
       "locationStr": "Reuters",
       "source": "Reuters",
       "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRUhIMTRiSnZ1OW9yWFpsVWhCQTBqU3NJRHRMVnc2U0c2RVVVWVdySHViQVhDek53Mi1kRHkzX1QxTGV0cXp1cFB3cG1PcTJCVzdfUjRsQUM3dFNDM0RRbTIzRkd5aEtmR01tMHFMc2NVMlhUQ0ZBb3JNM0VzdnAxcUU3Yl9JMVZDeWxYV2otSFFNMW9QZDIwMjVyX3hYLU5DdDlORWNuSXR3MjNN?oc=5"
-    },
-    {
-      "id": "news-1xtypo7",
-      "kind": "news",
-      "date": "2026-12-25",
-      "isoDate": "2026-12-25T18:04:16.000Z",
-      "description": "Air attack kills two at Yemen fuel port - Al Jazeera (Al Jazeera, 2026-12-25. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Al Jazeera",
-      "axis": "Other",
-      "tags": [
-        "Al Jazeera",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Al Jazeera",
-      "source": "Al Jazeera",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSXk1a0VISGlFZjhNYjFTaW54aXQwanVDVVFqZW04UHFpUng3dnlvaC1FSHJVTm5rQUJTTlM0ZVJSVmpqOFhaX0FzTWtBSUlwc1M5dENBSmVuMWhFbXhILUF3czBiQlNpUkYwX2VNOG03MTl6em1OWVR1dzdSTkE4ZkhPTVkxZnB60gGOAUFVX3lxTE9Qa0JidzBLQzhDYTNZYVBULUh0U2xiZy1hcTc2ZFdDeW0zSE11cm5lenc1X0NjdDNKQ1hQTGdkeDlXRlF6VklHaWZzVlVoWmRoMUNEQXlfMVM3ejhibkxfbERWbWtIa2RhY2Exc0xmRlB3M1hFNmtJSC02ZHdkX21TTTNJa3U2dllRd1NOUEE?oc=5"
-    },
-    {
-      "id": "news-tpgmsh",
-      "kind": "news",
-      "date": "2026-12-25",
-      "isoDate": "2026-12-25T17:51:58.000Z",
-      "description": "Air attack kills two at Yemen fuel port - Yahoo (Yahoo, 2026-12-25. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yahoo",
-      "axis": "Other",
-      "tags": [
-        "Yahoo",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Yahoo",
-      "source": "Yahoo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdXN2M3V3VTBJNHJUamlIZV9VTGplQkhkMlNuT0JJN1ZuQUZjMS1kQmxZZlMwYzUyZ196aGhzU1hHZm90Z3RiQVREWnVyQXdZTG1xRUtUMXRaV3JTdnBXdmp2VlNDdHVvcHpRUmozb2g1NFpUNUVhSlhCMTVsZ0s1bU43SGptUGkzR3FV?oc=5"
     }
   ]
 }
