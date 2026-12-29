@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "sahel",
-  "collectedAt": "2026-12-29T15:10:29.582Z",
+  "collectedAt": "2026-12-29T16:40:32.743Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 7
+      "count": 1
     },
     {
       "id": "aa-mali",
@@ -70,7 +70,7 @@
       "url": "https://rss.dw.com/xml/rss-en-africa",
       "status": "ok",
       "count": 0,
-      "filtered": 6
+      "filtered": 7
     },
     {
       "id": "gnews-jnim",
@@ -1172,6 +1172,40 @@
         "quadClass": 4,
         "goldstein": -5,
         "tone": -4.31,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340167965",
+      "kind": "event",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T00:00:00.000Z",
+      "observedAt": "2026-12-29T16:00:00.000Z",
+      "description": "Disapproval — Burkina Faso → Christian near Ouagadougou, Kadiogo, Burkina Faso. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 12.3703,
+      "lng": -1.52472,
+      "action": "Disapproval (GDELT 110)",
+      "actor": "Burkina Faso",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Ouagadougou, Kadiogo, Burkina Faso",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.christiandaily.com/news/burkina-faso-adds-evangelical-body-to-strengthen-self-regulation",
+      "gdelt": {
+        "globalEventId": "1340167965",
+        "eventCode": "110",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": 2.13,
         "mentions": 10,
         "sources": 1
       }
@@ -3151,29 +3185,6 @@
       "locationStr": "France 24 Africa",
       "source": "France 24 Africa",
       "sourceUrl": "https://www.france24.com/en/boko-haram-attacks-kill-56-in-chad"
-    },
-    {
-      "id": "news-plgrcn",
-      "kind": "news",
-      "date": "2026-12-26",
-      "isoDate": "2026-12-26T15:19:58.000Z",
-      "description": "Boko Haram kills 56 Chad soldiers near Niger border, army says (BBC Africa, 2026-12-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "BBC Africa",
-      "axis": "Other",
-      "tags": [
-        "BBC Africa",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Niger",
-      "source": "BBC Africa",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-      "lat": 17.73562,
-      "lng": 9.32384,
-      "coordsNote": "OSM geocode: matched \"Niger\" → Niger; © OpenStreetMap contributors."
     }
   ]
 }
