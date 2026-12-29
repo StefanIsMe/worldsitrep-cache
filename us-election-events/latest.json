@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "us-election",
-  "collectedAt": "2026-12-29T00:09:00.014Z",
+  "collectedAt": "2026-12-29T01:39:07.939Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -13,8 +13,8 @@
       "id": "npr-politics",
       "url": "https://feeds.npr.org/1014/rss.xml",
       "status": "ok",
-      "count": 5,
-      "filtered": 5
+      "count": 4,
+      "filtered": 6
     },
     {
       "id": "eac",
@@ -26,9 +26,9 @@
     {
       "id": "gnews-election",
       "url": "https://news.google.com/rss/search?q=US%20election%20Trump%202028&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-election request failed with HTTP 429"
+      "status": "ok",
+      "count": 42,
+      "filtered": 8
     },
     {
       "id": "gnews-policy",
@@ -82,9 +82,9 @@
     {
       "id": "gnews-courts",
       "url": "https://news.google.com/rss/search?q=federal%20judge%20blocks%20executive%20order%20ruling&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-courts request failed with HTTP 429"
     },
     {
       "id": "gnews-midterms",
@@ -101,8 +101,27 @@
       "note": "no single-country filter for this theatre"
     }
   ],
-  "count": 159,
+  "count": 160,
   "events": [
+    {
+      "id": "news-gfld6",
+      "kind": "news",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T00:45:52.000Z",
+      "description": "US military strikes Iranian sea drone possibly trying &#8216;to lay mines&#8217; in Strait of Hormuz (The Hill, 2026-12-29. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/policy/defense/6305194-us-military-destroys-iranian-sea-drone/"
+    },
     {
       "id": "news-g7b5jd",
       "kind": "news",
@@ -197,6 +216,29 @@
       "locationStr": "NPR",
       "source": "NPR",
       "sourceUrl": "https://www.npr.org/2026/12/28/nx-s1-6094076/trump-made-his-case-for-cuba-strikes-in-press-conference"
+    },
+    {
+      "id": "news-ffnbnb",
+      "kind": "news",
+      "date": "2026-12-28",
+      "isoDate": "2026-12-28T21:56:21.000Z",
+      "description": "Military analyst calls U.S. strikes on Cuba 'reckless' (NPR, 2026-12-28. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "NPR",
+      "axis": "Other",
+      "tags": [
+        "NPR",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Cuba",
+      "source": "NPR",
+      "sourceUrl": "https://www.npr.org/2026/12/28/nx-s1-6094042/military-analyst-calls-u-s-strikes-on-cuba-reckless",
+      "lat": 39.80278,
+      "lng": -97.45587,
+      "coordsNote": "OSM geocode: matched \"Cuba\" → Cuba, Republic County, Kansas; © OpenStreetMap contributors."
     },
     {
       "id": "news-wb3i4e",
@@ -3168,25 +3210,6 @@
       "locationStr": "Yahoo",
       "source": "Yahoo",
       "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdGc2SU41UnZxeUxnTENyOW5TaDVOZ3lINW81a2hQYXoxTHF4WlF0ZkllNHJzLUsxTmtSeXZmc0Fxc3FhRXhGbF8tM2hkNXlySFZYN1J4V0FQMXg5VFdlVVlxQWFDTWhkUm4zc3QtUW5YU09BdXdLNVFCUmZpWXVxX1BxT09KeEtLcU1Ndm9TdXo?oc=5"
-    },
-    {
-      "id": "news-9efz2p",
-      "kind": "news",
-      "date": "2026-12-26",
-      "isoDate": "2026-12-26T00:35:51.000Z",
-      "description": "AI could be a liability in 2028 US presidential race as voters favour candidates who have never used it: Poll - 联合早报 (联合早报, 2026-12-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "联合早报",
-      "axis": "Other",
-      "tags": [
-        "联合早报",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "联合早报",
-      "source": "联合早报",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbmN6Q2tMWGxCRmdsUW5kOUl4RG1pUFVjX3BOeE5SSFRIRzZGS3VyMTBYLXJpeVpRMHBGbk9xUE9Edkp0WWNOcnVMWFRtWDJHcDkyaWxDVDJaUVVuTl9qWTZHb01BWktQNU9nV2JhWFZqUXZ4ZXBsQlV4WTBrM3ExLUtWOGVOcXpZUFVNUU4wZlo3aUZGLVZDVk5YaGlqLTZxcEFTUW5fLWpvQ2Fubnd6UWVXOVE5b2VhQi1zeTRoelN4b1VjaTBhbXZJZERhZml3TGxYVnZsbw?oc=5"
     }
   ]
 }
