@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "houthis",
-  "collectedAt": "2026-12-29T14:01:55.566Z",
+  "collectedAt": "2026-12-29T15:10:29.582Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 25
+      "count": 5
     },
     {
       "id": "gcaptain",
@@ -40,9 +40,9 @@
     {
       "id": "splash247",
       "url": "https://splash247.com/feed/",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS splash247 request failed with HTTP 415"
+      "status": "ok",
+      "count": 2,
+      "filtered": 8
     },
     {
       "id": "loadstar",
@@ -68,9 +68,9 @@
     {
       "id": "gnews-mandeb",
       "url": "https://news.google.com/rss/search?q=Bab%20el-Mandeb%20vessel%20drone%20attack&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-mandeb request failed with HTTP 429"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "reliefweb",
@@ -80,7 +80,7 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 378,
+  "count": 379,
   "events": [
     {
       "id": "news-1n5vqwp",
@@ -254,7 +254,7 @@
       "id": "news-yqs8ld",
       "kind": "news",
       "date": "2026-12-29",
-      "isoDate": "2026-12-29T09:20:54.000Z",
+      "isoDate": "2026-12-29T09:29:47.000Z",
       "description": "At Least 15 Reported Dead In Strike On Yemen’s Red Sea Port Of Mocha - Arise News (Arise News, 2026-12-29. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -417,6 +417,25 @@
       "locationStr": "news.sbs.co.kr",
       "source": "news.sbs.co.kr",
       "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82R2xuNVU4S2otNEZBWlVKUWd6RWtncHRIeS1VTXZtN0pBcjVwQUpndjh6NHNhMVdoZ1lEcW42NGFqWTJJZUxJaXMzOTZpT2M1MHo1WkxYMjcxa0VEMmZSYzl0ZEJORnNHSWJGU3pR?oc=5"
+    },
+    {
+      "id": "news-1guf26f",
+      "kind": "news",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T04:58:00.000Z",
+      "description": "US destroys Iranian sea drone suspected of trying to lay mines in the Strait of Hormuz | LIVE BLOG - i24NEWS (i24NEWS, 2026-12-29. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "i24NEWS",
+      "axis": "Other",
+      "tags": [
+        "i24NEWS",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "i24NEWS",
+      "source": "i24NEWS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWHF6WkN0QTJwMkt2TF9aLVYtaGxORUg1aEhoaHNfTVAyVEJCcDhMbTdCTWV1NWNGQlNtV0FWY1NJYm9WekU4Z0NnaDJXMWVYSFNQeWxMUXdINHV6cnlwTGJHMVkyRldEb1p0U1poMGM4Q2RqLWtYN1hTV1JYdlNrY0E3NllMamI2Q3NyM28zWWw1RjN2NGdpTF9YaVdHZmpVTzBmMUdRSE54eGs5YThuT3ppajhrWjl5SElfdkkxNGR0cENvdGZodDltanMta2pJTENtVDF5eU1vTUsxc2dJ?oc=5"
     },
     {
       "id": "news-13btyb4",
@@ -2387,6 +2406,74 @@
         "quadClass": 4,
         "goldstein": -10,
         "tone": -5.79,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340156160",
+      "kind": "event",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T00:00:00.000Z",
+      "observedAt": "2026-12-29T14:30:00.000Z",
+      "description": "Fight — Yemen → Israel near Mokha, Taizz, Yemen. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 13.3195,
+      "lng": 43.2448,
+      "action": "Fight (GDELT 190)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Mokha, Taizz, Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://isp.netscape.com:443/news/world/story/0001/20261229/14fe687d9650df92c03f78dee0b45b84",
+      "gdelt": {
+        "globalEventId": "1340156160",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -6.57,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340156161",
+      "kind": "event",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T00:00:00.000Z",
+      "observedAt": "2026-12-29T14:30:00.000Z",
+      "description": "Fight — Yemen → Palestinian near Mokha, Taizz, Yemen. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 13.3195,
+      "lng": 43.2448,
+      "action": "Fight (GDELT 190)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Mokha, Taizz, Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://isp.netscape.com:443/news/world/story/0001/20261229/14fe687d9650df92c03f78dee0b45b84",
+      "gdelt": {
+        "globalEventId": "1340156161",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -6.57,
         "mentions": 5,
         "sources": 1
       }
@@ -11918,48 +12005,6 @@
       "locationStr": "The Siasat Daily",
       "source": "The Siasat Daily",
       "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMXpsRDBuN2ZSeGhVWURwV3ZmOW1uaVNzUmU4anhXZDhIajJSY2U1dnktMzdHdmdaQVRteFNMVXlubG9UUFJsZ0NPS0tPU20ycHRiSWlHY3pTMlRIWEtVeERTYU5uUF9COVZ3TWg4ak9kU1p0T1QyaXQ5TlRHRDY3WjBMQWV3ZldKd3NJYk80UURwdTVoNC1BQTZHNm7SAaIBQVVfeXFMTTkwUU9DbExJdFhMTWFua3l5NldyUkxzaXZLVXdrUGsxaTdsSHVObnMxVmJUamtULTdVSEtqeVZoc2xOUEV4ZlMtVGZWUjVPTmFTanVjcDNJX28tZGQ4R0NYdktOYTFQemtGdVc0YkVzSGJZeWpORjhGcnhZbzl6QVBQSEZ5aHQwYWxQSlYyQVVFcjBMYnJVaTZwRE41Nkw2bUFn?oc=5"
-    },
-    {
-      "id": "news-lcscpx",
-      "kind": "news",
-      "date": "2026-12-26",
-      "isoDate": "2026-12-26T15:01:05.000Z",
-      "description": "Coalition takes action against four vessels accused of smuggling supplies to Houthis - Arab News (Arab News, 2026-12-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Arab News",
-      "axis": "Other",
-      "tags": [
-        "Arab News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Arab News",
-      "source": "Arab News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPN0FXUUZMNlBVeHk1UDhtZE85X2xtQ0xNT2c4YUxoOEduaWxRN25FZ0FxX2dQcFFKbGdTY0k0REJaazM0TjdMMUJEQ0tUT3d1cXpWaGlzYlAzMzM3RXlzS0lBZVEtWXhJaEduQU9hb2ZVak5UbjU0NHJ0MzI0QnlyeDZZZDVBbF8zWG9fSkdCN3M4M01XYzJ0M3k1OHFkS3ZXVGhKWkF5LU4zY0dqZ1pVTXFJRmp3YkI3WDFKVDJjYmEzb2pOWWtqX1pn?oc=5"
-    },
-    {
-      "id": "news-146lzib",
-      "kind": "news",
-      "date": "2026-12-26",
-      "isoDate": "2026-12-26T14:37:00.000Z",
-      "description": "7 killed, 60 wounded in strike on school in Yemen's Taiz - Xinhua (Xinhua, 2026-12-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Xinhua",
-      "axis": "Other",
-      "tags": [
-        "Xinhua",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Taiz",
-      "source": "Xinhua",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE81SHdMcWlTOTVhS0g4Q3llZGRVcGNReDV3em8tRUpkTzFhN21vSWJkUXkxTEFNb2J6MDJVTEEwbVJEZWptVUwzUWFHZDBLcDBqWnpOMExpb2NnblhRc2lKQjdZeExWekJCSUZ4aWZxQVpxalExeS1CM0ZTMXo?oc=5",
-      "lat": 13.58,
-      "lng": 44.02,
-      "coordsNote": "Headline gazetteer match: \"Taiz\" (city); verify via source article."
     }
   ]
 }

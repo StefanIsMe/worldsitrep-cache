@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "greenland",
-  "collectedAt": "2026-12-29T14:01:55.566Z",
+  "collectedAt": "2026-12-29T15:10:29.582Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -12,9 +12,9 @@
     {
       "id": "gnews-greenland-us",
       "url": "https://news.google.com/rss/search?q=Greenland%20Trump%20Denmark&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-greenland-us request failed with HTTP 429"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "gnews-greenland-nuuk",
@@ -38,8 +38,31 @@
       "note": "no single-country filter for this theatre"
     }
   ],
-  "count": 42,
+  "count": 43,
   "events": [
+    {
+      "id": "news-1nxouq9",
+      "kind": "news",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T02:43:02.000Z",
+      "description": "Inside Greenland’s Role in US and NATO Defense - The Defense Post (The Defense Post, 2026-12-29. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Defense Post",
+      "axis": "Other",
+      "tags": [
+        "The Defense Post",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Greenland",
+      "source": "The Defense Post",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONF80YzZ6UE5sdTN6dXJlUU92Z040Mk50djdOYXJwZDVTYVNfVEJtUEdTRVZCQm04eWNWZmtSaW01Mk9ycG1tREV2U29Sa3pXMERUWTdXSFVvRGNkaE5qdUFiZnhhb2NNWkcteTh4OHFxRUpZSjlBWmhPT1dWYmY1R1dsLXdVajJpdzhTbA?oc=5",
+      "lat": 72,
+      "lng": -40,
+      "coordsNote": "Headline gazetteer match: \"Greenland\" (region); verify via source article."
+    },
     {
       "id": "gdelt-1340076096",
       "kind": "event",
