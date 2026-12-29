@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "us-election",
-  "collectedAt": "2026-12-29T04:09:37.616Z",
+  "collectedAt": "2026-12-29T05:00:05.857Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -26,16 +26,16 @@
     {
       "id": "gnews-election",
       "url": "https://news.google.com/rss/search?q=US%20election%20Trump%202028&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-election request failed with HTTP 429"
+      "status": "ok",
+      "count": 45,
+      "filtered": 5
     },
     {
       "id": "gnews-policy",
       "url": "https://news.google.com/rss/search?q=Trump%20tariffs%20executive%20order&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-policy request failed with HTTP 429"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "thehill",
@@ -76,8 +76,8 @@
       "id": "gnews-protest",
       "url": "https://news.google.com/rss/search?q=Trump%20protest%20National%20Guard%20deployment&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "count": 49,
-      "filtered": 1
+      "count": 48,
+      "filtered": 2
     },
     {
       "id": "gnews-courts",
@@ -101,8 +101,27 @@
       "note": "no single-country filter for this theatre"
     }
   ],
-  "count": 161,
+  "count": 163,
   "events": [
+    {
+      "id": "news-1vxosuo",
+      "kind": "news",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T04:17:27.000Z",
+      "description": "Greene says Trump has &#8216;blown it&#8217; for future of GOP, calls him &#8216;complete narcissist&#8217; (The Hill, 2026-12-29. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/homenews/administration/6305256-marjorie-taylor-greene-donald-trump-cuba-2028/"
+    },
     {
       "id": "news-d5rrdl",
       "kind": "news",
@@ -121,6 +140,25 @@
       "locationStr": "The Hill",
       "source": "The Hill",
       "sourceUrl": "https://thehill.com/homenews/senate/6305235-chris-coons-marco-rubio-publicly-testify/"
+    },
+    {
+      "id": "news-1w4hok4",
+      "kind": "news",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T02:59:00.000Z",
+      "description": "US attacks Cuba: Trump's Havana offensive puts 2028 presidential contenders on opposite sides - WION (WION, 2026-12-29. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "WION",
+      "axis": "Other",
+      "tags": [
+        "WION",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "WION",
+      "source": "WION",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaW1nbnpyTXJpWEdLMnBPMGxUUHVxNG82X2VrRUxIdG90UnlaU1RpQ2pEMFNxZzNfSTY1bWlhRFFnRlozM1dwUjUwbG83LUExc19ZRTNBWWpvTjZtODJyQzRYeF9LYVkyTHNWN29NSk9ZQTRGZkdSN2pYZ3o5Zy1ISDJjQWZVTlFiakEza3pYRjNpN0VXdXdxcnFDX1FIY1h2YnlFUTI1cGt4R1dIbmxoZ0tkRWVWOVphUzBCVHU1QVU0UTl4OERSNzJTM0Z2bWlGcEHSAdcBQVVfeXFMTkJjV2JzMU95Q0JTMVlTT2hSb1RrWmFjcWphdHNDMndGVmNDMEtla0FjNHRPMjl4ZWpaTXd6TlFQV1lpTmpBeUl6c1lKMWhlRGs4RXBWM0lqUUR6MDl2bUNWYi1EeXlsbXZ6WGRiOWxiZkpCbzZJUTBjNWZ5WVFFMEp0bHRBNVZGZUVzSXBWdXBGNlRRalZnUHYxaXROS3F0UDBwTFdYcmtVYUoyZWVLUzItNi1yZFJJR0lvSEFnY1YyR1pKMVBGT1pYSTAtLXJmMW1QelAzS2s?oc=5"
     },
     {
       "id": "news-1f9gj13",
