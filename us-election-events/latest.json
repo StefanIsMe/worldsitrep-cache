@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "us-election",
-  "collectedAt": "2026-12-28T23:03:24.681Z",
+  "collectedAt": "2026-12-29T00:09:00.014Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -13,8 +13,8 @@
       "id": "npr-politics",
       "url": "https://feeds.npr.org/1014/rss.xml",
       "status": "ok",
-      "count": 6,
-      "filtered": 4
+      "count": 5,
+      "filtered": 5
     },
     {
       "id": "eac",
@@ -26,9 +26,9 @@
     {
       "id": "gnews-election",
       "url": "https://news.google.com/rss/search?q=US%20election%20Trump%202028&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 43,
-      "filtered": 7
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-election request failed with HTTP 429"
     },
     {
       "id": "gnews-policy",
@@ -41,8 +41,8 @@
       "id": "thehill",
       "url": "https://thehill.com/feed/",
       "status": "ok",
-      "count": 31,
-      "filtered": 19
+      "count": 32,
+      "filtered": 18
     },
     {
       "id": "politico-congress",
@@ -69,8 +69,8 @@
       "id": "axios",
       "url": "https://api.axios.com/feed/",
       "status": "ok",
-      "count": 25,
-      "filtered": 25
+      "count": 26,
+      "filtered": 24
     },
     {
       "id": "gnews-protest",
@@ -101,8 +101,84 @@
       "note": "no single-country filter for this theatre"
     }
   ],
-  "count": 158,
+  "count": 159,
   "events": [
+    {
+      "id": "news-g7b5jd",
+      "kind": "news",
+      "date": "2026-12-28",
+      "isoDate": "2026-12-28T23:54:42.000Z",
+      "description": "Experts divided on Trump claims about Cuban drones (The Hill, 2026-12-28. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/policy/defense/6305152-trump-claims-cuban-drones-threaten-us/"
+    },
+    {
+      "id": "news-b3eqpy",
+      "kind": "news",
+      "date": "2026-12-28",
+      "isoDate": "2026-12-28T23:46:23.000Z",
+      "description": "Inside Democrats' game plan to fight Trump on Cuba (Axios, 2026-12-28. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Axios",
+      "axis": "Other",
+      "tags": [
+        "Axios",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Axios",
+      "source": "Axios",
+      "sourceUrl": "https://www.axios.com/2026/12/28/cuba-democrats-trump-war-powers-congress-jeffries"
+    },
+    {
+      "id": "news-1mvddvp",
+      "kind": "news",
+      "date": "2026-12-28",
+      "isoDate": "2026-12-28T23:35:40.000Z",
+      "description": "Meet the new class of military veterans bringing their experience to Congress (PBS NewsHour, 2026-12-28. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "PBS NewsHour",
+      "axis": "Other",
+      "tags": [
+        "PBS NewsHour",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "PBS NewsHour",
+      "source": "PBS NewsHour",
+      "sourceUrl": "https://www.pbs.org/newshour/show/meet-the-new-class-of-military-veterans-bringing-their-experience-to-congress"
+    },
+    {
+      "id": "news-3nq7t8",
+      "kind": "news",
+      "date": "2026-12-28",
+      "isoDate": "2026-12-28T23:30:39.000Z",
+      "description": "Tamara Keith and Amy Walter on Cuba strikes and Trump's foreign policy focus (PBS NewsHour, 2026-12-28. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "PBS NewsHour",
+      "axis": "Other",
+      "tags": [
+        "PBS NewsHour",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "PBS NewsHour",
+      "source": "PBS NewsHour",
+      "sourceUrl": "https://www.pbs.org/newshour/show/tamara-keith-and-amy-walter-on-cuba-strikes-and-trumps-foreign-policy-focus"
+    },
     {
       "id": "news-j9mrae",
       "kind": "news",
@@ -197,6 +273,25 @@
       "locationStr": "The Hill",
       "source": "The Hill",
       "sourceUrl": "https://thehill.com/homenews/6304953-jeffries-advances-war-powers-resolution/"
+    },
+    {
+      "id": "news-xqnv3y",
+      "kind": "news",
+      "date": "2026-12-28",
+      "isoDate": "2026-12-28T21:00:26.000Z",
+      "description": "Midterm Elections 2026: Congress Polls, Charts and More - NBC News (NBC News, 2026-12-28. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "NBC News",
+      "axis": "Other",
+      "tags": [
+        "NBC News",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "NBC News",
+      "source": "NBC News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5"
     },
     {
       "id": "news-hg63qs",
@@ -787,25 +882,6 @@
       "locationStr": "The Hill",
       "source": "The Hill",
       "sourceUrl": "https://thehill.com/regulation/court-battles/6304400-trump-supreme-court-homelessness-program-overhaul/"
-    },
-    {
-      "id": "news-xqnv3y",
-      "kind": "news",
-      "date": "2026-12-28",
-      "isoDate": "2026-12-28T16:30:25.000Z",
-      "description": "Midterm Elections 2026: Congress Polls, Charts and More - NBC News (NBC News, 2026-12-28. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "NBC News",
-      "axis": "Other",
-      "tags": [
-        "NBC News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "NBC News",
-      "source": "NBC News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5"
     },
     {
       "id": "news-g8xwqy",
@@ -3111,63 +3187,6 @@
       "locationStr": "联合早报",
       "source": "联合早报",
       "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbmN6Q2tMWGxCRmdsUW5kOUl4RG1pUFVjX3BOeE5SSFRIRzZGS3VyMTBYLXJpeVpRMHBGbk9xUE9Edkp0WWNOcnVMWFRtWDJHcDkyaWxDVDJaUVVuTl9qWTZHb01BWktQNU9nV2JhWFZqUXZ4ZXBsQlV4WTBrM3ExLUtWOGVOcXpZUFVNUU4wZlo3aUZGLVZDVk5YaGlqLTZxcEFTUW5fLWpvQ2Fubnd6UWVXOVE5b2VhQi1zeTRoelN4b1VjaTBhbXZJZERhZml3TGxYVnZsbw?oc=5"
-    },
-    {
-      "id": "news-1fyr81q",
-      "kind": "news",
-      "date": "2026-12-25",
-      "isoDate": "2026-12-25T23:57:42.000Z",
-      "description": "Trinidad and Tobago pulls diplomats from Cuba as fears of U.S. military intervention grow (PBS NewsHour, 2026-12-25. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "PBS NewsHour",
-      "axis": "Other",
-      "tags": [
-        "PBS NewsHour",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "PBS NewsHour",
-      "source": "PBS NewsHour",
-      "sourceUrl": "https://www.pbs.org/newshour/politics/trinidad-and-tobago-pulls-diplomats-from-cuba-as-fears-of-u-s-military-intervention-grow"
-    },
-    {
-      "id": "news-ijuz6v",
-      "kind": "news",
-      "date": "2026-12-25",
-      "isoDate": "2026-12-25T23:35:53.000Z",
-      "description": "Brooks and Capehart on what to expect from Congress, Trump and AI in 2027 (PBS NewsHour, 2026-12-25. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "PBS NewsHour",
-      "axis": "Other",
-      "tags": [
-        "PBS NewsHour",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "PBS NewsHour",
-      "source": "PBS NewsHour",
-      "sourceUrl": "https://www.pbs.org/newshour/show/brooks-and-capehart-on-what-to-expect-from-congress-trump-and-ai-in-2027"
-    },
-    {
-      "id": "news-r2mm88",
-      "kind": "news",
-      "date": "2026-12-25",
-      "isoDate": "2026-12-25T23:20:35.000Z",
-      "description": "Cuba&#8217;s UN ambassador casts doubt on US military operation as Pentagon weighs options (The Hill, 2026-12-25. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/policy/international/6302438-cuba-ambassador-warns-us-invasion/"
     }
   ]
 }
