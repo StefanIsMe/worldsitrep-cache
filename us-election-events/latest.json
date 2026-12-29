@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "us-election",
-  "collectedAt": "2026-12-29T16:40:32.743Z",
+  "collectedAt": "2026-12-29T18:10:15.236Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -26,9 +26,9 @@
     {
       "id": "gnews-election",
       "url": "https://news.google.com/rss/search?q=US%20election%20Trump%202028&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-election request failed with HTTP 429"
+      "status": "ok",
+      "count": 43,
+      "filtered": 7
     },
     {
       "id": "gnews-policy",
@@ -41,8 +41,8 @@
       "id": "thehill",
       "url": "https://thehill.com/feed/",
       "status": "ok",
-      "count": 30,
-      "filtered": 20
+      "count": 29,
+      "filtered": 21
     },
     {
       "id": "politico-congress",
@@ -101,8 +101,126 @@
       "note": "no single-country filter for this theatre"
     }
   ],
-  "count": 182,
+  "count": 181,
   "events": [
+    {
+      "id": "news-1d1ibbd",
+      "kind": "news",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T18:06:54.000Z",
+      "description": "Harris urges Democrats to hold Trump accountable for Cuba strikes (The Hill, 2026-12-29. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/policy/defense/6306202-harris-condemns-trump-cuba-strikes/"
+    },
+    {
+      "id": "news-ifxrzk",
+      "kind": "news",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T17:53:36.000Z",
+      "description": "Mace: Rubio pushed Vance aside in 2028 presidential race with Cuba strikes (The Hill, 2026-12-29. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/homenews/campaign/6306188-nancy-mace-marco-rubio-cuba-2028/"
+    },
+    {
+      "id": "news-lyjuoo",
+      "kind": "news",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T17:26:06.000Z",
+      "description": "Cuba strikes expose divisions among potential 2028 presidential candidates - NBC News (NBC News, 2026-12-29. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "NBC News",
+      "axis": "Other",
+      "tags": [
+        "NBC News",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "NBC News",
+      "source": "NBC News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQUlGWUVmWDE3dmM5QWR0YzgtU3N1elg5S09FS01WM09BNUlBb1J6cnNLZG5pYXZVUHFDYWRJMC1TSmF3MmVSVDA0SnBiclJqdnFyV2lCRVNDNjJRMjBXeHY3MFB0ZXhlb2VBV0luQkI2azBtbnBTRWYxUGVXTTE5d3VxVGhOQ0ZyWEY0SXpGWmcteFRxVTdfck84SG9nQ21V?oc=5"
+    },
+    {
+      "id": "news-10e7g3z",
+      "kind": "news",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T17:07:14.000Z",
+      "description": "Democrats demand halt to any future military action in Cuba (The Hill, 2026-12-29. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Cuba",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/policy/defense/6306095-democrats-demand-halt-cuba-strikes/",
+      "lat": 39.80278,
+      "lng": -97.45587,
+      "coordsNote": "OSM geocode: matched \"Cuba\" → Cuba, Republic County, Kansas; © OpenStreetMap contributors."
+    },
+    {
+      "id": "news-11x0tif",
+      "kind": "news",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T17:03:26.000Z",
+      "description": "Poll finds Americans oppose Cuba strikes by nearly 2 to 1 margin (The Hill, 2026-12-29. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/policy/defense/6306057-americans-oppose-cuban-strikes-poll/"
+    },
+    {
+      "id": "news-1fwcrmw",
+      "kind": "news",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T17:02:35.000Z",
+      "description": "Bessent, citing Musk&#8217;s deposits, says 4 million more Trump Accounts claimed (The Hill, 2026-12-29. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/homenews/administration/6306081-scott-bessent-elon-musk-trump-accounts-claimed/"
+    },
     {
       "id": "news-1xjqaei",
       "kind": "news",
@@ -296,6 +414,25 @@
       "lat": 39.80278,
       "lng": -97.45587,
       "coordsNote": "OSM geocode: matched \"Cuba\" → Cuba, Republic County, Kansas; © OpenStreetMap contributors."
+    },
+    {
+      "id": "news-x096ec",
+      "kind": "news",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T15:24:06.000Z",
+      "description": "Trump ends 2026 with 33% approval rating - Washington Examiner (Washington Examiner, 2026-12-29. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Washington Examiner",
+      "axis": "Other",
+      "tags": [
+        "Washington Examiner",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Washington Examiner",
+      "source": "Washington Examiner",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOXzR1TWpsS2ZFa2dmVUJWMWI3RHlnb2gxR1hYMkdGRVpsUU1FS3FEVTZNaWRTZ0htaHVuRjlQY1duZlF2N3BLTmV2YU1KNlRZSmk3Q3k0eGFaS3M2NXRKNVQ2WFR3Y2FfUE55N09NQlVqUDdid21mVGY3MW9QakpMY3VxRTIzQzVEb3BrbUZnNXIwZ09qYXBhNU1lclU5b3cyZ2wyNHluYkM1dDA?oc=5"
     },
     {
       "id": "news-qm4smo",
@@ -3468,158 +3605,6 @@
       "locationStr": "The Hill",
       "source": "The Hill",
       "sourceUrl": "https://thehill.com/policy/technology/6302717-texas-secures-75-million-settlement-from-roblox-in-child-safety-lawsuit/"
-    },
-    {
-      "id": "news-1ihy6df",
-      "kind": "news",
-      "date": "2026-12-26",
-      "isoDate": "2026-12-26T18:06:13.000Z",
-      "description": "‘There Is Nothing to Appeal’: Judge Gives Scathing Rebuke to Trump Administration on Transgender Soldiers Order - Yahoo (Yahoo, 2026-12-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yahoo",
-      "axis": "Other",
-      "tags": [
-        "Yahoo",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Yahoo",
-      "source": "Yahoo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOU2VIZHFuSlNERXphZDhNSDdaZ3NoUzhTdV9jazJ0bEhBVk1ycll5QzdUWXVvUUctcXBFZjFGdFBhVzVpandjQ1RMb0ZxSld1U0E0NHZnV2tDeDNkZmVudklYTzA3T25rYllENFFodmRuRlJnMDNveFlJWnh2dXNPY25mZ2tCSlhDczk1ODV2bmI3MU16UFZZWmJxMA?oc=5"
-    },
-    {
-      "id": "news-1jenlxd",
-      "kind": "news",
-      "date": "2026-12-26",
-      "isoDate": "2026-12-26T18:06:00.000Z",
-      "description": "‘There Is Nothing to Appeal’: Judge Gives Scathing Rebuke to Trump Administration on Transgender Soldiers Order - Mediaite (Mediaite, 2026-12-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Mediaite",
-      "axis": "Other",
-      "tags": [
-        "Mediaite",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Mediaite",
-      "source": "Mediaite",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOLUZCV3JDNEZoV0c4Mi1DcXVMaFFNazJlNnliU01mYUZ2c2FwdXVWdlg5dVRnS1F4WmN3SjdFaHNnSFVGUHVfTU84T3FfZ1p5YjFFb3NaRFBieU5fenhjb1YydUFoRl9XcmpoTVhjQUpyWk01TkpmX01IeVR0d2FHYjRhT3l6bmFpaTNSWUp0UWxjMkR1VHltSkIteGdUX1NaSUx1d1BSc2t3TmxuLVlnQ2J4VVg2UEwxQVo1MWUxRlRaVmVOdGZyZ3k0M3RVVnd6ZU5SQzd2Ym1DLXlYRGc?oc=5"
-    },
-    {
-      "id": "news-1yi38o1",
-      "kind": "news",
-      "date": "2026-12-26",
-      "isoDate": "2026-12-26T17:29:30.000Z",
-      "description": "‘There is nothing to appeal’: Judge rejects Pentagon bid to force trans troops to serve in their birth sex - Advocate.com (Advocate.com, 2026-12-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Advocate.com",
-      "axis": "Other",
-      "tags": [
-        "Advocate.com",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Advocate.com",
-      "source": "Advocate.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE85cFpDc0R5UWRZSEVyVlZ0emlxN0tldFg5LVdGVkg0OUFZeVY1RTBOOFotWmhYV1V1SmVEUTJLRzUyUXhuWGdLRjJHbm1oOE83eExXWWZBeER3U0RnUm50bG1YOGJDdmY2b2Q3T0JHREpHTnEwcEM3WDRZVUk?oc=5"
-    },
-    {
-      "id": "news-1i36d0d",
-      "kind": "news",
-      "date": "2026-12-26",
-      "isoDate": "2026-12-26T17:27:33.000Z",
-      "description": "‘There is nothing to appeal’: Judge rejects Pentagon bid to force trans troops to serve in their birth sex - Yahoo (Yahoo, 2026-12-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yahoo",
-      "axis": "Other",
-      "tags": [
-        "Yahoo",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Yahoo",
-      "source": "Yahoo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWDR4blZkd1FCeVJER0F1X2M5WGtqMnR0WWJTRG5EVUZIbkJydG9WTmlCN2ltWHpBaGZyQV9hYWkwRm9scnI0QklyOVFQc0V3TnJiellZSmJ2UG5TUllVLVFFT1pyd0h1QlBqRko4Vk1lNjdIVFFNSlBDQzZDS3BmMXRZUUg1UFlVVnphX25nUmdFMTV3WjhFVmNxQXctUQ?oc=5"
-    },
-    {
-      "id": "news-oolims",
-      "kind": "news",
-      "date": "2026-12-26",
-      "isoDate": "2026-12-26T17:22:41.000Z",
-      "description": "Congress' outgoing budget scorekeeper expects U.S. will solve fiscal impasse. It's just unclear when (PBS NewsHour, 2026-12-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "PBS NewsHour",
-      "axis": "Other",
-      "tags": [
-        "PBS NewsHour",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "PBS NewsHour",
-      "source": "PBS NewsHour",
-      "sourceUrl": "https://www.pbs.org/newshour/economy/congress-outgoing-budget-scorekeeper-expects-u-s-will-solve-fiscal-impasse-its-just-unclear-when"
-    },
-    {
-      "id": "news-1982kpa",
-      "kind": "news",
-      "date": "2026-12-26",
-      "isoDate": "2026-12-26T17:00:00.000Z",
-      "description": "Trump enters lame-duck era with depleted ambassador corps (The Hill, 2026-12-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/policy/international/6298353-trump-embassy-vacancies-diplomacy/"
-    },
-    {
-      "id": "news-2qd5ng",
-      "kind": "news",
-      "date": "2026-12-26",
-      "isoDate": "2026-12-26T17:00:00.000Z",
-      "description": "Right and left should unite to defend Melania Trump against Massie&#8217;s smear (The Hill, 2026-12-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/opinion/white-house/6297878-massie-unsubstantiated-first-lady-claims/"
-    },
-    {
-      "id": "news-quttrz",
-      "kind": "news",
-      "date": "2026-12-26",
-      "isoDate": "2026-12-26T16:50:00.000Z",
-      "description": "‘DEAD MEN WALKING’: 2028 GOP presidential hopefuls with ties to Trump could have a hard time running - Modern Ghana (Modern Ghana, 2026-12-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Modern Ghana",
-      "axis": "Other",
-      "tags": [
-        "Modern Ghana",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Modern Ghana",
-      "source": "Modern Ghana",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpUmZpb1hXbXc1SjR5LWNQTXY5REJ3OE5uX0drWWdXV3AtYk9zTmRPSHJaWlR2Yk43NFJ1RzlKZnBaNjk2TV9GTEE4Wl9jZFJoNFJ4LUpBbXk5bVZCUlpj0gFcQVVfeXFMT1BRa040SUlGSWFVb1d6bEphSjU2cmcwWFVLRnVZUW1NWm11OXhOUk1mRi1QYzM2WVlaaUNvS2xaRU4wN0N1NFRwSVl6MXM0cFB3TXJkN1JwWndLRkk?oc=5"
     }
   ]
 }
