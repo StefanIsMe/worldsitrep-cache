@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
   "theatre": "houthis",
-  "collectedAt": "2026-12-29T10:39:27.987Z",
+  "collectedAt": "2026-12-29T11:39:34.139Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 12
+      "count": 18
     },
     {
       "id": "gcaptain",
       "url": "https://gcaptain.com/feed/",
       "status": "ok",
-      "count": 3,
-      "filtered": 9
+      "count": 4,
+      "filtered": 8
     },
     {
       "id": "bbc-yemen",
@@ -68,9 +68,9 @@
     {
       "id": "gnews-mandeb",
       "url": "https://news.google.com/rss/search?q=Bab%20el-Mandeb%20vessel%20drone%20attack&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-mandeb request failed with HTTP 429"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "reliefweb",
@@ -80,8 +80,27 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 361,
+  "count": 367,
   "events": [
+    {
+      "id": "news-1os65u6",
+      "kind": "news",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T10:51:00.000Z",
+      "description": "10-year-old Palestinian girl killed by gunfire in Gaza, and other Mideast news - The Hill (The Hill, 2026-12-29. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWDBkREoxbXRmNXBudHZiajRIa1N2ZHZfUFctRXQ1blVWcldaQmtTTXZZRXV0Y1l6MUNnOVdsNTQyQ21QVlg1dG9jNkcySlFLblBPeTd2Vk5DTTJrTGk3ZVJ5UzZaa2dKbjVIUEZlblg3RTdYSkF5Qk5XT1pkekNFWXUzN0NCXzVIS1lVRjl2RjlFdW5WcUZxQk51ZXE4NFlWYTF2YVhTbUVlMllLdi10a0p5NzdUSlc1bkVEZFZEUnlMNHctd3Vfb0t30gHPAUFVX3lxTE5YLU55bXdtbzhOckw5Q0pmRlY5MFBlQllqbk1POFo3YzlfbXBURmxMejBuVzFwOEdEalBSakx0X2JnSC1uOVktbkh1MDVKb0R3dGtQSV94T3JvMmRDY1FsTFFlTV9pWWp3SFRqLXY2a01QclBQUWwwUXNkZDdqdlpwYTRFX2p1akxKd255TFVfZG1uQkRmWTJZZzM4MTNBOXJ4aFNqUjBYX3ZzWUZMS01keHFlUG1NWEduYkY5Y01yOVhEUWxEeGw4MjJ3allCTQ?oc=5"
+    },
     {
       "id": "news-f8y8tp",
       "kind": "news",
@@ -132,7 +151,7 @@
       "id": "news-yqs8ld",
       "kind": "news",
       "date": "2026-12-29",
-      "isoDate": "2026-12-29T09:29:47.000Z",
+      "isoDate": "2026-12-29T09:20:54.000Z",
       "description": "At Least 15 Reported Dead In Strike On Yemen’s Red Sea Port Of Mocha - Arise News (Arise News, 2026-12-29. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -169,6 +188,44 @@
       "locationStr": "The National",
       "source": "The National",
       "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc1J5ajBWZUZ1U3hEaU56c1l0TjhjSFVEd3Vha1NZWkFYeHRGUWZfNkhLSVAwMGVBMWNjMzNqVDd2d1Npem1nMkFNc01NZzl6aTlQOHBFT3FIZ1pRNHBvUnZoRFY3eXdtcXNQemhSd1NjaUtzU2Y3XzRRaDRGZDhkd2c1bXRoT3kyU2FfTjh4YUtVSEE0RmE2Rw?oc=5"
+    },
+    {
+      "id": "news-vwnokp",
+      "kind": "news",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T09:07:05.000Z",
+      "description": "Russia Sends LNG Tanker on Risky Midwinter Arctic Crossing as EU Import Ban Looms (gCaptain, 2026-12-29. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "gCaptain",
+      "axis": "Other",
+      "tags": [
+        "gCaptain",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "gCaptain",
+      "source": "gCaptain",
+      "sourceUrl": "https://gcaptain.com/russia-sends-lng-tanker-on-risky-midwinter-arctic-crossing-as-eu-import-ban-looms/"
+    },
+    {
+      "id": "news-169vawl",
+      "kind": "news",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T08:58:03.000Z",
+      "description": "Drone attack kills Indian seafarer in Strait of Hormuz - Reuters (Reuters, 2026-12-29. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Reuters",
+      "axis": "Other",
+      "tags": [
+        "Reuters",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Reuters",
+      "source": "Reuters",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOTJDYmFNWUNmS1o4dWhxNWd2cWR5S1pwb0lmZGdjdzZmVGdUMXg5QXJlbU9tUXBDdTFGRGY3TDM2NEk3NTZtOVk2SmpGeTlXUkZoYm1nNFlFWE1pZlhtTEZQVzQ5TmQzUm01UHlIQVNDSWp2VDVFWDhPUkNtdkY2VDJiaHJTY2FDOEpLZWZmMExNSU5uLXZFYlhPaUpLRy1HVjkxcXE1TXM3UkE?oc=5"
     },
     {
       "id": "news-1iy776p",
@@ -278,25 +335,6 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82R2xuNVU4S2otNEZBWlVKUWd6RWtncHRIeS1VTXZtN0pBcjVwQUpndjh6NHNhMVdoZ1lEcW42NGFqWTJJZUxJaXMzOTZpT2M1MHo1WkxYMjcxa0VEMmZSYzl0ZEJORnNHSWJGU3pR?oc=5"
     },
     {
-      "id": "news-169vawl",
-      "kind": "news",
-      "date": "2026-12-29",
-      "isoDate": "2026-12-29T04:49:31.000Z",
-      "description": "Drone attack kills Indian seafarer on Antigua and Barbuda-flagged vessel - Reuters (Reuters, 2026-12-29. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Reuters",
-      "axis": "Other",
-      "tags": [
-        "Reuters",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Reuters",
-      "source": "Reuters",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOTJDYmFNWUNmS1o4dWhxNWd2cWR5S1pwb0lmZGdjdzZmVGdUMXg5QXJlbU9tUXBDdTFGRGY3TDM2NEk3NTZtOVk2SmpGeTlXUkZoYm1nNFlFWE1pZlhtTEZQVzQ5TmQzUm01UHlIQVNDSWp2VDVFWDhPUkNtdkY2VDJiaHJTY2FDOEpLZWZmMExNSU5uLXZFYlhPaUpLRy1HVjkxcXE1TXM3UkE?oc=5"
-    },
-    {
       "id": "news-13btyb4",
       "kind": "news",
       "date": "2026-12-29",
@@ -333,6 +371,25 @@
       "locationStr": "WSJ",
       "source": "WSJ",
       "sourceUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPaTBybFdJTDlQYzZuS0VPb0w5MV9qMk9Jd1ZDN0RhbHF1TTZrdnZZLWpkVWNVMkJoNGJuR2VxcDNjQUhkdXV3cTRjQTEtaW1CMHpvVGJ6MFVlaEJVZGRNRTB6VXkyX0pUWTZUc0k1dmhTbWJYYnhXbFRFX2RzN3UwaWxFRFUtdldyWGplMldGU25oNU1fT1NyNmQ5Q0ZZRUFfa3c3alh5aW1QNmxYdVRXV0llOEREUkNETkE3QWJNRVdOaTIxSFRuYXVmVnBuTE80eEdMWVk2c3NybndhY1cxN3BnV283QzA?oc=5"
+    },
+    {
+      "id": "news-3nbfxw",
+      "kind": "news",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T02:04:00.000Z",
+      "description": "US strikes Cuba in a major escalation leading to a diplomatic rupture - AP News (AP News, 2026-12-29. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "AP News",
+      "axis": "Other",
+      "tags": [
+        "AP News",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "AP News",
+      "source": "AP News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzOGQtelF1elZCU3FxU2NoQUpDbGMweEszcGlpNmM4VTFtSGE0bkFZOU12M1dUcjQxbFVvS2VkcXpEb3p3SmdCWHhaRFY4ZGlJR1dsTk5YSENTd3dKZWNtZjB3VTFVQ1pVY3dMWVEtV3JfelhOb2YyTWxjRENnWlU?oc=5"
     },
     {
       "id": "news-qzafvj",
@@ -1839,6 +1896,176 @@
         "goldstein": -4.4,
         "tone": -4.94,
         "mentions": 3,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340127387",
+      "kind": "event",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T00:00:00.000Z",
+      "observedAt": "2026-12-29T11:00:00.000Z",
+      "description": "Disapproval — Yemen → Saudi Arabia near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Disapproval (GDELT 1123)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://english.news.cn/20261229/c397960f8b4e4c53b4117e634ccc055b/c.html",
+      "gdelt": {
+        "globalEventId": "1340127387",
+        "eventCode": "1123",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -6.5,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340128331",
+      "kind": "event",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T00:00:00.000Z",
+      "observedAt": "2026-12-29T11:15:00.000Z",
+      "description": "Fight — Unspecified → Tanker near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Fight (GDELT 195)",
+      "actor": "Unspecified",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.aljazeera.com/features/2026/12/29/children-in-yemens-sanaa-live-in-fear-of-going-to-school",
+      "gdelt": {
+        "globalEventId": "1340128331",
+        "eventCode": "195",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -6.68,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340128436",
+      "kind": "event",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T00:00:00.000Z",
+      "observedAt": "2026-12-29T11:15:00.000Z",
+      "description": "Disapproval — Dubai → Yemen near Yemen. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Disapproval (GDELT 111)",
+      "actor": "Dubai",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.arabnews.com/middle-east/us-envoy-condemns-houthi-brutality-as-fighting-rages-in-taiz-3018129",
+      "gdelt": {
+        "globalEventId": "1340128436",
+        "eventCode": "111",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -7.45,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340128708",
+      "kind": "event",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T00:00:00.000Z",
+      "observedAt": "2026-12-29T11:15:00.000Z",
+      "description": "Disapproval — Envoy → Unspecified near Yemen. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Disapproval (GDELT 111)",
+      "actor": "Envoy",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.arabnews.com/middle-east/us-envoy-condemns-houthi-brutality-as-fighting-rages-in-taiz-3018129",
+      "gdelt": {
+        "globalEventId": "1340128708",
+        "eventCode": "111",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -7.45,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340129334",
+      "kind": "event",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T00:00:00.000Z",
+      "observedAt": "2026-12-29T11:15:00.000Z",
+      "description": "Fight — Yemen → Unspecified near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Fight (GDELT 195)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.aljazeera.com/features/2026/12/29/children-in-yemens-sanaa-live-in-fear-of-going-to-school",
+      "gdelt": {
+        "globalEventId": "1340129334",
+        "eventCode": "195",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -6.68,
+        "mentions": 4,
         "sources": 1
       }
     },
@@ -11411,44 +11638,6 @@
       "lat": 16.34712,
       "lng": 47.89153,
       "coordsNote": "OSM geocode: matched \"Yemen\" → Yemen; © OpenStreetMap contributors."
-    },
-    {
-      "id": "news-q1088",
-      "kind": "news",
-      "date": "2026-12-26",
-      "isoDate": "2026-12-26T11:34:51.000Z",
-      "description": "Ship hit at Yemen fuel port as Houthis threaten Saudi ports - Antigua News (Antigua News, 2026-12-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Antigua News",
-      "axis": "Other",
-      "tags": [
-        "Antigua News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Antigua News",
-      "source": "Antigua News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMG93QnRwRVBKZlJrNDBYV3VTQXpIR2R4SUVrM1JfX3VkMFh2LWI3U3ViSzJwSms1UVpfLVpuMTNEN2VOdmVNTFFBVlFtaTdKaTRndHhJX2dSS1RUZHNZNkRRRGlNX3Zta2JrelNxUm5xOFhjbWFtMUhNR1ZTRDVHUXJtc0NrdEtRRGc?oc=5"
-    },
-    {
-      "id": "news-1lc2elq",
-      "kind": "news",
-      "date": "2026-12-26",
-      "isoDate": "2026-12-26T11:15:25.000Z",
-      "description": "Saudi airstrikes on Yemen’s Ras Issa port kill one, wound 10 - The Siasat Daily (The Siasat Daily, 2026-12-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Siasat Daily",
-      "axis": "Other",
-      "tags": [
-        "The Siasat Daily",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Siasat Daily",
-      "source": "The Siasat Daily",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNVRpVU81Qi1PX0Z5eUVmVWtFdDhvdGhmdy1GSWFxc0UyU3VpLVVzLUszZDVOUDU1WlZQVTE3N1I4NFFXZ1FkNkhvUXdISXBNWlA5Nm5XV1BsNGlfZ3lpbEdjUFY0cF9QRk8ybG9VZFQtcE52OERlZHhqc3FPekUteGxCQzdibEZCMGE5bVhzZEhHOFRW0gGaAUFVX3lxTE04dlJzdFg2UzgtUENvLUMyZklpRlVnX3lSamxheERMbTYyalJORFQzQnk2TWptY2dwR1FrZWFWM0tEMFFOZHhXalVQVGJtSlJ4R1RSTU9rVUdmRmxTZ0JOb294SGJIclBSVGFrSk1teWRGV2VObVJiN2wxaXkxS0J2c0ZyMWx5UUZfcHAwQ0Nkb2taNncxNmxWRUE?oc=5"
     }
   ]
 }
