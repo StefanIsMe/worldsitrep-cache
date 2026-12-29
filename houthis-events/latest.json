@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "houthis",
-  "collectedAt": "2026-12-29T12:39:49.424Z",
+  "collectedAt": "2026-12-29T13:40:08.329Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 18
+      "count": 22
     },
     {
       "id": "gcaptain",
@@ -33,16 +33,16 @@
     {
       "id": "gnews-shipping",
       "url": "https://news.google.com/rss/search?q=Red%20Sea%20shipping%20Houthi%20attack&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-shipping request failed with HTTP 429"
     },
     {
       "id": "splash247",
       "url": "https://splash247.com/feed/",
-      "status": "ok",
-      "count": 2,
-      "filtered": 8
+      "status": "failed",
+      "count": 0,
+      "error": "RSS splash247 request failed with HTTP 415"
     },
     {
       "id": "loadstar",
@@ -54,9 +54,9 @@
     {
       "id": "france24-me",
       "url": "https://www.france24.com/en/middle-east/rss",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS france24-me request failed with HTTP 403"
+      "status": "ok",
+      "count": 1,
+      "filtered": 29
     },
     {
       "id": "gnews-hodeidah",
@@ -80,8 +80,27 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 370,
+  "count": 375,
   "events": [
+    {
+      "id": "news-x2kmw7",
+      "kind": "news",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T13:40:37.000Z",
+      "description": "Iran war latest: Two seafarers confirmed dead after tanker struck off Oman - The National (The National, 2026-12-29. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The National",
+      "axis": "Other",
+      "tags": [
+        "The National",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The National",
+      "source": "The National",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc1J5ajBWZUZ1U3hEaU56c1l0TjhjSFVEd3Vha1NZWkFYeHRGUWZfNkhLSVAwMGVBMWNjMzNqVDd2d1Npem1nMkFNc01NZzl6aTlQOHBFT3FIZ1pRNHBvUnZoRFY3eXdtcXNQemhSd1NjaUtzU2Y3XzRRaDRGZDhkd2c1bXRoT3kyU2FfTjh4YUtVSEE0RmE2Rw?oc=5"
+    },
     {
       "id": "news-1w255h4",
       "kind": "news",
@@ -230,25 +249,6 @@
       "lat": 15.5,
       "lng": 41.5,
       "coordsNote": "Headline gazetteer match: \"Red Sea\" (region); verify via source article."
-    },
-    {
-      "id": "news-x2kmw7",
-      "kind": "news",
-      "date": "2026-12-29",
-      "isoDate": "2026-12-29T09:11:32.000Z",
-      "description": "Iran war latest: Drone attack kills Indian sailor on Antigua and Barbuda-flagged ship - The National (The National, 2026-12-29. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The National",
-      "axis": "Other",
-      "tags": [
-        "The National",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The National",
-      "source": "The National",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc1J5ajBWZUZ1U3hEaU56c1l0TjhjSFVEd3Vha1NZWkFYeHRGUWZfNkhLSVAwMGVBMWNjMzNqVDd2d1Npem1nMkFNc01NZzl6aTlQOHBFT3FIZ1pRNHBvUnZoRFY3eXdtcXNQemhSd1NjaUtzU2Y3XzRRaDRGZDhkd2c1bXRoT3kyU2FfTjh4YUtVSEE0RmE2Rw?oc=5"
     },
     {
       "id": "news-vwnokp",
@@ -2131,6 +2131,142 @@
       }
     },
     {
+      "id": "gdelt-1340141081",
+      "kind": "event",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T00:00:00.000Z",
+      "observedAt": "2026-12-29T12:45:00.000Z",
+      "description": "Fight — Rebel → Saudi Arabia near Yemen. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Fight (GDELT 190)",
+      "actor": "Rebel",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://naharnet.com/stories/en/324705-12-killed-in-airstrike-on-yemeni-market",
+      "gdelt": {
+        "globalEventId": "1340141081",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -4.96,
+        "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340141116",
+      "kind": "event",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T00:00:00.000Z",
+      "observedAt": "2026-12-29T12:45:00.000Z",
+      "description": "Fight — Saudi Arabia → Rebel near Yemen. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Fight (GDELT 190)",
+      "actor": "Saudi Arabia",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://naharnet.com/stories/en/324705-12-killed-in-airstrike-on-yemeni-market",
+      "gdelt": {
+        "globalEventId": "1340141116",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -4.96,
+        "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340147303",
+      "kind": "event",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T00:00:00.000Z",
+      "observedAt": "2026-12-29T13:30:00.000Z",
+      "description": "Fight — Government Forces → Fighter near Yemen. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Fight (GDELT 190)",
+      "actor": "Government Forces",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://article.wn.com/view/2026/12/29/260_Houthis_dead_in_Taiz_while_Hormuz_drone_strike_kills_sai/",
+      "gdelt": {
+        "globalEventId": "1340147303",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -11.54,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340147432",
+      "kind": "event",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T00:00:00.000Z",
+      "observedAt": "2026-12-29T13:30:00.000Z",
+      "description": "Fight — Fighter → Government Forces near Yemen. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Fight (GDELT 190)",
+      "actor": "Fighter",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://article.wn.com/view/2026/12/29/260_Houthis_dead_in_Taiz_while_Hormuz_drone_strike_kills_sai/",
+      "gdelt": {
+        "globalEventId": "1340147432",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -11.54,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
       "id": "news-lii2tt",
       "kind": "news",
       "date": "2026-12-28",
@@ -2148,6 +2284,29 @@
       "locationStr": "gCaptain",
       "source": "gCaptain",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdDBiN3RxbExwa1ZVZFBvcHF5Q0hUS3BiQUZhLVJHNWVreTNuVFVFeTRxUHRINTFiQ0RvRzY0MVM5eHFlYVBXX3Jwb0w0VUE1eTVnRVA3ZkZKQUFIbU04WFo3UTNtUzhHOVJwYVVFUkpoUktIRGkwdmxNM0NQUGdnb2VYN19oU0RtOVA4dnlBdWsxMVlUOWdVbTBmd3ZnVGlmRFU0ZUVONVN3OXc5NHU2QkVwT25BaTVaNWZOZnBsYkY4MHF6VGRyRw?oc=5"
+    },
+    {
+      "id": "news-a5quit",
+      "kind": "news",
+      "date": "2026-12-28",
+      "isoDate": "2026-12-28T23:42:00.000Z",
+      "description": "Yemen's Houthis say Saudi airstrike kills 28 in Mocha - The Straits Times (The Straits Times, 2026-12-28. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Straits Times",
+      "axis": "Other",
+      "tags": [
+        "The Straits Times",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Mokha",
+      "source": "The Straits Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNckxpTFpVRGYyWWNmcURwdmZiVk00VFFIcEtGVkRncDd1Q1k0d3VmZk8xNzJTQVVaeW5oUmI1QkowdG9FWkZFdWJJZ09HVnNNLUlRa3ZWTldidFloZk8xano4azhkTHpzcmxUVjZGQkZIZ0ZSbHhscTFBR3o0VDVGOFVXQ045N0xwcWIzNVFJTkVfY3FlTHdKbFFXSllXaFoxUGctQTdSSnJ4Z0pvSUk3eTV3TVRoNC1yVzBVX3d5UTE4WnFPcXlr?oc=5",
+      "lat": 13.32,
+      "lng": 43.25,
+      "coordsNote": "Headline gazetteer match: \"Mocha\" (city); verify via source article."
     },
     {
       "id": "news-1g3a96f",
