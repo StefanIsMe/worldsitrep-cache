@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "korea",
-  "collectedAt": "2026-12-29T01:39:07.939Z",
+  "collectedAt": "2026-12-29T02:39:27.299Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 11
+      "count": 5
     },
     {
       "id": "yna-nk",
@@ -27,8 +27,8 @@
       "id": "korea-times",
       "url": "https://feed.koreatimes.co.kr/k/allnews.xml",
       "status": "ok",
-      "count": 7,
-      "filtered": 21
+      "count": 13,
+      "filtered": 33
     },
     {
       "id": "gnews-korea",
@@ -82,9 +82,9 @@
     {
       "id": "gnews-yongbyon",
       "url": "https://news.google.com/rss/search?q=North%20Korea%20Yongbyon%20nuclear&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-yongbyon request failed with HTTP 429"
     },
     {
       "id": "reliefweb",
@@ -94,13 +94,13 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 379,
+  "count": 390,
   "events": [
     {
       "id": "news-159byfs",
       "kind": "news",
       "date": "2026-12-29",
-      "isoDate": "2026-12-29T01:37:02.000Z",
+      "isoDate": "2026-12-29T02:37:03.000Z",
       "description": "Kim-Trump may talk in 2027 as Seoul navigates alliance differences (Korea Times, 2026-12-29. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -116,10 +116,33 @@
       "sourceUrl": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261229/kim-trump-may-talk-in-2027-as-seoul-navigates-alliance-differences?utm_source=rss"
     },
     {
+      "id": "news-18ud76j",
+      "kind": "news",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T02:37:03.000Z",
+      "description": "Incheon International Airport wins prime minister's award for disaster management (Korea Times, 2026-12-29. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Korea Times",
+      "axis": "Other",
+      "tags": [
+        "Korea Times",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Incheon",
+      "source": "Korea Times",
+      "sourceUrl": "https://www.koreatimes.co.kr/business/companies/20261229/incheon-international-airport-wins-prime-ministers-award-for-disaster-management?utm_source=rss",
+      "lat": 37.46,
+      "lng": 126.71,
+      "coordsNote": "Headline gazetteer match: \"Incheon\" (city); verify via source article."
+    },
+    {
       "id": "news-1a582q7",
       "kind": "news",
       "date": "2026-12-29",
-      "isoDate": "2026-12-29T01:37:02.000Z",
+      "isoDate": "2026-12-29T02:37:03.000Z",
       "description": "US strikes on Cuba unlikely to shift N. Korea's strategy: experts (Korea Times, 2026-12-29. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -135,10 +158,29 @@
       "sourceUrl": "https://www.koreatimes.co.kr/world/20261229/us-strikes-on-cuba-unlikely-to-shift-n-koreas-strategy-experts?utm_source=rss"
     },
     {
+      "id": "news-1a5ffso",
+      "kind": "news",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T02:37:03.000Z",
+      "description": "Ethnic Koreans at home and abroad to get free university education (Korea Times, 2026-12-29. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Korea Times",
+      "axis": "Other",
+      "tags": [
+        "Korea Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Korea Times",
+      "source": "Korea Times",
+      "sourceUrl": "https://www.koreatimes.co.kr/southkorea/globalcommunity/20261229/ethnic-koreans-at-home-and-abroad-to-get-free-university-education?utm_source=rss"
+    },
+    {
       "id": "news-1fe5tgr",
       "kind": "news",
       "date": "2026-12-29",
-      "isoDate": "2026-12-29T01:37:02.000Z",
+      "isoDate": "2026-12-29T02:37:03.000Z",
       "description": "Seoul shares open higher despite chip curbs, Cuba strikes (Korea Times, 2026-12-29. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -157,7 +199,7 @@
       "id": "news-1g8w5qf",
       "kind": "news",
       "date": "2026-12-29",
-      "isoDate": "2026-12-29T01:37:02.000Z",
+      "isoDate": "2026-12-29T02:37:03.000Z",
       "description": "N. Korea touts regional development campaign as year-end parliamentary session nears (Korea Times, 2026-12-29. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -173,10 +215,48 @@
       "sourceUrl": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261229/n-korea-touts-regional-development-campaign-as-year-end-parliamentary-session-nears?utm_source=rss"
     },
     {
+      "id": "news-1r5gz03",
+      "kind": "news",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T02:37:03.000Z",
+      "description": "Korea moves to protect iconic hats as national heritage (Korea Times, 2026-12-29. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Korea Times",
+      "axis": "Other",
+      "tags": [
+        "Korea Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Korea Times",
+      "source": "Korea Times",
+      "sourceUrl": "https://www.koreatimes.co.kr/lifestyle/koreanheritage/20261229/korea-moves-to-protect-iconic-gat-hats-as-national-heritage?utm_source=rss"
+    },
+    {
+      "id": "news-4iesty",
+      "kind": "news",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T02:37:03.000Z",
+      "description": "IShowSpeed's Balun footwear brand makes Korea debut through Coupang (Korea Times, 2026-12-29. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Korea Times",
+      "axis": "Other",
+      "tags": [
+        "Korea Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Korea Times",
+      "source": "Korea Times",
+      "sourceUrl": "https://www.koreatimes.co.kr/business/companies/20261229/ishowspeeds-balun-footwear-brand-makes-korea-debut-through-coupang?utm_source=rss"
+    },
+    {
       "id": "news-d35foc",
       "kind": "news",
       "date": "2026-12-29",
-      "isoDate": "2026-12-29T01:37:02.000Z",
+      "isoDate": "2026-12-29T02:37:03.000Z",
       "description": "No Korean casualties reported in Cuba after US strikes; concerns grow over possible price hikes (Korea Times, 2026-12-29. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -192,10 +272,29 @@
       "sourceUrl": "https://www.koreatimes.co.kr/foreignaffairs/20261229/no-korean-casualties-reported-in-cuba-after-us-strikes-concerns-grow-over-possible-price-hikes?utm_source=rss"
     },
     {
+      "id": "news-gtex9t",
+      "kind": "news",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T02:37:03.000Z",
+      "description": "Korea's digital creator media industry sales top $4.49 bil. for 1st time in 2025: data (Korea Times, 2026-12-29. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Korea Times",
+      "axis": "Other",
+      "tags": [
+        "Korea Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Korea Times",
+      "source": "Korea Times",
+      "sourceUrl": "https://www.koreatimes.co.kr/economy/20261229/koreas-digital-creator-media-industry-sales-top-449-bil-for-1st-time-in-2025-data?utm_source=rss"
+    },
+    {
       "id": "news-ml3w54",
       "kind": "news",
       "date": "2026-12-29",
-      "isoDate": "2026-12-29T01:37:02.000Z",
+      "isoDate": "2026-12-29T02:37:03.000Z",
       "description": "Seoul police step up crowd safety measures for year-end, New Year's events (Korea Times, 2026-12-29. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -211,10 +310,29 @@
       "sourceUrl": "https://www.koreatimes.co.kr/southkorea/society/20261229/seoul-police-step-up-crowd-safety-measures-for-year-end-new-years-events?utm_source=rss"
     },
     {
+      "id": "news-vywdby",
+      "kind": "news",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T02:37:03.000Z",
+      "description": "Korea's food safety agency wins UAE approval for halal certification (Korea Times, 2026-12-29. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Korea Times",
+      "axis": "Other",
+      "tags": [
+        "Korea Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Korea Times",
+      "source": "Korea Times",
+      "sourceUrl": "https://www.koreatimes.co.kr/southkorea/health/20261229/koreas-food-safety-agency-wins-uae-approval-for-halal-certification?utm_source=rss"
+    },
+    {
       "id": "news-zj6ph6",
       "kind": "news",
       "date": "2026-12-29",
-      "isoDate": "2026-12-29T01:37:02.000Z",
+      "isoDate": "2026-12-29T02:37:03.000Z",
       "description": "Putin confirms Russian missile crossed into Finland last week in 'unintentional' incident (Korea Times, 2026-12-29. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -228,6 +346,44 @@
       "locationStr": "Korea Times",
       "source": "Korea Times",
       "sourceUrl": "https://www.koreatimes.co.kr/world/20261229/putin-confirms-russian-missile-crossed-into-finland-last-week-in-unintentional-incident?utm_source=rss"
+    },
+    {
+      "id": "news-1tzqdu4",
+      "kind": "news",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T02:21:02.000Z",
+      "description": "(LEAD) N. Korea touts regional development campaign as year-end parliamentary session nears (Yonhap, 2026-12-29. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Yonhap",
+      "axis": "Other",
+      "tags": [
+        "Yonhap",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Yonhap",
+      "source": "Yonhap",
+      "sourceUrl": "https://en.yna.co.kr/view/AEN20261229001351315"
+    },
+    {
+      "id": "news-zmzbs1",
+      "kind": "news",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T01:48:44.000Z",
+      "description": "S. Korea's digital creator media industry sales top 6 tln won for 1st time in 2025: data (Yonhap, 2026-12-29. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Yonhap",
+      "axis": "Other",
+      "tags": [
+        "Yonhap",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Yonhap",
+      "source": "Yonhap",
+      "sourceUrl": "https://en.yna.co.kr/view/AEN20261229003000320"
     },
     {
       "id": "news-1vxmt1n",
@@ -695,6 +851,108 @@
         "goldstein": -4,
         "tone": 1.7,
         "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340069253",
+      "kind": "event",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T00:00:00.000Z",
+      "observedAt": "2026-12-29T02:00:00.000Z",
+      "description": "Threat — Traveler → Unspecified near South Korea. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 37,
+      "lng": 127.5,
+      "action": "Threat (GDELT 130)",
+      "actor": "Traveler",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "South Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.travelerstoday.com/articles/61709/20261228/korea-customs-hack-what-travelers-should-watch-after-data-exposure.htm",
+      "gdelt": {
+        "globalEventId": "1340069253",
+        "eventCode": "130",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -3.65,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340069331",
+      "kind": "event",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T00:00:00.000Z",
+      "observedAt": "2026-12-29T02:00:00.000Z",
+      "description": "Fight — Ministry → Unspecified near South Korea. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 37,
+      "lng": 127.5,
+      "action": "Fight (GDELT 190)",
+      "actor": "Ministry",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "South Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.travelerstoday.com/articles/61709/20261228/korea-customs-hack-what-travelers-should-watch-after-data-exposure.htm",
+      "gdelt": {
+        "globalEventId": "1340069331",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -3.65,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340069366",
+      "kind": "event",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T00:00:00.000Z",
+      "observedAt": "2026-12-29T02:00:00.000Z",
+      "description": "Fight — Ministry → South Korea near South Korea. Machine-coded by GDELT 2.1 (6 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 37,
+      "lng": 127.5,
+      "action": "Fight (GDELT 190)",
+      "actor": "Ministry",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "South Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.travelerstoday.com/articles/61709/20261228/korea-customs-hack-what-travelers-should-watch-after-data-exposure.htm",
+      "gdelt": {
+        "globalEventId": "1340069366",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -3.65,
+        "mentions": 6,
         "sources": 1
       }
     },
@@ -1837,6 +2095,25 @@
       "sourceUrl": "https://en.yna.co.kr/view/AEN20261228003100320"
     },
     {
+      "id": "news-vcrfhx",
+      "kind": "news",
+      "date": "2026-12-28",
+      "isoDate": "2026-12-28T02:31:20.000Z",
+      "description": "Russia unveils statue for North Korean troops fighting Kyiv - The Daily Star (The Daily Star, 2026-12-28. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Daily Star",
+      "axis": "Other",
+      "tags": [
+        "The Daily Star",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Daily Star",
+      "source": "The Daily Star",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb2ZLZHZSY3U2Si1POUtDMUlIMGxyQ05uUzR1a20xNXdDUG92TDJzbDZOUUhFMUVDeWVIRVR6azhHNVh2OVhHWTJyaF9sdFNWaFRnYzNkaDhsUkNEQ3RraTFWLVlqRHBGcXFFUzl6ZHdvY18zV2RnYU1sRU9QYk15UU5yLW1SNC1xcVNnSE1VU252OUlMdUpJdl9FaDFFUDFVUDN3VkdtSDZ3QW41?oc=5"
+    },
+    {
       "id": "news-1oemeeg",
       "kind": "news",
       "date": "2026-12-28",
@@ -1972,25 +2249,6 @@
       "locationStr": "뉴스1",
       "source": "뉴스1",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBTV3VuY084eXpLbERQM1Nad1ZKZG9Dc0I2V29nNXRiVlRiOUpFVk1pWHFnYnQ2aHRWb1F2a3hOd1NHeF9JRzdNMzNxb0FGaUVyQ18wVWVETG0?oc=5"
-    },
-    {
-      "id": "news-vcrfhx",
-      "kind": "news",
-      "date": "2026-12-28",
-      "isoDate": "2026-12-28T01:35:35.000Z",
-      "description": "Russia unveils statue for North Korean troops fighting Kyiv - The Daily Star (The Daily Star, 2026-12-28. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Daily Star",
-      "axis": "Other",
-      "tags": [
-        "The Daily Star",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Daily Star",
-      "source": "The Daily Star",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb2ZLZHZSY3U2Si1POUtDMUlIMGxyQ05uUzR1a20xNXdDUG92TDJzbDZOUUhFMUVDeWVIRVR6azhHNVh2OVhHWTJyaF9sdFNWaFRnYzNkaDhsUkNEQ3RraTFWLVlqRHBGcXFFUzl6ZHdvY18zV2RnYU1sRU9QYk15UU5yLW1SNC1xcVNnSE1VU252OUlMdUpJdl9FaDFFUDFVUDN3VkdtSDZ3QW41?oc=5"
     },
     {
       "id": "news-dt09vo",
