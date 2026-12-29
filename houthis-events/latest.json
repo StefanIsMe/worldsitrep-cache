@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "houthis",
-  "collectedAt": "2026-12-29T02:39:27.299Z",
+  "collectedAt": "2026-12-29T04:09:37.616Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 5
+      "count": 8
     },
     {
       "id": "gcaptain",
@@ -40,9 +40,9 @@
     {
       "id": "splash247",
       "url": "https://splash247.com/feed/",
-      "status": "ok",
-      "count": 2,
-      "filtered": 8
+      "status": "failed",
+      "count": 0,
+      "error": "RSS splash247 request failed with HTTP 415"
     },
     {
       "id": "loadstar",
@@ -80,8 +80,27 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 327,
+  "count": 331,
   "events": [
+    {
+      "id": "news-13btyb4",
+      "kind": "news",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T03:42:49.000Z",
+      "description": "US military says it destroyed Iranian sea drone suspected of trying to mine Hormuz - The Times of Israel (The Times of Israel, 2026-12-29. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Times of Israel",
+      "axis": "Other",
+      "tags": [
+        "The Times of Israel",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Times of Israel",
+      "source": "The Times of Israel",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5VEZiWEFIZlp4R0ZaZE1EQWwxSklDdTlYd0NhSUo0T3h5Q2NoSDF6UWJqT2ZPT2VhM0VUQ0U1ZU4tVU90UThZa3huTmgxN1lZenJRdWNjV3NnalhPcjY3RUtmRGI2UnPSAWxBVV95cUxOUGE5bUZ6eHRZUG5wZVdxOUtOMFNrT3JnTjZ2U3lKRmxLMTNVckhYeDRkaThmOVNESVBaeEJGdzlEejZSS2xoY1Z3RURoOWZwaG9aYnJHdU9kUkJCeWktclpXQ2NrREw3dEVaaDU?oc=5"
+    },
     {
       "id": "news-qzafvj",
       "kind": "news",
@@ -138,25 +157,6 @@
       "locationStr": "Fox News",
       "source": "Fox News",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkRRT3QybHhoQmRTb3RNWlZBNll1SXpUM0tySTc4YW4yMHpzOUJENkkwLVZ5dmN3cm9maUp0Nk9raUxmUF9YN0dtY18yd3hwWjRQZ1ZTQko4NE5mdDFSU1ZyZGYtcjFzNVBhRG8xei1qVEZ5dXpObG5MVzVmSHFtVmpwd1JpNGxVOUxrQnFNaTVLUWdnbFBtU2lyamMxYWl0aW5PU2Z4NEgzSlJzVTNtRXhzam5FRTdk0gG-AUFVX3lxTE1KUGFyNURLQmRBSmpYSVhqUVEtUnMxMnRod2Qwc2pocUdkc2F4Wm4ycUJQa1N0ZUNZUDBzSjgwQmc5bXlTeU11b2t5bXdBdUFyYlBxMjVkNm5mb0dUMGlzYlVHM3VldUJsOXdWaUpQeTdrT2c4WlhBV0ZxM18zeDhmS3dQZ2J5WC1QMEpQMnhFYVNXVGJLdk5GQWVJWFJnUHlNNkxyVkFOazRDTzBiWVRzM2I3MDAxd29iOFNmNkE?oc=5"
-    },
-    {
-      "id": "news-13btyb4",
-      "kind": "news",
-      "date": "2026-12-29",
-      "isoDate": "2026-12-29T01:12:34.000Z",
-      "description": "US military says it destroyed Iranian sea drone suspected of trying to mine Hormuz - The Times of Israel (The Times of Israel, 2026-12-29. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Times of Israel",
-      "axis": "Other",
-      "tags": [
-        "The Times of Israel",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Times of Israel",
-      "source": "The Times of Israel",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5VEZiWEFIZlp4R0ZaZE1EQWwxSklDdTlYd0NhSUo0T3h5Q2NoSDF6UWJqT2ZPT2VhM0VUQ0U1ZU4tVU90UThZa3huTmgxN1lZenJRdWNjV3NnalhPcjY3RUtmRGI2UnPSAWxBVV95cUxOUGE5bUZ6eHRZUG5wZVdxOUtOMFNrT3JnTjZ2U3lKRmxLMTNVckhYeDRkaThmOVNESVBaeEJGdzlEejZSS2xoY1Z3RURoOWZwaG9aYnJHdU9kUkJCeWktclpXQ2NrREw3dEVaaDU?oc=5"
     },
     {
       "id": "news-19cyq0d",
@@ -639,6 +639,108 @@
       }
     },
     {
+      "id": "gdelt-1340080489",
+      "kind": "event",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T00:00:00.000Z",
+      "observedAt": "2026-12-29T04:00:00.000Z",
+      "description": "Coercion — Intellectual → Unspecified near Mishk, La?ij, Yemen. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 13.1247,
+      "lng": 44.0106,
+      "action": "Coercion (GDELT 173)",
+      "actor": "Intellectual",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Mishk, La?ij, Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.eurasiareview.com/29122026-al-ghazali-and-maimonides-an-intellectual-dialogue-between-islam-and-judaism-in-medieval-mediterranean-civilization-analysis/",
+      "gdelt": {
+        "globalEventId": "1340080489",
+        "eventCode": "173",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -0.32,
+        "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340080766",
+      "kind": "event",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T00:00:00.000Z",
+      "observedAt": "2026-12-29T04:00:00.000Z",
+      "description": "Disapproval — Muslim → Unspecified near Mishk, La?ij, Yemen. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 13.1247,
+      "lng": 44.0106,
+      "action": "Disapproval (GDELT 111)",
+      "actor": "Muslim",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Mishk, La?ij, Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.eurasiareview.com/29122026-al-ghazali-and-maimonides-an-intellectual-dialogue-between-islam-and-judaism-in-medieval-mediterranean-civilization-analysis/",
+      "gdelt": {
+        "globalEventId": "1340080766",
+        "eventCode": "111",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -0.32,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340081048",
+      "kind": "event",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T00:00:00.000Z",
+      "observedAt": "2026-12-29T04:00:00.000Z",
+      "description": "Fight — Yemen → Yemen near Yemen. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Fight (GDELT 190)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.eurasiareview.com/29122026-yemeni-military-announces-death-of-senior-commander-during-anti-houthi-operation/",
+      "gdelt": {
+        "globalEventId": "1340081048",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -3.05,
+        "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
       "id": "news-lii2tt",
       "kind": "news",
       "date": "2026-12-28",
@@ -869,6 +971,25 @@
       "locationStr": "chinadailyhk",
       "source": "chinadailyhk",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE42QWZ5OHktaUNGelItU20xbDlrRWVJXzNVM2UyNnlRYl9EWVp4T3F4Nkh4Y3dLQTBZanhtSlphd25BdnV6VFV5VHdXUE9HZ0lKWjlrTjVpMms?oc=5"
+    },
+    {
+      "id": "news-10zphnt",
+      "kind": "news",
+      "date": "2026-12-28",
+      "isoDate": "2026-12-28T07:17:00.000Z",
+      "description": "U.S. military launches strikes against Cuba following weeks of anticipated action - CBS News (CBS News, 2026-12-28. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "CBS News",
+      "axis": "Other",
+      "tags": [
+        "CBS News",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "CBS News",
+      "source": "CBS News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5od2I5NHFpRDVnc2hzRV9tejBDWENFVm5sQkJ1VlcwMEhxbGgyY3ItUGNhellDakxTcldRMDNZMTg0WEx5SGU5VnVOa1NXcE5OZmxldjRHSTVlcGlNTHlqSnZrZjQ?oc=5"
     },
     {
       "id": "news-3e18x0",
@@ -5604,25 +5725,6 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTmRjMGlfaGlvVGhOMGkzRjJYR04tYkZybjBFQ3pxdkJyZmt2aDVCQmRSWVhVLV9CMXdabXIxZGtIUF9vTjRzMk82ZXR6WUFsNlVTUVhWTDB4U0tUVHVMWkpudGN3Z2o4ZEp0ejNELWdBRHVXZ3FFeWxRYkhTNk9MSHhtbE9BcUlJSkhNVGxvTFRFaFdXeGJ6SGptc3RYUlZ4WDJLR201NlZVUE1EdlBGQUd4am5hUXhWWWR0d0lHOFFSb3BzZ0Q0?oc=5"
     },
     {
-      "id": "news-44yvog",
-      "kind": "news",
-      "date": "2026-12-27",
-      "isoDate": "2026-12-27T13:35:15.000Z",
-      "description": "In Yemen, an Ancient Port City Girds for War - The New York Times (The New York Times, 2026-12-27. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The New York Times",
-      "axis": "Other",
-      "tags": [
-        "The New York Times",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The New York Times",
-      "source": "The New York Times",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLVViN2RERnp3M0hGZzlHYjFSdFJnNlo2ejZlQ29kNzBpaUVPbS1ITXZVM0pYOTRFeFo1SEhZdzRfdmg4eEJBNTk2VXFzSGJ1ZmtBUWFxb2dFdmIzOFFQU2RDZ0lCc2dVb0RXc3RCczBIV0JCYVJGSGVuazN6MnFyVQ?oc=5"
-    },
-    {
       "id": "news-1073vkj",
       "kind": "news",
       "date": "2026-12-27",
@@ -5705,6 +5807,25 @@
       "locationStr": "Al Arabiya English",
       "source": "Al Arabiya English",
       "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQaFdDdmhSMkE5ZXZtTk02NUFpZGh1RVpJaldnMTlZNjdhRFpXeWpSUUstTzM2STl3bXJKa09ldVRGOVJ3bFQxLWFVN0g0RGV2dXJKR0d2TVUwdG9YRVVZLW54dW9taUUtaWh1U1IxdjZSNG91SnZrQUh3ZC1PUkFQR1lES1pfa3dNZ1VfcnlrNU1GWTdLU2Rid2kwbHpRODNwekg4dmZPVEdCQXhzMjdFWFNFZmlaUEtUdkJfbnpFTzROcnlZOHJuWV81c0dsUdIB0wFBVV95cUxPQnpLdE9kckN6VnItZE92RTNjVy01dVdwRnRlRUZfeVQzb0liNFpsX2JCQUJmZXJENnVSM1N2Ty04X1A3UkNqRDZycmxFaWVWNDNHek1fNGdNQ3ZFOVV6RmhBRkhkb1FPelJNWGJZMi1jRTdOa01vZXRfeEhBVVNxT1F1VURRUmdOT3UzNFdLa3BFRUZ1a2JqWjV5dXN5UFhZY1dseFEyNC1pRTB3dU1DcGk5ek9qUlB1ZkNpZmJJazFUc3FIaFRtNTZIT1RfbTBjal9r?oc=5"
+    },
+    {
+      "id": "news-44yvog",
+      "kind": "news",
+      "date": "2026-12-27",
+      "isoDate": "2026-12-27T10:01:02.000Z",
+      "description": "In Yemen, an Ancient Port City Girds for War - The New York Times (The New York Times, 2026-12-27. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The New York Times",
+      "axis": "Other",
+      "tags": [
+        "The New York Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The New York Times",
+      "source": "The New York Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLVViN2RERnp3M0hGZzlHYjFSdFJnNlo2ejZlQ29kNzBpaUVPbS1ITXZVM0pYOTRFeFo1SEhZdzRfdmg4eEJBNTk2VXFzSGJ1ZmtBUWFxb2dFdmIzOFFQU2RDZ0lCc2dVb0RXc3RCczBIV0JCYVJGSGVuazN6MnFyVQ?oc=5"
     },
     {
       "id": "news-w58ssl",

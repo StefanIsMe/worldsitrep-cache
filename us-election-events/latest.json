@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "us-election",
-  "collectedAt": "2026-12-29T02:39:27.299Z",
+  "collectedAt": "2026-12-29T04:09:37.616Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -26,16 +26,16 @@
     {
       "id": "gnews-election",
       "url": "https://news.google.com/rss/search?q=US%20election%20Trump%202028&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 43,
-      "filtered": 7
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-election request failed with HTTP 429"
     },
     {
       "id": "gnews-policy",
       "url": "https://news.google.com/rss/search?q=Trump%20tariffs%20executive%20order&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-policy request failed with HTTP 429"
     },
     {
       "id": "thehill",
@@ -103,6 +103,25 @@
   ],
   "count": 161,
   "events": [
+    {
+      "id": "news-d5rrdl",
+      "kind": "news",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T03:14:39.000Z",
+      "description": "Coons calls on Rubio to publicly testify before Senate Foreign Relations Committee (The Hill, 2026-12-29. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/homenews/senate/6305235-chris-coons-marco-rubio-publicly-testify/"
+    },
     {
       "id": "news-1f9gj13",
       "kind": "news",
@@ -3210,25 +3229,6 @@
       "locationStr": "Tippah News",
       "source": "Tippah News",
       "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTHc2MGZiLWdxQUMxR2NQc0o4VTluUW5kUWE0cFNyQ19Fd3JLMk12NWNldG9paUZLanpvTTRhVEJjNmo4aEwzMEdDTmo4LXZiZFNXa0wtT29kN01mOEpsLXRkdE5SM2U0N0w4UVJxOWNucHZ5Z2dDYWM1UWpBaGtJZ3hoVEdDMXg3d2NFSHc5Wkd4V2RJSmxkazNwNnNtQQ?oc=5"
-    },
-    {
-      "id": "news-frcw7m",
-      "kind": "news",
-      "date": "2026-12-26",
-      "isoDate": "2026-12-26T03:01:13.000Z",
-      "description": "Greene on 2028 race: Trump is ‘last endorsement’ a GOP candidate would want - NewsNation (NewsNation, 2026-12-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "NewsNation",
-      "axis": "Other",
-      "tags": [
-        "NewsNation",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "NewsNation",
-      "source": "NewsNation",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdDR1NFlJR0dkU3NKSlQ4cVREcDJaR0RhWnhTT2J0UTVYUnh6ZTNkbGwxTEV5djFDSkVGUGVNWEhXaU1Gc1RDZk0wejVOZzlNT3ppb1dZZ3lIRDJ0ZVdXb0JmR1BXd1VWOHRwRFhZYzNucXBnVUowX3JwbVgwSUY5cHFmSGs3QVhnay1J0gGQAUFVX3lxTE5XQmdzMG95WkhHSlB4UDRDb3FHX2VLblZmYUxfaFdWaHFRQ2pRd1ZpTDROZXVpRnUxRGxHdUgzOHVJS203WmxKWVA4cHA2aHN0MjF2OXhVcmFRa3RGak9JUV9vcVYzNWlrV1o3QUVKQzZ6bEV0NU9JUThJWE9xTi1NV09HanZES1RVTlFKeXZnVw?oc=5"
     }
   ]
 }
