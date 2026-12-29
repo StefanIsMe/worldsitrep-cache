@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "taiwan",
-  "collectedAt": "2026-12-29T06:09:50.585Z",
+  "collectedAt": "2026-12-29T07:39:53.888Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 22
+      "count": 6
     },
     {
       "id": "taipei-times",
@@ -48,8 +48,8 @@
       "id": "st-asia",
       "url": "https://www.straitstimes.com/news/asia/rss.xml",
       "status": "ok",
-      "count": 8,
-      "filtered": 42
+      "count": 9,
+      "filtered": 41
     },
     {
       "id": "gnews-arms",
@@ -61,9 +61,9 @@
     {
       "id": "gnews-kinmen",
       "url": "https://news.google.com/rss/search?q=Kinmen%20Matsu%20Taiwan%20coast%20guard&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-kinmen request failed with HTTP 429"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "gnews-hankuang",
@@ -80,14 +80,33 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 296,
+  "count": 302,
   "events": [
+    {
+      "id": "news-169nsv3",
+      "kind": "news",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T06:12:00.000Z",
+      "description": "Chinese Foreign Minister Wang Yi hails ‘historic’ year in US ties (Straits Times, 2026-12-29. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Straits Times",
+      "axis": "Other",
+      "tags": [
+        "Straits Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Straits Times",
+      "source": "Straits Times",
+      "sourceUrl": "https://www.straitstimes.com/asia/east-asia/chinese-foreign-minister-wang-yi-hails-historic-year-in-us-ties"
+    },
     {
       "id": "news-1mhpaxw",
       "kind": "news",
       "date": "2026-12-29",
       "isoDate": "2026-12-29T04:00:25.000Z",
-      "description": "China says it opposes US action against Cuba (Straits Times, 2026-12-29. Headline + link only.)",
+      "description": "China condemns US strike on Cuba but hails steady ties with Washington (Straits Times, 2026-12-29. Headline + link only.)",
       "type": "other",
       "action": "News report",
       "actor": "Straits Times",
@@ -1829,6 +1848,176 @@
       }
     },
     {
+      "id": "gdelt-1340096672",
+      "kind": "event",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T00:00:00.000Z",
+      "observedAt": "2026-12-29T06:45:00.000Z",
+      "description": "Threat — Bulgaria → Russia near Taiwan. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 24,
+      "lng": 121,
+      "action": "Threat (GDELT 138)",
+      "actor": "Bulgaria",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.irishmirror.ie/news/world-news/baba-vangas-chilling-2027-predictions-38004022",
+      "gdelt": {
+        "globalEventId": "1340096672",
+        "eventCode": "138",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -7,
+        "tone": -4.24,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340096673",
+      "kind": "event",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T00:00:00.000Z",
+      "observedAt": "2026-12-29T06:45:00.000Z",
+      "description": "Threat — Bulgarian → Russia near Taiwan. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 24,
+      "lng": 121,
+      "action": "Threat (GDELT 138)",
+      "actor": "Bulgarian",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.irishmirror.ie/news/world-news/baba-vangas-chilling-2027-predictions-38004022",
+      "gdelt": {
+        "globalEventId": "1340096673",
+        "eventCode": "138",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -7,
+        "tone": -4.24,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340097278",
+      "kind": "event",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T00:00:00.000Z",
+      "observedAt": "2026-12-29T06:45:00.000Z",
+      "description": "Disapproval — Taiwan → The White House near Taiwan. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 24,
+      "lng": 121,
+      "action": "Disapproval (GDELT 110)",
+      "actor": "Taiwan",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.watoday.com.au/technology/semiconductors-soybeans-and-taiwan-inside-trump-s-u-turn-on-chip-exports-20261229-p61p4o.html",
+      "gdelt": {
+        "globalEventId": "1340097278",
+        "eventCode": "110",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -2.81,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340100091",
+      "kind": "event",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T00:00:00.000Z",
+      "observedAt": "2026-12-29T07:15:00.000Z",
+      "description": "Fight — Lawmaker → China near National Taiwan University, T'ai-pei, Taiwan. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 25.0196,
+      "lng": 121.537,
+      "action": "Fight (GDELT 190)",
+      "actor": "Lawmaker",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "National Taiwan University, T'ai-pei, Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.newsweek.com/cuba-attack-china-taiwan-russia-ukraine-trump-12885350",
+      "gdelt": {
+        "globalEventId": "1340100091",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -4.17,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340100298",
+      "kind": "event",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T00:00:00.000Z",
+      "observedAt": "2026-12-29T07:15:00.000Z",
+      "description": "Disapproval — United States → Unspecified near National Taiwan University, T'ai-pei, Taiwan. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 25.0196,
+      "lng": 121.537,
+      "action": "Disapproval (GDELT 110)",
+      "actor": "United States",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "National Taiwan University, T'ai-pei, Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.newsweek.com/cuba-attack-china-taiwan-russia-ukraine-trump-12885350",
+      "gdelt": {
+        "globalEventId": "1340100298",
+        "eventCode": "110",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -4.17,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
       "id": "news-13b8u0w",
       "kind": "news",
       "date": "2026-12-29",
@@ -2004,6 +2193,25 @@
       "coordsNote": "Headline gazetteer match: \"Taipei\" (city); verify via source article."
     },
     {
+      "id": "news-v7aiwt",
+      "kind": "news",
+      "date": "2026-12-28",
+      "isoDate": "2026-12-28T22:50:08.000Z",
+      "description": "Trump’s Remarks on Taiwan Hint at Major Policy Change - The New York Times (The New York Times, 2026-12-28. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The New York Times",
+      "axis": "Other",
+      "tags": [
+        "The New York Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The New York Times",
+      "source": "The New York Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE16WV84T0VNV1RrdmVZbzFtNlBmRVZhYXVMSmdZdm5GTmswWmFJU3FoS3Y3NnpjNGxXYkp6WlhFY05tVjlJNWVsNWNKaVBiYTVPd3FKTE5jM1VyenV5TVdsMlZWLW44QkgxN3lzM1Y2OGlTbF9KOTZNLTZn?oc=5"
+    },
+    {
       "id": "news-qejcyy",
       "kind": "news",
       "date": "2026-12-28",
@@ -2040,25 +2248,6 @@
       "locationStr": "SCMP",
       "source": "SCMP",
       "sourceUrl": "https://www.scmp.com/news/us/article/3379604/did-chinas-mineral-dominance-play-role-trumps-cuba-strikes"
-    },
-    {
-      "id": "news-v7aiwt",
-      "kind": "news",
-      "date": "2026-12-28",
-      "isoDate": "2026-12-28T19:48:14.000Z",
-      "description": "Trump’s Remarks on Taiwan Hint at Major Policy Change - The New York Times (The New York Times, 2026-12-28. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The New York Times",
-      "axis": "Other",
-      "tags": [
-        "The New York Times",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The New York Times",
-      "source": "The New York Times",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE16WV84T0VNV1RrdmVZbzFtNlBmRVZhYXVMSmdZdm5GTmswWmFJU3FoS3Y3NnpjNGxXYkp6WlhFY05tVjlJNWVsNWNKaVBiYTVPd3FKTE5jM1VyenV5TVdsMlZWLW44QkgxN3lzM1Y2OGlTbF9KOTZNLTZn?oc=5"
     },
     {
       "id": "news-jg9v5e",
@@ -7125,6 +7314,40 @@
       }
     },
     {
+      "id": "gdelt-1340095317",
+      "kind": "event",
+      "date": "2026-12-28",
+      "isoDate": "2026-12-28T00:00:00.000Z",
+      "observedAt": "2026-12-29T06:30:00.000Z",
+      "description": "Threat — Media → Taiwan near Republic Of China, Taiwan (general), Taiwan. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 24,
+      "lng": 121,
+      "action": "Threat (GDELT 130)",
+      "actor": "Media",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Republic Of China, Taiwan (general), Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/29/2003870285",
+      "gdelt": {
+        "globalEventId": "1340095317",
+        "eventCode": "130",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": 1.6,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
       "id": "news-195qv4l",
       "kind": "news",
       "date": "2026-12-28",
@@ -8991,25 +9214,6 @@
       "locationStr": "Straits Times",
       "source": "Straits Times",
       "sourceUrl": "https://www.straitstimes.com/asia/east-asia/9-chinese-nationals-arrested-in-japan-over-don-quijote-points-fraud"
-    },
-    {
-      "id": "news-4j88eo",
-      "kind": "news",
-      "date": "2026-12-26",
-      "isoDate": "2026-12-26T07:00:08.000Z",
-      "description": "Xi urges China’s Politburo to resist ‘corrosive influence’ at year-end meeting (SCMP, 2026-12-26. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "SCMP",
-      "axis": "Other",
-      "tags": [
-        "SCMP",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "SCMP",
-      "source": "SCMP",
-      "sourceUrl": "https://www.scmp.com/news/china/politics/article/3379388/xi-urges-politburo-resist-corrosive-influence-year-end-meeting"
     }
   ]
 }
