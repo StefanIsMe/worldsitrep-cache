@@ -1,34 +1,34 @@
 {
   "schemaVersion": 1,
   "theatre": "sahel",
-  "collectedAt": "2026-12-29T12:39:49.424Z",
+  "collectedAt": "2026-12-29T14:01:55.566Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 15
+      "count": 22
     },
     {
       "id": "aa-mali",
       "url": "https://allafrica.com/tools/headlines/rdf/mali/headlines.rdf",
-      "status": "ok",
-      "count": 1,
-      "filtered": 3
+      "status": "failed",
+      "count": 0,
+      "error": "RSS aa-mali request failed: fetch failed"
     },
     {
       "id": "aa-burkina",
       "url": "https://allafrica.com/tools/headlines/rdf/burkinafaso/headlines.rdf",
-      "status": "ok",
-      "count": 2,
-      "filtered": 2
+      "status": "failed",
+      "count": 0,
+      "error": "RSS aa-burkina request failed: fetch failed"
     },
     {
       "id": "aa-niger",
       "url": "https://allafrica.com/tools/headlines/rdf/niger/headlines.rdf",
-      "status": "ok",
-      "count": 5,
-      "filtered": 8
+      "status": "failed",
+      "count": 0,
+      "error": "RSS aa-niger request failed: fetch failed"
     },
     {
       "id": "gnews-sahel",
@@ -90,7 +90,7 @@
       "id": "gnews-niger",
       "url": "https://news.google.com/rss/search?q=Niger%20Niamey%20AES%20junta&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "count": 50,
+      "count": 49,
       "filtered": 0
     },
     {
@@ -101,7 +101,7 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 85,
+  "count": 92,
   "events": [
     {
       "id": "news-v9q85s",
@@ -935,6 +935,244 @@
         "goldstein": -10,
         "tone": -1.52,
         "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340150903",
+      "kind": "event",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T00:00:00.000Z",
+      "observedAt": "2026-12-29T14:00:00.000Z",
+      "description": "Threat — Unspecified → Africa near Ouagadougou, Kadiogo, Burkina Faso. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 12.3703,
+      "lng": -1.52472,
+      "action": "Threat (GDELT 130)",
+      "actor": "Unspecified",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Ouagadougou, Kadiogo, Burkina Faso",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.ghanamma.com/2026/12/29/unite-or-perish-why-ghanas-survival-depends-on-pragmatic-diplomacy-with-the-sahel-abdul-rashid-issah-writes-8/",
+      "gdelt": {
+        "globalEventId": "1340150903",
+        "eventCode": "130",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -0.79,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340150948",
+      "kind": "event",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T00:00:00.000Z",
+      "observedAt": "2026-12-29T14:00:00.000Z",
+      "description": "Fight — Unspecified → Government near Niger. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 16,
+      "lng": 8,
+      "action": "Fight (GDELT 190)",
+      "actor": "Unspecified",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Niger",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.premiumtimesng.com/news/more-news/935450-niger-governor-announces-%E2%82%A6500m-relief-fund-for-agwara-clash-victims.html",
+      "gdelt": {
+        "globalEventId": "1340150948",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -4.31,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340151080",
+      "kind": "event",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T00:00:00.000Z",
+      "observedAt": "2026-12-29T14:00:00.000Z",
+      "description": "Demand — Burkina Faso → Military near Ouagadougou, Kadiogo, Burkina Faso. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 12.3703,
+      "lng": -1.52472,
+      "action": "Demand (GDELT 100)",
+      "actor": "Burkina Faso",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Demand"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Ouagadougou, Kadiogo, Burkina Faso",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.ghanamma.com/2026/12/29/unite-or-perish-why-ghanas-survival-depends-on-pragmatic-diplomacy-with-the-sahel-abdul-rashid-issah-writes-8/",
+      "gdelt": {
+        "globalEventId": "1340151080",
+        "eventCode": "100",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -5,
+        "tone": -0.79,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340151268",
+      "kind": "event",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T00:00:00.000Z",
+      "observedAt": "2026-12-29T14:00:00.000Z",
+      "description": "Fight — Village → Niger near Niger. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 16,
+      "lng": 8,
+      "action": "Fight (GDELT 190)",
+      "actor": "Village",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Niger",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.premiumtimesng.com/news/more-news/935450-niger-governor-announces-%E2%82%A6500m-relief-fund-for-agwara-clash-victims.html",
+      "gdelt": {
+        "globalEventId": "1340151268",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -4.31,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340151383",
+      "kind": "event",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T00:00:00.000Z",
+      "observedAt": "2026-12-29T14:00:00.000Z",
+      "description": "Threat — Ghanaian → Unspecified near Titao, Region du Nord, Burkina Faso. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 12.8167,
+      "lng": -2.46667,
+      "action": "Threat (GDELT 130)",
+      "actor": "Ghanaian",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Titao, Region du Nord, Burkina Faso",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.ghanamma.com/2026/12/29/unite-or-perish-why-ghanas-survival-depends-on-pragmatic-diplomacy-with-the-sahel-abdul-rashid-issah-writes-8/",
+      "gdelt": {
+        "globalEventId": "1340151383",
+        "eventCode": "130",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -0.79,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340151415",
+      "kind": "event",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T00:00:00.000Z",
+      "observedAt": "2026-12-29T14:00:00.000Z",
+      "description": "Fight — Government → Unspecified near Niger. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 16,
+      "lng": 8,
+      "action": "Fight (GDELT 190)",
+      "actor": "Government",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Niger",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.premiumtimesng.com/news/more-news/935450-niger-governor-announces-%E2%82%A6500m-relief-fund-for-agwara-clash-victims.html",
+      "gdelt": {
+        "globalEventId": "1340151415",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -4.31,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340151723",
+      "kind": "event",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T00:00:00.000Z",
+      "observedAt": "2026-12-29T14:00:00.000Z",
+      "description": "Coercion — Niger → Unspecified near Niger. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 16,
+      "lng": 8,
+      "action": "Coercion (GDELT 1723)",
+      "actor": "Niger",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Niger",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.premiumtimesng.com/news/more-news/935450-niger-governor-announces-%E2%82%A6500m-relief-fund-for-agwara-clash-victims.html",
+      "gdelt": {
+        "globalEventId": "1340151723",
+        "eventCode": "1723",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -4.31,
+        "mentions": 10,
         "sources": 1
       }
     },

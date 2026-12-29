@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "taiwan",
-  "collectedAt": "2026-12-29T13:40:08.329Z",
+  "collectedAt": "2026-12-29T14:01:55.566Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -42,14 +42,14 @@
       "url": "https://rss.dw.com/rdf/rss-en-asia",
       "status": "ok",
       "count": 0,
-      "filtered": 13
+      "filtered": 12
     },
     {
       "id": "st-asia",
       "url": "https://www.straitstimes.com/news/asia/rss.xml",
       "status": "ok",
-      "count": 10,
-      "filtered": 40
+      "count": 9,
+      "filtered": 41
     },
     {
       "id": "gnews-arms",
@@ -61,9 +61,9 @@
     {
       "id": "gnews-kinmen",
       "url": "https://news.google.com/rss/search?q=Kinmen%20Matsu%20Taiwan%20coast%20guard&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-kinmen request failed with HTTP 429"
     },
     {
       "id": "gnews-hankuang",
@@ -80,8 +80,27 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 360,
+  "count": 361,
   "events": [
+    {
+      "id": "news-1kpxr6u",
+      "kind": "news",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T14:00:15.000Z",
+      "description": "US strikes could leave Cuba leaning on China, but Beijing unlikely to take up arms (SCMP, 2026-12-29. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "SCMP",
+      "axis": "Other",
+      "tags": [
+        "SCMP",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "SCMP",
+      "source": "SCMP",
+      "sourceUrl": "https://www.scmp.com/news/china/diplomacy/article/3379692/us-strikes-could-leave-cuba-leaning-china-beijing-unlikely-take-arms"
+    },
     {
       "id": "news-1lyxapc",
       "kind": "news",
