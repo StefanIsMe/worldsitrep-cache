@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "taiwan",
-  "collectedAt": "2026-12-30T03:40:53.712Z",
+  "collectedAt": "2026-12-30T04:41:37.872Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 1
+      "count": 2
     },
     {
       "id": "taipei-times",
@@ -42,14 +42,14 @@
       "url": "https://rss.dw.com/rdf/rss-en-asia",
       "status": "ok",
       "count": 0,
-      "filtered": 12
+      "filtered": 11
     },
     {
       "id": "st-asia",
       "url": "https://www.straitstimes.com/news/asia/rss.xml",
       "status": "ok",
-      "count": 10,
-      "filtered": 40
+      "count": 11,
+      "filtered": 39
     },
     {
       "id": "gnews-arms",
@@ -80,8 +80,46 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 392,
+  "count": 395,
   "events": [
+    {
+      "id": "news-p3wtwe",
+      "kind": "news",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T04:33:08.000Z",
+      "description": "China blames Taiwan for betraying its own interests over US chip bill (Straits Times, 2026-12-30. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Straits Times",
+      "axis": "Other",
+      "tags": [
+        "Straits Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Straits Times",
+      "source": "Straits Times",
+      "sourceUrl": "https://www.straitstimes.com/asia/china-blames-taiwan-for-betraying-its-own-interests-over-us-chip-bill"
+    },
+    {
+      "id": "news-14u17ah",
+      "kind": "news",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T04:00:14.000Z",
+      "description": "China builds and tests maglev car designed to reach 200km/h on the moon’s surface (SCMP, 2026-12-30. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "SCMP",
+      "axis": "Other",
+      "tags": [
+        "SCMP",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "SCMP",
+      "source": "SCMP",
+      "sourceUrl": "https://www.scmp.com/news/china/science/article/3379741/china-builds-and-tests-maglev-car-designed-reach-200km/h-moons-surface"
+    },
     {
       "id": "news-1jcs7jd",
       "kind": "news",
@@ -533,6 +571,74 @@
         "goldstein": -10,
         "tone": -4.44,
         "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340251377",
+      "kind": "event",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T00:00:00.000Z",
+      "observedAt": "2026-12-30T03:45:00.000Z",
+      "description": "Fight — Calif → Unspecified near Lin Chia, Nantou Xian, Taiwan. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 23.9442,
+      "lng": 120.866,
+      "action": "Fight (GDELT 193)",
+      "actor": "Calif",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Lin Chia, Nantou Xian, Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://theshillongtimes.com/2026/12/30/world-watch-980/",
+      "gdelt": {
+        "globalEventId": "1340251377",
+        "eventCode": "193",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -2.96,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340253457",
+      "kind": "event",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T00:00:00.000Z",
+      "observedAt": "2026-12-30T04:15:00.000Z",
+      "description": "Demand — President → Congress near Taiwan. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 24,
+      "lng": 121,
+      "action": "Demand (GDELT 100)",
+      "actor": "President",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Demand"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://abc3340.com/news/local/central-alabama-reactions-to-us-strikes-on-cuba-split-between-hope-and-concern",
+      "gdelt": {
+        "globalEventId": "1340253457",
+        "eventCode": "100",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -5,
+        "tone": -6.36,
+        "mentions": 5,
         "sources": 1
       }
     },
@@ -11971,25 +12077,6 @@
       "locationStr": "Straits Times",
       "source": "Straits Times",
       "sourceUrl": "https://www.straitstimes.com/asia/east-asia/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports"
-    },
-    {
-      "id": "news-1ausydd",
-      "kind": "news",
-      "date": "2026-12-27",
-      "isoDate": "2026-12-27T04:00:07.000Z",
-      "description": "How China’s navy is teaming manned patrol planes with drones to hunt submarines (SCMP, 2026-12-27. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "SCMP",
-      "axis": "Other",
-      "tags": [
-        "SCMP",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "SCMP",
-      "source": "SCMP",
-      "sourceUrl": "https://www.scmp.com/news/china/military/article/3379080/how-chinas-navy-teaming-manned-patrol-planes-drones-hunt-submarines"
     }
   ]
 }
