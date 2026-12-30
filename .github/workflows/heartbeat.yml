@@ -51,6 +51,11 @@ jobs:
                 exit 1
               fi
             fi
+            # Feed-health eyes alongside the watchdog; a missed beat here must
+            # never break the chain, so failures warn instead of counting.
+            gh workflow run check-feed-health.yml --ref main \
+              && echo "$(date -u +%H:%MZ) feed-health dispatched" \
+              || echo "::warning::feed-health dispatch failed"
             sleep 1800
           done
       - name: Hand over to the next heartbeat

@@ -1,0 +1,42 @@
+name: Feed health auto-fix
+
+# Watches every live site API and traffic snapshot, and manages one GitHub
+# issue per problem: opens on first sight, refreshes silently while it lasts,
+# closes on recovery. The proxies and collectors already degrade gracefully
+# (snapshot fallbacks, retain-on-failure), so this workflow is the eyes: nothing
+# here needs a human unless an issue stays open. Dispatched every 30 minutes by
+# heartbeat.yml (cron below is only a backup); read-only plus issues, so it
+# needs no write concurrency group.
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 */6 * * *"
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  health:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Check out data repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22.x
+      - name: Run feed-health tests
+        run: |
+          node tests/feed-health.test.mjs
+          node tests/feed-health-issues.test.mjs
+      - name: Probe feeds
+        run: node scripts/check-feed-health.mjs --report=feed-health-report.json
+      - name: Sync feed-health issues
+        run: node scripts/feed-health-issues.mjs --report=feed-health-report.json
+      - name: Fail loudly on failing feeds
+        run: node scripts/check-feed-health.mjs --from=feed-health-report.json --strict
