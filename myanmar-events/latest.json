@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "myanmar",
-  "collectedAt": "2026-12-30T15:11:48.722Z",
+  "collectedAt": "2026-12-30T16:12:32.902Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -54,9 +54,9 @@
     {
       "id": "gnews-rakhine",
       "url": "https://news.google.com/rss/search?q=Rakhine%20Arakan%20Army&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-rakhine request failed with HTTP 429"
     },
     {
       "id": "reliefweb",
@@ -66,8 +66,46 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 164,
+  "count": 165,
   "events": [
+    {
+      "id": "news-nlg3ty",
+      "kind": "news",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T15:33:32.000Z",
+      "description": "‘Bloodhounds’ Star Rain Under Pressure to Scrap Myanmar New Year’s Eve Concert Over Organizer’s Alleged Military Ties - Yahoo (Yahoo, 2026-12-30. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Yahoo",
+      "axis": "Other",
+      "tags": [
+        "Yahoo",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Yahoo",
+      "source": "Yahoo",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPV2NjdW9TSXV3YTFIYTYwWl9qcTBmVUtCMnl1QnZXN0hCNUVlSnFfNm1IQ09ucW9VV0Z5YkNieWUtX3FvOU1IS3d4NW11X2kwVVU0WURyM1o4dUFIemNCaW8tS0hQMjlHSFhjWUYwcGFpOHRfYTRRN2E4ZGpheGdsZnVyZ2o0MTFPa3NSek9RNHBtSUVhS2ZfRFhDRmFBUkJmZjhoYVo5M0xUSk1CUjU3LQ?oc=5"
+    },
+    {
+      "id": "news-1ace5bx",
+      "kind": "news",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T15:33:00.000Z",
+      "description": "'Bloodhounds' Star Rain Under Pressure to Scrap Myanmar Concert - Variety (Variety, 2026-12-30. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Variety",
+      "axis": "Other",
+      "tags": [
+        "Variety",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Variety",
+      "source": "Variety",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYjlSX2NFUkFNeHdudjZKdXh2TC1zWnJicFZ2MjRBNURIOHFUd3JJOTluWUdldENWVlVsS0s1VFNidGtVeTY3UzlnSGVJbXVzSlBEekVPd1FHb1k0VXFraWlRT2gxeUUzbURVMDVWSXFFclVROUZ1X0pQUXlGcnV5ZXNrVWJCM0k5N09EaWJDNHI2NF84bjQzc1FRTF93elVNcTNYNHJMRms3Zw?oc=5"
+    },
     {
       "id": "news-8yrwy6",
       "kind": "news",
@@ -392,6 +430,25 @@
       "lat": 20.5,
       "lng": 93,
       "coordsNote": "Headline gazetteer match: \"Rakhine\" (region); verify via source article."
+    },
+    {
+      "id": "news-d6xnoe",
+      "kind": "news",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T11:52:08.000Z",
+      "description": "Myanmar New Year - timesdaily.com (timesdaily.com, 2026-12-30. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "timesdaily.com",
+      "axis": "Other",
+      "tags": [
+        "timesdaily.com",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "timesdaily.com",
+      "source": "timesdaily.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObUZub3FKeF8zTm00VmdncDZITHd5YVZnWU8tZlZoZUlnYkRobk8zZ3FoR0k1WXE2a1hjQjdlc2ctLXFEZFlkMFlNZmdMRW1xS0E2MHNCclRyT3pmYlM3ZGdnUXdPekxId3VLd1BkSVdNT1VWUjNSdUJNYnVxckhJd24xLTVYdmY5U0tVOWJYRmpzNFQ2ZjdUeDRLTFdNN3pOYkxVNW5sOU9OMGpG?oc=5"
     },
     {
       "id": "news-s2x963",
@@ -3629,48 +3686,6 @@
       "locationStr": "Bangkok Post",
       "source": "Bangkok Post",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQ3pzcVVLSTc4dzRMRW5jaDFrWVM4RUJnUUZ2YVBjOWhPR1RmMHFURHY3Z3VxbmFZQ2tTOXRqZGdGbTlWTk9tb0tucDR4Rk9CSEl5ZGpsejMxbVdOLTJzUUMxWUhkVFNfNlg2V0ZsYnRpbUVJVXNGRTk2S3dIR01qbUNMWUlrT1VXMDY0amQwdlJVbVNmTHdOX2MtVDFYd0l0SzRPWU40Ri00aFVMRHpPUGtYczVWR0hza2VSbE5lYnI?oc=5"
-    },
-    {
-      "id": "news-76ibj3",
-      "kind": "news",
-      "date": "2026-12-27",
-      "isoDate": "2026-12-27T16:07:00.000Z",
-      "description": "Thai court sentences 3 activists to 2 years each for defaming the monarchy (DVB English, 2026-12-27. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "DVB English",
-      "axis": "Other",
-      "tags": [
-        "DVB English",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "DVB English",
-      "source": "DVB English",
-      "sourceUrl": "https://english.dvb.no/thai-court-sentences-3-activists-to-2-years-each-for-defaming-the-monarchy/"
-    },
-    {
-      "id": "news-1hd62i",
-      "kind": "news",
-      "date": "2026-12-27",
-      "isoDate": "2026-12-27T15:55:55.000Z",
-      "description": "Myanmar's Junta Declared a Christmas Truce—Days After Destroying Churches in Chin State - Latin Times (Latin Times, 2026-12-27. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Latin Times",
-      "axis": "Other",
-      "tags": [
-        "Latin Times",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Chin State",
-      "source": "Latin Times",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZ1EyV0xZbko5eVlGTnY5SDJqMERseG1RQmNCQXNoREdqMm9CSF9mRU1xaWtzNDBfM0Q1a2RrUjdKVmpNVE5OTlM3R21CVGpkNTFUbnVpME5kSkw0STZXODd1aENpMFJqT1NwbGVsWlNQYnBsb3UwVHM3MG9YamlhaW1B?oc=5",
-      "lat": 22.01824,
-      "lng": 93.5038,
-      "coordsNote": "OSM geocode: matched \"Chin State\" → Chin, Myanmar; © OpenStreetMap contributors."
     }
   ]
 }

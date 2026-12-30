@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "houthis",
-  "collectedAt": "2026-12-30T15:11:48.722Z",
+  "collectedAt": "2026-12-30T16:12:32.902Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 25
+      "count": 19
     },
     {
       "id": "gcaptain",
@@ -40,9 +40,9 @@
     {
       "id": "splash247",
       "url": "https://splash247.com/feed/",
-      "status": "ok",
-      "count": 1,
-      "filtered": 9
+      "status": "failed",
+      "count": 0,
+      "error": "RSS splash247 request failed with HTTP 415"
     },
     {
       "id": "loadstar",
@@ -80,8 +80,31 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 456,
+  "count": 472,
   "events": [
+    {
+      "id": "news-1bflvvu",
+      "kind": "news",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T15:28:43.000Z",
+      "description": "Mocha Strike Toll Hits 37 as Houthis Accuse Saudi Jets of Targeting Rescuers - Latin Times (Latin Times, 2026-12-30. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Latin Times",
+      "axis": "Other",
+      "tags": [
+        "Latin Times",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Mokha",
+      "source": "Latin Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZTdDTlhKSDRiYzlscV9YMTRnaElveS1FcC1iU1ZzMEkzWjJWblh6UUtpRzBkMVdtYkQ2WldFSGgzNkhPazY5cDRLMndTNVJDWnEzczRhd1VnaHV1X3JrbVlaUHhPcHE3VU5oc1dqRUZVTFdkYndzakFRVWl4LWVTVlFKZ3FhaV96RXlz?oc=5",
+      "lat": 13.32,
+      "lng": 43.25,
+      "coordsNote": "Headline gazetteer match: \"Mocha\" (city); verify via source article."
+    },
     {
       "id": "news-1y47rhc",
       "kind": "news",
@@ -148,6 +171,25 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMG5RdFduNjNVdTRaUVpOd0pQdUFrMEZ2MW1IR3lPM0Vfb1hZNUI3UExwd3BTX3NVSDlRcHNvRVhSMC1mZ1BBblJ2clZtXzVwMFA3dnpTZnVzOUI3YjZkd0lIamhNYU10VVJVRUgybXpLZXR4N0t4SnIzcVFxaHM0Nk9iSHNXLWdudU1WWG0tUEw1eGhRTGhBTFNIZWlVa2xOVHdHeVh0VUc?oc=5"
     },
     {
+      "id": "news-hbto8b",
+      "kind": "news",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T14:32:27.000Z",
+      "description": "Vessel ablaze after being struck off the United Arab Emirates’ coast, and other Mideast news - KHON2 (KHON2, 2026-12-30. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "KHON2",
+      "axis": "Other",
+      "tags": [
+        "KHON2",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "KHON2",
+      "source": "KHON2",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNX0N4X2MwWGVKT05hMmcxVmR2NWxBeVlJbzB2Mk1uUDZfdWF6Z1p1MjYxcDY4NGhPcTRsYmVmU19OZHNKcm12SGRZUTZZNWZTT3A2MjdwYk1EUmtBYUNESjdzTHVyTExkUE5VUnhkMnBGM1NHbHdUWU1DRTNaRXZHSE04bUE3RVFXWjdwc0Y5UzZYMElfREtRbVJ5aDE4bERheEFnY1ZtRXFIZFYxZnZ3UnEway1FbmxYeWtnZHN3RDJsbknSAcgBQVVfeXFMUGdHRFh4SGR1OVpVWGMwelZmeWtwWjloZy1lSW9vSWF1ZnVDMkxJdmswbUx5c1NKQzFsQ2M0M1VvbnNjdGoyVFA4RG9HeUxZN1NvbUdGcjlzUzBwc3lqMTEyMXYxR2RobklRbHIyNjhSZUE2QkNNdnN4c2hOeWJxODBxY2hVYm5Yb0RRZ3k4Szl5OHJmUzRGc1pQUWk2QTBUWDB6bzA5b2F6a3BrWGRobEZYSmx2Zm11WnI3VWc5V3N1TmtSVHNhWnA?oc=5"
+    },
+    {
       "id": "news-1q0hlfv",
       "kind": "news",
       "date": "2026-12-30",
@@ -188,6 +230,25 @@
       "locationStr": "Al Jazeera",
       "source": "Al Jazeera",
       "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZVBtYTM2MzYtcWVBOFJ5c0VmWHBxRmszdEdWSFpSNTg4T2JTN2ZqNVdzZ0txclFtVkczb1lzdkdUYTc5enpKTHVUWVo2aDhCMVBlV2p0RW9lNU5rMnpCS2JEWkpjV0Y3NWptYXFGbVpxUkxXMVRuNjJkTHctT3pXUGNzOHhhUzNhd2xtdGhRaGIwSWxSVFl2RkhsN3JJU0RGMGd0ZVA4LXJqSXBjdVJBczd30gG3AUFVX3lxTFBfSFpTZUg2RnJDb1M1b1ZUMy1ELXVWbHBaT2Q4bFlUbXhBdlBvVG5nX3hsMWVqbW4zSW14d0NzN19lM0RscU1fQk1XWjdJaDh6eFQ4bFY5WU9FY3g0TUx1TWFkVXBQMk4yUnh1S09YSmdWRXpYVGhMMGhxQ1BweFVSenN0eW9SRFRENGI3eHprZGpBMUJMTkZrTHdCQ1gwY1JEMHJWY2pxVlFEek9vcVgyT05LSDEyZw?oc=5"
+    },
+    {
+      "id": "news-17lj6ae",
+      "kind": "news",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T13:51:50.000Z",
+      "description": "‘Houthis of the Caribbean’: Could Cuba threaten shipping as the US claims? - Yahoo (Yahoo, 2026-12-30. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Yahoo",
+      "axis": "Other",
+      "tags": [
+        "Yahoo",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Yahoo",
+      "source": "Yahoo",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTkdITWdFN3liS0Rpb0pVMk9uT1ZzQkticXNoaXdqWGxQNTR6TVhfWFgtLUx5d19EcnhCTG1CVUFMeGxDb0ZJMTdSWDFJOEJoNlRGLWRld1ZlWk1CSzZnbThWR2ZSS2FuZUVsVTN5ZWZDY1FlQmpKNG0ySnhzWVdHT2swcVRFaVFZbE9DNzBXMEZYNWQ3Wnc?oc=5"
     },
     {
       "id": "news-14pdmnz",
@@ -254,7 +315,7 @@
       "id": "news-1ptw0mf",
       "kind": "news",
       "date": "2026-12-30",
-      "isoDate": "2026-12-30T11:46:29.000Z",
+      "isoDate": "2026-12-30T11:50:49.000Z",
       "description": "Houthis claim attacks on Saudi energy sites, tell Red Sea ports to evacuate - MLQ.ai (MLQ.ai, 2026-12-30. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -465,29 +526,10 @@
       "sourceUrl": "https://www.france24.com/en/tanker-hit-at-saudi-arabian-port"
     },
     {
-      "id": "news-8bqu53",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T09:25:30.000Z",
-      "description": "Yemen strike kills 28 people, Palestinian 10-year-old killed in Gaza, and other Mideast news - Dallas News (Dallas News, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Dallas News",
-      "axis": "Other",
-      "tags": [
-        "Dallas News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Dallas News",
-      "source": "Dallas News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeWpmS19IS01EN1UzaG5CU2FBME9WNWh6WkF4QkhmOTM1bV9Zbm56YmptSmxGa2J5TXZXQU5QLTBIOEJyeUtwRk5jc29VT2FIN2dpZlViVEM2R3lNTzhVU0Uza1FuZjNkNkpjeWtZenFMQUxhckZibk9XRGQ3b3BXazktLWx1eFY5T0FGUENPUkl1QXMtRkFENmxwWVVJekxxazktYw?oc=5"
-    },
-    {
       "id": "news-huo74i",
       "kind": "news",
       "date": "2026-12-30",
-      "isoDate": "2026-12-30T09:23:51.000Z",
+      "isoDate": "2026-12-30T09:25:32.000Z",
       "description": "Houthis Claim Attacks On Saudi Energy Facilities, Threaten Red Sea Ports - Arise News (Arise News, 2026-12-30. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -505,6 +547,25 @@
       "lat": 15.5,
       "lng": 41.5,
       "coordsNote": "Headline gazetteer match: \"Red Sea\" (region); verify via source article."
+    },
+    {
+      "id": "news-8bqu53",
+      "kind": "news",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T09:25:30.000Z",
+      "description": "Yemen strike kills 28 people, Palestinian 10-year-old killed in Gaza, and other Mideast news - Dallas News (Dallas News, 2026-12-30. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Dallas News",
+      "axis": "Other",
+      "tags": [
+        "Dallas News",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Dallas News",
+      "source": "Dallas News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeWpmS19IS01EN1UzaG5CU2FBME9WNWh6WkF4QkhmOTM1bV9Zbm56YmptSmxGa2J5TXZXQU5QLTBIOEJyeUtwRk5jc29VT2FIN2dpZlViVEM2R3lNTzhVU0Uza1FuZjNkNkpjeWtZenFMQUxhckZibk9XRGQ3b3BXazktLWx1eFY5T0FGUENPUkl1QXMtRkFENmxwWVVJekxxazktYw?oc=5"
     },
     {
       "id": "news-14gzu4k",
@@ -604,6 +665,25 @@
       "locationStr": "TradeWinds News",
       "source": "TradeWinds News",
       "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdlJwNXBxNUk1dGp2NWk1dG11SDJpTVpvUzNjdU9MX2Y0dlh6VHNCc0tLQWhTOUZ5U1otMVdSeU16T08tRGRZWHcxbEExa0NvQ1BBbnJFblZuQzU5bjJPb2t0RThRaU91RUY0OVF5Q1YxUzZnNlljTjZHREo3ZUxVNFZFdmo5QkhUSVZTM2ZhSzlwMkNIVlhjZ2JVWjNWWGhBeEpfZ0xoOEE0QTZWU1FQczJhYWVaYUFuMElPVDVn?oc=5"
+    },
+    {
+      "id": "news-ck9amq",
+      "kind": "news",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T07:04:20.000Z",
+      "description": "Jazan alert lifted but Houthi threats keep Saudi Arabia on edge - Middle East Online (Middle East Online, 2026-12-30. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Middle East Online",
+      "axis": "Other",
+      "tags": [
+        "Middle East Online",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Middle East Online",
+      "source": "Middle East Online",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPM0dTcUJ6R1dHVXJlUjRtMFFBckVmSlpVQUdSQ3BtUkhyMkhHcGZ1aXRhN1NwclFVczNDVEhBcUtmS0dtcDJWcExVS2Q5aVozR0NfSC1aUnp2OV9tcTcwSXE4WlUxTFdjdlRVNF9wd3VmaTFmVjZnYzRfZEdUcExtQTZGdVBvdHJlN0g0X0pvLWRVdzJW?oc=5"
     },
     {
       "id": "news-nj19ss",
@@ -4509,6 +4589,448 @@
         "goldstein": -10,
         "tone": -4.35,
         "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340331145",
+      "kind": "event",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T00:00:00.000Z",
+      "observedAt": "2026-12-30T15:15:00.000Z",
+      "description": "Fight — School → Unspecified near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Fight (GDELT 190)",
+      "actor": "School",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.presstv.co.uk/Detail/2026/12/30/784451/dozen-civilians-killed-as-new-saudi-strikes-target-various-areas-across-yemen",
+      "gdelt": {
+        "globalEventId": "1340331145",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -9.31,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340331146",
+      "kind": "event",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T00:00:00.000Z",
+      "observedAt": "2026-12-30T15:15:00.000Z",
+      "description": "Fight — School → Unspecified near Lahij, La?ij, Yemen. Machine-coded by GDELT 2.1 (7 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 13.0567,
+      "lng": 44.8819,
+      "action": "Fight (GDELT 190)",
+      "actor": "School",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Lahij, La?ij, Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.presstv.co.uk/Detail/2026/12/30/784451/dozen-civilians-killed-as-new-saudi-strikes-target-various-areas-across-yemen",
+      "gdelt": {
+        "globalEventId": "1340331146",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -9.31,
+        "mentions": 7,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340331147",
+      "kind": "event",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T00:00:00.000Z",
+      "observedAt": "2026-12-30T15:15:00.000Z",
+      "description": "Fight — School → Unspecified near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Fight (GDELT 190)",
+      "actor": "School",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.presstv.co.uk/Detail/2026/12/30/784451/dozen-civilians-killed-as-new-saudi-strikes-target-various-areas-across-yemen",
+      "gdelt": {
+        "globalEventId": "1340331147",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -9.31,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340331148",
+      "kind": "event",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T00:00:00.000Z",
+      "observedAt": "2026-12-30T15:15:00.000Z",
+      "description": "Fight — School → Unspecified near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Fight (GDELT 190)",
+      "actor": "School",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.presstv.co.uk/Detail/2026/12/30/784451/dozen-civilians-killed-as-new-saudi-strikes-target-various-areas-across-yemen",
+      "gdelt": {
+        "globalEventId": "1340331148",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -9.31,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340332265",
+      "kind": "event",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T00:00:00.000Z",
+      "observedAt": "2026-12-30T15:15:00.000Z",
+      "description": "Protest — Yemen → Saudi Arabia near Taizz, Taizz, Yemen. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 13.5795,
+      "lng": 44.0209,
+      "action": "Protest (GDELT 143)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Protest"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Taizz, Taizz, Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.presstv.co.uk/Detail/2026/12/30/784451/dozen-civilians-killed-as-new-saudi-strikes-target-various-areas-across-yemen",
+      "gdelt": {
+        "globalEventId": "1340332265",
+        "eventCode": "143",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -6.5,
+        "tone": -9.31,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340332266",
+      "kind": "event",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T00:00:00.000Z",
+      "observedAt": "2026-12-30T15:15:00.000Z",
+      "description": "Protest — Yemen → Saudi Arabia near Taizz, Taizz, Yemen. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 13.5795,
+      "lng": 44.0209,
+      "action": "Protest (GDELT 143)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Protest"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Taizz, Taizz, Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.presstv.co.uk/Detail/2026/12/30/784451/dozen-civilians-killed-as-new-saudi-strikes-target-various-areas-across-yemen",
+      "gdelt": {
+        "globalEventId": "1340332266",
+        "eventCode": "143",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -6.5,
+        "tone": -9.31,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340332267",
+      "kind": "event",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T00:00:00.000Z",
+      "observedAt": "2026-12-30T15:15:00.000Z",
+      "description": "Fight — Yemen → Saudi Arabia near Taizz, Taizz, Yemen. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 13.5795,
+      "lng": 44.0209,
+      "action": "Fight (GDELT 190)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Taizz, Taizz, Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.presstv.co.uk/Detail/2026/12/30/784451/dozen-civilians-killed-as-new-saudi-strikes-target-various-areas-across-yemen",
+      "gdelt": {
+        "globalEventId": "1340332267",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -9.31,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340332268",
+      "kind": "event",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T00:00:00.000Z",
+      "observedAt": "2026-12-30T15:15:00.000Z",
+      "description": "Fight — Yemen → Saudi Arabia near Taizz, Taizz, Yemen. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 13.5795,
+      "lng": 44.0209,
+      "action": "Fight (GDELT 190)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Taizz, Taizz, Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.presstv.co.uk/Detail/2026/12/30/784451/dozen-civilians-killed-as-new-saudi-strikes-target-various-areas-across-yemen",
+      "gdelt": {
+        "globalEventId": "1340332268",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -9.31,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340334420",
+      "kind": "event",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T00:00:00.000Z",
+      "observedAt": "2026-12-30T15:30:00.000Z",
+      "description": "Fight — Saudi Arabia → Yemen near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Fight (GDELT 190)",
+      "actor": "Saudi Arabia",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "http://www.arabherald.com/news/279533508/houthis-claim-new-strikes-on-saudi-energy-facilities",
+      "gdelt": {
+        "globalEventId": "1340334420",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -7.33,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340337756",
+      "kind": "event",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T00:00:00.000Z",
+      "observedAt": "2026-12-30T16:00:00.000Z",
+      "description": "Fight — Health Minist → Yemen near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Fight (GDELT 195)",
+      "actor": "Health Minist",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://middle-east-online.com/en/houthi-health-ministry-says-saudi-airstrike-kills-12-southern-yemen",
+      "gdelt": {
+        "globalEventId": "1340337756",
+        "eventCode": "195",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -1.52,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340337757",
+      "kind": "event",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T00:00:00.000Z",
+      "observedAt": "2026-12-30T16:00:00.000Z",
+      "description": "Fight — Health Minist → Yemen near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (7 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Fight (GDELT 195)",
+      "actor": "Health Minist",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://middle-east-online.com/en/houthi-health-ministry-says-saudi-airstrike-kills-12-southern-yemen",
+      "gdelt": {
+        "globalEventId": "1340337757",
+        "eventCode": "195",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -1.52,
+        "mentions": 7,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340338045",
+      "kind": "event",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T00:00:00.000Z",
+      "observedAt": "2026-12-30T16:00:00.000Z",
+      "description": "Fight — Saudi Arabia → Yemen near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Fight (GDELT 195)",
+      "actor": "Saudi Arabia",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://middle-east-online.com/en/houthi-health-ministry-says-saudi-airstrike-kills-12-southern-yemen",
+      "gdelt": {
+        "globalEventId": "1340338045",
+        "eventCode": "195",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -1.52,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340338046",
+      "kind": "event",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T00:00:00.000Z",
+      "observedAt": "2026-12-30T16:00:00.000Z",
+      "description": "Fight — Saudi Arabia → Yemen near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (6 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Fight (GDELT 195)",
+      "actor": "Saudi Arabia",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://middle-east-online.com/en/houthi-health-ministry-says-saudi-airstrike-kills-12-southern-yemen",
+      "gdelt": {
+        "globalEventId": "1340338046",
+        "eventCode": "195",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -1.52,
+        "mentions": 6,
         "sources": 1
       }
     },
@@ -13790,25 +14312,6 @@
       "lat": 16.34712,
       "lng": 47.89153,
       "coordsNote": "OSM geocode: matched \"Yemen\" → Yemen; © OpenStreetMap contributors."
-    },
-    {
-      "id": "news-glafzv",
-      "kind": "news",
-      "date": "2026-12-27",
-      "isoDate": "2026-12-27T15:41:00.000Z",
-      "description": "Yemen's Houthis claim responsibility for attacks on Saudi power stations, Jeddah port - chinadailyhk (chinadailyhk, 2026-12-27. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "chinadailyhk",
-      "axis": "Other",
-      "tags": [
-        "chinadailyhk",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "chinadailyhk",
-      "source": "chinadailyhk",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94NXZXOFlfQzJrTkdPU0g2RDJoLUR5WGtUcVVsZHh1UEhpamI3NFJoWVdxUGJTQXRwNmppNnA4Z0dCYXVhQm91VTVuLXFldjFWd3REU1o3dmVPQQ?oc=5"
     }
   ]
 }
