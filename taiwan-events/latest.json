@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "taiwan",
-  "collectedAt": "2026-12-30T04:41:37.872Z",
+  "collectedAt": "2026-12-30T06:11:23.897Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 2
+      "count": 9
     },
     {
       "id": "taipei-times",
@@ -42,7 +42,7 @@
       "url": "https://rss.dw.com/rdf/rss-en-asia",
       "status": "ok",
       "count": 0,
-      "filtered": 11
+      "filtered": 10
     },
     {
       "id": "st-asia",
@@ -68,9 +68,9 @@
     {
       "id": "gnews-hankuang",
       "url": "https://news.google.com/rss/search?q=Taiwan%20Han%20Kuang%20military%20drills&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-hankuang request failed with HTTP 429"
     },
     {
       "id": "reliefweb",
@@ -80,8 +80,65 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 395,
+  "count": 408,
   "events": [
+    {
+      "id": "news-8b76v3",
+      "kind": "news",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T06:00:12.000Z",
+      "description": "22 months in, China’s shipbuilding power fuels fast-track Type 004 aircraft carrier (SCMP, 2026-12-30. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "SCMP",
+      "axis": "Other",
+      "tags": [
+        "SCMP",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "SCMP",
+      "source": "SCMP",
+      "sourceUrl": "https://www.scmp.com/news/china/military/article/3379763/22-months-chinas-shipbuilding-power-fuels-fast-track-type-004-aircraft-carrier"
+    },
+    {
+      "id": "news-1hm1ips",
+      "kind": "news",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T05:56:15.000Z",
+      "description": "Taiwanese F-16 fighters collide during training mission in the US (SCMP, 2026-12-30. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "SCMP",
+      "axis": "Other",
+      "tags": [
+        "SCMP",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "SCMP",
+      "source": "SCMP",
+      "sourceUrl": "https://www.scmp.com/news/china/military/article/3379782/taiwanese-f-16-fighters-collide-during-training-mission-us"
+    },
+    {
+      "id": "news-3298aa",
+      "kind": "news",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T05:29:53.000Z",
+      "description": "US report warns of China's expanding military capabilities, rising military pressure around Taiwan | World News - Hindustan Times (Hindustan Times, 2026-12-30. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Hindustan Times",
+      "axis": "Other",
+      "tags": [
+        "Hindustan Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Hindustan Times",
+      "source": "Hindustan Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTmlNODc2NTU0SHJFdmlPY05POTh2N256eWd4Uk5BbWdRV1hJVkVwS2VnQTFaZHdnRDBub1NJdVFwaHlZVFdvZnFIZkIzWVV0SWhLTmNJMHNPYlhzMU9TOXdHVkE1MTF4RFJJcmdNNHlJWUVLdFg1a0F6WG9UMU1aZ0ZQT1RfUGdXVGpDWlRmbUVidGEyNmQwUHRZNDVEM252RzQyZXRrRjRxSjhBSnk1MF9ObFpKbFJRQ2stSjd3SURKMmt4ZjNha0o2dU5pNk15VFhLaFJyX19kT0dGcmZ2LVBfUVZlcHk5dkZvS21mejDSAfYBQVVfeXFMUHFaaFQ3Z3BYNU9mOHlVYVNIVjJaR0FUc1RtTDZxdUJRQlpubVM4eDNfS283cVpPN3NkRXo3blRqMnc2Rkc0a0RSRFc2eWdGMlVGaS1YaEdHSm9pRDRkOUl5UHRFMU9iX3poMnNtblBTdWZLLUFfY1ZWNFZhbDFnT0dhVHBxX1ZwR25RMnhtS0lLQXRfZUI4bkh0OWpTRGFLWmpwR3dUZXNTLTk2WmZ4bjlPeW9HZ19keFFaVi13RlJyRVhlZFB1eGdUeF9HYXRRamZIdkpNaHU0TlBxb0p1eUVRZjZoSEpXXzY4Mlk4RXpiVXNWajZn?oc=5"
+    },
     {
       "id": "news-p3wtwe",
       "kind": "news",
@@ -100,6 +157,25 @@
       "locationStr": "Straits Times",
       "source": "Straits Times",
       "sourceUrl": "https://www.straitstimes.com/asia/china-blames-taiwan-for-betraying-its-own-interests-over-us-chip-bill"
+    },
+    {
+      "id": "news-ugco1x",
+      "kind": "news",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T04:33:08.000Z",
+      "description": "China blames Taiwan for betraying its own interests over US chip Bill (Straits Times, 2026-12-30. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Straits Times",
+      "axis": "Other",
+      "tags": [
+        "Straits Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Straits Times",
+      "source": "Straits Times",
+      "sourceUrl": "https://www.straitstimes.com/asia/east-asia/china-blames-taiwan-for-betraying-its-own-interests-over-us-chip-bill"
     },
     {
       "id": "news-14u17ah",
@@ -159,6 +235,25 @@
       "sourceUrl": "https://www.straitstimes.com/asia/east-asia/china-holds-naval-air-patrols-around-disputed-scarborough-shoal"
     },
     {
+      "id": "news-13ya80h",
+      "kind": "news",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T02:23:12.000Z",
+      "description": "China’s PLA improves ability to conduct joint operations at sea, on land and in the air, Pentagon says - 联合早报 (联合早报, 2026-12-30. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "联合早报",
+      "axis": "Other",
+      "tags": [
+        "联合早报",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "联合早报",
+      "source": "联合早报",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOV3NEeHRfWlFJYUhJMi1FWU9FOU5RbzBzaXZkdVNDUjhPRVdRbVhlUktleWxQQk5pUG1HaHNDaTQ3Z3h0OHhrWDNJYVBsUVBuMVpJUVV0THVwNkZCOU5HTE1vTVlNeEprdWZCNUJ5YVdwNTR6T05DYV9fc0RodEswemVlM0ZMV1NTbGd1MHNqZThtY3hSZS1HUWphckNzTURsUmRPYjF4aGd0TE9XTi1JV296enB6NU9rVlY3MHJCY1NmekJR?oc=5"
+    },
+    {
       "id": "news-7lvmr6",
       "kind": "news",
       "date": "2026-12-30",
@@ -182,7 +277,7 @@
       "kind": "news",
       "date": "2026-12-30",
       "isoDate": "2026-12-30T02:00:08.000Z",
-      "description": "Cuba, Iran and Venezuela: 3 US attacks and what it means for China (SCMP, 2026-12-30. Headline + link only.)",
+      "description": "Cuba, Iran and Venezuela: 3 US attacks and what they mean for China (SCMP, 2026-12-30. Headline + link only.)",
       "type": "other",
       "action": "News report",
       "actor": "SCMP",
@@ -639,6 +734,312 @@
         "goldstein": -5,
         "tone": -6.36,
         "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340256026",
+      "kind": "event",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T00:00:00.000Z",
+      "observedAt": "2026-12-30T04:45:00.000Z",
+      "description": "Fight — Taiwan → Arizona near Taiwan. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 24,
+      "lng": 121,
+      "action": "Fight (GDELT 190)",
+      "actor": "Taiwan",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://cedarnews.net/newstasks/1370013/2-taiwanese-military-jets-catch-fire-colliding/",
+      "gdelt": {
+        "globalEventId": "1340256026",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -7.55,
+        "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340256027",
+      "kind": "event",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T00:00:00.000Z",
+      "observedAt": "2026-12-30T04:45:00.000Z",
+      "description": "Fight — Taiwan → Arizona near Taiwan. Machine-coded by GDELT 2.1 (6 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 24,
+      "lng": 121,
+      "action": "Fight (GDELT 190)",
+      "actor": "Taiwan",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://cedarnews.net/newstasks/1370013/2-taiwanese-military-jets-catch-fire-colliding/",
+      "gdelt": {
+        "globalEventId": "1340256027",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -7.55,
+        "mentions": 6,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340259984",
+      "kind": "event",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T00:00:00.000Z",
+      "observedAt": "2026-12-30T05:45:00.000Z",
+      "description": "Disapproval — China → Authorities near Taiwan. Machine-coded by GDELT 2.1 (4 mentions, 2 sources); open the source article for details.",
+      "type": "other",
+      "lat": 24,
+      "lng": 121,
+      "action": "Disapproval (GDELT 111)",
+      "actor": "China",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "http://www.bignewsnetwork.com/news/279532852/china-calls-taiwan-independence-a-dead-end-warns-against-seeking-foreign-support-amid-tensions",
+      "gdelt": {
+        "globalEventId": "1340259984",
+        "eventCode": "111",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -3.21,
+        "mentions": 4,
+        "sources": 2
+      }
+    },
+    {
+      "id": "gdelt-1340261250",
+      "kind": "event",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T00:00:00.000Z",
+      "observedAt": "2026-12-30T06:00:00.000Z",
+      "description": "Disapproval — China → Taiwan near Taipei, T'ai-pei, Taiwan. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 25.0478,
+      "lng": 121.532,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "China",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Taipei, T'ai-pei, Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://ksevradio.com/china-blames-taiwan-for-betraying-its-own-interests-over-us-chip-bill/",
+      "gdelt": {
+        "globalEventId": "1340261250",
+        "eventCode": "112",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -6.39,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340261253",
+      "kind": "event",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T00:00:00.000Z",
+      "observedAt": "2026-12-30T06:00:00.000Z",
+      "description": "Reduced relations — China → Taiwan near Taipei, T'ai-pei, Taiwan. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 25.0478,
+      "lng": 121.532,
+      "action": "Reduced relations (GDELT 160)",
+      "actor": "China",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Reduced relations"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Taipei, T'ai-pei, Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://ksevradio.com/china-blames-taiwan-for-betraying-its-own-interests-over-us-chip-bill/",
+      "gdelt": {
+        "globalEventId": "1340261253",
+        "eventCode": "160",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -4,
+        "tone": -6.39,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340261254",
+      "kind": "event",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T00:00:00.000Z",
+      "observedAt": "2026-12-30T06:00:00.000Z",
+      "description": "Reduced relations — China → Taiwan near Taipei, T'ai-pei, Taiwan. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 25.0478,
+      "lng": 121.532,
+      "action": "Reduced relations (GDELT 160)",
+      "actor": "China",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Reduced relations"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Taipei, T'ai-pei, Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://ksevradio.com/china-blames-taiwan-for-betraying-its-own-interests-over-us-chip-bill/",
+      "gdelt": {
+        "globalEventId": "1340261254",
+        "eventCode": "160",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -4,
+        "tone": -6.39,
+        "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340261271",
+      "kind": "event",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T00:00:00.000Z",
+      "observedAt": "2026-12-30T06:00:00.000Z",
+      "description": "Disapproval — China → The Us near Lin Chia, Nantou Xian, Taiwan. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 23.9442,
+      "lng": 120.866,
+      "action": "Disapproval (GDELT 110)",
+      "actor": "China",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Lin Chia, Nantou Xian, Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.euronews.com/2026/12/30/taiwan-says-trumps-repeated-suggestions-the-island-is-part-of-china-hurt-chip-supply-chain",
+      "gdelt": {
+        "globalEventId": "1340261271",
+        "eventCode": "110",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -0.57,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340261826",
+      "kind": "event",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T00:00:00.000Z",
+      "observedAt": "2026-12-30T06:00:00.000Z",
+      "description": "Disapproval — Taiwan → Unspecified near Taipei, T'ai-pei, Taiwan. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 25.0478,
+      "lng": 121.532,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "Taiwan",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Taipei, T'ai-pei, Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://ksevradio.com/china-blames-taiwan-for-betraying-its-own-interests-over-us-chip-bill/",
+      "gdelt": {
+        "globalEventId": "1340261826",
+        "eventCode": "112",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -6.39,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340261827",
+      "kind": "event",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T00:00:00.000Z",
+      "observedAt": "2026-12-30T06:00:00.000Z",
+      "description": "Disapproval — Taiwan → Unspecified near Taipei, T'ai-pei, Taiwan. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 25.0478,
+      "lng": 121.532,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "Taiwan",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Taipei, T'ai-pei, Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://ksevradio.com/china-blames-taiwan-for-betraying-its-own-interests-over-us-chip-bill/",
+      "gdelt": {
+        "globalEventId": "1340261827",
+        "eventCode": "112",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -6.39,
+        "mentions": 4,
         "sources": 1
       }
     },
@@ -12058,25 +12459,6 @@
       "locationStr": "SCMP",
       "source": "SCMP",
       "sourceUrl": "https://www.scmp.com/news/china/politics/article/3379440/china-recovers-final-volume-2300-year-old-classical-text-us"
-    },
-    {
-      "id": "news-1s6chiy",
-      "kind": "news",
-      "date": "2026-12-27",
-      "isoDate": "2026-12-27T06:05:00.000Z",
-      "description": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports (Straits Times, 2026-12-27. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Straits Times",
-      "axis": "Other",
-      "tags": [
-        "Straits Times",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Straits Times",
-      "source": "Straits Times",
-      "sourceUrl": "https://www.straitstimes.com/asia/east-asia/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "us-election",
-  "collectedAt": "2026-12-30T04:41:37.872Z",
+  "collectedAt": "2026-12-30T06:11:23.897Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -27,8 +27,8 @@
       "id": "gnews-election",
       "url": "https://news.google.com/rss/search?q=US%20election%20Trump%202028&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "count": 42,
-      "filtered": 8
+      "count": 43,
+      "filtered": 7
     },
     {
       "id": "gnews-policy",
@@ -76,22 +76,22 @@
       "id": "gnews-protest",
       "url": "https://news.google.com/rss/search?q=Trump%20protest%20National%20Guard%20deployment&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "count": 48,
-      "filtered": 2
-    },
-    {
-      "id": "gnews-courts",
-      "url": "https://news.google.com/rss/search?q=federal%20judge%20blocks%20executive%20order%20ruling&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
       "count": 49,
       "filtered": 1
     },
     {
+      "id": "gnews-courts",
+      "url": "https://news.google.com/rss/search?q=federal%20judge%20blocks%20executive%20order%20ruling&hl=en-US&gl=US&ceid=US%3Aen",
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-courts request failed with HTTP 429"
+    },
+    {
       "id": "gnews-midterms",
       "url": "https://news.google.com/rss/search?q=US%20midterm%20elections%202026%20polls&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-midterms request failed with HTTP 429"
     },
     {
       "id": "reliefweb",
@@ -101,7 +101,7 @@
       "note": "no single-country filter for this theatre"
     }
   ],
-  "count": 228,
+  "count": 229,
   "events": [
     {
       "id": "news-75tbzv",
@@ -349,6 +349,29 @@
       "locationStr": "News.com.au",
       "source": "News.com.au",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPQVBzODFJdzJwa1Jmcjl6aG14dGRBQVFzSnB1Q2N2WkdSVVNYemhmNnFDeXRlUG1LRUFKZVk3NUpCQkRVLVJFR21XZktxUmNXamgwa1NDSm9kY0FSMmlveUJDb3JlaXRPdHozVE9VTUExRmVxbmpmYm4tXzNPbjlyTzA3QVNqdlk5VExfNHBnbmdQRXZhLXUtNXFKRFZNU1NfTWZrZDBpSEdrNkVQWlprQ0Q0b0xCQ29tZVpmaC1KUHF1RXQyY3JZdEhiRmdGRFVjOUVSSFBINDFfSUFvV2M0U3Y5T2o1eFp0YzI2dW1lNlBhMTdQOENYdWs0SkRGWk1nWVA5bWx3cGrSAY4CQVVfeXFMTXJTcmY4eDNnNnotM2c3YUJpODdiMUdrckkwS2xMa1c3cmlhT0dsajRXMjZUVXh0cHdMN3BvdFhja3pNemprVUp4ZDA2eGxsVDE1SmM4MEg3UTNfWnNlT0RaTnlTUHhhMHN5aC05T2wzWERLZXhrTWgxNzNkU2V0UnRBTVIwOW5qZnA3dkZQdGJhVXFDSnI0SlYyZF9CakdDanFDWk1JbWViQ2lyLUNNaGpydTZNZ3FjdVhxSTQtb041U1dhd3hZRHBNTkNUMWRhOTlxT1RDVzJ1eVUtQWNFVnQxaHF1RDF1NXZJX0RkMVQwdTN4c2h5RGVPZ0FvZTA0c0lzYUZOYkdlTFVrV1l3?oc=5"
+    },
+    {
+      "id": "news-gx1yy6",
+      "kind": "news",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T23:48:00.000Z",
+      "description": "Rubio spent his whole life wanting change in Cuba. Now Trump’s strikes may cost him 2028 - The Independent (The Independent, 2026-12-29. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Independent",
+      "axis": "Other",
+      "tags": [
+        "The Independent",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Cuba",
+      "source": "The Independent",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUjQ2NXhOSVFSeUl4Z3Z1RTZkaThHM281V0QwVzdPYUY2YllCbE1ZemJiUlNNMElvYjZlT3U1R1htd2dqN3VfcXdLLXIzV3VQRjNidGVKNHNqWG1QeFZ2cl80MHFXNFJXNGZ4aGpzaGFqck1OVTZnaS1DTF9ZNDVGaG90VjZkc2Nma0JtSWd6MjFNY0U0YXBFcDFuWkhXa1lVTzZfbHdoajBTWFVZOGRabWJHd2M1WVphLXF4Sg?oc=5",
+      "lat": 39.80278,
+      "lng": -97.45587,
+      "coordsNote": "OSM geocode: matched \"Cuba\" → Cuba, Republic County, Kansas; © OpenStreetMap contributors."
     },
     {
       "id": "news-1ek77qh",

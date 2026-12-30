@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "arctic",
-  "collectedAt": "2026-12-30T04:41:37.872Z",
+  "collectedAt": "2026-12-30T06:11:23.897Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 8
+      "count": 1
     },
     {
       "id": "rci-arctic",
@@ -40,9 +40,9 @@
     {
       "id": "cryopolitics",
       "url": "https://www.cryopolitics.com/feed/",
-      "status": "ok",
-      "count": 3,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS cryopolitics request failed: fetch failed"
     },
     {
       "id": "gnews-svalbard",
@@ -73,7 +73,7 @@
       "note": "no single-country filter for this theatre"
     }
   ],
-  "count": 628,
+  "count": 626,
   "events": [
     {
       "id": "news-jm1f05",
@@ -20876,48 +20876,6 @@
       "locationStr": "Bloomberg.com",
       "source": "Bloomberg.com",
       "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTV9oMXhwU3QzOVM0X1F5NThGUFlsQkR4ZjlJdnEzeHFtN0UyRzZzcnlpcE9XaFU0Z0JiMkQ5MTE2TERfZ1J6dDIzVHc1bXBTSmlTSnJyZTNOX3R1LUdBWnlvSEQ5c1Z1TW1HYzFWamZ2Wk9TLVBqZWw4Ml9lWllUU1JmajIwWVpJUWVWTnJkWDdrZUhneUJtR3hUcXQzVG15MFlyWDRwRXppNVlxWHVsOEMzdS1Bdw?oc=5"
-    },
-    {
-      "id": "news-107x0hh",
-      "kind": "news",
-      "date": "2026-12-27",
-      "isoDate": "2026-12-27T05:53:00.000Z",
-      "description": "\"Greenland Rangers\": Denmark to Create a New Unit in Its Military - LIGA.net (LIGA.net, 2026-12-27. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "LIGA.net",
-      "axis": "Other",
-      "tags": [
-        "LIGA.net",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Greenland",
-      "source": "LIGA.net",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQalZJMmpyU1lNQl9ndjVCWGtwak1kbkRabGNNUHh4OHBvWHJGWWJzR2dyb2NjLVpvZ0NvaTRyVmd4NlhZRjBIVXEzR016Z2Z3blA1eUxqQlMwclA5UGhDRmdhVG1McFRqQmFsZ3k3aW9DcnJ0QVRMMWtEWUZqeklWekRCa2FvM0Z5dXcxcmIwcnJDb1E0NGdxM3M4cTRHaTTSAaQBQVVfeXFMTUlTM09JLXU5ZGMxVVdrRl9oWXR4aWZobkNrTnJ0dzk3aWVVMHN1X0JBRkNWN1U4YU93eTRWQnllaXB1cng1cXlzbFJ3N2dHQzY1NnBucDh0TnNuVDlQTy01b3R5RUJkeVZ2OGJtZmRKU3luSHFBbW1tNjlNejNaSmRXREhoejBkZWZPMXd0M3Zsejc3TjREWFlZNDd5R0tNUUtDNng?oc=5",
-      "lat": 72,
-      "lng": -40,
-      "coordsNote": "Headline gazetteer match: \"Greenland\" (region); verify via source article."
-    },
-    {
-      "id": "news-ll21ym",
-      "kind": "news",
-      "date": "2026-12-27",
-      "isoDate": "2026-12-27T04:51:00.000Z",
-      "description": "'Russia has about 45 and we have one': Trump voices frustration over US icebreaker fleet; why it matters - The Times of India (The Times of India, 2026-12-27. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Times of India",
-      "axis": "Other",
-      "tags": [
-        "The Times of India",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Times of India",
-      "source": "The Times of India",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPeDVSSFZ1b3BTWmEzUFhOMVhraHlkdkZ3OXNiLURTY1doaWdOdnVid3kyNXREdWQ1bGxKQ1pFXzdqOWdVNm1BdXpRdi11NWhqYmlPTlNjUVpVaEtNSHRNRGppa2J0bHNOX2JkS3JiakVMcVlzaFdRVkNhWDRSX3VzTjVDLWlhbWUzeWdGNG82NUFObzN3MzY1ZVRlc1FrOUdnWEpKZWlQMEd2VlhUem1ZSnFySHB6cktCVzd4WEEtdnp5enhEYlkzVXZSS3VlRkd0dHJld1BWTVltOVlLTWVZOWF2YlVyY212ZVNLZWhQWVpCb0R5anN5UDQ0TDh3MWsxX29zQTlPYzNXenFSX3I5c0Fn0gGXAkFVX3lxTE5naGVkQ19rbGtlY05ZbTRSU3ZnbldKQWVrVjRJLVNReEd5YXZNTHFyWUFEcXBVeXJ5c1FhZUVCWGtBdWxqTVkzSDVhTG53TEJkc291X2hXbDVEaDhIdThRdTF5S2ZSZVRYZVFtWG44OG5XaGd5YlBWQ0NNVkVmaV9PTVFQRDYwQ2VXd3R1LVJfWG5OT0pTRnpxSzYxZ0s0M1N4eUhkbXdEa1hCVkszRFl2QnRwWFJoankzR2wwQndfQnc2UFlKRHQzaXJmcnJQeGEyNEZjb052dldyWlVPdFNnYzEtZTBlTGhfUGdOOFVjcjBJWElRQ091R0pDVDRsMWRWX2hPaUctbXdXU2o5UC11ek50c1h0Yw?oc=5"
     }
   ]
 }

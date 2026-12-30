@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "houthis",
-  "collectedAt": "2026-12-30T04:41:37.872Z",
+  "collectedAt": "2026-12-30T06:11:23.897Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 1
+      "count": 10
     },
     {
       "id": "gcaptain",
@@ -40,9 +40,9 @@
     {
       "id": "splash247",
       "url": "https://splash247.com/feed/",
-      "status": "ok",
-      "count": 2,
-      "filtered": 8
+      "status": "failed",
+      "count": 0,
+      "error": "RSS splash247 request failed with HTTP 415"
     },
     {
       "id": "loadstar",
@@ -80,8 +80,54 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 365,
+  "count": 378,
   "events": [
+    {
+      "id": "news-9pcoln",
+      "kind": "news",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T05:14:16.000Z",
+      "description": "Yemen's Houthis issue Immediate Evacuation Warning for Seven Saudi Red Sea Ports; Shipping Companies urged to suspend Voyages - India Shipping News (India Shipping News, 2026-12-30. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "India Shipping News",
+      "axis": "Other",
+      "tags": [
+        "India Shipping News",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Red Sea",
+      "source": "India Shipping News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOcmp1amZjdXREOEdKNWJ2WFdTVFE4X0lMQjZUWUxLc1FNNTdndlpVaDY5dWh6R2pzR3RYSUtvNjc4SV95NV9JT09CZkVOZngtVlJSZ3RGOGZUX05waEhLMmxZcV9FWHZlYk42VFMzWjY2UUZ4TFlUWXQ0RGI4Qm5XTWRId0xIcUlUOHV0VklwNTB2emJoWFJTaFJfWThuOHNSM2p2VWtnRlc1ODlzcGZwSHZMYjhCcWdDUnlzTjhJbXVWNS1ocGVpQU1TWjFKX1Z5MjlUTFo3M2lpeVlGVFh1anJ0THkzMEZsaVludmZqeUhuaHhSVWlFMklkR283cUtQdnJrTV81VVQ?oc=5",
+      "lat": 15.5,
+      "lng": 41.5,
+      "coordsNote": "Headline gazetteer match: \"Red Sea\" (region); verify via source article."
+    },
+    {
+      "id": "news-11qmdr9",
+      "kind": "news",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T04:31:16.000Z",
+      "description": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports - Al Jazeera (Al Jazeera, 2026-12-30. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Al Jazeera",
+      "axis": "Other",
+      "tags": [
+        "Al Jazeera",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Red Sea",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMDdhUi1laE4ydjM5Z0NTakRkWU1KTVo3aDRHcnZXbE9xLU9mei1QVHNZazFHWUlXRXBieUYySVJHLXdHTm1pQmxmVTJpcUl0aG05TXF4amY1VGZsaFJnWms5N3YyNmNTYXBmSUZ1UjdJQk5yVloyMVVSem5aR0dUZjUwS1dpQWtuME5SX2o5Vk44UmJ5NFBBZGlBM1FzVWY1dms1QVpDODdkUkMzazhlcdIBtgFBVV95cUxPU1dqbFpKZ2RlM2hjYTlUal9iaUZjUGVjX3BZWUVNdkpoSlp5aXlKa3RaQkpkUnhHY0xELUVrbElRZVJQd3hyQjlEd3hva2YzX0FYV1RZS1BZT25RLTZTcFljYnF6QndqbEZ1ZEJqOGMtb0RCOWFFZWxValhLNldwVldqdUUyYlA3SWxzMmdBV1M0TnFZLU9BcnlybTd3VlR2S09oNjd5SGJTbzYyOXFvNU5lM19ydw?oc=5",
+      "lat": 15.5,
+      "lng": 41.5,
+      "coordsNote": "Headline gazetteer match: \"Red Sea\" (region); verify via source article."
+    },
     {
       "id": "news-1pjm8zq",
       "kind": "news",
@@ -100,6 +146,48 @@
       "locationStr": "StreetInsider",
       "source": "StreetInsider",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdEludGx2Ni10MlRzdnpIUksxWl9kZ0RnODdHX2J5ZnItWUkyN2FFbGx1NV9sTHlBeGUtdnJkb00zNzdKUDRscl9JcjNEbllyUmdFWmFDa1JZak5halgzcm1Fem84MDdTVFA5S1U2LW41TUwwQTJFeUZrSUYzY1pBeG9aeEVvT0dzb3BFZVhMeWtQTGpuTFI4dVQ3WVZpWVFSTXRWNElvRnRaVXVRaERoNFRFTE9faV95NVdN?oc=5"
+    },
+    {
+      "id": "news-1fhydhl",
+      "kind": "news",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T04:25:33.000Z",
+      "description": "Houthis Claim Four Attacks on Saudi Sites, Order Red Sea Port Evacuations: 15 outlets compared - NewsCord (NewsCord, 2026-12-30. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "NewsCord",
+      "axis": "Other",
+      "tags": [
+        "NewsCord",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Red Sea",
+      "source": "NewsCord",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQR2MxbmY1WjFZblJnRWNiWndYNEVhbFlBSlI2T2tCdFlockJMTjFmTmh0R0VDR2wwWWJEMVhrLWswWFlSTnBFaEdsUTF4ZWlkSWtybVFMazBweXB2cEdjVVJBeFJLZHhQTDRRN1JuZHhhWkRhT1JWQjh1M0FZWVpIdWJuZnZvb2JCdldvdUd3Q1N5VnR4TlY2TEtaUTA3a09rc3lES19yaFMzb05YZmtUMjBwaHAwVDBFV3lUYmFOMTgya0JnOXlWUW50UHdsLWJOcjFGb3JuYnlaQUdkY1Vz?oc=5",
+      "lat": 15.5,
+      "lng": 41.5,
+      "coordsNote": "Headline gazetteer match: \"Red Sea\" (region); verify via source article."
+    },
+    {
+      "id": "news-x2kmw7",
+      "kind": "news",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T04:07:32.000Z",
+      "description": "Middle East conflict: Projectile hits tanker at Saudi Aramco's Jazan refinery - The National (The National, 2026-12-30. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The National",
+      "axis": "Other",
+      "tags": [
+        "The National",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The National",
+      "source": "The National",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc1J5ajBWZUZ1U3hEaU56c1l0TjhjSFVEd3Vha1NZWkFYeHRGUWZfNkhLSVAwMGVBMWNjMzNqVDd2d1Npem1nMkFNc01NZzl6aTlQOHBFT3FIZ1pRNHBvUnZoRFY3eXdtcXNQemhSd1NjaUtzU2Y3XzRRaDRGZDhkd2c1bXRoT3kyU2FfTjh4YUtVSEE0RmE2Rw?oc=5"
     },
     {
       "id": "news-36hnxc",
@@ -224,33 +312,10 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOHpBajFyOGZjQ3BVd0hOblNzS0xpQXNrNGstdXZnZDVFbUJkdVpDZXpoRzJnVlhPRkowNlh5cHlUUzZjdjROcFdLWnJQUTFNN1BCQm9OYmdZRzZqSG1NOEtvUkpNOWxYeEMxaHF4N25nLXAxOWFQMnpmYnBjeklVaTB3c1N0TGRrODdtckZoOUo2U2Z2V1l0NzFaRTAtZmltMEVRNUVGUW5tdHNSVkxNUWREVGlQSmpXa0RZa3VJYklpRG5NU2VzeXBza3JCcFRTZXfSAeQBQVVfeXFMT2prcW1NNGZmanlnNlVCb3ljWURaMHlWLU95TkdHRDZseVYyQm1UTWRXMXZueEF3cEJIa09EY0hwd0p2cFE0WVhJVXBwd1M2REZEWVZLYUp1a0hlUkRuNG45NmxZdnlveEt0Z3JjbXpqUi1XVEM0X25ER1RRdzZvSnNaUzE0dEF4TjJWWk5HQ2RheUdnNzZIMlQwMWtPX19LaVZOVE5Ca0UzWl83TlZ0cWhzVWpub01ONGtIV0lhTHNYRTdNSkppbXpfVzZkOFNLR3huVVliUkV2VzFtdUpYZ2hmRzJr?oc=5"
     },
     {
-      "id": "news-11qmdr9",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T02:34:02.000Z",
-      "description": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports - Al Jazeera (Al Jazeera, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Al Jazeera",
-      "axis": "Other",
-      "tags": [
-        "Al Jazeera",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Red Sea",
-      "source": "Al Jazeera",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMDdhUi1laE4ydjM5Z0NTakRkWU1KTVo3aDRHcnZXbE9xLU9mei1QVHNZazFHWUlXRXBieUYySVJHLXdHTm1pQmxmVTJpcUl0aG05TXF4amY1VGZsaFJnWms5N3YyNmNTYXBmSUZ1UjdJQk5yVloyMVVSem5aR0dUZjUwS1dpQWtuME5SX2o5Vk44UmJ5NFBBZGlBM1FzVWY1dms1QVpDODdkUkMzazhlcdIBtgFBVV95cUxPU1dqbFpKZ2RlM2hjYTlUal9iaUZjUGVjX3BZWUVNdkpoSlp5aXlKa3RaQkpkUnhHY0xELUVrbElRZVJQd3hyQjlEd3hva2YzX0FYV1RZS1BZT25RLTZTcFljYnF6QndqbEZ1ZEJqOGMtb0RCOWFFZWxValhLNldwVldqdUUyYlA3SWxzMmdBV1M0TnFZLU9BcnlybTd3VlR2S09oNjd5SGJTbzYyOXFvNU5lM19ydw?oc=5",
-      "lat": 15.5,
-      "lng": 41.5,
-      "coordsNote": "Headline gazetteer match: \"Red Sea\" (region); verify via source article."
-    },
-    {
       "id": "news-1e1xn4d",
       "kind": "news",
       "date": "2026-12-30",
-      "isoDate": "2026-12-30T02:31:27.000Z",
+      "isoDate": "2026-12-30T02:34:36.000Z",
       "description": "Could Houthi threats against Saudi ports trigger a new global energy and shipping crisis? - Latest news from Azerbaijan (Latest news from Azerbaijan, 2026-12-30. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -1691,6 +1756,346 @@
       }
     },
     {
+      "id": "gdelt-1340256168",
+      "kind": "event",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T00:00:00.000Z",
+      "observedAt": "2026-12-30T04:45:00.000Z",
+      "description": "Force posture — Reuters → Saudi Arabia near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Force posture (GDELT 152)",
+      "actor": "Reuters",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Force posture"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/30/saudi-civil-defence-lifts-danger-warning-in-jazan-after-houthi-threats",
+      "gdelt": {
+        "globalEventId": "1340256168",
+        "eventCode": "152",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -7.2,
+        "tone": -3.7,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340256169",
+      "kind": "event",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T00:00:00.000Z",
+      "observedAt": "2026-12-30T04:45:00.000Z",
+      "description": "Force posture — Reuters → Saudi Arabia near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Force posture (GDELT 152)",
+      "actor": "Reuters",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Force posture"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/30/saudi-civil-defence-lifts-danger-warning-in-jazan-after-houthi-threats",
+      "gdelt": {
+        "globalEventId": "1340256169",
+        "eventCode": "152",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -7.2,
+        "tone": -3.7,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340256170",
+      "kind": "event",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T00:00:00.000Z",
+      "observedAt": "2026-12-30T04:45:00.000Z",
+      "description": "Force posture — Reuters → Saudi Arabia near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Force posture (GDELT 152)",
+      "actor": "Reuters",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Force posture"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/30/saudi-civil-defence-lifts-danger-warning-in-jazan-after-houthi-threats",
+      "gdelt": {
+        "globalEventId": "1340256170",
+        "eventCode": "152",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -7.2,
+        "tone": -3.7,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340256172",
+      "kind": "event",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T00:00:00.000Z",
+      "observedAt": "2026-12-30T04:45:00.000Z",
+      "description": "Force posture — Reuters → Yemen near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Force posture (GDELT 152)",
+      "actor": "Reuters",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Force posture"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/30/saudi-civil-defence-lifts-danger-warning-in-jazan-after-houthi-threats",
+      "gdelt": {
+        "globalEventId": "1340256172",
+        "eventCode": "152",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -7.2,
+        "tone": -3.7,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340257193",
+      "kind": "event",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T00:00:00.000Z",
+      "observedAt": "2026-12-30T05:00:00.000Z",
+      "description": "Fight — Saudi Arabia → Yemen near Yemen. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Fight (GDELT 190)",
+      "actor": "Saudi Arabia",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
+      "gdelt": {
+        "globalEventId": "1340257193",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -5.35,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340257210",
+      "kind": "event",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T00:00:00.000Z",
+      "observedAt": "2026-12-30T05:00:00.000Z",
+      "description": "Fight — Fighter → Unspecified near Yemen. Machine-coded by GDELT 2.1 (6 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Fight (GDELT 190)",
+      "actor": "Fighter",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
+      "gdelt": {
+        "globalEventId": "1340257210",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -5.35,
+        "mentions": 6,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340257379",
+      "kind": "event",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T00:00:00.000Z",
+      "observedAt": "2026-12-30T05:00:00.000Z",
+      "description": "Fight — Yemen → Saudi Arabia near Yemen. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Fight (GDELT 190)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
+      "gdelt": {
+        "globalEventId": "1340257379",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -5.35,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340257380",
+      "kind": "event",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T00:00:00.000Z",
+      "observedAt": "2026-12-30T05:00:00.000Z",
+      "description": "Fight — Yemen → Fighter near Yemen. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Fight (GDELT 190)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
+      "gdelt": {
+        "globalEventId": "1340257380",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -5.35,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340260539",
+      "kind": "event",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T00:00:00.000Z",
+      "observedAt": "2026-12-30T05:45:00.000Z",
+      "description": "Fight — Yemen → Saudi Arabia near Yemen. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Fight (GDELT 190)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.prokerala.com/news/articles/a1855185.html",
+      "gdelt": {
+        "globalEventId": "1340260539",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -6.45,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340260541",
+      "kind": "event",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T00:00:00.000Z",
+      "observedAt": "2026-12-30T05:45:00.000Z",
+      "description": "Fight — Yemen → Saudi Arabia near Yemen. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Fight (GDELT 190)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.prokerala.com/news/articles/a1855185.html",
+      "gdelt": {
+        "globalEventId": "1340260541",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -6.45,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
       "id": "news-1x4f1g4",
       "kind": "news",
       "date": "2026-12-30",
@@ -1943,6 +2348,25 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaEpCbjhHS28yYi1mTDF2WUFKWmwtWWpoTERCS201U3Q5dy0yUjJSZ2xLNTdxUVd6M2R1dWRxTU5ya0xNX3RJVURjVlc0VnZtN1NiV0dRZW5odVNISk5ZeVZCV2R3QzBpa3hEYk4zUDF0MUIxOUtNZFhDa0xXQVYyZjdERVZVdlY0ang0RThBMDhhZU9pSTFV?oc=5"
     },
     {
+      "id": "news-omn048",
+      "kind": "news",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T20:53:14.000Z",
+      "description": "Yemen strike kills 28 people, Palestinian 10-year-old killed in Gaza, and other Mideast news - KDVR (KDVR, 2026-12-29. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "KDVR",
+      "axis": "Other",
+      "tags": [
+        "KDVR",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "KDVR",
+      "source": "KDVR",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQLV9lSHR4UXk1RVlGRzdRNzlqUVFhSUNiR2Jld29PQjBFV3Vwem53X08yTUZXYUpEMWg4YlZzc3l2SGx4a2EweDI1QnRMd0NDLUdWUG5BWVl3YkY1WDZvdGtoUjdhbHBOV1hyODhvaGF3THV4ZzFheXNBR19kcUM5SkdYRFVjMUt0MVVvNGdvZmFuTzlzVXNjSHk3V2p4N2xTWjUyRURDNlI0ZHpDWExNc1Y2TXZ5V3B6ODBDUjBGMmViTDdfcklFZXppN2JBZlVUS2lFTnNB0gHbAUFVX3lxTE1pOGFDQTJpTm1aNEZWeVZ0Z2hIRkJUVWRRTVAxb0JrZXE2c0k2bG80a3pWOUI2V0FWTk5XM2E1Nk1POWxLVEZNYk9XbjFSeFF0TzV4OXlYWnBwc2dBeFZIM1V0d2ItZnQ1OWxHOXdFekdOYzNUaXVPRFpleDNUd0FWalZPMjZ1Q2ZpVk1Vb01KTFpCaVFIcG01bnd1NjJ0b3VTekMzdTEtYl9uZHE0N1RNYkh4Vmx2MmJFNzMxWlZVaExuWGlhOVlBZ3RzSVh4alRFYjZhM1g1azh2dw?oc=5"
+    },
+    {
       "id": "news-sp9pbv",
       "kind": "news",
       "date": "2026-12-29",
@@ -2175,7 +2599,7 @@
       "id": "news-1b0j7mu",
       "kind": "news",
       "date": "2026-12-29",
-      "isoDate": "2026-12-29T16:47:42.000Z",
+      "isoDate": "2026-12-29T16:47:43.000Z",
       "description": "Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say - The New York Times (The New York Times, 2026-12-29. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -2277,25 +2701,6 @@
       "lat": 13.32,
       "lng": 43.25,
       "coordsNote": "Headline gazetteer match: \"Mocha\" (city); verify via source article."
-    },
-    {
-      "id": "news-x2kmw7",
-      "kind": "news",
-      "date": "2026-12-29",
-      "isoDate": "2026-12-29T13:40:37.000Z",
-      "description": "Iran war latest: Two seafarers confirmed dead after tanker struck off Oman - The National (The National, 2026-12-29. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The National",
-      "axis": "Other",
-      "tags": [
-        "The National",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The National",
-      "source": "The National",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc1J5ajBWZUZ1U3hEaU56c1l0TjhjSFVEd3Vha1NZWkFYeHRGUWZfNkhLSVAwMGVBMWNjMzNqVDd2d1Npem1nMkFNc01NZzl6aTlQOHBFT3FIZ1pRNHBvUnZoRFY3eXdtcXNQemhSd1NjaUtzU2Y3XzRRaDRGZDhkd2c1bXRoT3kyU2FfTjh4YUtVSEE0RmE2Rw?oc=5"
     },
     {
       "id": "news-1w255h4",
