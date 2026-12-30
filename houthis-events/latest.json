@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "houthis",
-  "collectedAt": "2026-12-30T07:41:46.774Z",
+  "collectedAt": "2026-12-30T09:11:37.952Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 13
+      "count": 10
     },
     {
       "id": "gcaptain",
@@ -20,7 +20,7 @@
       "id": "bbc-yemen",
       "url": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
       "status": "ok",
-      "count": 9,
+      "count": 8,
       "filtered": 23
     },
     {
@@ -40,16 +40,16 @@
     {
       "id": "splash247",
       "url": "https://splash247.com/feed/",
-      "status": "ok",
-      "count": 2,
-      "filtered": 8
+      "status": "failed",
+      "count": 0,
+      "error": "RSS splash247 request failed with HTTP 415"
     },
     {
       "id": "loadstar",
       "url": "https://theloadstar.com/feed/",
       "status": "ok",
-      "count": 1,
-      "filtered": 9
+      "count": 0,
+      "filtered": 10
     },
     {
       "id": "france24-me",
@@ -80,8 +80,31 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 398,
+  "count": 410,
   "events": [
+    {
+      "id": "news-14gzu4k",
+      "kind": "news",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T08:43:52.000Z",
+      "description": "Houthis Claim Attacks on Saudi Energy Facilities, Threaten Seven Red Sea Ports - The Diplomatic Insight (The Diplomatic Insight, 2026-12-30. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Diplomatic Insight",
+      "axis": "Other",
+      "tags": [
+        "The Diplomatic Insight",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Red Sea",
+      "source": "The Diplomatic Insight",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNW9ZVm1SbzYzSzdoZ2VlbXRDMEFlSGZsOVhmX3RwWUtzdGFZeE5fSmlJYWpxS3A0LUVzcm1FcmdMSGFZY0prMTdKdThpZWlLTEJYemt4Yzh0azNCS3VrcElIVnFsS0JZRjhucEMtV1RvSk05cnBqUHV1bVBUU1YxeU85VjFYb1BuYXV1YWMwUFdqOW82NGNXWXhtT0hKZ1llQndEdQ?oc=5",
+      "lat": 15.5,
+      "lng": 41.5,
+      "coordsNote": "Headline gazetteer match: \"Red Sea\" (region); verify via source article."
+    },
     {
       "id": "news-sldso5",
       "kind": "news",
@@ -138,6 +161,29 @@
       "locationStr": "TradeWinds News",
       "source": "TradeWinds News",
       "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdlJwNXBxNUk1dGp2NWk1dG11SDJpTVpvUzNjdU9MX2Y0dlh6VHNCc0tLQWhTOUZ5U1otMVdSeU16T08tRGRZWHcxbEExa0NvQ1BBbnJFblZuQzU5bjJPb2t0RThRaU91RUY0OVF5Q1YxUzZnNlljTjZHREo3ZUxVNFZFdmo5QkhUSVZTM2ZhSzlwMkNIVlhjZ2JVWjNWWGhBeEpfZ0xoOEE0QTZWU1FQczJhYWVaYUFuMElPVDVn?oc=5"
+    },
+    {
+      "id": "news-nj19ss",
+      "kind": "news",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T07:01:05.000Z",
+      "description": "Yemen's Houthis Threaten Saudi Red Sea Ports, Warn Shipping Companies - Mena FN (Mena FN, 2026-12-30. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Mena FN",
+      "axis": "Other",
+      "tags": [
+        "Mena FN",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Red Sea",
+      "source": "Mena FN",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLURyc09PZ0RWY0pYeWxrY1JZRWdUQ0dYeEhjeHB2SllxOTZzWXd3VmdreXRsMjJFM3poVjAtTVVXVjUtSmpUV3ZSeUZWSDc2M0tTdmNmTWZzZGlsbndhX3VLdG1BSW5uc3MzLTFaQzh5NXJFalRrNnlqWlNscFRteG1iNHRJVjlCQ0Zzb3d1X0hSNVUwTnNCUEt3bC1MUQ?oc=5",
+      "lat": 15.5,
+      "lng": 41.5,
+      "coordsNote": "Headline gazetteer match: \"Red Sea\" (region); verify via source article."
     },
     {
       "id": "news-8m69so",
@@ -409,6 +455,29 @@
       "locationStr": "Latest news from Azerbaijan",
       "source": "Latest news from Azerbaijan",
       "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNa202c2FiRjduMGUzcjdxQ2RYRHFXamIzRXhxUl80bTktcklHNmdyVVpHY1EzSXNER0tvRUFvQ0dJb3Rwb210YXlkbFFieHhmMkNuekRiaWsxaEhZd1VEVDA4ZmlOdWVKRVJabVE4OGw4aGNrdlBxTzgxZWdfNjV5X3U1WFgyRGdldUh0Rk56a0Zrb2VHVDJzdGxPTl90TWFQQ2pBVjZtQUJtTHotYVE?oc=5"
+    },
+    {
+      "id": "news-z20p2s",
+      "kind": "news",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T02:26:46.000Z",
+      "description": "Houthi-run organization calls for evacuation of all Saudi ports on Red Sea - The Jerusalem Post (The Jerusalem Post, 2026-12-30. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Jerusalem Post",
+      "axis": "Other",
+      "tags": [
+        "The Jerusalem Post",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Red Sea",
+      "source": "The Jerusalem Post",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zanh3YmxhRy1mdmI0blFMTERIZ1gyTm5ZeElpOHpyUkVBbU43c2ctUlduX0c0VDlYY0hkZW5KS0FBZDRyWnh2S2ZmakswcE0wSGRaX2xOb1p6Z05P?oc=5",
+      "lat": 15.5,
+      "lng": 41.5,
+      "coordsNote": "Headline gazetteer match: \"Red Sea\" (region); verify via source article."
     },
     {
       "id": "news-qn1etl",
@@ -2637,6 +2706,346 @@
       }
     },
     {
+      "id": "gdelt-1340271083",
+      "kind": "event",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T00:00:00.000Z",
+      "observedAt": "2026-12-30T07:45:00.000Z",
+      "description": "Fight — Unspecified → Yemen near Mokha, Taizz, Yemen. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 13.3195,
+      "lng": 43.2448,
+      "action": "Fight (GDELT 190)",
+      "actor": "Unspecified",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Mokha, Taizz, Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.shippingtribune.com/news/shipping/At+Least+35+Killed+In+Massive+Saudi+Strike+On+Red+Sea+Port+City,+Houthis+Say",
+      "gdelt": {
+        "globalEventId": "1340271083",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -5.86,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340273218",
+      "kind": "event",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T00:00:00.000Z",
+      "observedAt": "2026-12-30T08:00:00.000Z",
+      "description": "Fight — Yemen → United Arab Emirates near Mokha, Taizz, Yemen. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 13.3195,
+      "lng": 43.2448,
+      "action": "Fight (GDELT 190)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Mokha, Taizz, Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://theshillongtimes.com/2026/12/30/28-killed-by-strike-in-yemen-10-year-old-palestinian-killed-in-gaza/",
+      "gdelt": {
+        "globalEventId": "1340273218",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -10.92,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340274453",
+      "kind": "event",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T00:00:00.000Z",
+      "observedAt": "2026-12-30T08:15:00.000Z",
+      "description": "Disapproval — Ministry → Saudi Arabia near Yemen. Machine-coded by GDELT 2.1 (4 mentions, 2 sources); open the source article for details.",
+      "type": "other",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "Ministry",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "http://www.gazettextra.com/news/nation_world/ap-news-summary-at-1-44-a-m-est/article_0d1a345c-9139-53cf-9348-d2b36284016c.html",
+      "gdelt": {
+        "globalEventId": "1340274453",
+        "eventCode": "112",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -4.19,
+        "mentions": 4,
+        "sources": 2
+      }
+    },
+    {
+      "id": "gdelt-1340274454",
+      "kind": "event",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T00:00:00.000Z",
+      "observedAt": "2026-12-30T08:15:00.000Z",
+      "description": "Disapproval — Ministry → Saudi Arabia near Yemen. Machine-coded by GDELT 2.1 (16 mentions, 2 sources); open the source article for details.",
+      "type": "other",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "Ministry",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "http://www.gazettextra.com/news/nation_world/ap-news-summary-at-1-44-a-m-est/article_0d1a345c-9139-53cf-9348-d2b36284016c.html",
+      "gdelt": {
+        "globalEventId": "1340274454",
+        "eventCode": "112",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -4.19,
+        "mentions": 16,
+        "sources": 2
+      }
+    },
+    {
+      "id": "gdelt-1340274540",
+      "kind": "event",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T00:00:00.000Z",
+      "observedAt": "2026-12-30T08:15:00.000Z",
+      "description": "Fight — Israel → Palestinian near Yemen. Machine-coded by GDELT 2.1 (2 mentions, 2 sources); open the source article for details.",
+      "type": "combat",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Fight (GDELT 193)",
+      "actor": "Israel",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "http://www.gazettextra.com/news/nation_world/ap-news-summary-at-1-44-a-m-est/article_0d1a345c-9139-53cf-9348-d2b36284016c.html",
+      "gdelt": {
+        "globalEventId": "1340274540",
+        "eventCode": "193",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -4.19,
+        "mentions": 2,
+        "sources": 2
+      }
+    },
+    {
+      "id": "gdelt-1340274958",
+      "kind": "event",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T00:00:00.000Z",
+      "observedAt": "2026-12-30T08:15:00.000Z",
+      "description": "Fight — Yemen → Health Minist near Yemen. Machine-coded by GDELT 2.1 (16 mentions, 2 sources); open the source article for details.",
+      "type": "combat",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Fight (GDELT 190)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "http://www.gazettextra.com/news/nation_world/ap-news-summary-at-1-44-a-m-est/article_0d1a345c-9139-53cf-9348-d2b36284016c.html",
+      "gdelt": {
+        "globalEventId": "1340274958",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -4.19,
+        "mentions": 16,
+        "sources": 2
+      }
+    },
+    {
+      "id": "gdelt-1340274959",
+      "kind": "event",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T00:00:00.000Z",
+      "observedAt": "2026-12-30T08:15:00.000Z",
+      "description": "Fight — Yemen → Israel near Yemen. Machine-coded by GDELT 2.1 (4 mentions, 2 sources); open the source article for details.",
+      "type": "combat",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Fight (GDELT 190)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "http://www.gazettextra.com/news/nation_world/ap-news-summary-at-1-44-a-m-est/article_0d1a345c-9139-53cf-9348-d2b36284016c.html",
+      "gdelt": {
+        "globalEventId": "1340274959",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -4.19,
+        "mentions": 4,
+        "sources": 2
+      }
+    },
+    {
+      "id": "gdelt-1340274960",
+      "kind": "event",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T00:00:00.000Z",
+      "observedAt": "2026-12-30T08:15:00.000Z",
+      "description": "Fight — Yemen → Palestinian near Yemen. Machine-coded by GDELT 2.1 (6 mentions, 2 sources); open the source article for details.",
+      "type": "combat",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Fight (GDELT 190)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "http://www.gazettextra.com/news/nation_world/ap-news-summary-at-1-44-a-m-est/article_0d1a345c-9139-53cf-9348-d2b36284016c.html",
+      "gdelt": {
+        "globalEventId": "1340274960",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -4.19,
+        "mentions": 6,
+        "sources": 2
+      }
+    },
+    {
+      "id": "gdelt-1340278065",
+      "kind": "event",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T00:00:00.000Z",
+      "observedAt": "2026-12-30T08:45:00.000Z",
+      "description": "Threat — Civilian → Unspecified near Yemen. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Threat (GDELT 138)",
+      "actor": "Civilian",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://voiceofvienna.org/eleven-dead-as-strike-hits-yemen-market-amid-surge-in-saudi-houthi-fighting/",
+      "gdelt": {
+        "globalEventId": "1340278065",
+        "eventCode": "138",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -7,
+        "tone": -8.71,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340278092",
+      "kind": "event",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T00:00:00.000Z",
+      "observedAt": "2026-12-30T08:45:00.000Z",
+      "description": "Threat — School → Hospital near Yemen. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Threat (GDELT 130)",
+      "actor": "School",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://voiceofvienna.org/eleven-dead-as-strike-hits-yemen-market-amid-surge-in-saudi-houthi-fighting/",
+      "gdelt": {
+        "globalEventId": "1340278092",
+        "eventCode": "130",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -8.71,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
       "id": "news-1x4f1g4",
       "kind": "news",
       "date": "2026-12-30",
@@ -2773,29 +3182,6 @@
       "locationStr": "Red Sea",
       "source": "Middle East Eye",
       "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSXRyUkdmVTBSR2c5RDluTHBHbWQwUVUwVHNXN3ktTUhhWGZndFdicFFiWWZCZTY3T3hFaVRZcmZ0a3RjMEdYQ3JIU2poTmhMcjZmQ3lvME5neWE1a2l5S3dNYmJmN0xRQURUMl9rZ0lMYmt4TkZrcUNuS3ZTSXA0VVJHdVh3ZWxXaDhrdHRHUWhZUjA0dnB3RzA5ai1GZkx3SHBIQjVvNjJzVG81OGRZdg?oc=5",
-      "lat": 15.5,
-      "lng": 41.5,
-      "coordsNote": "Headline gazetteer match: \"Red Sea\" (region); verify via source article."
-    },
-    {
-      "id": "news-z20p2s",
-      "kind": "news",
-      "date": "2026-12-29",
-      "isoDate": "2026-12-29T22:42:46.000Z",
-      "description": "Houthi-run organization calls for evacuation of all Saudi ports on Red Sea - The Jerusalem Post (The Jerusalem Post, 2026-12-29. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Jerusalem Post",
-      "axis": "Other",
-      "tags": [
-        "The Jerusalem Post",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Red Sea",
-      "source": "The Jerusalem Post",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zanh3YmxhRy1mdmI0blFMTERIZ1gyTm5ZeElpOHpyUkVBbU43c2ctUlduX0c0VDlYY0hkZW5KS0FBZDRyWnh2S2ZmakswcE0wSGRaX2xOb1p6Z05P?oc=5",
       "lat": 15.5,
       "lng": 41.5,
       "coordsNote": "Headline gazetteer match: \"Red Sea\" (region); verify via source article."
