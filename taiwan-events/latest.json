@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "taiwan",
-  "collectedAt": "2026-12-30T09:58:43.013Z",
+  "collectedAt": "2026-12-30T11:12:13.086Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 14
+      "count": 3
     },
     {
       "id": "taipei-times",
@@ -48,8 +48,8 @@
       "id": "st-asia",
       "url": "https://www.straitstimes.com/news/asia/rss.xml",
       "status": "ok",
-      "count": 12,
-      "filtered": 38
+      "count": 11,
+      "filtered": 39
     },
     {
       "id": "gnews-arms",
@@ -80,8 +80,27 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 437,
+  "count": 440,
   "events": [
+    {
+      "id": "news-18kc6v9",
+      "kind": "news",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T10:02:06.000Z",
+      "description": "Touchdown in Antarctica for China’s Y-12E fixed-wing transport aircraft (SCMP, 2026-12-30. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "SCMP",
+      "axis": "Other",
+      "tags": [
+        "SCMP",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "SCMP",
+      "source": "SCMP",
+      "sourceUrl": "https://www.scmp.com/news/china/science/article/3379828/touchdown-antarctica-chinas-y-12e-fixed-wing-transport-aircraft"
+    },
     {
       "id": "news-1lpf3rr",
       "kind": "news",
@@ -2204,6 +2223,108 @@
         "goldstein": -10,
         "tone": -4.19,
         "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340287346",
+      "kind": "event",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T00:00:00.000Z",
+      "observedAt": "2026-12-30T10:00:00.000Z",
+      "description": "Threat — Unspecified → Server near Taiwan. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 24,
+      "lng": 121,
+      "action": "Threat (GDELT 130)",
+      "actor": "Unspecified",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://aa.com.tr/en/americas/us-chip-export-bills-squeeze-southeast-asian-data-centers-taiwan-s-ai-server-industry/4175507",
+      "gdelt": {
+        "globalEventId": "1340287346",
+        "eventCode": "130",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -3.85,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340287347",
+      "kind": "event",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T00:00:00.000Z",
+      "observedAt": "2026-12-30T10:00:00.000Z",
+      "description": "Threat — Unspecified → Server near Taiwan. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 24,
+      "lng": 121,
+      "action": "Threat (GDELT 130)",
+      "actor": "Unspecified",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://aa.com.tr/en/americas/us-chip-export-bills-squeeze-southeast-asian-data-centers-taiwan-s-ai-server-industry/4175507",
+      "gdelt": {
+        "globalEventId": "1340287347",
+        "eventCode": "130",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -3.85,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340290908",
+      "kind": "event",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T00:00:00.000Z",
+      "observedAt": "2026-12-30T10:30:00.000Z",
+      "description": "Fight — Business → Unspecified near Taipei, T'ai-pei, Taiwan. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 25.0478,
+      "lng": 121.532,
+      "action": "Fight (GDELT 192)",
+      "actor": "Business",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Taipei, T'ai-pei, Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.prnewswire.com/news-releases/d-link-launches-data-center-switches-and-optical-transceivers-for-ai-and-cloud-networks-302976319.html",
+      "gdelt": {
+        "globalEventId": "1340290908",
+        "eventCode": "192",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -9.5,
+        "tone": 1.5,
+        "mentions": 10,
         "sources": 1
       }
     },
@@ -13471,25 +13592,6 @@
       "locationStr": "Straits Times",
       "source": "Straits Times",
       "sourceUrl": "https://www.straitstimes.com/asia/iran-prioritises-military-spending-as-war-squeezes-finances"
-    },
-    {
-      "id": "news-lgw3g8",
-      "kind": "news",
-      "date": "2026-12-27",
-      "isoDate": "2026-12-27T10:00:06.000Z",
-      "description": "China’s students flock to gardening, baking classes to escape academic burnout (SCMP, 2026-12-27. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "SCMP",
-      "axis": "Other",
-      "tags": [
-        "SCMP",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "SCMP",
-      "source": "SCMP",
-      "sourceUrl": "https://www.scmp.com/news/china/politics/article/3378785/chinas-students-flock-gardening-baking-classes-escape-academic-burnout"
     }
   ]
 }

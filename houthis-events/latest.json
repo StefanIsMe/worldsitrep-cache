@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "houthis",
-  "collectedAt": "2026-12-30T09:58:43.013Z",
+  "collectedAt": "2026-12-30T11:12:13.086Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 2
+      "count": 0
     },
     {
       "id": "gcaptain",
@@ -40,9 +40,9 @@
     {
       "id": "splash247",
       "url": "https://splash247.com/feed/",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS splash247 request failed with HTTP 415"
+      "status": "ok",
+      "count": 1,
+      "filtered": 9
     },
     {
       "id": "loadstar",
@@ -61,16 +61,16 @@
     {
       "id": "gnews-hodeidah",
       "url": "https://news.google.com/rss/search?q=Hodeidah%20Sanaa%20airstrike%20Houthi&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-hodeidah request failed with HTTP 429"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "gnews-mandeb",
       "url": "https://news.google.com/rss/search?q=Bab%20el-Mandeb%20vessel%20drone%20attack&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-mandeb request failed with HTTP 429"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "reliefweb",
@@ -80,13 +80,13 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 415,
+  "count": 418,
   "events": [
     {
       "id": "news-1d5qin7",
       "kind": "news",
       "date": "2026-12-30",
-      "isoDate": "2026-12-30T09:59:30.000Z",
+      "isoDate": "2026-12-30T11:14:02.000Z",
       "description": "Middle East conflict: Projectile hits tanker at Saudi Aramco's Jazan refinery - The National (The National, 2026-12-30. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -100,6 +100,71 @@
       "locationStr": "The National",
       "source": "The National",
       "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeThWM1Iwc25LTEdqMHNWYndIUzZFQWtjUTNkaDJfNkY2Z3huaHMwLWVBNWZadUx3T0lYNlR4Zzh3ZGg5cE0zbXZHSHpDc196anRZUjVzV3lwM3VCVG42SVY0U0NLVHp0NUxxdzdKQnZUdGt1ZExGVDlfZzdVZWlIZmFGV0VXMHVQR3lkMEZWY00ydw?oc=5"
+    },
+    {
+      "id": "news-1a8mxs3",
+      "kind": "news",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T11:05:17.000Z",
+      "description": "Yemen’s Houthis say 37 killed in air strike on Red Sea city of Mocha - Antigua News (Antigua News, 2026-12-30. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Antigua News",
+      "axis": "Other",
+      "tags": [
+        "Antigua News",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Red Sea",
+      "source": "Antigua News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPM3F0RFlhQ095bnJuSEJNQTNrakxrUGV5LUFSU3NQckdUb1dMQWxJcDA2RHMyRnZpQ2k2eDdOTFNzUmQ4ZEI3VGZMYU1pX05OWHI2LXJuMWhodVhaaFp2M1ZEbllYZlc4T1FlTzFQbTNHbndnLW9ZU0NxV0JZdnFHV3I4b0VHQnZx?oc=5",
+      "lat": 15.5,
+      "lng": 41.5,
+      "coordsNote": "Headline gazetteer match: \"Red Sea\" (region); verify via source article."
+    },
+    {
+      "id": "news-qcoxvd",
+      "kind": "news",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T10:30:07.000Z",
+      "description": "Houthis Claim Strikes on Saudi Energy Sites, Call for Red Sea Port Evacuations - The Defense Post (The Defense Post, 2026-12-30. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Defense Post",
+      "axis": "Other",
+      "tags": [
+        "The Defense Post",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Red Sea",
+      "source": "The Defense Post",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8tRjcxWG9LWVRJQVIyYnNOOE1zV3hnMW1BNGJyS2RkbGJnWXlXUlVQRS1RM2xaUDhMZnc1VEdDQUZMTm1NXzJiSC1YTXRfWDgwWmxveGdJaEFIbUpXZGM5TzRZYUZoLUVEaHNOSU5lajFnLTJUMWNNVEFzUQ?oc=5",
+      "lat": 15.5,
+      "lng": 41.5,
+      "coordsNote": "Headline gazetteer match: \"Red Sea\" (region); verify via source article."
+    },
+    {
+      "id": "news-flenlx",
+      "kind": "news",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T10:06:55.000Z",
+      "description": "Russian LNG Tankers Pile Up Off Norway as Sanctions Threaten Moscow&#8217;s Arctic Gas Exports (gCaptain, 2026-12-30. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "gCaptain",
+      "axis": "Other",
+      "tags": [
+        "gCaptain",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "gCaptain",
+      "source": "gCaptain",
+      "sourceUrl": "https://gcaptain.com/russian-lng-tankers-pile-up-off-norway-as-sanctions-threaten-moscows-arctic-gas-exports/"
     },
     {
       "id": "news-1v8rne2",
@@ -120,6 +185,52 @@
       "locationStr": "Red Sea",
       "source": "Splash247",
       "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaFhxMWo2WHN2SUF6ZzJaTHRHbS0wejY2MS05ekJySElZVUZlcGpOMlJvVFZQb2ZBQUxMZEs4Ynd4MGltOVNYS3FxNklEUGJ6NnRLLVRTWUtTTEkwMS1QR2dLS3VfSmg1ekxWc3lSRzNCWHk0UW1IaGRuc3h3WHRQX19NdVlXUQ?oc=5",
+      "lat": 15.5,
+      "lng": 41.5,
+      "coordsNote": "Headline gazetteer match: \"Red Sea\" (region); verify via source article."
+    },
+    {
+      "id": "news-119vzxy",
+      "kind": "news",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T09:48:43.000Z",
+      "description": "Houthis demand evacuation of Saudi Red Sea ports - Splash247 (Splash247, 2026-12-30. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Splash247",
+      "axis": "Other",
+      "tags": [
+        "Splash247",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Red Sea",
+      "source": "Splash247",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9mUFdvVXJQcm9qRW5XNDFINzBrS3JmaV8zTHZtSU1uNUY0ZlhlV2NiN18xNF9kXzlHOEphcVNmOE02aWtNTTdzekFHbm91cVdrODlTM0owRGUzaWg4ZDNzbU1lclBBQXNfTHZtMVFjRUZ3NGxuVjdIU1VETQ?oc=5",
+      "lat": 15.5,
+      "lng": 41.5,
+      "coordsNote": "Headline gazetteer match: \"Red Sea\" (region); verify via source article."
+    },
+    {
+      "id": "news-utns0h",
+      "kind": "news",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T09:44:25.000Z",
+      "description": "Houthis demand evacuation of Saudi Red Sea ports (Splash247, 2026-12-30. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Splash247",
+      "axis": "Other",
+      "tags": [
+        "Splash247",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Red Sea",
+      "source": "Splash247",
+      "sourceUrl": "https://splash247.com/houthis-demand-evacuation-of-saudi-red-sea-ports/",
       "lat": 15.5,
       "lng": 41.5,
       "coordsNote": "Headline gazetteer match: \"Red Sea\" (region); verify via source article."
@@ -245,6 +356,25 @@
       "locationStr": "BBC",
       "source": "BBC",
       "sourceUrl": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "news-1i1hf7c",
+      "kind": "news",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T07:15:15.000Z",
+      "description": "Yemen's Houthis claim attacks on energy facilities, airport in Saudi Arabia - chinadailyhk (chinadailyhk, 2026-12-30. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "chinadailyhk",
+      "axis": "Other",
+      "tags": [
+        "chinadailyhk",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "chinadailyhk",
+      "source": "chinadailyhk",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZM0pZb2ZuWWFlbkxUM1lTUy0xeTFjV0N6OWJFVGt5UTR4djlQbkp4ajVXa09raTJXem1iYnFVX2JMWjN3LWc3bHpxX2FBTU0yWDRqdnRmY2Q?oc=5"
     },
     {
       "id": "news-1ihyh62",
@@ -463,25 +593,6 @@
       "lat": 15.5,
       "lng": 41.5,
       "coordsNote": "Headline gazetteer match: \"Red Sea\" (region); verify via source article."
-    },
-    {
-      "id": "news-1i1hf7c",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T03:13:43.000Z",
-      "description": "Yemen's Houthis claim attacks on energy facilities, airport in Saudi Arabia - chinadailyhk (chinadailyhk, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "chinadailyhk",
-      "axis": "Other",
-      "tags": [
-        "chinadailyhk",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "chinadailyhk",
-      "source": "chinadailyhk",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZM0pZb2ZuWWFlbkxUM1lTUy0xeTFjV0N6OWJFVGt5UTR4djlQbkp4ajVXa09raTJXem1iYnFVX2JMWjN3LWc3bHpxX2FBTU0yWDRqdnRmY2Q?oc=5"
     },
     {
       "id": "news-11hta31",
@@ -12518,44 +12629,6 @@
       "lat": 15.35,
       "lng": 44.21,
       "coordsNote": "Headline gazetteer match: \"Sanaa\" (city); verify via source article."
-    },
-    {
-      "id": "news-1mfd55c",
-      "kind": "news",
-      "date": "2026-12-27",
-      "isoDate": "2026-12-27T10:06:00.000Z",
-      "description": "Saudi Arabia intercepts two Houthi drones, coalition acts against four ships - Al Arabiya English (Al Arabiya English, 2026-12-27. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Al Arabiya English",
-      "axis": "Other",
-      "tags": [
-        "Al Arabiya English",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Al Arabiya English",
-      "source": "Al Arabiya English",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQaFdDdmhSMkE5ZXZtTk02NUFpZGh1RVpJaldnMTlZNjdhRFpXeWpSUUstTzM2STl3bXJKa09ldVRGOVJ3bFQxLWFVN0g0RGV2dXJKR0d2TVUwdG9YRVVZLW54dW9taUUtaWh1U1IxdjZSNG91SnZrQUh3ZC1PUkFQR1lES1pfa3dNZ1VfcnlrNU1GWTdLU2Rid2kwbHpRODNwekg4dmZPVEdCQXhzMjdFWFNFZmlaUEtUdkJfbnpFTzROcnlZOHJuWV81c0dsUdIB0wFBVV95cUxPQnpLdE9kckN6VnItZE92RTNjVy01dVdwRnRlRUZfeVQzb0liNFpsX2JCQUJmZXJENnVSM1N2Ty04X1A3UkNqRDZycmxFaWVWNDNHek1fNGdNQ3ZFOVV6RmhBRkhkb1FPelJNWGJZMi1jRTdOa01vZXRfeEhBVVNxT1F1VURRUmdOT3UzNFdLa3BFRUZ1a2JqWjV5dXN5UFhZY1dseFEyNC1pRTB3dU1DcGk5ek9qUlB1ZkNpZmJJazFUc3FIaFRtNTZIT1RfbTBjal9r?oc=5"
-    },
-    {
-      "id": "news-44yvog",
-      "kind": "news",
-      "date": "2026-12-27",
-      "isoDate": "2026-12-27T10:01:02.000Z",
-      "description": "In Yemen, an Ancient Port City Girds for War - The New York Times (The New York Times, 2026-12-27. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The New York Times",
-      "axis": "Other",
-      "tags": [
-        "The New York Times",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The New York Times",
-      "source": "The New York Times",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLVViN2RERnp3M0hGZzlHYjFSdFJnNlo2ejZlQ29kNzBpaUVPbS1ITXZVM0pYOTRFeFo1SEhZdzRfdmg4eEJBNTk2VXFzSGJ1ZmtBUWFxb2dFdmIzOFFQU2RDZ0lCc2dVb0RXc3RCczBIV0JCYVJGSGVuazN6MnFyVQ?oc=5"
     }
   ]
 }
