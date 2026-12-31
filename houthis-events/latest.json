@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "houthis",
-  "collectedAt": "2026-12-31T09:44:54.610Z",
+  "collectedAt": "2026-12-31T11:14:25.556Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 2
+      "count": 3
     },
     {
       "id": "gcaptain",
@@ -80,7 +80,7 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 471,
+  "count": 472,
   "events": [
     {
       "id": "news-b36vph",
@@ -1663,6 +1663,40 @@
       }
     },
     {
+      "id": "gdelt-1340453241",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T11:00:00.000Z",
+      "description": "Fight — Terrorist → Saudi Arabia near Yemen. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Fight (GDELT 194)",
+      "actor": "Terrorist",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.gdnonline.com:443/Details/1417334/Coalition-Air-defence-intercepts-and-destroys-ballistic-missile-launched-by-the-terrorist-Houthi-militia-towards-Riyadh-region",
+      "gdelt": {
+        "globalEventId": "1340453241",
+        "eventCode": "194",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -3.39,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
       "id": "news-e33sjg",
       "kind": "news",
       "date": "2026-12-30",
@@ -2098,29 +2132,6 @@
       "coordsNote": "OSM geocode: matched \"Yemen\" → Yemen; © OpenStreetMap contributors."
     },
     {
-      "id": "news-xqtyvn",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T13:24:24.000Z",
-      "description": "Red Sea War Insurance Costs Rise After Houthi Blockade, Sources Say - EnergyNow.com (EnergyNow.com, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "EnergyNow.com",
-      "axis": "Other",
-      "tags": [
-        "EnergyNow.com",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Red Sea",
-      "source": "EnergyNow.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxON0NERGpwbGs2bFVWUG04cXBHQkd5NEptTkFmLW5lSnBwdko0UEVNMnpFUkd2UFBVVGJzUmpCX1hmbWtyNnlYWmp4Wm1aVkRGZHhHT082a29fSlduT0VncmQ4RFhRR0kzMU9McmR4NzFfZk5BR3lScEpoTDZ6cko2QlZTeGNackZSeDdPRVd1TDZOQzl5LVFVSzRydWpuQQ?oc=5",
-      "lat": 15.5,
-      "lng": 41.5,
-      "coordsNote": "Headline gazetteer match: \"Red Sea\" (region); verify via source article."
-    },
-    {
       "id": "news-kaf6t5",
       "kind": "news",
       "date": "2026-12-30",
@@ -2176,6 +2187,29 @@
       "locationStr": "The Seattle Times",
       "source": "The Seattle Times",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbDBVNFNCeFJvc0JGSEMwclE0VVREWGdvVGNNNUxIY2JaOUNpaU82dDZ0Y044RWZmS1p1ZEpLT0h0YmZFUzcxcGVvYlpaWFczTzZSYlBkLXJnQ3RzRFRQM2xUMElOSS1kNGRLaGZ0LTl3dmtZNDBkbEdvNDlqV3hRODdheHdzTEdsdUVtTk9faTA3di1kRGE2TE0tamcydnhvbGd3cmVrek9PSmZkOE5YWFVfSjRCa0hOYlhMZ1pkaWJOdw?oc=5"
+    },
+    {
+      "id": "news-xqtyvn",
+      "kind": "news",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T12:51:03.000Z",
+      "description": "Red Sea War Insurance Costs Rise After Houthi Blockade, Sources Say - EnergyNow.com (EnergyNow.com, 2026-12-30. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "EnergyNow.com",
+      "axis": "Other",
+      "tags": [
+        "EnergyNow.com",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Red Sea",
+      "source": "EnergyNow.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxON0NERGpwbGs2bFVWUG04cXBHQkd5NEptTkFmLW5lSnBwdko0UEVNMnpFUkd2UFBVVGJzUmpCX1hmbWtyNnlYWmp4Wm1aVkRGZHhHT082a29fSlduT0VncmQ4RFhRR0kzMU9McmR4NzFfZk5BR3lScEpoTDZ6cko2QlZTeGNackZSeDdPRVd1TDZOQzl5LVFVSzRydWpuQQ?oc=5",
+      "lat": 15.5,
+      "lng": 41.5,
+      "coordsNote": "Headline gazetteer match: \"Red Sea\" (region); verify via source article."
     },
     {
       "id": "news-1ptw0mf",
