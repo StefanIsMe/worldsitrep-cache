@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "korea",
-  "collectedAt": "2026-12-31T07:29:04.952Z",
+  "collectedAt": "2026-12-31T08:44:14.583Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 4
+      "count": 12
     },
     {
       "id": "yna-nk",
@@ -20,15 +20,15 @@
       "id": "yna-news",
       "url": "https://en.yna.co.kr/RSS/news.xml",
       "status": "ok",
-      "count": 24,
-      "filtered": 26
+      "count": 22,
+      "filtered": 28
     },
     {
       "id": "korea-times",
       "url": "https://feed.koreatimes.co.kr/k/allnews.xml",
       "status": "ok",
-      "count": 16,
-      "filtered": 34
+      "count": 15,
+      "filtered": 35
     },
     {
       "id": "gnews-korea",
@@ -68,16 +68,16 @@
     {
       "id": "gnews-missile",
       "url": "https://news.google.com/rss/search?q=North%20Korea%20missile%20launch&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-missile request failed with HTTP 429"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "gnews-nkru",
       "url": "https://news.google.com/rss/search?q=North%20Korea%20Russia%20troops%20Ukraine&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-nkru request failed with HTTP 429"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "gnews-yongbyon",
@@ -94,32 +94,13 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 811,
+  "count": 821,
   "events": [
-    {
-      "id": "news-hyce15",
-      "kind": "news",
-      "date": "2026-12-31",
-      "isoDate": "2026-12-31T07:27:26.000Z",
-      "description": "Cambodia arrests North Korean man for allegedly laundering $1.2B in bitcoin (NK News, 2026-12-31. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "NK News",
-      "axis": "Other",
-      "tags": [
-        "NK News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "NK News",
-      "source": "NK News",
-      "sourceUrl": "https://www.nknews.org/2026/12/cambodia-arrests-north-korean-man-for-allegedly-laundering-1-2b-in-bitcoin/"
-    },
     {
       "id": "news-13z5jk8",
       "kind": "news",
       "date": "2026-12-31",
-      "isoDate": "2026-12-31T07:27:03.000Z",
+      "isoDate": "2026-12-31T08:42:03.000Z",
       "description": "Seoul winter festival draws 10 mil.  visitors as celebrations carry into new year (Korea Times, 2026-12-31. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -138,7 +119,7 @@
       "id": "news-1fmgg7a",
       "kind": "news",
       "date": "2026-12-31",
-      "isoDate": "2026-12-31T07:27:03.000Z",
+      "isoDate": "2026-12-31T08:42:03.000Z",
       "description": "Korea looks to put AI to work in everyday life, jobs in 2027 (Korea Times, 2026-12-31. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -157,7 +138,7 @@
       "id": "news-1hojxx7",
       "kind": "news",
       "date": "2026-12-31",
-      "isoDate": "2026-12-31T07:27:03.000Z",
+      "isoDate": "2026-12-31T08:42:03.000Z",
       "description": "Thousands rally in Seoul as 6 institution unions unite against Lee's relocation drive (Korea Times, 2026-12-31. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -177,11 +158,11 @@
       "coordsNote": "Headline gazetteer match: \"Seoul\" (city); verify via source article."
     },
     {
-      "id": "news-1nwhbw8",
+      "id": "news-1pfcww7",
       "kind": "news",
       "date": "2026-12-31",
-      "isoDate": "2026-12-31T07:27:03.000Z",
-      "description": "Bodies of 2 Koreans missing in Nepal floods identified: foreign ministry (Korea Times, 2026-12-31. Headline + link only.)",
+      "isoDate": "2026-12-31T08:42:03.000Z",
+      "description": "Bodies of 2 Koreans missing in Nepal floods identified 4 months after disaster (Korea Times, 2026-12-31. Headline + link only.)",
       "type": "other",
       "action": "News report",
       "actor": "Korea Times",
@@ -193,13 +174,13 @@
       "coordsTier": "unplaced",
       "locationStr": "Korea Times",
       "source": "Korea Times",
-      "sourceUrl": "https://www.koreatimes.co.kr/foreignaffairs/20261231/bodies-of-2-koreans-missing-in-nepal-floods-identified-foreign-ministry?utm_source=rss"
+      "sourceUrl": "https://www.koreatimes.co.kr/foreignaffairs/20261231/bodies-of-2-koreans-missing-in-nepal-floods-identified-4-months-after-disaster?utm_source=rss"
     },
     {
       "id": "news-1rjkh3m",
       "kind": "news",
       "date": "2026-12-31",
-      "isoDate": "2026-12-31T07:27:03.000Z",
+      "isoDate": "2026-12-31T08:42:03.000Z",
       "description": "Foreign tourists in Seoul fuel bakery boom, spending beyond key hotspots (Korea Times, 2026-12-31. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -222,7 +203,7 @@
       "id": "news-1sncl52",
       "kind": "news",
       "date": "2026-12-31",
-      "isoDate": "2026-12-31T07:27:03.000Z",
+      "isoDate": "2026-12-31T08:42:03.000Z",
       "description": "Korea, France turn 140 years of ties into cultural showcase (Korea Times, 2026-12-31. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -241,7 +222,7 @@
       "id": "news-1x2exih",
       "kind": "news",
       "date": "2026-12-31",
-      "isoDate": "2026-12-31T07:27:03.000Z",
+      "isoDate": "2026-12-31T08:42:03.000Z",
       "description": "Prospects for inter-Korean dialogue grow dimmer as Lee enters 3rd year in office (Korea Times, 2026-12-31. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -260,7 +241,7 @@
       "id": "news-1y5qj0e",
       "kind": "news",
       "date": "2026-12-31",
-      "isoDate": "2026-12-31T07:27:03.000Z",
+      "isoDate": "2026-12-31T08:42:03.000Z",
       "description": "Busan, Incheon to get domed stadiums for K-pop concerts, sports (Korea Times, 2026-12-31. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -283,7 +264,7 @@
       "id": "news-3drz2u",
       "kind": "news",
       "date": "2026-12-31",
-      "isoDate": "2026-12-31T07:27:03.000Z",
+      "isoDate": "2026-12-31T08:42:03.000Z",
       "description": "Korea courts foreign data center investment, appeal remains limited (Korea Times, 2026-12-31. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -297,6 +278,177 @@
       "locationStr": "Korea Times",
       "source": "Korea Times",
       "sourceUrl": "https://www.koreatimes.co.kr/business/tech-science/20261231/korea-courts-foreign-data-center-investment-appeal-remains-limited?utm_source=rss"
+    },
+    {
+      "id": "news-7sn736",
+      "kind": "news",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T08:42:03.000Z",
+      "description": "Korea to cover airfare for overseas nationals joining military service starting in 2027 (Korea Times, 2026-12-31. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Korea Times",
+      "axis": "Other",
+      "tags": [
+        "Korea Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Korea Times",
+      "source": "Korea Times",
+      "sourceUrl": "https://www.koreatimes.co.kr/southkorea/defense/20261231/korea-to-cover-airfare-for-overseas-nationals-joining-military-service-starting-in-2027?utm_source=rss"
+    },
+    {
+      "id": "news-fdu8fc",
+      "kind": "news",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T08:42:03.000Z",
+      "description": "What's changing in Korea's capital markets in 2027? (Korea Times, 2026-12-31. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Korea Times",
+      "axis": "Other",
+      "tags": [
+        "Korea Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Korea Times",
+      "source": "Korea Times",
+      "sourceUrl": "https://www.koreatimes.co.kr/economy/20261231/whats-changing-in-koreas-capital-markets-in-2027?utm_source=rss"
+    },
+    {
+      "id": "news-k7sxws",
+      "kind": "news",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T08:42:03.000Z",
+      "description": "Korean won logs 8.5% gain against US dollar in 2026 (Korea Times, 2026-12-31. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Korea Times",
+      "axis": "Other",
+      "tags": [
+        "Korea Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Korea Times",
+      "source": "Korea Times",
+      "sourceUrl": "https://www.koreatimes.co.kr/economy/20261231/korean-won-logs-85-gain-against-us-dollar-in-2026?utm_source=rss"
+    },
+    {
+      "id": "news-kka0e5",
+      "kind": "news",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T08:42:03.000Z",
+      "description": "Korea names 88 wellness destinations for 2027, expanding its healing travel appeal (Korea Times, 2026-12-31. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Korea Times",
+      "axis": "Other",
+      "tags": [
+        "Korea Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Korea Times",
+      "source": "Korea Times",
+      "sourceUrl": "https://www.koreatimes.co.kr/lifestyle/travel-food/20261231/korea-names-88-wellness-destinations-for-2027-expanding-its-healing-travel-appeal?utm_source=rss"
+    },
+    {
+      "id": "news-v1mj2e",
+      "kind": "news",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T08:42:03.000Z",
+      "description": "Korea expands transit refunds for early commuters, young riders (Korea Times, 2026-12-31. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Korea Times",
+      "axis": "Other",
+      "tags": [
+        "Korea Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Korea Times",
+      "source": "Korea Times",
+      "sourceUrl": "https://www.koreatimes.co.kr/southkorea/20261231/korea-expands-transit-refunds-for-early-commuters-young-riders?utm_source=rss"
+    },
+    {
+      "id": "news-xkq0zt",
+      "kind": "news",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T08:42:03.000Z",
+      "description": "Korea's young chefs make history with 4th-place finish at Culinary World Cup (Korea Times, 2026-12-31. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Korea Times",
+      "axis": "Other",
+      "tags": [
+        "Korea Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Korea Times",
+      "source": "Korea Times",
+      "sourceUrl": "https://www.koreatimes.co.kr/southkorea/20261231/koreas-young-chefs-make-history-with-4th-place-finish-at-culinary-world-cup?utm_source=rss"
+    },
+    {
+      "id": "news-14ez0hf",
+      "kind": "news",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T08:26:14.000Z",
+      "description": "Russia fired North Korean missiles in night attack on Ukraine energy sites: Kyiv (NK News, 2026-12-31. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "NK News",
+      "axis": "Other",
+      "tags": [
+        "NK News",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "NK News",
+      "source": "NK News",
+      "sourceUrl": "https://www.nknews.org/2026/12/russia-fired-north-korean-missiles-in-night-attack-on-ukraine-energy-sites-kyiv/"
+    },
+    {
+      "id": "news-hyce15",
+      "kind": "news",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T07:27:26.000Z",
+      "description": "Cambodia arrests North Korean man for allegedly laundering $1.2B in bitcoin (NK News, 2026-12-31. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "NK News",
+      "axis": "Other",
+      "tags": [
+        "NK News",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "NK News",
+      "source": "NK News",
+      "sourceUrl": "https://www.nknews.org/2026/12/cambodia-arrests-north-korean-man-for-allegedly-laundering-1-2b-in-bitcoin/"
+    },
+    {
+      "id": "news-1nwhbw8",
+      "kind": "news",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T07:27:03.000Z",
+      "description": "Bodies of 2 Koreans missing in Nepal floods identified: foreign ministry (Korea Times, 2026-12-31. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Korea Times",
+      "axis": "Other",
+      "tags": [
+        "Korea Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Korea Times",
+      "source": "Korea Times",
+      "sourceUrl": "https://www.koreatimes.co.kr/foreignaffairs/20261231/bodies-of-2-koreans-missing-in-nepal-floods-identified-foreign-ministry?utm_source=rss"
     },
     {
       "id": "news-4n6gtw",
@@ -316,25 +468,6 @@
       "locationStr": "Korea Times",
       "source": "Korea Times",
       "sourceUrl": "https://www.koreatimes.co.kr/economy/20261231/koreas-consumer-prices-up-27-in-2026-sharpest-rise-in-3-years?utm_source=rss"
-    },
-    {
-      "id": "news-fdu8fc",
-      "kind": "news",
-      "date": "2026-12-31",
-      "isoDate": "2026-12-31T07:27:03.000Z",
-      "description": "What's changing in Korea's capital markets in 2027? (Korea Times, 2026-12-31. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Korea Times",
-      "axis": "Other",
-      "tags": [
-        "Korea Times",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Korea Times",
-      "source": "Korea Times",
-      "sourceUrl": "https://www.koreatimes.co.kr/economy/20261231/whats-changing-in-koreas-capital-markets-in-2027?utm_source=rss"
     },
     {
       "id": "news-j8rib8",
@@ -360,25 +493,6 @@
       "coordsNote": "Headline gazetteer match: \"Pyongyang\" (city); verify via source article."
     },
     {
-      "id": "news-kka0e5",
-      "kind": "news",
-      "date": "2026-12-31",
-      "isoDate": "2026-12-31T07:27:03.000Z",
-      "description": "Korea names 88 wellness destinations for 2027, expanding its healing travel appeal (Korea Times, 2026-12-31. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Korea Times",
-      "axis": "Other",
-      "tags": [
-        "Korea Times",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Korea Times",
-      "source": "Korea Times",
-      "sourceUrl": "https://www.koreatimes.co.kr/lifestyle/travel-food/20261231/korea-names-88-wellness-destinations-for-2027-expanding-its-healing-travel-appeal?utm_source=rss"
-    },
-    {
       "id": "news-nfdcc",
       "kind": "news",
       "date": "2026-12-31",
@@ -398,42 +512,23 @@
       "sourceUrl": "https://www.koreatimes.co.kr/southkorea/defense/20261231/korea-to-cover-airfare-for-overseas-koreans-joining-military-service-starting-in-2027?utm_source=rss"
     },
     {
-      "id": "news-v1mj2e",
+      "id": "news-q24q1z",
       "kind": "news",
       "date": "2026-12-31",
-      "isoDate": "2026-12-31T07:27:03.000Z",
-      "description": "Korea expands transit refunds for early commuters, young riders (Korea Times, 2026-12-31. Headline + link only.)",
+      "isoDate": "2026-12-31T07:24:00.000Z",
+      "description": "Kim Jong Un pledges 'unshakable' support for Putin in New Year's message - Yahoo (Yahoo, 2026-12-31. Headline + link only.)",
       "type": "other",
       "action": "News report",
-      "actor": "Korea Times",
+      "actor": "Yahoo",
       "axis": "Other",
       "tags": [
-        "Korea Times",
+        "Yahoo",
         "headline"
       ],
       "coordsTier": "unplaced",
-      "locationStr": "Korea Times",
-      "source": "Korea Times",
-      "sourceUrl": "https://www.koreatimes.co.kr/southkorea/20261231/korea-expands-transit-refunds-for-early-commuters-young-riders?utm_source=rss"
-    },
-    {
-      "id": "news-xkq0zt",
-      "kind": "news",
-      "date": "2026-12-31",
-      "isoDate": "2026-12-31T07:27:03.000Z",
-      "description": "Korea's young chefs make history with 4th-place finish at Culinary World Cup (Korea Times, 2026-12-31. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Korea Times",
-      "axis": "Other",
-      "tags": [
-        "Korea Times",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Korea Times",
-      "source": "Korea Times",
-      "sourceUrl": "https://www.koreatimes.co.kr/southkorea/20261231/koreas-young-chefs-make-history-with-4th-place-finish-at-culinary-world-cup?utm_source=rss"
+      "locationStr": "Yahoo",
+      "source": "Yahoo",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQR1VCSHVqV0JNQkRXVndqYVdYWl9pUFQ1bmYxeXVJZjlsck5xenE3cXY2dlplWEVxNXFlRUo1ZkRpLUR6aENXRmZBR3E3R1VTUlFWMi1McWZhS1F0NVBEUnRPZVVJalRiM3lWT3BUU3UxWms3dmc4YVhFYlo0aFFzUllzcUszd0NoLWdiY3N6WC0?oc=5"
     },
     {
       "id": "news-zgevvq",
@@ -472,6 +567,25 @@
       "locationStr": "Yonhap",
       "source": "Yonhap",
       "sourceUrl": "https://en.yna.co.kr/view/AEN20261231006100320"
+    },
+    {
+      "id": "news-rl1uhn",
+      "kind": "news",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T06:52:30.000Z",
+      "description": "Kim Jong Un gushes about his great friendship with Trump... despite throwing barrage of insults - NewsBreak: Local News & Alerts (NewsBreak: Local News &amp; Alerts, 2026-12-31. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "NewsBreak: Local News &amp; Alerts",
+      "axis": "Other",
+      "tags": [
+        "NewsBreak: Local News &amp; Alerts",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "NewsBreak: Local News &amp; Alerts",
+      "source": "NewsBreak: Local News &amp; Alerts",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPYU5taGdod0s2Y3lIWnc3LUMtYUZzcEN3TFB0MVE3MktycVVVQXNKVVlTdmdWZjZPUHVpRU1EZjRmOFI4bUw1bVRfYlJ5cUdWM1Y5TFhzQWNwdkRmS01KOGRBQ016MnVQTndjQk8xMm81TWJuZmlfbktremhqYlRtMXktLUNQa2ZYSFBqQl82MGlkM3laYTJZblRvMGhobVRiQjZqR2htMnlrQkRfMk5rdFVKWlpnZG0xbkhIV3VieWJZVlhEV3JYb2xJUUJLYU53TGwzejJ1WFdkbHFYcWFmbkxRWFA?oc=5"
     },
     {
       "id": "news-29qqe1",
@@ -2475,6 +2589,278 @@
       }
     },
     {
+      "id": "gdelt-1340432852",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T07:30:00.000Z",
+      "description": "Fight — South Korea → Unspecified near South Korea. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 37,
+      "lng": 127.5,
+      "action": "Fight (GDELT 193)",
+      "actor": "South Korea",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "South Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.rushlane.com/next-gen-hyundai-creta-electric-spied-for-the-first-time-details-12564189.html",
+      "gdelt": {
+        "globalEventId": "1340432852",
+        "eventCode": "193",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": 0.4,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340434165",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T07:45:00.000Z",
+      "description": "Disapproval — North Korea → China near North Korea. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 40,
+      "lng": 127,
+      "action": "Disapproval (GDELT 111)",
+      "actor": "North Korea",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "North Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.dailymail.com/news/article-16401789/Kim-Jong-gushes-great-friendship-Trump-despite-throwing-barrage-insults-barbaric-attack-communist-allied-Cuba.html",
+      "gdelt": {
+        "globalEventId": "1340434165",
+        "eventCode": "111",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -4.41,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340434169",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T07:45:00.000Z",
+      "description": "Disapproval — North Korea → Russia near North Korea. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 40,
+      "lng": 127,
+      "action": "Disapproval (GDELT 111)",
+      "actor": "North Korea",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "North Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.dailymail.com/news/article-16401789/Kim-Jong-gushes-great-friendship-Trump-despite-throwing-barrage-insults-barbaric-attack-communist-allied-Cuba.html",
+      "gdelt": {
+        "globalEventId": "1340434169",
+        "eventCode": "111",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -4.41,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340434170",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T07:45:00.000Z",
+      "description": "Disapproval — North Korea → Russia near North Korea. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 40,
+      "lng": 127,
+      "action": "Disapproval (GDELT 111)",
+      "actor": "North Korea",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "North Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.dailymail.com/news/article-16401789/Kim-Jong-gushes-great-friendship-Trump-despite-throwing-barrage-insults-barbaric-attack-communist-allied-Cuba.html",
+      "gdelt": {
+        "globalEventId": "1340434170",
+        "eventCode": "111",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -4.41,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340434174",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T07:45:00.000Z",
+      "description": "Disapproval — North Korea → The Us near Seoul, Soul-t'ukpyolsi, South Korea. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 37.5664,
+      "lng": 127,
+      "action": "Disapproval (GDELT 111)",
+      "actor": "North Korea",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Seoul, Soul-t'ukpyolsi, South Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.dailymail.com/news/article-16401789/Kim-Jong-gushes-great-friendship-Trump-despite-throwing-barrage-insults-barbaric-attack-communist-allied-Cuba.html",
+      "gdelt": {
+        "globalEventId": "1340434174",
+        "eventCode": "111",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -4.41,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340434175",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T07:45:00.000Z",
+      "description": "Disapproval — North Korea → The Us near Seoul, Soul-t'ukpyolsi, South Korea. Machine-coded by GDELT 2.1 (6 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 37.5664,
+      "lng": 127,
+      "action": "Disapproval (GDELT 111)",
+      "actor": "North Korea",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Seoul, Soul-t'ukpyolsi, South Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.dailymail.com/news/article-16401789/Kim-Jong-gushes-great-friendship-Trump-despite-throwing-barrage-insults-barbaric-attack-communist-allied-Cuba.html",
+      "gdelt": {
+        "globalEventId": "1340434175",
+        "eventCode": "111",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -4.41,
+        "mentions": 6,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340435565",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T08:00:00.000Z",
+      "description": "Disapproval — North Korea → Cuba near Pyongyang, P'yongyang-si, North Korea. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 39.0194,
+      "lng": 125.755,
+      "action": "Disapproval (GDELT 111)",
+      "actor": "North Korea",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Pyongyang, P'yongyang-si, North Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://jamaica-gleaner.com/article/world-news/20261231/kim-jong-un-condemns-us-over-cuba",
+      "gdelt": {
+        "globalEventId": "1340435565",
+        "eventCode": "111",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -0.81,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340435566",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T08:00:00.000Z",
+      "description": "Disapproval — North Korea → Cuba near Seoul, Soul-t'ukpyolsi, South Korea. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 37.5664,
+      "lng": 127,
+      "action": "Disapproval (GDELT 111)",
+      "actor": "North Korea",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Seoul, Soul-t'ukpyolsi, South Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://jamaica-gleaner.com/article/world-news/20261231/kim-jong-un-condemns-us-over-cuba",
+      "gdelt": {
+        "globalEventId": "1340435566",
+        "eventCode": "111",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -0.81,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
       "id": "news-m8y4ou",
       "kind": "news",
       "date": "2026-12-30",
@@ -2838,6 +3224,25 @@
       "locationStr": "The Mary Sue",
       "source": "The Mary Sue",
       "sourceUrl": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPdEhrUzdIYlFNNVIxOXpOUkZQWWFhUGQ0VVdSVkIyMGx4YUdjVUFoSEpaNVpiX09tS3dwdkdHdzJ6SE52S1hkQnV5b2h6cHJGUVItcHZrNXpwTTFhbElzT2tMMktHVVJNSkJuZVJrLVpKVmFHWU9nTW9lYmRpTVBhQVZEcUM2ZVNrMG9LRWU5N1ltckw3WXRLTGdzdHpPWTJycjMzWGNDT0JMa0tRNnhNVnhoWERyR3RHZVVaQ0pDSUl4RElGQkV1X3pUOGVDMjcxaWdxZ3J2b0ZZOFRfbWhZX2swbzBHSlB3SUZKYXJ6OS11dDFn?oc=5"
+    },
+    {
+      "id": "news-gw194r",
+      "kind": "news",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T20:15:00.000Z",
+      "description": "Kim Jong Un promises Russia further military support in war against Ukraine - Українська правда (Українська правда, 2026-12-30. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Українська правда",
+      "axis": "Other",
+      "tags": [
+        "Українська правда",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Українська правда",
+      "source": "Українська правда",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBzUy1sZ1dLS1NqVjZzVF9rSjNMMHA3b0R0cEhmUVlqRDdTck5QSlBqU0pWby1ILUt4WFVTQ1o2dEZ5WVlIdjF3NElubjlPLVB0ZUwxUDhySEFkWGIwdk11ZWNpbTTSAXBBVV95cUxORmx6dDJuaWh1RFUwX0NLVEJkNTl4RGZna3V3Z2wzTnZlYXBLdVpJNXFGV2Y0c08xeE1vNFpBS0dwUUpjU3hIVVAyZ0FvcUdsN3pRZ0xoRzVYTS1sd2dLaXE4OU51bFliVnhxLUx1Qk1Q?oc=5"
     },
     {
       "id": "news-e8s06l",
@@ -23056,109 +23461,6 @@
       "locationStr": "Yonhap",
       "source": "Yonhap",
       "sourceUrl": "https://en.yna.co.kr/view/AEN20261228008900315"
-    },
-    {
-      "id": "news-1g5mngt",
-      "kind": "news",
-      "date": "2026-12-28",
-      "isoDate": "2026-12-28T08:19:02.000Z",
-      "description": "Police round up 71 in Seoul drug bust (Yonhap, 2026-12-28. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yonhap",
-      "axis": "Other",
-      "tags": [
-        "Yonhap",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Seoul",
-      "source": "Yonhap",
-      "sourceUrl": "https://en.yna.co.kr/view/AEN20261228007500315",
-      "lat": 37.57,
-      "lng": 126.98,
-      "coordsNote": "Headline gazetteer match: \"Seoul\" (city); verify via source article."
-    },
-    {
-      "id": "news-jl9h2u",
-      "kind": "news",
-      "date": "2026-12-28",
-      "isoDate": "2026-12-28T07:38:25.000Z",
-      "description": "North Korea silent on new hospitals as Kim tours more rural development projects (NK News, 2026-12-28. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "NK News",
-      "axis": "Other",
-      "tags": [
-        "NK News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "NK News",
-      "source": "NK News",
-      "sourceUrl": "https://www.nknews.org/2026/12/north-korea-silent-on-new-hospitals-as-kim-tours-more-rural-development-projects/"
-    },
-    {
-      "id": "news-sb3ey3",
-      "kind": "news",
-      "date": "2026-12-28",
-      "isoDate": "2026-12-28T07:37:41.000Z",
-      "description": "(2nd LD) Seoul shares fall over 2 pct on chip export curb woes (Yonhap, 2026-12-28. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yonhap",
-      "axis": "Other",
-      "tags": [
-        "Yonhap",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Yonhap",
-      "source": "Yonhap",
-      "sourceUrl": "https://en.yna.co.kr/view/AEN20261228006152320"
-    },
-    {
-      "id": "news-1sjakwy",
-      "kind": "news",
-      "date": "2026-12-28",
-      "isoDate": "2026-12-28T07:37:02.000Z",
-      "description": "Pickle remains Korea's most used AI agent app with over 3 mil. users: data (Korea Times, 2026-12-28. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Korea Times",
-      "axis": "Other",
-      "tags": [
-        "Korea Times",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Korea Times",
-      "source": "Korea Times",
-      "sourceUrl": "https://www.koreatimes.co.kr/business/tech-science/20261228/pickle-remains-koreas-most-used-ai-agent-app-with-over-3-mil-users-data?utm_source=rss"
-    },
-    {
-      "id": "news-1z0md38",
-      "kind": "news",
-      "date": "2026-12-28",
-      "isoDate": "2026-12-28T07:37:02.000Z",
-      "description": "Daegu FC re-sign Brazilian forward Edgar (Korea Times, 2026-12-28. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Korea Times",
-      "axis": "Other",
-      "tags": [
-        "Korea Times",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Daegu",
-      "source": "Korea Times",
-      "sourceUrl": "https://www.koreatimes.co.kr/sports/20261228/daegu-fc-re-sign-brazilian-forward-edgar?utm_source=rss",
-      "lat": 35.87,
-      "lng": 128.6,
-      "coordsNote": "Headline gazetteer match: \"Daegu\" (city); verify via source article."
     }
   ]
 }
