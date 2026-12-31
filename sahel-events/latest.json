@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "sahel",
-  "collectedAt": "2026-12-31T16:45:54.073Z",
+  "collectedAt": "2026-12-31T17:47:14.038Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 0
+      "count": 1
     },
     {
       "id": "aa-mali",
@@ -62,8 +62,8 @@
       "id": "africanews",
       "url": "https://www.africanews.com/feed/",
       "status": "ok",
-      "count": 4,
-      "filtered": 46
+      "count": 5,
+      "filtered": 45
     },
     {
       "id": "dw-africa",
@@ -101,8 +101,31 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 119,
+  "count": 121,
   "events": [
+    {
+      "id": "news-i2u11h",
+      "kind": "news",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T16:12:46.000Z",
+      "description": "People in Burkina Faso express solidarity with citizens of Cuba (Africanews, 2026-12-31. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Africanews",
+      "axis": "Other",
+      "tags": [
+        "Africanews",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Burkina Faso",
+      "source": "Africanews",
+      "sourceUrl": "http://www.africanews.com/2026/12/31/people-in-burkina-faso-express-solidarity-with-citizens-of-cuba/",
+      "lat": 12.07531,
+      "lng": -1.68803,
+      "coordsNote": "OSM geocode: matched \"Burkina Faso\" → Burkina Faso; © OpenStreetMap contributors."
+    },
     {
       "id": "gdelt-1340396273",
       "kind": "event",
@@ -712,6 +735,40 @@
         "goldstein": -7.2,
         "tone": -3.07,
         "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340497012",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T17:45:00.000Z",
+      "description": "Fight — Student → Unspecified near Ouagadougou, Kadiogo, Burkina Faso. Machine-coded by GDELT 2.1 (15 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 12.3703,
+      "lng": -1.52472,
+      "action": "Fight (GDELT 190)",
+      "actor": "Student",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Ouagadougou, Kadiogo, Burkina Faso",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://lefaso.net/THE-TECHNOLOGICAL-PACKAGE-OF-HELLO-THANK-YOU-AND-FORGIVENESS",
+      "gdelt": {
+        "globalEventId": "1340497012",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": 3.05,
+        "mentions": 15,
         "sources": 1
       }
     },
