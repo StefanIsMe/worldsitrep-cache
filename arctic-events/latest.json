@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "arctic",
-  "collectedAt": "2026-12-31T02:19:22.642Z",
+  "collectedAt": "2026-12-31T03:44:04.575Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 5
+      "count": 1
     },
     {
       "id": "rci-arctic",
@@ -34,8 +34,8 @@
       "id": "adn-alaska",
       "url": "https://www.adn.com/arc/outboundfeeds/rss/",
       "status": "ok",
-      "count": 1,
-      "filtered": 24
+      "count": 0,
+      "filtered": 25
     },
     {
       "id": "cryopolitics",
@@ -73,7 +73,7 @@
       "note": "no single-country filter for this theatre"
     }
   ],
-  "count": 490,
+  "count": 491,
   "events": [
     {
       "id": "gdelt-1340398267",
@@ -346,6 +346,59 @@
         "mentions": 2,
         "sources": 1
       }
+    },
+    {
+      "id": "gdelt-1340410135",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T02:45:00.000Z",
+      "description": "Demand — Minist → Unspecified near Whitehall, Orkney Islands, United Kingdom. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 59.15,
+      "lng": -2.61667,
+      "action": "Demand (GDELT 100)",
+      "actor": "Minist",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Demand"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Whitehall, Orkney Islands, United Kingdom",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.publictechnology.net/2026/12/31/government-and-politics/the-five-non-ai-trends-that-will-define-public-sector-tech-in-2027/",
+      "gdelt": {
+        "globalEventId": "1340410135",
+        "eventCode": "100",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -5,
+        "tone": -0.49,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "news-i3lrz1",
+      "kind": "news",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T22:04:08.000Z",
+      "description": "Arctic shipping routes open - Hellenic Shipping News (Hellenic Shipping News, 2026-12-30. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Hellenic Shipping News",
+      "axis": "Other",
+      "tags": [
+        "Hellenic Shipping News",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Hellenic Shipping News",
+      "source": "Hellenic Shipping News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA3ZWVsNzVKQmJRckVyT0NmVXJDTkVrNHgxTkJyUFpxUlZHaF9GMmU5ZUxQMDNFNUFuakhtazhDbEZrd1pnM0s0Znk5UlhhZDJVd2FWNTVmLVdkNlZoTThjazRhY29yYkI4SnFpWmlVZWRkMkk?oc=5"
     },
     {
       "id": "news-1jx2i1q",
@@ -16080,29 +16133,6 @@
       "locationStr": "Greenland",
       "source": "The Defense Post",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNV0VzRGIzYkRCYWZTQ2NfVUc1OWhlZ1JpcnBpZWZvQzRKWW5YMUxGQk9tR0lDWEV1LTFNNUZ0Ni01Y3NwV2FCdDFBbzF1OFVIVTM1Qzh2bENYc1VuVlA1NDVjRHEyNDlxWGl6dTdzOHI1N3RwUVFZM0NMTVF2NVNEbnZsVFpOTEpwcV9ZSTRzaTBoR195Sk5ublo2anZrR2ZORmNR?oc=5",
-      "lat": 72,
-      "lng": -40,
-      "coordsNote": "Headline gazetteer match: \"Greenland\" (region); verify via source article."
-    },
-    {
-      "id": "news-uh1qyh",
-      "kind": "news",
-      "date": "2026-12-28",
-      "isoDate": "2026-12-28T02:31:36.000Z",
-      "description": "Greenland's leader says he turned down four requests for direct talks with Trump - CGTN (CGTN, 2026-12-28. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "CGTN",
-      "axis": "Other",
-      "tags": [
-        "CGTN",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Greenland",
-      "source": "CGTN",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUkEwbV94NGxoSF9hWHNqWmItckFoNnpkcEtwZlo0MG5hUFBIT1hPOE91Z3V1TlF1aEZuUWYwRm1YX29laUtfVEJsYlRPYjV1ekhCaHUyc0JvYjg2dUxNUEpLeUN2aE9hd1RTVkdscTRIN3c4X1dpZlhDN2pZV2NObGd4NzlxVmVPaDRoU0M0NVVjclJmWndIZVBtc1NWYTNBOXo3dmdMYkFMdVB1VUtXSGVmTGFBR1ZLRHhJWDdaWF9NUUxq?oc=5",
       "lat": 72,
       "lng": -40,
       "coordsNote": "Headline gazetteer match: \"Greenland\" (region); verify via source article."
