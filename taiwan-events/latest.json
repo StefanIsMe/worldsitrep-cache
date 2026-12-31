@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "taiwan",
-  "collectedAt": "2026-12-31T20:45:47.310Z",
+  "collectedAt": "2026-12-31T21:35:47.521Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 5
+      "count": 3
     },
     {
       "id": "taipei-times",
@@ -42,14 +42,14 @@
       "url": "https://rss.dw.com/rdf/rss-en-asia",
       "status": "ok",
       "count": 1,
-      "filtered": 10
+      "filtered": 11
     },
     {
       "id": "st-asia",
       "url": "https://www.straitstimes.com/news/asia/rss.xml",
       "status": "ok",
-      "count": 12,
-      "filtered": 38
+      "count": 11,
+      "filtered": 39
     },
     {
       "id": "gnews-arms",
@@ -80,7 +80,7 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 481,
+  "count": 480,
   "events": [
     {
       "id": "news-1tgy8cl",
@@ -3794,6 +3794,40 @@
         "quadClass": 3,
         "goldstein": -4.4,
         "tone": 2.95,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340516949",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T21:15:00.000Z",
+      "description": "Demand — China → China near Taipei, T'ai-pei, Taiwan. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 25.0478,
+      "lng": 121.532,
+      "action": "Demand (GDELT 100)",
+      "actor": "China",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Demand"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Taipei, T'ai-pei, Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://tribune.net.ph/2026/12/31/pentagon-flags-chinas-taiwan-invasion-drills-winds-of-war-gathering",
+      "gdelt": {
+        "globalEventId": "1340516949",
+        "eventCode": "100",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -5,
+        "tone": -4.48,
         "mentions": 1,
         "sources": 1
       }
@@ -14179,44 +14213,6 @@
       "lat": 25.03,
       "lng": 121.57,
       "coordsNote": "Headline gazetteer match: \"Taipei\" (city); verify via source article."
-    },
-    {
-      "id": "news-qejcyy",
-      "kind": "news",
-      "date": "2026-12-28",
-      "isoDate": "2026-12-28T21:09:39.000Z",
-      "description": "US removes CXMT from Pentagon’s list of Chinese military companies, notice shows (SCMP, 2026-12-28. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "SCMP",
-      "axis": "Other",
-      "tags": [
-        "SCMP",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "SCMP",
-      "source": "SCMP",
-      "sourceUrl": "https://www.scmp.com/news/world/united-states-canada/article/3379605/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows"
-    },
-    {
-      "id": "news-1rb7elb",
-      "kind": "news",
-      "date": "2026-12-28",
-      "isoDate": "2026-12-28T20:57:02.000Z",
-      "description": "Did China’s mineral dominance play a role in Trump’s Cuba strikes? (SCMP, 2026-12-28. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "SCMP",
-      "axis": "Other",
-      "tags": [
-        "SCMP",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "SCMP",
-      "source": "SCMP",
-      "sourceUrl": "https://www.scmp.com/news/us/article/3379604/did-chinas-mineral-dominance-play-role-trumps-cuba-strikes"
     }
   ]
 }
