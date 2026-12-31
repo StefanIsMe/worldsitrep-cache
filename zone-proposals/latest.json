@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "theatreId": "ukraine",
-  "collectedAt": "2026-12-31T11:45:01.384Z",
+  "collectedAt": "2026-12-31T12:45:49.001Z",
   "windowDays": 7,
   "minEvents": 3,
   "source": "ukraine-events live wire (placed records only)",
-  "coarseGdeltDropped": 158,
-  "outsideTheatreDropped": 2,
+  "coarseGdeltDropped": 162,
+  "outsideTheatreDropped": 3,
   "proposals": [
     {
       "zoneId": "lib-kyiv",
@@ -15,18 +15,23 @@
         "lat": 50.6,
         "lng": 30.2
       },
-      "eventCount": 501,
+      "eventCount": 512,
       "kinds": {
-        "other": 271,
-        "combat": 188,
-        "strike": 42
+        "other": 276,
+        "combat": 190,
+        "strike": 46
       },
       "tierCounts": {
-        "approximate": 501
+        "approximate": 512
       },
-      "combatCount": 230,
-      "newestIsoDate": "2026-12-31T11:18:33.000Z",
+      "combatCount": 236,
+      "newestIsoDate": "2026-12-31T12:07:50.000Z",
       "samples": [
+        {
+          "id": "news-f1vwfj",
+          "isoDate": "2026-12-31T12:07:50.000Z",
+          "sourceUrl": "https://en.interfax.com.ua/news/general/1260521.html"
+        },
         {
           "id": "news-ukewux",
           "isoDate": "2026-12-31T11:18:33.000Z",
@@ -36,18 +41,54 @@
           "id": "news-1ywi1vv",
           "isoDate": "2026-12-31T11:11:00.000Z",
           "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/31/8070225/"
-        },
-        {
-          "id": "news-1o3afd8",
-          "isoDate": "2026-12-31T11:05:00.000Z",
-          "sourceUrl": "https://www.ukrinform.net/rubric-society/4200642-water-supply-fully-restored-across-kyiv.html"
         }
       ],
       "centroid": {
-        "lat": 50.3907,
-        "lng": 30.3769
+        "lat": 50.391,
+        "lng": 30.3834
       },
-      "radiusKm": 27.5
+      "radiusKm": 27
+    },
+    {
+      "zoneId": "lib-chernihiv",
+      "region": "Chernihiv Oblast",
+      "center": {
+        "lat": 51.4982,
+        "lng": 31.2893
+      },
+      "eventCount": 59,
+      "kinds": {
+        "combat": 33,
+        "other": 20,
+        "strike": 6
+      },
+      "tierCounts": {
+        "approximate": 59
+      },
+      "combatCount": 39,
+      "newestIsoDate": "2026-12-31T00:00:00.000Z",
+      "samples": [
+        {
+          "id": "gdelt-1340391438",
+          "isoDate": "2026-12-31T00:00:00.000Z",
+          "sourceUrl": "https://www.dumbartonreporter.co.uk/news/national/26856121.ukraine-russia-swap-hundreds-prisoners-brief-ceasefire-begins/"
+        },
+        {
+          "id": "gdelt-1340391532",
+          "isoDate": "2026-12-31T00:00:00.000Z",
+          "sourceUrl": "https://www.dumbartonreporter.co.uk/news/national/26856121.ukraine-russia-swap-hundreds-prisoners-brief-ceasefire-begins/"
+        },
+        {
+          "id": "gdelt-1340392753",
+          "isoDate": "2026-12-31T00:00:00.000Z",
+          "sourceUrl": "https://www.dumbartonreporter.co.uk/news/national/26856121.ukraine-russia-swap-hundreds-prisoners-brief-ceasefire-begins/"
+        }
+      ],
+      "centroid": {
+        "lat": 51.4959,
+        "lng": 31.1665
+      },
+      "radiusKm": 15
     },
     {
       "zoneId": "occ-kherson",
@@ -91,60 +132,19 @@
       "radiusKm": 79.3
     },
     {
-      "zoneId": "lib-chernihiv",
-      "region": "Chernihiv Oblast",
-      "center": {
-        "lat": 51.4982,
-        "lng": 31.2893
-      },
-      "eventCount": 49,
-      "kinds": {
-        "combat": 28,
-        "other": 15,
-        "strike": 6
-      },
-      "tierCounts": {
-        "approximate": 49
-      },
-      "combatCount": 34,
-      "newestIsoDate": "2026-12-31T00:00:00.000Z",
-      "samples": [
-        {
-          "id": "gdelt-1340391438",
-          "isoDate": "2026-12-31T00:00:00.000Z",
-          "sourceUrl": "https://www.dumbartonreporter.co.uk/news/national/26856121.ukraine-russia-swap-hundreds-prisoners-brief-ceasefire-begins/"
-        },
-        {
-          "id": "gdelt-1340391532",
-          "isoDate": "2026-12-31T00:00:00.000Z",
-          "sourceUrl": "https://www.dumbartonreporter.co.uk/news/national/26856121.ukraine-russia-swap-hundreds-prisoners-brief-ceasefire-begins/"
-        },
-        {
-          "id": "gdelt-1340392753",
-          "isoDate": "2026-12-31T00:00:00.000Z",
-          "sourceUrl": "https://www.dumbartonreporter.co.uk/news/national/26856121.ukraine-russia-swap-hundreds-prisoners-brief-ceasefire-begins/"
-        }
-      ],
-      "centroid": {
-        "lat": 51.496,
-        "lng": 31.168
-      },
-      "radiusKm": 15
-    },
-    {
       "zoneId": "occ-zaporizhzhia",
       "region": "Zaporizhzhia Oblast",
       "center": {
         "lat": 47,
         "lng": 35.5
       },
-      "eventCount": 44,
+      "eventCount": 41,
       "kinds": {
-        "other": 28,
+        "other": 25,
         "combat": 16
       },
       "tierCounts": {
-        "approximate": 44
+        "approximate": 41
       },
       "combatCount": 16,
       "newestIsoDate": "2026-12-31T06:33:00.000Z",
@@ -166,10 +166,10 @@
         }
       ],
       "centroid": {
-        "lat": 48.0446,
-        "lng": 35.0611
+        "lat": 48.0596,
+        "lng": 35.0553
       },
-      "radiusKm": 49.3
+      "radiusKm": 51.1
     },
     {
       "zoneId": "lib-snake",
@@ -218,79 +218,39 @@
         "lat": 49.8,
         "lng": 37.6
       },
-      "eventCount": 28,
+      "eventCount": 31,
       "kinds": {
-        "other": 22,
+        "other": 25,
         "combat": 5,
         "strike": 1
       },
       "tierCounts": {
-        "approximate": 28
+        "approximate": 31
       },
       "combatCount": 6,
-      "newestIsoDate": "2026-12-31T10:05:00.000Z",
+      "newestIsoDate": "2026-12-31T12:41:32.000Z",
       "samples": [
         {
-          "id": "news-1ywi1s7",
-          "isoDate": "2026-12-31T10:05:00.000Z",
-          "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/31/8070221/"
+          "id": "news-6cfc9z",
+          "isoDate": "2026-12-31T12:41:32.000Z",
+          "sourceUrl": "https://www.ukrinform.net/rubric-ato/4200676-russian-drone-hits-car-in-kharkiv-killing-driver.html"
         },
         {
-          "id": "news-dhz7gk",
-          "isoDate": "2026-12-30T20:19:00.000Z",
-          "sourceUrl": "https://www.ukrinform.net/rubric-ato/4200479-russian-fpv-drone-strike-on-minibus-in-sloviansk-injures-five.html"
+          "id": "news-10esjhs",
+          "isoDate": "2026-12-31T12:11:51.000Z",
+          "sourceUrl": "https://en.interfax.com.ua/news/general/1260531.html"
         },
         {
-          "id": "news-1xs43xm",
-          "isoDate": "2026-12-30T17:33:00.000Z",
-          "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/30/8070144/"
+          "id": "news-1ywi2q4",
+          "isoDate": "2026-12-31T11:58:00.000Z",
+          "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/31/8070235/"
         }
       ],
       "centroid": {
-        "lat": 49.8743,
-        "lng": 36.4635
+        "lat": 49.8855,
+        "lng": 36.4409
       },
-      "radiusKm": 37.6
-    },
-    {
-      "zoneId": "occ-crimea",
-      "region": "Crimea",
-      "center": {
-        "lat": 45.3453,
-        "lng": 34.4997
-      },
-      "eventCount": 25,
-      "kinds": {
-        "other": 17,
-        "combat": 8
-      },
-      "tierCounts": {
-        "approximate": 25
-      },
-      "combatCount": 8,
-      "newestIsoDate": "2026-12-31T09:36:00.000Z",
-      "samples": [
-        {
-          "id": "news-1sdci27",
-          "isoDate": "2026-12-31T09:36:00.000Z",
-          "sourceUrl": "https://www.ukrinform.net/rubric-society/4200607-balaklava-tpp-in-sevastopol-resumes-operations-on-trial-basis-after-ukrainian-strikes.html"
-        },
-        {
-          "id": "gdelt-1340443919",
-          "isoDate": "2026-12-31T00:00:00.000Z",
-          "sourceUrl": "http://www.rightspeak.net/2026/12/99-combat-clashes-13-kostiantynivka-5.html"
-        },
-        {
-          "id": "gdelt-1340444292",
-          "isoDate": "2026-12-31T00:00:00.000Z",
-          "sourceUrl": "http://www.rightspeak.net/2026/12/99-combat-clashes-13-kostiantynivka-5.html"
-        }
-      ],
-      "centroid": {
-        "lat": 45.1741,
-        "lng": 34.1404
-      },
-      "radiusKm": 48.5
+      "radiusKm": 34.5
     },
     {
       "zoneId": "lib-sumy",
@@ -331,6 +291,46 @@
         "lng": 34.2812
       },
       "radiusKm": 80
+    },
+    {
+      "zoneId": "occ-crimea",
+      "region": "Crimea",
+      "center": {
+        "lat": 45.3453,
+        "lng": 34.4997
+      },
+      "eventCount": 24,
+      "kinds": {
+        "other": 16,
+        "combat": 8
+      },
+      "tierCounts": {
+        "approximate": 24
+      },
+      "combatCount": 8,
+      "newestIsoDate": "2026-12-31T09:36:00.000Z",
+      "samples": [
+        {
+          "id": "news-1sdci27",
+          "isoDate": "2026-12-31T09:36:00.000Z",
+          "sourceUrl": "https://www.ukrinform.net/rubric-society/4200607-balaklava-tpp-in-sevastopol-resumes-operations-on-trial-basis-after-ukrainian-strikes.html"
+        },
+        {
+          "id": "gdelt-1340443919",
+          "isoDate": "2026-12-31T00:00:00.000Z",
+          "sourceUrl": "http://www.rightspeak.net/2026/12/99-combat-clashes-13-kostiantynivka-5.html"
+        },
+        {
+          "id": "gdelt-1340444292",
+          "isoDate": "2026-12-31T00:00:00.000Z",
+          "sourceUrl": "http://www.rightspeak.net/2026/12/99-combat-clashes-13-kostiantynivka-5.html"
+        }
+      ],
+      "centroid": {
+        "lat": 45.1689,
+        "lng": 34.1296
+      },
+      "radiusKm": 49.4
     },
     {
       "zoneId": "occ-donetsk",
