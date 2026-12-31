@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "korea",
-  "collectedAt": "2026-12-31T11:14:25.556Z",
+  "collectedAt": "2026-12-31T12:14:31.940Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 13
+      "count": 14
     },
     {
       "id": "yna-nk",
@@ -20,8 +20,8 @@
       "id": "yna-news",
       "url": "https://en.yna.co.kr/RSS/news.xml",
       "status": "ok",
-      "count": 22,
-      "filtered": 28
+      "count": 23,
+      "filtered": 27
     },
     {
       "id": "korea-times",
@@ -75,16 +75,16 @@
     {
       "id": "gnews-nkru",
       "url": "https://news.google.com/rss/search?q=North%20Korea%20Russia%20troops%20Ukraine&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-nkru request failed with HTTP 429"
     },
     {
       "id": "gnews-yongbyon",
       "url": "https://news.google.com/rss/search?q=North%20Korea%20Yongbyon%20nuclear&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-yongbyon request failed with HTTP 429"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "reliefweb",
@@ -94,13 +94,13 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 834,
+  "count": 839,
   "events": [
     {
       "id": "news-13z5jk8",
       "kind": "news",
       "date": "2026-12-31",
-      "isoDate": "2026-12-31T11:12:03.000Z",
+      "isoDate": "2026-12-31T12:12:03.000Z",
       "description": "Seoul winter festival draws 10 mil.  visitors as celebrations carry into new year (Korea Times, 2026-12-31. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -116,10 +116,29 @@
       "sourceUrl": "https://www.koreatimes.co.kr/lifestyle/people-events/20261231/seoul-winter-festival-draws-10-mil-visitors-as-celebrations-carry-into-new-year?utm_source=rss"
     },
     {
+      "id": "news-1f0dpoh",
+      "kind": "news",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T12:12:03.000Z",
+      "description": "2 Koreans released from detention in Cambodia (Korea Times, 2026-12-31. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Korea Times",
+      "axis": "Other",
+      "tags": [
+        "Korea Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Korea Times",
+      "source": "Korea Times",
+      "sourceUrl": "https://www.koreatimes.co.kr/foreignaffairs/others/20261231/2-koreans-released-from-detention-in-cambodia?utm_source=rss"
+    },
+    {
       "id": "news-1fmgg7a",
       "kind": "news",
       "date": "2026-12-31",
-      "isoDate": "2026-12-31T11:12:03.000Z",
+      "isoDate": "2026-12-31T12:12:03.000Z",
       "description": "Korea looks to put AI to work in everyday life, jobs in 2027 (Korea Times, 2026-12-31. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -138,7 +157,7 @@
       "id": "news-1hojxx7",
       "kind": "news",
       "date": "2026-12-31",
-      "isoDate": "2026-12-31T11:12:03.000Z",
+      "isoDate": "2026-12-31T12:12:03.000Z",
       "description": "Thousands rally in Seoul as 6 institution unions unite against Lee's relocation drive (Korea Times, 2026-12-31. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -161,7 +180,7 @@
       "id": "news-1pfcww7",
       "kind": "news",
       "date": "2026-12-31",
-      "isoDate": "2026-12-31T11:12:03.000Z",
+      "isoDate": "2026-12-31T12:12:03.000Z",
       "description": "Bodies of 2 Koreans missing in Nepal floods identified 4 months after disaster (Korea Times, 2026-12-31. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -177,10 +196,33 @@
       "sourceUrl": "https://www.koreatimes.co.kr/foreignaffairs/20261231/bodies-of-2-koreans-missing-in-nepal-floods-identified-4-months-after-disaster?utm_source=rss"
     },
     {
+      "id": "news-1q4w7sr",
+      "kind": "news",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T12:12:03.000Z",
+      "description": "Bitter cold, snow to mark start of 2027 in Korea (Korea Times, 2026-12-31. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Korea Times",
+      "axis": "Other",
+      "tags": [
+        "Korea Times",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Korea",
+      "source": "Korea Times",
+      "sourceUrl": "https://www.koreatimes.co.kr/southkorea/society/20261231/bitter-cold-snow-to-mark-start-of-2027-in-korea?utm_source=rss",
+      "lat": 36.63839,
+      "lng": 127.69612,
+      "coordsNote": "OSM geocode: matched \"Korea\" → South Korea; © OpenStreetMap contributors."
+    },
+    {
       "id": "news-1rjkh3m",
       "kind": "news",
       "date": "2026-12-31",
-      "isoDate": "2026-12-31T11:12:03.000Z",
+      "isoDate": "2026-12-31T12:12:03.000Z",
       "description": "Foreign tourists in Seoul fuel bakery boom, spending beyond key hotspots (Korea Times, 2026-12-31. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -203,7 +245,7 @@
       "id": "news-1sncl52",
       "kind": "news",
       "date": "2026-12-31",
-      "isoDate": "2026-12-31T11:12:03.000Z",
+      "isoDate": "2026-12-31T12:12:03.000Z",
       "description": "Korea, France turn 140 years of ties into cultural showcase (Korea Times, 2026-12-31. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -222,7 +264,7 @@
       "id": "news-1x2exih",
       "kind": "news",
       "date": "2026-12-31",
-      "isoDate": "2026-12-31T11:12:03.000Z",
+      "isoDate": "2026-12-31T12:12:03.000Z",
       "description": "Prospects for inter-Korean dialogue grow dimmer as Lee enters 3rd year in office (Korea Times, 2026-12-31. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -236,6 +278,158 @@
       "locationStr": "Korea Times",
       "source": "Korea Times",
       "sourceUrl": "https://www.koreatimes.co.kr/southkorea/politics/20261231/prospects-for-inter-korean-dialogue-grow-dimmer-as-lee-enters-3rd-year-in-office?utm_source=rss"
+    },
+    {
+      "id": "news-29mrbk",
+      "kind": "news",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T12:12:03.000Z",
+      "description": "Seoul to lift gasoline price cap from January (Korea Times, 2026-12-31. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Korea Times",
+      "axis": "Other",
+      "tags": [
+        "Korea Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Korea Times",
+      "source": "Korea Times",
+      "sourceUrl": "https://www.koreatimes.co.kr/economy/20261231/seoul-to-lift-gasoline-price-cap-from-january?utm_source=rss"
+    },
+    {
+      "id": "news-3drz2u",
+      "kind": "news",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T12:12:03.000Z",
+      "description": "Korea courts foreign data center investment, appeal remains limited (Korea Times, 2026-12-31. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Korea Times",
+      "axis": "Other",
+      "tags": [
+        "Korea Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Korea Times",
+      "source": "Korea Times",
+      "sourceUrl": "https://www.koreatimes.co.kr/business/tech-science/20261231/korea-courts-foreign-data-center-investment-appeal-remains-limited?utm_source=rss"
+    },
+    {
+      "id": "news-7sn736",
+      "kind": "news",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T12:12:03.000Z",
+      "description": "Korea to cover airfare for overseas nationals joining military service starting in 2027 (Korea Times, 2026-12-31. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Korea Times",
+      "axis": "Other",
+      "tags": [
+        "Korea Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Korea Times",
+      "source": "Korea Times",
+      "sourceUrl": "https://www.koreatimes.co.kr/southkorea/defense/20261231/korea-to-cover-airfare-for-overseas-nationals-joining-military-service-starting-in-2027?utm_source=rss"
+    },
+    {
+      "id": "news-fdu8fc",
+      "kind": "news",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T12:12:03.000Z",
+      "description": "What's changing in Korea's capital markets in 2027? (Korea Times, 2026-12-31. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Korea Times",
+      "axis": "Other",
+      "tags": [
+        "Korea Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Korea Times",
+      "source": "Korea Times",
+      "sourceUrl": "https://www.koreatimes.co.kr/economy/20261231/whats-changing-in-koreas-capital-markets-in-2027?utm_source=rss"
+    },
+    {
+      "id": "news-k7sxws",
+      "kind": "news",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T12:12:03.000Z",
+      "description": "Korean won logs 8.5% gain against US dollar in 2026 (Korea Times, 2026-12-31. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Korea Times",
+      "axis": "Other",
+      "tags": [
+        "Korea Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Korea Times",
+      "source": "Korea Times",
+      "sourceUrl": "https://www.koreatimes.co.kr/economy/20261231/korean-won-logs-85-gain-against-us-dollar-in-2026?utm_source=rss"
+    },
+    {
+      "id": "news-v1mj2e",
+      "kind": "news",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T12:12:03.000Z",
+      "description": "Korea expands transit refunds for early commuters, young riders (Korea Times, 2026-12-31. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Korea Times",
+      "axis": "Other",
+      "tags": [
+        "Korea Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Korea Times",
+      "source": "Korea Times",
+      "sourceUrl": "https://www.koreatimes.co.kr/southkorea/20261231/korea-expands-transit-refunds-for-early-commuters-young-riders?utm_source=rss"
+    },
+    {
+      "id": "news-xkq0zt",
+      "kind": "news",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T12:12:03.000Z",
+      "description": "Korea's young chefs make history with 4th-place finish at Culinary World Cup (Korea Times, 2026-12-31. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Korea Times",
+      "axis": "Other",
+      "tags": [
+        "Korea Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Korea Times",
+      "source": "Korea Times",
+      "sourceUrl": "https://www.koreatimes.co.kr/southkorea/20261231/koreas-young-chefs-make-history-with-4th-place-finish-at-culinary-world-cup?utm_source=rss"
+    },
+    {
+      "id": "news-segw2n",
+      "kind": "news",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T11:32:33.000Z",
+      "description": "2 S. Koreans released from detention in Cambodia (Yonhap, 2026-12-31. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Yonhap",
+      "axis": "Other",
+      "tags": [
+        "Yonhap",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Yonhap",
+      "source": "Yonhap",
+      "sourceUrl": "https://en.yna.co.kr/view/AEN20261231008000320"
     },
     {
       "id": "news-1y5qj0e",
@@ -261,101 +455,6 @@
       "coordsNote": "Headline gazetteer match: \"Incheon\" (city); verify via source article."
     },
     {
-      "id": "news-29mrbk",
-      "kind": "news",
-      "date": "2026-12-31",
-      "isoDate": "2026-12-31T11:12:03.000Z",
-      "description": "Seoul to lift gasoline price cap from January (Korea Times, 2026-12-31. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Korea Times",
-      "axis": "Other",
-      "tags": [
-        "Korea Times",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Korea Times",
-      "source": "Korea Times",
-      "sourceUrl": "https://www.koreatimes.co.kr/economy/20261231/seoul-to-lift-gasoline-price-cap-from-january?utm_source=rss"
-    },
-    {
-      "id": "news-3drz2u",
-      "kind": "news",
-      "date": "2026-12-31",
-      "isoDate": "2026-12-31T11:12:03.000Z",
-      "description": "Korea courts foreign data center investment, appeal remains limited (Korea Times, 2026-12-31. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Korea Times",
-      "axis": "Other",
-      "tags": [
-        "Korea Times",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Korea Times",
-      "source": "Korea Times",
-      "sourceUrl": "https://www.koreatimes.co.kr/business/tech-science/20261231/korea-courts-foreign-data-center-investment-appeal-remains-limited?utm_source=rss"
-    },
-    {
-      "id": "news-7sn736",
-      "kind": "news",
-      "date": "2026-12-31",
-      "isoDate": "2026-12-31T11:12:03.000Z",
-      "description": "Korea to cover airfare for overseas nationals joining military service starting in 2027 (Korea Times, 2026-12-31. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Korea Times",
-      "axis": "Other",
-      "tags": [
-        "Korea Times",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Korea Times",
-      "source": "Korea Times",
-      "sourceUrl": "https://www.koreatimes.co.kr/southkorea/defense/20261231/korea-to-cover-airfare-for-overseas-nationals-joining-military-service-starting-in-2027?utm_source=rss"
-    },
-    {
-      "id": "news-fdu8fc",
-      "kind": "news",
-      "date": "2026-12-31",
-      "isoDate": "2026-12-31T11:12:03.000Z",
-      "description": "What's changing in Korea's capital markets in 2027? (Korea Times, 2026-12-31. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Korea Times",
-      "axis": "Other",
-      "tags": [
-        "Korea Times",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Korea Times",
-      "source": "Korea Times",
-      "sourceUrl": "https://www.koreatimes.co.kr/economy/20261231/whats-changing-in-koreas-capital-markets-in-2027?utm_source=rss"
-    },
-    {
-      "id": "news-k7sxws",
-      "kind": "news",
-      "date": "2026-12-31",
-      "isoDate": "2026-12-31T11:12:03.000Z",
-      "description": "Korean won logs 8.5% gain against US dollar in 2026 (Korea Times, 2026-12-31. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Korea Times",
-      "axis": "Other",
-      "tags": [
-        "Korea Times",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Korea Times",
-      "source": "Korea Times",
-      "sourceUrl": "https://www.koreatimes.co.kr/economy/20261231/korean-won-logs-85-gain-against-us-dollar-in-2026?utm_source=rss"
-    },
-    {
       "id": "news-kka0e5",
       "kind": "news",
       "date": "2026-12-31",
@@ -375,44 +474,6 @@
       "sourceUrl": "https://www.koreatimes.co.kr/lifestyle/travel-food/20261231/korea-names-88-wellness-destinations-for-2027-expanding-its-healing-travel-appeal?utm_source=rss"
     },
     {
-      "id": "news-v1mj2e",
-      "kind": "news",
-      "date": "2026-12-31",
-      "isoDate": "2026-12-31T11:12:03.000Z",
-      "description": "Korea expands transit refunds for early commuters, young riders (Korea Times, 2026-12-31. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Korea Times",
-      "axis": "Other",
-      "tags": [
-        "Korea Times",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Korea Times",
-      "source": "Korea Times",
-      "sourceUrl": "https://www.koreatimes.co.kr/southkorea/20261231/korea-expands-transit-refunds-for-early-commuters-young-riders?utm_source=rss"
-    },
-    {
-      "id": "news-xkq0zt",
-      "kind": "news",
-      "date": "2026-12-31",
-      "isoDate": "2026-12-31T11:12:03.000Z",
-      "description": "Korea's young chefs make history with 4th-place finish at Culinary World Cup (Korea Times, 2026-12-31. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Korea Times",
-      "axis": "Other",
-      "tags": [
-        "Korea Times",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Korea Times",
-      "source": "Korea Times",
-      "sourceUrl": "https://www.koreatimes.co.kr/southkorea/20261231/koreas-young-chefs-make-history-with-4th-place-finish-at-culinary-world-cup?utm_source=rss"
-    },
-    {
       "id": "news-15jdux1",
       "kind": "news",
       "date": "2026-12-31",
@@ -430,6 +491,25 @@
       "locationStr": "UA.NEWS",
       "source": "UA.NEWS",
       "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTnpET2xUTjdIYmtFME5iN0FoaDYtTnZnckJvNUhmeUZWdGlmYjR3S1EtVUpNV0JlalpwWmtjNm8xbHpSbGI4NWFkcFdXT3NkUDZEYzlwaGM4MGJORDlEQmxTY2JBR0RhTDR3bGE0NXlLQXpqdnpKWDRENkdkRVZLZ1c5MlplTTN3enVVTVE1dEI0aC1LYmp3Yk8xZzNlU3Z1Zlc4WWR2a2dVOXRrWFk0dlNUeXFCV1BLUFk3a1Brem9ZQzlMZENZY1RrY2wxbUU?oc=5"
+    },
+    {
+      "id": "news-cd8zqb",
+      "kind": "news",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T09:58:00.000Z",
+      "description": "Kim Jong Un puts nuclear units on alert after Donald Trump’s ‘barbaric’ US strikes on Cuba - The Independent (The Independent, 2026-12-31. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Independent",
+      "axis": "Other",
+      "tags": [
+        "The Independent",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Independent",
+      "source": "The Independent",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONTlXRjFVM3dqeXI1NTJDSVdIM0hlM21PbEpOMkppaXJ4Ym9PQVJpZkV3VHA4R1hxdmc3VUZuVEZBMzZKRjdJTUE5eFoyUHBEdFRwRjExbU0tVnhNekpObERRSUQ1WFhIX0ZVMktXNEN6MDRucjhJeHcxazZnMGFLN0djMkRMQVI4TmlXNzAySHl4b3VyNm5rNW9IdDROQ2x0X1dBS0o0ZFgxdUIt?oc=5"
     },
     {
       "id": "news-hfef8a",
@@ -3413,6 +3493,40 @@
         "goldstein": -2,
         "tone": 1.63,
         "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340458414",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T11:45:00.000Z",
+      "description": "Rejection — Massachusetts → Nasa near South Korea. Machine-coded by GDELT 2.1 (6 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 37,
+      "lng": 127.5,
+      "action": "Rejection (GDELT 120)",
+      "actor": "Massachusetts",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Rejection"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "South Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://timesofindia.indiatimes.com/science/ai-was-asked-to-find-planet-nine-it-may-have-discovered-a-new-dwarf-planet-instead/articleshow/137194751.cms",
+      "gdelt": {
+        "globalEventId": "1340458414",
+        "eventCode": "120",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -4,
+        "tone": -0.78,
+        "mentions": 6,
         "sources": 1
       }
     },
