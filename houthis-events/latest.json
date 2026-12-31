@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "houthis",
-  "collectedAt": "2026-12-31T00:11:07.344Z",
+  "collectedAt": "2026-12-31T01:14:25.412Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 16
+      "count": 5
     },
     {
       "id": "gcaptain",
@@ -26,23 +26,23 @@
     {
       "id": "gnews-houthis",
       "url": "https://news.google.com/rss/search?q=Houthis%20Yemen%20Red%20Sea&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-houthis request failed with HTTP 503"
     },
     {
       "id": "gnews-shipping",
       "url": "https://news.google.com/rss/search?q=Red%20Sea%20shipping%20Houthi%20attack&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-shipping request failed with HTTP 503"
     },
     {
       "id": "splash247",
       "url": "https://splash247.com/feed/",
-      "status": "ok",
-      "count": 1,
-      "filtered": 9
+      "status": "failed",
+      "count": 0,
+      "error": "RSS splash247 request failed with HTTP 415"
     },
     {
       "id": "loadstar",
@@ -61,16 +61,16 @@
     {
       "id": "gnews-hodeidah",
       "url": "https://news.google.com/rss/search?q=Hodeidah%20Sanaa%20airstrike%20Houthi&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-hodeidah request failed with HTTP 503"
     },
     {
       "id": "gnews-mandeb",
       "url": "https://news.google.com/rss/search?q=Bab%20el-Mandeb%20vessel%20drone%20attack&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "failed",
       "count": 0,
-      "error": "RSS gnews-mandeb request failed with HTTP 429"
+      "error": "RSS gnews-mandeb request failed with HTTP 503"
     },
     {
       "id": "reliefweb",
@@ -80,7 +80,7 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 428,
+  "count": 431,
   "events": [
     {
       "id": "gdelt-1340393286",
@@ -113,6 +113,142 @@
         "goldstein": -10,
         "tone": -8.29,
         "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340394965",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T00:15:00.000Z",
+      "description": "Assault — Yemen → Unspecified near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "strike",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Assault (GDELT 181)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Assault"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://maritime-executive.com/article/second-tanker-hit-at-port-of-jazan-saudi-arabia",
+      "gdelt": {
+        "globalEventId": "1340394965",
+        "eventCode": "181",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -9,
+        "tone": -1.37,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340396712",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T00:30:00.000Z",
+      "description": "Threat — Unhcr → Unspecified near Yemen. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Threat (GDELT 130)",
+      "actor": "Unhcr",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://sana.sy/en/international/2372699/",
+      "gdelt": {
+        "globalEventId": "1340396712",
+        "eventCode": "130",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -6.47,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340400848",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T01:00:00.000Z",
+      "description": "Threat — United States → Cuban near Yemen. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Threat (GDELT 130)",
+      "actor": "United States",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.novinite.com/view_news.php?id=242243",
+      "gdelt": {
+        "globalEventId": "1340400848",
+        "eventCode": "130",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -4.23,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340400854",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T01:00:00.000Z",
+      "description": "Threat — United States → Cuban near Yemen. Machine-coded by GDELT 2.1 (7 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Threat (GDELT 130)",
+      "actor": "United States",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.novinite.com/view_news.php?id=242243",
+      "gdelt": {
+        "globalEventId": "1340400854",
+        "eventCode": "130",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -4.23,
+        "mentions": 7,
         "sources": 1
       }
     },
@@ -12707,25 +12843,6 @@
       "lat": 16.34712,
       "lng": 47.89153,
       "coordsNote": "OSM geocode: matched \"Yemen\" → Yemen; © OpenStreetMap contributors."
-    },
-    {
-      "id": "news-g5rzws",
-      "kind": "news",
-      "date": "2026-12-28",
-      "isoDate": "2026-12-28T00:28:28.000Z",
-      "description": "Houthis say Saudi strikes killed 18 at Yemen market: 13 outlets compared - NewsCord (NewsCord, 2026-12-28. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "NewsCord",
-      "axis": "Other",
-      "tags": [
-        "NewsCord",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "NewsCord",
-      "source": "NewsCord",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUjQxc0RLN1FaYWhvZE1pODJIM25uVTdDa2oyUmEwZnZMY25rSU01Q1ZOYUFOcGxYbWJFek03S3ZLTkxtX2Q2QjZiMWQ2OW50S0FSQkJoNjN3Tkdwa3lUc21VcFFrNVpXUTdQRW5NSVl6OW9CZ0xvTnFYTUlJd1F0RC1ScEZRNkE2MUh5b3dZemFxY2ZEc3ZPc0l2WXMyRzliWG0zUkdLa1JrQkRVMUREVl8zN3VLWlphVWd6ZC04WmRnQlk?oc=5"
     }
   ]
 }
