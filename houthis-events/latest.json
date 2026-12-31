@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "houthis",
-  "collectedAt": "2026-12-31T05:14:04.667Z",
+  "collectedAt": "2026-12-31T06:44:20.482Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 8
+      "count": 19
     },
     {
       "id": "gcaptain",
@@ -26,23 +26,23 @@
     {
       "id": "gnews-houthis",
       "url": "https://news.google.com/rss/search?q=Houthis%20Yemen%20Red%20Sea&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-houthis request failed with HTTP 503"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "gnews-shipping",
       "url": "https://news.google.com/rss/search?q=Red%20Sea%20shipping%20Houthi%20attack&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-shipping request failed with HTTP 503"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "splash247",
       "url": "https://splash247.com/feed/",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS splash247 request failed with HTTP 415"
+      "status": "ok",
+      "count": 1,
+      "filtered": 9
     },
     {
       "id": "loadstar",
@@ -61,16 +61,16 @@
     {
       "id": "gnews-hodeidah",
       "url": "https://news.google.com/rss/search?q=Hodeidah%20Sanaa%20airstrike%20Houthi&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-hodeidah request failed with HTTP 503"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "gnews-mandeb",
       "url": "https://news.google.com/rss/search?q=Bab%20el-Mandeb%20vessel%20drone%20attack&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-mandeb request failed with HTTP 503"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "reliefweb",
@@ -80,30 +80,83 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 444,
+  "count": 466,
   "events": [
+    {
+      "id": "news-cicyqv",
+      "kind": "news",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T06:45:57.000Z",
+      "description": "Middle East conflict: Trump ‘weighing fresh military strikes on Iran’ amid escalating Hormuz attacks - The National (The National, 2026-12-31. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The National",
+      "axis": "Other",
+      "tags": [
+        "The National",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The National",
+      "source": "The National",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOblgtQl9EaTdXVkFiOWNBWWI5YzBmWi1xYjIycHpsakxqQXBuekdfS1M3YzBhdjZJc3RQSWJxTWRtYXVhSDAyVUtWN05sVVM0X2VucUEtb1ZOaWY5UlN0TXV6M2xHWDJKTE1CcWUtdFBlbjZuNzJoWTF3WWVCLVMyVkhRVFJleDV2Wnd3alNfclhVUQ?oc=5"
+    },
+    {
+      "id": "news-vg0ekr",
+      "kind": "news",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T04:42:09.000Z",
+      "description": "Projectile hits tanker at Saudi refinery in Jazan, crew reported safe - Goa Chronicle (Goa Chronicle, 2026-12-31. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Goa Chronicle",
+      "axis": "Other",
+      "tags": [
+        "Goa Chronicle",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Goa Chronicle",
+      "source": "Goa Chronicle",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbmZyMWxraEczbi1Yb0ZYbDZmQ2wzX09Sd1NQVkd4dzgyRmVjV1JwMGlfZ0R4TllJZFh5LWd5NGN0WTY2eU5GcFhBSFY5WnB4eTRiME03b3FMR3BtS01XcURsenRWSjBvcTRIRkVmRUJyU05JQnlranN0amNNQ0RDZkVtU0tZN3dab0hXUGYyZWIxSUF3OXZzQ2lR?oc=5"
+    },
     {
       "id": "news-8hq3p1",
       "kind": "news",
       "date": "2026-12-31",
-      "isoDate": "2026-12-31T02:05:23.000Z",
-      "description": "Oil prices rise more than 2% after fresh Houthi strikes on Riyadh - Reuters (Reuters, 2026-12-31. Headline + link only.)",
+      "isoDate": "2026-12-31T04:35:12.000Z",
+      "description": "Oil prices up nearly 4% following report that US is weighing new Iran strikes - Reuters (Reuters, 2026-12-31. Headline + link only.)",
       "type": "other",
       "action": "News report",
       "actor": "Reuters",
       "axis": "Other",
       "tags": [
         "Reuters",
-        "headline",
-        "headline-geocoded"
+        "headline"
       ],
-      "coordsTier": "approximate",
-      "locationStr": "Riyadh",
+      "coordsTier": "unplaced",
+      "locationStr": "Reuters",
       "source": "Reuters",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
-      "lat": 14.11962,
-      "lng": 46.93065,
-      "coordsNote": "OSM geocode: matched \"Riyadh\" → Ar Riyadh, Al Mahfad District, Abyan Governorate; © OpenStreetMap contributors."
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5"
+    },
+    {
+      "id": "news-1i89u4b",
+      "kind": "news",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T04:34:51.000Z",
+      "description": "Starting from nothing: How displaced Yemenis are rebuilding their lives - Al Jazeera (Al Jazeera, 2026-12-31. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Al Jazeera",
+      "axis": "Other",
+      "tags": [
+        "Al Jazeera",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Al Jazeera",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSEtodDNmRHNKUVV0S3ZqVm5PRUhmcURyZ2VoeEZqb2dqYXBqVjRJcGJ6Y1JKLXNRWWJUMG0tSi1aNDhlaWRXenZ0OTExUlFoMmdWWmR3cnBMZUlVUUNzZGRZa2dHNkZfQlFQaU05UXExc29EV0FKeEpsVnBTUU5uWndhbG9lVEJURWh5MDZtRnMyV1hhdVJVNDZZSjdIUG42NFZ4Q0VFLXBEZDFGT0N4aHl30gG3AUFVX3lxTE82LXkxc284UzRWMXlISzkxYWFCam5lR09VVG1iaHFPYTRqSTR1YlN5bmJubjJSSHZfd0p6S1VTRkNIckFKZThfellHRmVIVzZfNjVrU1Vack1pSjZSZmNQOC1Vd1BsTnEwemM2UHItV3J0dXhHWnVMa2xPYzZOZ08xcGNPQk00dGhxMVg4OXhDSVB2dURXWFRaTzNSeDRRYy0yVjZ4ckg3al9STWFxcFd0VV9EZTJsRQ?oc=5"
     },
     {
       "id": "news-1cpz9vc",
@@ -123,6 +176,25 @@
       "locationStr": "The Guardian",
       "source": "The Guardian",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVkxUOW9SamNvSzB2X1dGX0RCLVJUN0RpWS1jZGl3dmRiVl9uU0tZTGVJd0czR2Qtc3FXYzEyRVo4ZWlmbVBfRTFjZ1NrNXFSVzVWcC1maGN2ZFZyczRTUWs3OW9ydEhBLWFVVW1ia21qcTN4Z3dmNkNLX094Sm9pTS03dXRYYTJaSUNHZktnR012OGw2U2gtMThuLUJwekxtNnY1WndNUWE?oc=5"
+    },
+    {
+      "id": "news-1rsey1j",
+      "kind": "news",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:05:19.000Z",
+      "description": "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery - Reuters (Reuters, 2026-12-31. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Reuters",
+      "axis": "Other",
+      "tags": [
+        "Reuters",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Reuters",
+      "source": "Reuters",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVF1VjB6Skp6NGtCUVhWZ0NkQ3NqZmxVYkNpYUVXb1dGNGUxM1MwcnllcXc1cHRFSkpIbkcyWGtpMkRjc2x2NDh0bEE3NVFYQ1BhYmZ1cVl1LU00cjFjQ1hqS1FRbUxZZTc5NTdvQTlxalRYOEpBdlVLZHdMXzVTUmtCQ2hoaXQtMVlQVGo4Y1lpdEpMR08yeWNfYkNZVnBsa1pWTXpkVHNhWHFzYVQwYmhWZ2JoTFBNcFUyZjln?oc=5"
     },
     {
       "id": "gdelt-1340393286",
@@ -767,6 +839,652 @@
         "goldstein": -10,
         "tone": -7.62,
         "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340422511",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T05:30:00.000Z",
+      "description": "Threat — Saudi Arabia → Unspecified near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (3 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Threat (GDELT 130)",
+      "actor": "Saudi Arabia",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://aa.com.tr/en/middle-east/saudi-led-coalition-intercepts-houthi-ballistic-missile-targeting-riyadh-region/4176356",
+      "gdelt": {
+        "globalEventId": "1340422511",
+        "eventCode": "130",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -5.33,
+        "mentions": 3,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340422680",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T05:30:00.000Z",
+      "description": "Reduced relations — Yemen → Saudi Arabia near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Reduced relations (GDELT 166)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Reduced relations"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.presstv.co.uk/Detail/2026/12/31/784493/yemeni-armed-forces-order-imminent-evacuation-of-riyadh-commercial-tower",
+      "gdelt": {
+        "globalEventId": "1340422680",
+        "eventCode": "166",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -7,
+        "tone": -7.42,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340422682",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T05:30:00.000Z",
+      "description": "Fight — Yemen → Saudi Arabia near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (14 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Fight (GDELT 190)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.presstv.co.uk/Detail/2026/12/31/784494/saudi-airstrikes-hit-market-homes-and-fuel-station-in-yemen",
+      "gdelt": {
+        "globalEventId": "1340422682",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -7.22,
+        "mentions": 14,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340422683",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T05:30:00.000Z",
+      "description": "Fight — Yemen → Saudi Arabia near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Fight (GDELT 190)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.presstv.co.uk/Detail/2026/12/31/784494/saudi-airstrikes-hit-market-homes-and-fuel-station-in-yemen",
+      "gdelt": {
+        "globalEventId": "1340422683",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -7.22,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340422685",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T05:30:00.000Z",
+      "description": "Fight — Yemen → Yemen near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (16 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Fight (GDELT 195)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.presstv.co.uk/Detail/2026/12/31/784494/saudi-airstrikes-hit-market-homes-and-fuel-station-in-yemen",
+      "gdelt": {
+        "globalEventId": "1340422685",
+        "eventCode": "195",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -7.22,
+        "mentions": 16,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340422686",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T05:30:00.000Z",
+      "description": "Reduced relations — Yemen → Saudi Arabia near Qaatabah, A? ?ali, Yemen. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 13.9143,
+      "lng": 44.6277,
+      "action": "Reduced relations (GDELT 166)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Reduced relations"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Qaatabah, A? ?ali, Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.presstv.co.uk/Detail/2026/12/31/784494/saudi-airstrikes-hit-market-homes-and-fuel-station-in-yemen",
+      "gdelt": {
+        "globalEventId": "1340422686",
+        "eventCode": "166",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -7,
+        "tone": -7.03,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340422687",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T05:30:00.000Z",
+      "description": "Reduced relations — Yemen → Saudi Arabia near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Reduced relations (GDELT 166)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Reduced relations"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.presstv.co.uk/Detail/2026/12/31/784493/yemeni-armed-forces-order-imminent-evacuation-of-riyadh-commercial-tower",
+      "gdelt": {
+        "globalEventId": "1340422687",
+        "eventCode": "166",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -7,
+        "tone": -7.42,
+        "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340422688",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T05:30:00.000Z",
+      "description": "Reduced relations — Yemen → Saudi Arabia near Qaatabah, A? ?ali, Yemen. Machine-coded by GDELT 2.1 (7 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 13.9143,
+      "lng": 44.6277,
+      "action": "Reduced relations (GDELT 166)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Reduced relations"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Qaatabah, A? ?ali, Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.presstv.co.uk/Detail/2026/12/31/784494/saudi-airstrikes-hit-market-homes-and-fuel-station-in-yemen",
+      "gdelt": {
+        "globalEventId": "1340422688",
+        "eventCode": "166",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -7,
+        "tone": -7.2,
+        "mentions": 7,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340424614",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T06:00:00.000Z",
+      "description": "Assault — Prison → Unspecified near Yemen. Machine-coded by GDELT 2.1 (3 mentions, 1 source); open the source article for details.",
+      "type": "strike",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Assault (GDELT 1822)",
+      "actor": "Prison",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Assault"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.scoop.co.nz/stories/WO2612/S00285/when-will-this-nightmare-end-former-gitmo-detainees-face-deportation-to-war-torn-yemen.htm",
+      "gdelt": {
+        "globalEventId": "1340424614",
+        "eventCode": "1822",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -9,
+        "tone": -5.15,
+        "mentions": 3,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340424817",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T06:00:00.000Z",
+      "description": "Disapproval — Muslim → Military near Yemen. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Disapproval (GDELT 1125)",
+      "actor": "Muslim",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.scoop.co.nz/stories/WO2612/S00285/when-will-this-nightmare-end-former-gitmo-detainees-face-deportation-to-war-torn-yemen.htm",
+      "gdelt": {
+        "globalEventId": "1340424817",
+        "eventCode": "1125",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -5.15,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340424850",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T06:00:00.000Z",
+      "description": "Coercion — Activist → Unspecified near Yemen. Machine-coded by GDELT 2.1 (3 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Coercion (GDELT 173)",
+      "actor": "Activist",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.scoop.co.nz/stories/WO2612/S00285/when-will-this-nightmare-end-former-gitmo-detainees-face-deportation-to-war-torn-yemen.htm",
+      "gdelt": {
+        "globalEventId": "1340424850",
+        "eventCode": "173",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -5.15,
+        "mentions": 3,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340424854",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T06:00:00.000Z",
+      "description": "Coercion — Activist → Serbia near Yemen. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Coercion (GDELT 173)",
+      "actor": "Activist",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.scoop.co.nz/stories/WO2612/S00285/when-will-this-nightmare-end-former-gitmo-detainees-face-deportation-to-war-torn-yemen.htm",
+      "gdelt": {
+        "globalEventId": "1340424854",
+        "eventCode": "173",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -5.15,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340424886",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T06:00:00.000Z",
+      "description": "Coercion — Serbia → Activist near Yemen. Machine-coded by GDELT 2.1 (3 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Coercion (GDELT 173)",
+      "actor": "Serbia",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.scoop.co.nz/stories/WO2612/S00285/when-will-this-nightmare-end-former-gitmo-detainees-face-deportation-to-war-torn-yemen.htm",
+      "gdelt": {
+        "globalEventId": "1340424886",
+        "eventCode": "173",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -5.15,
+        "mentions": 3,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340424889",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T06:00:00.000Z",
+      "description": "Coercion — Serbia → Yemen near Yemen. Machine-coded by GDELT 2.1 (3 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Coercion (GDELT 173)",
+      "actor": "Serbia",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.scoop.co.nz/stories/WO2612/S00285/when-will-this-nightmare-end-former-gitmo-detainees-face-deportation-to-war-torn-yemen.htm",
+      "gdelt": {
+        "globalEventId": "1340424889",
+        "eventCode": "173",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -5.15,
+        "mentions": 3,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340424891",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T06:00:00.000Z",
+      "description": "Coercion — Serbia → Yemen near Yemen. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Coercion (GDELT 173)",
+      "actor": "Serbia",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.scoop.co.nz/stories/WO2612/S00285/when-will-this-nightmare-end-former-gitmo-detainees-face-deportation-to-war-torn-yemen.htm",
+      "gdelt": {
+        "globalEventId": "1340424891",
+        "eventCode": "173",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -5.15,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340425032",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T06:00:00.000Z",
+      "description": "Coercion — Yemen → Unspecified near Yemen. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Coercion (GDELT 173)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.scoop.co.nz/stories/WO2612/S00285/when-will-this-nightmare-end-former-gitmo-detainees-face-deportation-to-war-torn-yemen.htm",
+      "gdelt": {
+        "globalEventId": "1340425032",
+        "eventCode": "173",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -5.15,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340425035",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T06:00:00.000Z",
+      "description": "Coercion — Yemen → Afghanistan near Yemen. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Coercion (GDELT 173)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.scoop.co.nz/stories/WO2612/S00285/when-will-this-nightmare-end-former-gitmo-detainees-face-deportation-to-war-torn-yemen.htm",
+      "gdelt": {
+        "globalEventId": "1340425035",
+        "eventCode": "173",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -5.15,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340425037",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T06:00:00.000Z",
+      "description": "Coercion — Yemen → Prisoner near Yemen. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Coercion (GDELT 173)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.scoop.co.nz/stories/WO2612/S00285/when-will-this-nightmare-end-former-gitmo-detainees-face-deportation-to-war-torn-yemen.htm",
+      "gdelt": {
+        "globalEventId": "1340425037",
+        "eventCode": "173",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -5.15,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340425044",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T06:00:00.000Z",
+      "description": "Coercion — Yemen → Serbia near Yemen. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Coercion (GDELT 173)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.scoop.co.nz/stories/WO2612/S00285/when-will-this-nightmare-end-former-gitmo-detainees-face-deportation-to-war-torn-yemen.htm",
+      "gdelt": {
+        "globalEventId": "1340425044",
+        "eventCode": "173",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -5.15,
+        "mentions": 1,
         "sources": 1
       }
     },
@@ -1418,25 +2136,6 @@
       "lat": 15.5,
       "lng": 41.5,
       "coordsNote": "Headline gazetteer match: \"Red Sea\" (region); verify via source article."
-    },
-    {
-      "id": "news-1rsey1j",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T09:45:30.000Z",
-      "description": "Saudi Arabia lifts Jazan alert; UKMTO says tanker hit at refinery - Reuters (Reuters, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Reuters",
-      "axis": "Other",
-      "tags": [
-        "Reuters",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Reuters",
-      "source": "Reuters",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVF1VjB6Skp6NGtCUVhWZ0NkQ3NqZmxVYkNpYUVXb1dGNGUxM1MwcnllcXc1cHRFSkpIbkcyWGtpMkRjc2x2NDh0bEE3NVFYQ1BhYmZ1cVl1LU00cjFjQ1hqS1FRbUxZZTc5NTdvQTlxalRYOEpBdlVLZHdMXzVTUmtCQ2hoaXQtMVlQVGo4Y1lpdEpMR08yeWNfYkNZVnBsa1pWTXpkVHNhWHFzYVQwYmhWZ2JoTFBNcFUyZjln?oc=5"
     },
     {
       "id": "news-utns0h",
@@ -9424,6 +10123,25 @@
       "coordsNote": "Headline gazetteer match: \"Mocha\" (city); verify via source article."
     },
     {
+      "id": "news-1rfgp1u",
+      "kind": "news",
+      "date": "2026-12-29",
+      "isoDate": "2026-12-29T10:57:11.000Z",
+      "description": "American aircraft blows up Iranian drone boat in Hormuz - UK Defence Journal (UK Defence Journal, 2026-12-29. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "UK Defence Journal",
+      "axis": "Other",
+      "tags": [
+        "UK Defence Journal",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "UK Defence Journal",
+      "source": "UK Defence Journal",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZ0c2V0UwT2MxNU90TDhEWW84RmhyZ3pjcm90S3g2eXN1d0lMRC1ZeTN2Zm9fQ1c1eEpzU1F0cVYybUpsSnIxOGcyeFlZZ1ctUDQzSlREZTQtX0RhcFVzeHBBUHVhc0dmcl9DUVBGVFF4Nm5tOVVidmkxeHk0T3ZKQ294WlpnZHJiY0kycURobUlpQQ?oc=5"
+    },
+    {
       "id": "news-1os65u6",
       "kind": "news",
       "date": "2026-12-29",
@@ -13285,25 +14003,6 @@
       "locationStr": "CBS News",
       "source": "CBS News",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5od2I5NHFpRDVnc2hzRV9tejBDWENFVm5sQkJ1VlcwMEhxbGgyY3ItUGNhellDakxTcldRMDNZMTg0WEx5SGU5VnVOa1NXcE5OZmxldjRHSTVlcGlNTHlqSnZrZjQ?oc=5"
-    },
-    {
-      "id": "news-3e18x0",
-      "kind": "news",
-      "date": "2026-12-28",
-      "isoDate": "2026-12-28T05:29:36.000Z",
-      "description": "Saudi-led coalition rejects Houthi claims it targeted presidential palace in Yemen's capital - The Express Tribune (The Express Tribune, 2026-12-28. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Express Tribune",
-      "axis": "Other",
-      "tags": [
-        "The Express Tribune",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Express Tribune",
-      "source": "The Express Tribune",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNmVMNUFKWnpiQl93bmFOdjc0ZGxDZlU2LWd6cVlBdU05ZW1fcE1KLXNsTXJ4ZXl5NEZFTDlYc3hpb3hpV0pCZl9IZEJpREVOMHBuM2xKZlNxa0JNc1I2bnllQzViZHluamM2V2MzdU1FVEpLTEliLW1nM29kTmdzaW5CYjdxdnk2OE00eDdwZC1JUkp2M3lsNDFWYThZR1hlZzd5UWw5WXd1Y1Y5eFdmODdZRWdXem83WnRKQmx3X29CQ2lNVldn0gHPAUFVX3lxTE5ZTktNTUNMSzE4RW1vN0tTSzNGUDRrOXBSRmlieWJxU2xubmJZYWJoUU1PZHpsaUtYOFNnbDRJWHJZdW8zWDBULWN1Ml82M2NGdXJWZ3hadHhlTDRlWHIwSUpIX0YzN1E2WFp5SWVKN3hLeS1fNlZXQ1pVTmkxYmRqd0FOTlFpM05BMlVVdlBSM213Y2psWlJUTFlrNW9uRFdma2RQOExUZzlCWTJ4allRVXdhX216VlJ0TEpvX3c5R3k4alhwYXB1TE1jWVdJWQ?oc=5"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "taiwan",
-  "collectedAt": "2026-12-31T05:14:04.667Z",
+  "collectedAt": "2026-12-31T06:44:20.482Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -19,16 +19,16 @@
     {
       "id": "gnews-strait",
       "url": "https://news.google.com/rss/search?q=Taiwan%20Strait%20China%20PLA&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-strait request failed with HTTP 503"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "gnews-defense",
       "url": "https://news.google.com/rss/search?q=Taiwan%20PLA%20military%20drills&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-defense request failed with HTTP 503"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "scmp-china",
@@ -48,29 +48,29 @@
       "id": "st-asia",
       "url": "https://www.straitstimes.com/news/asia/rss.xml",
       "status": "ok",
-      "count": 8,
-      "filtered": 42
+      "count": 9,
+      "filtered": 41
     },
     {
       "id": "gnews-arms",
       "url": "https://news.google.com/rss/search?q=Taiwan%20US%20arms%20sale&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-arms request failed with HTTP 503"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "gnews-kinmen",
       "url": "https://news.google.com/rss/search?q=Kinmen%20Matsu%20Taiwan%20coast%20guard&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-kinmen request failed with HTTP 503"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "gnews-hankuang",
       "url": "https://news.google.com/rss/search?q=Taiwan%20Han%20Kuang%20military%20drills&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-hankuang request failed with HTTP 503"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "reliefweb",
@@ -80,8 +80,88 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 366,
+  "count": 378,
   "events": [
+    {
+      "id": "news-u5f77t",
+      "kind": "news",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T06:27:35.000Z",
+      "description": "Trump signs law to ease transfers of U.S. arms from Korea, other allies to Taiwan - Korea JoongAng Daily (Korea JoongAng Daily, 2026-12-31. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Korea JoongAng Daily",
+      "axis": "Other",
+      "tags": [
+        "Korea JoongAng Daily",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Korea JoongAng Daily",
+      "source": "Korea JoongAng Daily",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTERHVGFZOUR2M3c0cXQ5SW5INk5GcExaby1YRk9sNTVzb2dmOUY2c2NGcUR1emwyS1dhdHlaaDU3M2laQTRLNlBIYlZpZ2kxd2ZRb1dSS25GRzczaXVOZzZ0OWVTQVUwdXlvVG92dy16YTUzeVUxTVE4OWxoQjJzdlBpWExEbzdMTFBPcUJNeTYwX3pZcUEtYmhkNFJiSHRRVk1pcWNxcjZqMGRfb0tKb0dzNzl1bDM3LWJ2LU5NalA0d3ZOdS00?oc=5"
+    },
+    {
+      "id": "news-hr29cb",
+      "kind": "news",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T06:00:14.000Z",
+      "description": "PLA showcases missile-bristled amphibious ‘tank killer’ in landing force video - South China Morning Post (South China Morning Post, 2026-12-31. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "South China Morning Post",
+      "axis": "Other",
+      "tags": [
+        "South China Morning Post",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "South China Morning Post",
+      "source": "South China Morning Post",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSDRhTDJocHJGWjVyeGVPUnF4OFFlV19NT2lrTjh3QzFUTEw4Ny0tX3BNM0F4U0FUTUxlbFVoTmxkc2NCbTBwWUhKY3Rkc0ljeDl4X2QyeExQeGtZc3piaHR2M3g0Zm5qa2UxRzVzWTdCYTRiQzZ5cERHdUxSdnh6aWZUWlBTcWFXTUQ3ekM0dllad3BqTHliNUVXTkZaZndiM2FPNlVhVVZwRFB6clFCbkdwbE1XWmdRcmtKR1hBM1B6V3d2SXVFVWxfbDNsT1Mya05N0gHTAUFVX3lxTE1XaEtuc0tsOHZnQk42eGF3UjBoMkEtR1RWVXk4RjlxOExhQ0d3SVlTZXNPTEQyY1JiVllPVzVfOUdrQmI4dGdMeFUyZVhJU29EUXlCZEhvYnE1OF9iX0t3c1hCOGxfVGF2MHk2ekRHdnpIMTFFWFVyOFNUbHVfT0ZUMzAtZEVfU21YMmRFSWdzQVMxNFRodDU1dTA5NU1WZ2QzYVd6bXlKb1ZybnNRS1o4Nk1lY0hsM1c2S2tDQUVNaDZVOXNwTWtQOGJNTzQzdTBuVU0?oc=5"
+    },
+    {
+      "id": "news-qqy1m1",
+      "kind": "news",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T06:00:14.000Z",
+      "description": "PLA showcases missile-bristled amphibious ‘tank killer’ in Taiwan landing force video (SCMP, 2026-12-31. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "SCMP",
+      "axis": "Other",
+      "tags": [
+        "SCMP",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Taiwan",
+      "source": "SCMP",
+      "sourceUrl": "https://www.scmp.com/news/china/military/article/3379880/pla-showcases-missile-bristled-amphibious-tank-killer-taiwan-landing-force-video",
+      "lat": 23.97394,
+      "lng": 120.98202,
+      "coordsNote": "OSM geocode: matched \"Taiwan\" → Taiwan; © OpenStreetMap contributors."
+    },
+    {
+      "id": "news-1w0qa4s",
+      "kind": "news",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T05:41:13.000Z",
+      "description": "Trump's Taiwan comments become backdrop to annual speech by China's Xi (Straits Times, 2026-12-31. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Straits Times",
+      "axis": "Other",
+      "tags": [
+        "Straits Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Straits Times",
+      "source": "Straits Times",
+      "sourceUrl": "https://www.straitstimes.com/asia/trumps-taiwan-comments-become-backdrop-to-annual-speech-by-chinas-xi"
+    },
     {
       "id": "news-j90cw7",
       "kind": "news",
@@ -699,6 +779,312 @@
         "goldstein": -4,
         "tone": -2.51,
         "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340421394",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T05:15:00.000Z",
+      "description": "Threat — Taiwan → Unspecified near Miaoli, Miaoli Xian, Taiwan. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 24.5643,
+      "lng": 120.824,
+      "action": "Threat (GDELT 130)",
+      "actor": "Taiwan",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Miaoli, Miaoli Xian, Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://news.mongabay.com/2026/12/taiwans-wind-energy-ambition-collides-with-islands-endangered-white-dolphins/",
+      "gdelt": {
+        "globalEventId": "1340421394",
+        "eventCode": "130",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -2.04,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340421395",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T05:15:00.000Z",
+      "description": "Coercion — Taiwan → China near Miaoli, Miaoli Xian, Taiwan. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 24.5643,
+      "lng": 120.824,
+      "action": "Coercion (GDELT 173)",
+      "actor": "Taiwan",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Miaoli, Miaoli Xian, Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://news.mongabay.com/2026/12/taiwans-wind-energy-ambition-collides-with-islands-endangered-white-dolphins/",
+      "gdelt": {
+        "globalEventId": "1340421395",
+        "eventCode": "173",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -2.04,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340423185",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T05:45:00.000Z",
+      "description": "Disapproval — Unspecified → Israel near Taiwan. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 24,
+      "lng": 121,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "Unspecified",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "http://www.wdtimes.com/news/national/ap-news-summary-at-12-03-a-m-est/article_854d980e-c353-5829-b5b5-a3d66a10e24a.html",
+      "gdelt": {
+        "globalEventId": "1340423185",
+        "eventCode": "112",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -6.35,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340423563",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T05:45:00.000Z",
+      "description": "Disapproval — Jerusalem → Israeli near Taiwan. Machine-coded by GDELT 2.1 (6 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 24,
+      "lng": 121,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "Jerusalem",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "http://www.wdtimes.com/news/national/ap-news-summary-at-12-03-a-m-est/article_854d980e-c353-5829-b5b5-a3d66a10e24a.html",
+      "gdelt": {
+        "globalEventId": "1340423563",
+        "eventCode": "112",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -6.35,
+        "mentions": 6,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340427168",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T06:30:00.000Z",
+      "description": "Disapproval — China → United States near Kinmen, Jinmen Xian, Taiwan. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 24.4367,
+      "lng": 118.318,
+      "action": "Disapproval (GDELT 110)",
+      "actor": "China",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Kinmen, Jinmen Xian, Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+      "gdelt": {
+        "globalEventId": "1340427168",
+        "eventCode": "110",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -3.25,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340427635",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T06:30:00.000Z",
+      "description": "Force posture — Taiwan → China near Kinmen, Jinmen Xian, Taiwan. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 24.4367,
+      "lng": 118.318,
+      "action": "Force posture (GDELT 150)",
+      "actor": "Taiwan",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Force posture"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Kinmen, Jinmen Xian, Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+      "gdelt": {
+        "globalEventId": "1340427635",
+        "eventCode": "150",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -7.2,
+        "tone": -3.25,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340427636",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T06:30:00.000Z",
+      "description": "Force posture — Taiwan → China near Kinmen, Jinmen Xian, Taiwan. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 24.4367,
+      "lng": 118.318,
+      "action": "Force posture (GDELT 150)",
+      "actor": "Taiwan",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Force posture"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Kinmen, Jinmen Xian, Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+      "gdelt": {
+        "globalEventId": "1340427636",
+        "eventCode": "150",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -7.2,
+        "tone": -3.25,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340427637",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T06:30:00.000Z",
+      "description": "Force posture — Taiwan → Military near Kinmen, Jinmen Xian, Taiwan. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 24.4367,
+      "lng": 118.318,
+      "action": "Force posture (GDELT 150)",
+      "actor": "Taiwan",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Force posture"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Kinmen, Jinmen Xian, Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+      "gdelt": {
+        "globalEventId": "1340427637",
+        "eventCode": "150",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -7.2,
+        "tone": -3.25,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340427702",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T06:30:00.000Z",
+      "description": "Fight — United States → Taiwan near Kinmen, Jinmen Xian, Taiwan. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 24.4367,
+      "lng": 118.318,
+      "action": "Fight (GDELT 190)",
+      "actor": "United States",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Kinmen, Jinmen Xian, Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+      "gdelt": {
+        "globalEventId": "1340427702",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -3.25,
+        "mentions": 2,
         "sources": 1
       }
     },
@@ -11060,25 +11446,6 @@
       "locationStr": "SCMP",
       "source": "SCMP",
       "sourceUrl": "https://www.scmp.com/news/china/diplomacy/article/3379531/us-carries-out-precision-strike-against-cuba-targeting-drone-missile-programme-trump"
-    },
-    {
-      "id": "news-1xcpewa",
-      "kind": "news",
-      "date": "2026-12-28",
-      "isoDate": "2026-12-28T06:28:13.000Z",
-      "description": "Trump calls Taiwan part of China, refuses to sign chip export controls bill - Türkiye Today (Türkiye Today, 2026-12-28. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Türkiye Today",
-      "axis": "Other",
-      "tags": [
-        "Türkiye Today",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Türkiye Today",
-      "source": "Türkiye Today",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZjU2XzlrQUdyTkF6Nnh1eW5fdDRWSDBKajQtejlxM2dwWTRGa202eU5CVzM2SVB4ajMzdW8yWGxuRmVralZCbHFueThkSE5QOVJ1UVViUV9TR0FGSy1KM0VKcVVvdjVXc18tdmNBbEVRSFZmMjd5V255aHN5aVBRUEluOHQ2ZnFoQk8tUUp0WWxVa0JPeEpMYUZKQnZtc0ZpSUZGbENnLWxMcFV6OF80Q1cxZm5PRktK?oc=5"
     }
   ]
 }

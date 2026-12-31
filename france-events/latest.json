@@ -1,27 +1,27 @@
 {
   "schemaVersion": 1,
   "theatre": "france",
-  "collectedAt": "2026-12-31T05:14:04.667Z",
+  "collectedAt": "2026-12-31T06:44:20.482Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 16
+      "count": 8
     },
     {
       "id": "gnews-france-protests",
       "url": "https://news.google.com/rss/search?q=France%20student%20protests&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-france-protests request failed with HTTP 503"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "gnews-lycees",
       "url": "https://news.google.com/rss/search?q=France%20lyc%C3%A9es%20blockades&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-lycees request failed with HTTP 503"
+      "status": "ok",
+      "count": 37,
+      "filtered": 0
     },
     {
       "id": "france24-en",
@@ -52,8 +52,27 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 872,
+  "count": 880,
   "events": [
+    {
+      "id": "news-s0yurz",
+      "kind": "news",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T04:47:39.000Z",
+      "description": "Weekend of fiery protests in France raises questions, costs millions - DW.com (DW.com, 2026-12-31. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "DW.com",
+      "axis": "Other",
+      "tags": [
+        "DW.com",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "DW.com",
+      "source": "DW.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcFhEay13QkdwLWpfT2lQTm9RVFBEdkFKSWNENUNMQU1xTG02TFpmbUVEb0xCam5kaVVnUGxWREhNTEF1SG40VmkzZGl6ZUpzSXYtMUtBRlc0YmoxT2dxVGNLQlhXMDA5cjJ5elNydDBLYmZOTlZDTVJtb05DaXZDMEpva0VOY3hWSUhzM0FENGZuNGR2V2lFbG4ybkZFNnBzZW5tMm9JR0lNWmdXeUJsOHdR?oc=5"
+    },
     {
       "id": "gdelt-1340391660",
       "kind": "event",
@@ -1279,6 +1298,278 @@
       }
     },
     {
+      "id": "gdelt-1340422082",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T05:30:00.000Z",
+      "description": "Disapproval — Company → Chief Executive near France. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 46,
+      "lng": 2,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "Company",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.ibtimes.co.uk/gucci-ceo-apologises-over-leaked-customer-remarks-1842047",
+      "gdelt": {
+        "globalEventId": "1340422082",
+        "eventCode": "112",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -2.95,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340422574",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T05:30:00.000Z",
+      "description": "Disapproval — Los Angeles → Unspecified near Paris, France (general), France. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 48.8667,
+      "lng": 2.33333,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "Los Angeles",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Paris, France (general), France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.hindustantimes.com/entertainment/music/exgirlfriend-of-rapper-future-files-lawsuit-accusing-him-of-rape-and-assault-101798693122898.html",
+      "gdelt": {
+        "globalEventId": "1340422574",
+        "eventCode": "112",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -7.95,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340422576",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T05:30:00.000Z",
+      "description": "Disapproval — Los Angeles → Unspecified near Paris, France (general), France. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 48.8667,
+      "lng": 2.33333,
+      "action": "Disapproval (GDELT 115)",
+      "actor": "Los Angeles",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Paris, France (general), France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.hindustantimes.com/entertainment/music/exgirlfriend-of-rapper-future-files-lawsuit-accusing-him-of-rape-and-assault-101798693122898.html",
+      "gdelt": {
+        "globalEventId": "1340422576",
+        "eventCode": "115",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -7.95,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340422578",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T05:30:00.000Z",
+      "description": "Assault — Los Angeles → Unspecified near Paris, France (general), France. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "strike",
+      "lat": 48.8667,
+      "lng": 2.33333,
+      "action": "Assault (GDELT 180)",
+      "actor": "Los Angeles",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Assault"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Paris, France (general), France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.hindustantimes.com/entertainment/music/exgirlfriend-of-rapper-future-files-lawsuit-accusing-him-of-rape-and-assault-101798693122898.html",
+      "gdelt": {
+        "globalEventId": "1340422578",
+        "eventCode": "180",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -9,
+        "tone": -7.95,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340423333",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T05:45:00.000Z",
+      "description": "Fight — Havana → Unspecified near France. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 46,
+      "lng": 2,
+      "action": "Fight (GDELT 195)",
+      "actor": "Havana",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://ksevradio.com/us-embassy-says-americans-in-cuba-should-consider-departing-the-island/",
+      "gdelt": {
+        "globalEventId": "1340423333",
+        "eventCode": "195",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -3.2,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340423658",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T05:45:00.000Z",
+      "description": "Rejection — Google → Unspecified near France. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 46,
+      "lng": 2,
+      "action": "Rejection (GDELT 128)",
+      "actor": "Google",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Rejection"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-source",
+      "gdelt": {
+        "globalEventId": "1340423658",
+        "eventCode": "128",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -5,
+        "tone": -1.77,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340424692",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T06:00:00.000Z",
+      "description": "Disapproval — French → France near France. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 46,
+      "lng": 2,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "French",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://pajhwok.com/2026/12/31/china-condemns-us-attack-on-cuba-calls-for-restraint/",
+      "gdelt": {
+        "globalEventId": "1340424692",
+        "eventCode": "112",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -5.57,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340424693",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T06:00:00.000Z",
+      "description": "Disapproval — French → Unspecified near France. Machine-coded by GDELT 2.1 (6 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 46,
+      "lng": 2,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "French",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "France",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://pajhwok.com/2026/12/31/china-condemns-us-attack-on-cuba-calls-for-restraint/",
+      "gdelt": {
+        "globalEventId": "1340424693",
+        "eventCode": "112",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -5.57,
+        "mentions": 6,
+        "sources": 1
+      }
+    },
+    {
       "id": "news-3xjag8",
       "kind": "news",
       "date": "2026-12-30",
@@ -1315,25 +1606,6 @@
       "locationStr": "SBS 뉴스",
       "source": "SBS 뉴스",
       "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80OWhTNURuMW1zQ0F5c1czN3kwOUt1VVdhbFNqUTRYQ0tQRUI5cEFlQWtlbTA2alpyc3VrdjRISDRvNEY1MEIxcGg1RFlFTkVOdmJ3SWFJU3lIeFFobThYT3czM0wzcFp2THpqMFhR0gFmQVVfeXFMTU5tOTlDd0ptaVczSkhJcGZfYUtHUE93YVN0SEZhempiNVJtbmJvQTJWR2pFLURJTnY0Wlc5MFRMN1VRNlcwTl9DOTFRdm5lUk5JVEUwZktUTll2SmNvanJPWWhxRTBB?oc=5"
-    },
-    {
-      "id": "news-s0yurz",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T03:05:19.000Z",
-      "description": "Weekend of fiery protests in France raises questions, costs millions - DW.com (DW.com, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "DW.com",
-      "axis": "Other",
-      "tags": [
-        "DW.com",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "DW.com",
-      "source": "DW.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcFhEay13QkdwLWpfT2lQTm9RVFBEdkFKSWNENUNMQU1xTG02TFpmbUVEb0xCam5kaVVnUGxWREhNTEF1SG40VmkzZGl6ZUpzSXYtMUtBRlc0YmoxT2dxVGNLQlhXMDA5cjJ5elNydDBLYmZOTlZDTVJtb05DaXZDMEpva0VOY3hWSUhzM0FENGZuNGR2V2lFbG4ybkZFNnBzZW5tMm9JR0lNWmdXeUJsOHdR?oc=5"
     },
     {
       "id": "gdelt-1340225477",

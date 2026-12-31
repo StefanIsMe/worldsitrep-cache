@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "us-election",
-  "collectedAt": "2026-12-31T05:14:04.667Z",
+  "collectedAt": "2026-12-31T06:44:20.482Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -26,16 +26,16 @@
     {
       "id": "gnews-election",
       "url": "https://news.google.com/rss/search?q=US%20election%20Trump%202028&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-election request failed with HTTP 503"
+      "status": "ok",
+      "count": 42,
+      "filtered": 8
     },
     {
       "id": "gnews-policy",
       "url": "https://news.google.com/rss/search?q=Trump%20tariffs%20executive%20order&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-policy request failed with HTTP 503"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "thehill",
@@ -75,23 +75,23 @@
     {
       "id": "gnews-protest",
       "url": "https://news.google.com/rss/search?q=Trump%20protest%20National%20Guard%20deployment&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-protest request failed with HTTP 503"
+      "status": "ok",
+      "count": 49,
+      "filtered": 1
     },
     {
       "id": "gnews-courts",
       "url": "https://news.google.com/rss/search?q=federal%20judge%20blocks%20executive%20order%20ruling&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-courts request failed with HTTP 503"
+      "status": "ok",
+      "count": 49,
+      "filtered": 1
     },
     {
       "id": "gnews-midterms",
       "url": "https://news.google.com/rss/search?q=US%20midterm%20elections%202026%20polls&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-midterms request failed with HTTP 503"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "reliefweb",
@@ -103,6 +103,44 @@
   ],
   "count": 285,
   "events": [
+    {
+      "id": "news-xqnv3y",
+      "kind": "news",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T04:30:21.000Z",
+      "description": "Midterm Elections 2026: Congress Polls, Charts and More - NBC News (NBC News, 2026-12-31. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "NBC News",
+      "axis": "Other",
+      "tags": [
+        "NBC News",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "NBC News",
+      "source": "NBC News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5"
+    },
+    {
+      "id": "news-akfhmv",
+      "kind": "news",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T04:00:00.000Z",
+      "description": "US midterms to Nepal polls: The political turning points of 2026 worldwide - Business Standard (Business Standard, 2026-12-31. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Business Standard",
+      "axis": "Other",
+      "tags": [
+        "Business Standard",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Business Standard",
+      "source": "Business Standard",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRjJ6ZXhncmFaTjFnNEViNFRxNnlISkRMdWZ2clB1SFE5d3RNMkp1OTBEcFJzX2paOHJxUDMxM2FxZlZKdFBMajc5bU5WcE1yYWl1ak40ejVfYzlFbmVDLURFcHZqYUpDZmhCOU85R1BLVXpMNzRkUWZRa1IwbEVRYW1uck5WMUZpNVVEakxoVExRajBpXzNkWjRyOV9DbUtLWkw3YmlNNGtjUWFKOGV4V1lTeUlfRHVqc2F0OG51djNlcldDOHgxSzJfc9IB0AFBVV95cUxPRV94SlRRZTZWM2JvVzgtd0ZPdFlPOU9la2NVZW1fSzJDbGxNNTR3NTZNVFpobFhPZ1VJdE8xbXl1U2dnLVI5d1J3YXhMT1BZRnU0b1U4N1FYRlpyTWtHYnM5U0JCVHdEa1VBQks3VVJKU3Y0UllIeXJ4MjZteFRyVXYtU012azFuaFhGZFBSQzAtR0VFWGRiVkNsUnNmaDQzc1hWQ2xpbms4aWhBWHR2Tnk3d0d6TUFmbEh4WjRncXA0RUpkSndYMUF0ZUxIZ1ZD?oc=5"
+    },
     {
       "id": "news-15y7hca",
       "kind": "news",
@@ -140,6 +178,25 @@
       "locationStr": "Axios",
       "source": "Axios",
       "sourceUrl": "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team"
+    },
+    {
+      "id": "news-12olopt",
+      "kind": "news",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T01:48:28.000Z",
+      "description": "Tracking the 2026 Early Vote: Midterm Election Results - NBC News (NBC News, 2026-12-31. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "NBC News",
+      "axis": "Other",
+      "tags": [
+        "NBC News",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "NBC News",
+      "source": "NBC News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CNDhGdFFLbHU0dnFMZGZ5T2Z4LVNzYk5Mb0lHNXZhQW56U09sX1RmWmRLZmlvRnQtOHNHUlZlS3NZckF2WHF0LXVZOHROTTBCMnQzbkM2X1JCYkY5RGpwamRubEc4M3lPaFE?oc=5"
     },
     {
       "id": "news-lv4znt",
@@ -372,6 +429,29 @@
       "lat": 38.35448,
       "lng": -116.40696,
       "coordsNote": "OSM geocode: matched \"NYE\" → Nye County, Nevada, United States; © OpenStreetMap contributors."
+    },
+    {
+      "id": "news-2uwtkc",
+      "kind": "news",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T22:24:56.000Z",
+      "description": "Khanna and Beshear Set to Become the First 2028 Presidential Candidates - New York Magazine (New York Magazine, 2026-12-30. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "New York Magazine",
+      "axis": "Other",
+      "tags": [
+        "New York Magazine",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "New York",
+      "source": "New York Magazine",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYklIQzczRU9MNDd0ci1hSmEwckN6c1BMSkVibVF1YVltZldxSGVEQUI2QTd0S2N3TnBEcTBtN2xOQkJPbnFURmF3V3BBNkZ0d0ItWG5BVGlzaHZCTUVvU0ZQZ3gwVmtUc20zY29uYmNYZVRDT1FyTk85dEFjdWVySkNpdEF1ZktkTmhiN1NidHVGMEpjcEJENGxqbHg1Qm5JcnpGLXk4TUFXZE5w?oc=5",
+      "lat": 40.71,
+      "lng": -74,
+      "coordsNote": "Headline gazetteer match: \"New York\" (city); verify via source article."
     },
     {
       "id": "news-afg09j",
@@ -638,25 +718,6 @@
       "locationStr": "Axios",
       "source": "Axios",
       "sourceUrl": "https://www.axios.com/2026/12/30/trump-prediction-markets-war-death-bets-ban"
-    },
-    {
-      "id": "news-xqnv3y",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T20:30:20.000Z",
-      "description": "Midterm Elections 2026: Congress Polls, Charts and More - NBC News (NBC News, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "NBC News",
-      "axis": "Other",
-      "tags": [
-        "NBC News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "NBC News",
-      "source": "NBC News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5"
     },
     {
       "id": "news-1qlvcsk",
@@ -927,25 +988,6 @@
       "locationStr": "PBS NewsHour",
       "source": "PBS NewsHour",
       "sourceUrl": "https://www.pbs.org/newshour/politics/as-democrats-vow-to-investigate-trump-heres-what-congress-can-and-cant-do"
-    },
-    {
-      "id": "news-12olopt",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T17:30:21.000Z",
-      "description": "Tracking the 2026 Early Vote: Midterm Election Results - NBC News (NBC News, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "NBC News",
-      "axis": "Other",
-      "tags": [
-        "NBC News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "NBC News",
-      "source": "NBC News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CNDhGdFFLbHU0dnFMZGZ5T2Z4LVNzYk5Mb0lHNXZhQW56U09sX1RmWmRLZmlvRnQtOHNHUlZlS3NZckF2WHF0LXVZOHROTTBCMnQzbkM2X1JCYkY5RGpwamRubEc4M3lPaFE?oc=5"
     },
     {
       "id": "news-ed1mhp",
@@ -5575,44 +5617,6 @@
       "locationStr": "AP News",
       "source": "AP News",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9EUEZoM3MzbXBaSnZQREppaHRmbDRQWnNQbUdhNFVqNi1qdHUtT01SWHJKTnE0MDU1aHE1dWhya1BWbGg0NWxJRzF1aktwbjVFVUpEaC1R?oc=5"
-    },
-    {
-      "id": "news-unia9a",
-      "kind": "news",
-      "date": "2026-12-28",
-      "isoDate": "2026-12-28T06:07:08.000Z",
-      "description": "Trans troops win in court as Trump-appointed judge joins ruling against the Pentagon - PinkNews (PinkNews, 2026-12-28. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "PinkNews",
-      "axis": "Other",
-      "tags": [
-        "PinkNews",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "PinkNews",
-      "source": "PinkNews",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWG5Vd1FXU0NfQ1phemtrMFVGb3NhMC1SSF8yeFdJNDlHM01oRzF1VzFOTkxQY0tFNjBZNW5FY1pWZ3g1emdZd19fT041bERIOWFjeGNFRFRwUUxkY05SdFJMLTZqTzdGNzUzWEg4eWJVV181Unp3Z1RESGNKRW1PbTFac2V6b3c5UXc?oc=5"
-    },
-    {
-      "id": "news-y3hwho",
-      "kind": "news",
-      "date": "2026-12-28",
-      "isoDate": "2026-12-28T06:02:39.000Z",
-      "description": "Backlash Against Data Centers Helped Democrats Win the Midterms - The Good Men Project (The Good Men Project, 2026-12-28. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Good Men Project",
-      "axis": "Other",
-      "tags": [
-        "The Good Men Project",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Good Men Project",
-      "source": "The Good Men Project",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUmtPM1JyUC1Jd3ZiTFhrTEs5U2l4anlYWmo2UlBxeHZrbFFaa2hvbThkdEFCWVFDbHF1aFhoRnNJRmxVcDdrYjlSOWRaNVNlcWZqTjltb2RuT3dTZEtsaFB5dUM1UUhxZTFkWFd0c1l3bXJmYzNkdHZEcWhFUUtKLVNIUzNzNGJfRGN3TVJxUHpoaEJUclUtN3hTdUprQXY0OGtaYlluTmwwaVhE?oc=5"
     }
   ]
 }
