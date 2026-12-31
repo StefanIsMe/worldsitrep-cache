@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "us-election",
-  "collectedAt": "2026-12-31T03:44:04.575Z",
+  "collectedAt": "2026-12-31T05:14:04.667Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -26,16 +26,16 @@
     {
       "id": "gnews-election",
       "url": "https://news.google.com/rss/search?q=US%20election%20Trump%202028&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 42,
-      "filtered": 8
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-election request failed with HTTP 503"
     },
     {
       "id": "gnews-policy",
       "url": "https://news.google.com/rss/search?q=Trump%20tariffs%20executive%20order&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-policy request failed with HTTP 503"
     },
     {
       "id": "thehill",
@@ -75,23 +75,23 @@
     {
       "id": "gnews-protest",
       "url": "https://news.google.com/rss/search?q=Trump%20protest%20National%20Guard%20deployment&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 49,
-      "filtered": 1
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-protest request failed with HTTP 503"
     },
     {
       "id": "gnews-courts",
       "url": "https://news.google.com/rss/search?q=federal%20judge%20blocks%20executive%20order%20ruling&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 49,
-      "filtered": 1
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-courts request failed with HTTP 503"
     },
     {
       "id": "gnews-midterms",
       "url": "https://news.google.com/rss/search?q=US%20midterm%20elections%202026%20polls&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-midterms request failed with HTTP 503"
     },
     {
       "id": "reliefweb",
@@ -101,8 +101,27 @@
       "note": "no single-country filter for this theatre"
     }
   ],
-  "count": 287,
+  "count": 285,
   "events": [
+    {
+      "id": "news-15y7hca",
+      "kind": "news",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T03:36:32.000Z",
+      "description": "Trump weighing resumption of major military strikes on Iran: Report (The Hill, 2026-12-31. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/homenews/administration/6309246-trump-weighing-iran-strikes/"
+    },
     {
       "id": "news-k8owtd",
       "kind": "news",
@@ -5594,63 +5613,6 @@
       "locationStr": "The Good Men Project",
       "source": "The Good Men Project",
       "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUmtPM1JyUC1Jd3ZiTFhrTEs5U2l4anlYWmo2UlBxeHZrbFFaa2hvbThkdEFCWVFDbHF1aFhoRnNJRmxVcDdrYjlSOWRaNVNlcWZqTjltb2RuT3dTZEtsaFB5dUM1UUhxZTFkWFd0c1l3bXJmYzNkdHZEcWhFUUtKLVNIUzNzNGJfRGN3TVJxUHpoaEJUclUtN3hTdUprQXY0OGtaYlluTmwwaVhE?oc=5"
-    },
-    {
-      "id": "news-1u48l03",
-      "kind": "news",
-      "date": "2026-12-28",
-      "isoDate": "2026-12-28T04:58:00.000Z",
-      "description": "Federal Court Panel — Including Trump-Appointed Judge — Orders Military to Reinstate Status of Transgender Service Members - Yahoo (Yahoo, 2026-12-28. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yahoo",
-      "axis": "Other",
-      "tags": [
-        "Yahoo",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Yahoo",
-      "source": "Yahoo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbl9LdzdKcnB1WXdkNkRaS283eF9tckdfZUJDeWR2LWJ0a2ZfSkFaSEM2UmZGNlNPb3VVRFMtMlVoUC1sWEZQMUpJdjU3QVZnb3JnNWEwU2JKdTB5ZTVvdUMzX0I3LVVQVS1oZWRSS2NaQTFLMjgxTGlfcGNOWG5SdFRLSVF1d1hoakg4SnJZT2FXS01fT2ZDeVJZVQ?oc=5"
-    },
-    {
-      "id": "news-8qdude",
-      "kind": "news",
-      "date": "2026-12-28",
-      "isoDate": "2026-12-28T04:58:00.000Z",
-      "description": "Federal Court Panel — Including Trump-Appointed Judge — Orders Military to Reinstate Status of Transgender Service Members - Mediaite (Mediaite, 2026-12-28. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Mediaite",
-      "axis": "Other",
-      "tags": [
-        "Mediaite",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Mediaite",
-      "source": "Mediaite",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUkFMLXVibW5vZkplQ0FBc3J3VHlxNEh6RUN2LWNoc1VvOTI0amZSTkY1aTFQcE5Ba0xIYUJsLVZ6dGc4MlY3aFRQdzQ0OU42LUZxS0NIRE9wRE1mQkxqX0F1WGQzcHM1eW5scVZnd2liSlhmSnFfMUhfUm45Mm83elo1TWZNRS1xRnFKV21VOVF4OUljZnd4eXA3WGR4aC1odTk1WVBGMFlmdFBDMlBqM0hvS2Jld0N2X2Z5OEpxZTdYQW91Nkd4M0lmM1VDeWtCU1RNQnBwenlCZXVtT1pJdmdqb1ZINFQ5?oc=5"
-    },
-    {
-      "id": "news-1vodtvl",
-      "kind": "news",
-      "date": "2026-12-28",
-      "isoDate": "2026-12-28T03:56:40.000Z",
-      "description": "Leavitt says Trump is &#8216;very mindful&#8217; Americans don’t want prolonged military campaign (The Hill, 2026-12-28. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/homenews/administration/6303400-karoline-leavitt-trump-americans-military-campaign/"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "taiwan",
-  "collectedAt": "2026-12-31T03:44:04.575Z",
+  "collectedAt": "2026-12-31T05:14:04.667Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -19,16 +19,16 @@
     {
       "id": "gnews-strait",
       "url": "https://news.google.com/rss/search?q=Taiwan%20Strait%20China%20PLA&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-strait request failed with HTTP 503"
     },
     {
       "id": "gnews-defense",
       "url": "https://news.google.com/rss/search?q=Taiwan%20PLA%20military%20drills&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-defense request failed with HTTP 503"
     },
     {
       "id": "scmp-china",
@@ -54,23 +54,23 @@
     {
       "id": "gnews-arms",
       "url": "https://news.google.com/rss/search?q=Taiwan%20US%20arms%20sale&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-arms request failed with HTTP 503"
     },
     {
       "id": "gnews-kinmen",
       "url": "https://news.google.com/rss/search?q=Kinmen%20Matsu%20Taiwan%20coast%20guard&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-kinmen request failed with HTTP 503"
     },
     {
       "id": "gnews-hankuang",
       "url": "https://news.google.com/rss/search?q=Taiwan%20Han%20Kuang%20military%20drills&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-hankuang request failed with HTTP 503"
     },
     {
       "id": "reliefweb",
@@ -80,8 +80,27 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 367,
+  "count": 366,
   "events": [
+    {
+      "id": "news-j90cw7",
+      "kind": "news",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T04:12:39.000Z",
+      "description": "China takes step closer to clean hydrogen fuel with megawatt-power trial (SCMP, 2026-12-31. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "SCMP",
+      "axis": "Other",
+      "tags": [
+        "SCMP",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "SCMP",
+      "source": "SCMP",
+      "sourceUrl": "https://www.scmp.com/news/china/science/article/3379888/china-boosts-sea-hydrogen-production-160-times-megawatt-power-trial"
+    },
     {
       "id": "news-16oclii",
       "kind": "news",
@@ -11060,44 +11079,6 @@
       "locationStr": "Türkiye Today",
       "source": "Türkiye Today",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZjU2XzlrQUdyTkF6Nnh1eW5fdDRWSDBKajQtejlxM2dwWTRGa202eU5CVzM2SVB4ajMzdW8yWGxuRmVralZCbHFueThkSE5QOVJ1UVViUV9TR0FGSy1KM0VKcVVvdjVXc18tdmNBbEVRSFZmMjd5V255aHN5aVBRUEluOHQ2ZnFoQk8tUUp0WWxVa0JPeEpMYUZKQnZtc0ZpSUZGbENnLWxMcFV6OF80Q1cxZm5PRktK?oc=5"
-    },
-    {
-      "id": "news-1wapem7",
-      "kind": "news",
-      "date": "2026-12-28",
-      "isoDate": "2026-12-28T04:18:06.000Z",
-      "description": "Trump calls Taiwan part of China in social media post (Straits Times, 2026-12-28. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Straits Times",
-      "axis": "Other",
-      "tags": [
-        "Straits Times",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Straits Times",
-      "source": "Straits Times",
-      "sourceUrl": "https://www.straitstimes.com/asia/trump-calls-taiwan-part-of-china-in-social-media-post"
-    },
-    {
-      "id": "news-1ul1mve",
-      "kind": "news",
-      "date": "2026-12-28",
-      "isoDate": "2026-12-28T04:00:07.000Z",
-      "description": "In the humanoid robot arms race, China and the US hustle for a battlefield edge (SCMP, 2026-12-28. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "SCMP",
-      "axis": "Other",
-      "tags": [
-        "SCMP",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "SCMP",
-      "source": "SCMP",
-      "sourceUrl": "https://www.scmp.com/news/china/military/article/3379495/humanoid-robot-arms-race-china-and-us-hustle-battlefield-edge"
     }
   ]
 }

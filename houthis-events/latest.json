@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "houthis",
-  "collectedAt": "2026-12-31T03:44:04.575Z",
+  "collectedAt": "2026-12-31T05:14:04.667Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 4
+      "count": 8
     },
     {
       "id": "gcaptain",
@@ -26,23 +26,23 @@
     {
       "id": "gnews-houthis",
       "url": "https://news.google.com/rss/search?q=Houthis%20Yemen%20Red%20Sea&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-houthis request failed with HTTP 503"
     },
     {
       "id": "gnews-shipping",
       "url": "https://news.google.com/rss/search?q=Red%20Sea%20shipping%20Houthi%20attack&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-shipping request failed with HTTP 503"
     },
     {
       "id": "splash247",
       "url": "https://splash247.com/feed/",
-      "status": "ok",
-      "count": 1,
-      "filtered": 9
+      "status": "failed",
+      "count": 0,
+      "error": "RSS splash247 request failed with HTTP 415"
     },
     {
       "id": "loadstar",
@@ -61,16 +61,16 @@
     {
       "id": "gnews-hodeidah",
       "url": "https://news.google.com/rss/search?q=Hodeidah%20Sanaa%20airstrike%20Houthi&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-hodeidah request failed with HTTP 503"
     },
     {
       "id": "gnews-mandeb",
       "url": "https://news.google.com/rss/search?q=Bab%20el-Mandeb%20vessel%20drone%20attack&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-mandeb request failed with HTTP 503"
     },
     {
       "id": "reliefweb",
@@ -630,6 +630,142 @@
         "quadClass": 4,
         "goldstein": -10,
         "tone": -4.39,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340414152",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T03:45:00.000Z",
+      "description": "Threat — Unspecified → Civilian near Yemen. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Threat (GDELT 130)",
+      "actor": "Unspecified",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.arabtimesonline.com/news/us-calls-for-immediate-lifting-of-iran-backed-houthi-siege-on-yemens-taiz-city/",
+      "gdelt": {
+        "globalEventId": "1340414152",
+        "eventCode": "130",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -6.98,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340416542",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T04:15:00.000Z",
+      "description": "Fight — Media → Military near Hadnan, Taizz, Yemen. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 13.5293,
+      "lng": 44.0047,
+      "action": "Fight (GDELT 190)",
+      "actor": "Media",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Hadnan, Taizz, Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.khabaragency.net/news257859.html",
+      "gdelt": {
+        "globalEventId": "1340416542",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -7.62,
+        "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340416544",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T04:15:00.000Z",
+      "description": "Fight — Media → Yemen near Hadnan, Taizz, Yemen. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 13.5293,
+      "lng": 44.0047,
+      "action": "Fight (GDELT 190)",
+      "actor": "Media",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Hadnan, Taizz, Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.khabaragency.net/news257859.html",
+      "gdelt": {
+        "globalEventId": "1340416544",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -7.62,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340416555",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T04:15:00.000Z",
+      "description": "Fight — Military → Militant near Hadnan, Taizz, Yemen. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 13.5293,
+      "lng": 44.0047,
+      "action": "Fight (GDELT 190)",
+      "actor": "Military",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Hadnan, Taizz, Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.khabaragency.net/news257859.html",
+      "gdelt": {
+        "globalEventId": "1340416555",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -7.62,
         "mentions": 10,
         "sources": 1
       }
@@ -13168,90 +13304,6 @@
       "locationStr": "The Express Tribune",
       "source": "The Express Tribune",
       "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNmVMNUFKWnpiQl93bmFOdjc0ZGxDZlU2LWd6cVlBdU05ZW1fcE1KLXNsTXJ4ZXl5NEZFTDlYc3hpb3hpV0pCZl9IZEJpREVOMHBuM2xKZlNxa0JNc1I2bnllQzViZHluamM2V2MzdU1FVEpLTEliLW1nM29kTmdzaW5CYjdxdnk2OE00eDdwZC1JUkp2M3lsNDFWYThZR1hlZzd5UWw5WXd1Y1Y5eFdmODdZRWdXem83WnRKQmx3X29CQ2lNVldn0gHPAUFVX3lxTE5ZTktNTUNMSzE4RW1vN0tTSzNGUDRrOXBSRmlieWJxU2xubmJZYWJoUU1PZHpsaUtYOFNnbDRJWHJZdW8zWDBULWN1Ml82M2NGdXJWZ3hadHhlTDRlWHIwSUpIX0YzN1E2WFp5SWVKN3hLeS1fNlZXQ1pVTmkxYmRqd0FOTlFpM05BMlVVdlBSM213Y2psWlJUTFlrNW9uRFdma2RQOExUZzlCWTJ4allRVXdhX216VlJ0TEpvX3c5R3k4alhwYXB1TE1jWVdJWQ?oc=5"
-    },
-    {
-      "id": "news-12zvyxf",
-      "kind": "news",
-      "date": "2026-12-28",
-      "isoDate": "2026-12-28T05:11:15.000Z",
-      "description": "Saudi-Led Coalition Strikes Four Ships Accused of Supplying Houthis - Ships & Ports (Ships &amp; Ports, 2026-12-28. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Ships &amp; Ports",
-      "axis": "Other",
-      "tags": [
-        "Ships &amp; Ports",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Ships &amp; Ports",
-      "source": "Ships &amp; Ports",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYi0zUWZ2ek1Jc21HaElmampoeVJoS1NXWTJ3ZDJzemRHaTMtUWRDcG12WjlVdkdHVEc3bTdxTTkzbkVxQngwVUJmQUU2WEpwaTBxTURSbV9RY0tYTU9XV0pLeTBIVHZ0M0tOT1JPTGVXNE05cFRKdFJubHg2ZDh4WEtlRDRQTlRVTE5WcFNBa2Z2ak8waDlnYnd0QUI4UQ?oc=5"
-    },
-    {
-      "id": "news-7zar2g",
-      "kind": "news",
-      "date": "2026-12-28",
-      "isoDate": "2026-12-28T04:29:02.000Z",
-      "description": "Yemen’s Red Sea Fuel Imports Fell 70 Percent Amid Houthi Shipping War, Study Says - The Defense Post (The Defense Post, 2026-12-28. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Defense Post",
-      "axis": "Other",
-      "tags": [
-        "The Defense Post",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Red Sea",
-      "source": "The Defense Post",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTndjOUVDRXhsYzBPTVNhTmQtWXJEQ3AtUFRhUDkyUXlXUHFFZWpMdVFLTE9BbFlHclhEWXdVbzRDeWZVOTM3Z2pLQlliTl85UzlTU3FjUUstREQ1SlhNYXNVcjBSTzI1Y2EwNjFheF85eVJhY2ZTWDlSeW8tRlRxM1p5T0dGNkJ0Slc0WmNEM3lSMDNnN1BRUG0tbkxxcThhcXh6dldPeHFPaHpEQzZFNnMzTVowbmp6a1E?oc=5",
-      "lat": 15.5,
-      "lng": 41.5,
-      "coordsNote": "Headline gazetteer match: \"Red Sea\" (region); verify via source article."
-    },
-    {
-      "id": "news-1cyztel",
-      "kind": "news",
-      "date": "2026-12-28",
-      "isoDate": "2026-12-28T04:22:10.000Z",
-      "description": "Iran war latest: US 'sought direct talks in letter ignored by Tehran' - The National (The National, 2026-12-28. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The National",
-      "axis": "Other",
-      "tags": [
-        "The National",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The National",
-      "source": "The National",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUXk5aWNMWllhOC02U1ZkVmo4bWZZcFM2LUJFNlJ1UHFMY3JNQW5TQmt6R3ZpbUlTM1daaEV3cjdEbms2Tkdhd19STEtGWTU4a25WWTAwOUotQTFMUjNfVW1PTGRyT0tQNm5JNWlobWQ0eGY3UzNKMVV5RnlocDkzQUdGRW1qc1VjX0prTDZlSnU2S3pjZHVN?oc=5"
-    },
-    {
-      "id": "news-1sjpvsv",
-      "kind": "news",
-      "date": "2026-12-28",
-      "isoDate": "2026-12-28T03:47:19.000Z",
-      "description": "Middle East latest: At least 11 killed in Saudi strike in Yemen - The National (The National, 2026-12-28. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The National",
-      "axis": "Other",
-      "tags": [
-        "The National",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Yemen",
-      "source": "The National",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVmZOQ3hBSnZrcTMxNkFPRFlSMjl0M3FGcUhWMFhYR095REJrTzhmb0JGSENOeWZFMTZ1bGxUZjhRUDA2Ry1LVDBvM0QzcEJQVUcxZmpnRmZEbHBqUkdVc21OODhYdDBIbVk3aGRWSjhtQURFVXQ4ZzduTExvT2kyU1VDYVBvMVFYZEhpMlQzQkNwcHRNQzkxQlJzYw?oc=5",
-      "lat": 16.34712,
-      "lng": 47.89153,
-      "coordsNote": "OSM geocode: matched \"Yemen\" → Yemen; © OpenStreetMap contributors."
     }
   ]
 }

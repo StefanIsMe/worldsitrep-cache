@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "arctic",
-  "collectedAt": "2026-12-31T03:44:04.575Z",
+  "collectedAt": "2026-12-31T05:14:04.667Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 1
+      "count": 6
     },
     {
       "id": "rci-arctic",
@@ -19,9 +19,9 @@
     {
       "id": "gnews-arctic",
       "url": "https://news.google.com/rss/search?q=Arctic%20Greenland&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-arctic request failed with HTTP 503"
     },
     {
       "id": "guardian-arctic",
@@ -47,23 +47,23 @@
     {
       "id": "gnews-svalbard",
       "url": "https://news.google.com/rss/search?q=Svalbard%20Norway%20Russia%20Arctic&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-svalbard request failed with HTTP 503"
     },
     {
       "id": "gnews-greenland",
       "url": "https://news.google.com/rss/search?q=Greenland%20Nuuk%20Arctic%20military&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 48,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-greenland request failed with HTTP 503"
     },
     {
       "id": "gnews-nsr",
       "url": "https://news.google.com/rss/search?q=Northern%20Sea%20Route%20Russia%20Arctic&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-nsr request failed with HTTP 503"
     },
     {
       "id": "reliefweb",
@@ -73,7 +73,7 @@
       "note": "no single-country filter for this theatre"
     }
   ],
-  "count": 491,
+  "count": 495,
   "events": [
     {
       "id": "gdelt-1340398267",
@@ -378,6 +378,176 @@
         "goldstein": -5,
         "tone": -0.49,
         "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340414156",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T03:45:00.000Z",
+      "description": "Fight — Unspecified → Greenland / Denmark near Greenland. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 72,
+      "lng": -40,
+      "action": "Fight (GDELT 190)",
+      "actor": "Unspecified",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Greenland",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://nerdist.com/article/avengers-secret-wars-who-will-be-core-hero-team-marvel-cinematic-universe/",
+      "gdelt": {
+        "globalEventId": "1340414156",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -4.1,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340414352",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T03:45:00.000Z",
+      "description": "Fight — Greenland / Denmark → Unspecified near Greenland. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 72,
+      "lng": -40,
+      "action": "Fight (GDELT 190)",
+      "actor": "Greenland / Denmark",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Greenland",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://nerdist.com/article/avengers-secret-wars-who-will-be-core-hero-team-marvel-cinematic-universe/",
+      "gdelt": {
+        "globalEventId": "1340414352",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -4.1,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340419526",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T05:00:00.000Z",
+      "description": "Demand — Unspecified → Student near Petersburg, Sankt-Peterburg, Russia. Machine-coded by GDELT 2.1 (20 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 59.8944,
+      "lng": 30.2642,
+      "action": "Demand (GDELT 100)",
+      "actor": "Unspecified",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Demand"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Petersburg, Sankt-Peterburg, Russia",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.fox13news.com/news/civil-rights-pioneer-joan-trumpauer-mulholland-challenges-students-organize-cause-good-trouble",
+      "gdelt": {
+        "globalEventId": "1340419526",
+        "eventCode": "100",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -5,
+        "tone": -3.73,
+        "mentions": 20,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340419757",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T05:00:00.000Z",
+      "description": "Disapproval — Student → Unspecified near Petersburg, Sankt-Peterburg, Russia. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 59.8944,
+      "lng": 30.2642,
+      "action": "Disapproval (GDELT 110)",
+      "actor": "Student",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Petersburg, Sankt-Peterburg, Russia",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.fox13news.com/news/civil-rights-pioneer-joan-trumpauer-mulholland-freedom-rider-urges-students-stand-up-beliefs",
+      "gdelt": {
+        "globalEventId": "1340419757",
+        "eventCode": "110",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -4.65,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340420081",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T05:00:00.000Z",
+      "description": "Demand — St. Petersburg → Student near Petersburg, Sankt-Peterburg, Russia. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 59.8944,
+      "lng": 30.2642,
+      "action": "Demand (GDELT 100)",
+      "actor": "St. Petersburg",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Demand"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Petersburg, Sankt-Peterburg, Russia",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.fox13news.com/news/civil-rights-pioneer-joan-trumpauer-mulholland-challenges-students-organize-cause-good-trouble",
+      "gdelt": {
+        "globalEventId": "1340420081",
+        "eventCode": "100",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -5,
+        "tone": -3.73,
+        "mentions": 2,
         "sources": 1
       }
     },
@@ -16113,29 +16283,6 @@
       "locationStr": "Arctic Today",
       "source": "Arctic Today",
       "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTXFLOThpTlpwbUpTQlNoa1BReHFaQ0VGNVJ1UmVhMWhUeG1tZHdxRU9vcTBfN21OMU9BVnRXdFZpeUViaGE1MGdvaUxZQ3VqTkxXQ0V4Wk5WU1lmbHdFR3g0WUliaW1FaE9YSDhHVGlGT25jRFFXQ05HQVgwQkJiVjVfMVJIdw?oc=5"
-    },
-    {
-      "id": "news-lsf52b",
-      "kind": "news",
-      "date": "2026-12-28",
-      "isoDate": "2026-12-28T04:30:12.000Z",
-      "description": "Denmark Creates Greenland Ranger Unit of Local Hunters, Fishers - The Defense Post (The Defense Post, 2026-12-28. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Defense Post",
-      "axis": "Other",
-      "tags": [
-        "The Defense Post",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Greenland",
-      "source": "The Defense Post",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNV0VzRGIzYkRCYWZTQ2NfVUc1OWhlZ1JpcnBpZWZvQzRKWW5YMUxGQk9tR0lDWEV1LTFNNUZ0Ni01Y3NwV2FCdDFBbzF1OFVIVTM1Qzh2bENYc1VuVlA1NDVjRHEyNDlxWGl6dTdzOHI1N3RwUVFZM0NMTVF2NVNEbnZsVFpOTEpwcV9ZSTRzaTBoR195Sk5ublo2anZrR2ZORmNR?oc=5",
-      "lat": 72,
-      "lng": -40,
-      "coordsNote": "Headline gazetteer match: \"Greenland\" (region); verify via source article."
     }
   ]
 }
