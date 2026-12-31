@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "houthis",
-  "collectedAt": "2026-12-31T01:14:25.412Z",
+  "collectedAt": "2026-12-31T02:19:22.642Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 5
+      "count": 6
     },
     {
       "id": "gcaptain",
@@ -26,23 +26,23 @@
     {
       "id": "gnews-houthis",
       "url": "https://news.google.com/rss/search?q=Houthis%20Yemen%20Red%20Sea&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-houthis request failed with HTTP 503"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "gnews-shipping",
       "url": "https://news.google.com/rss/search?q=Red%20Sea%20shipping%20Houthi%20attack&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-shipping request failed with HTTP 503"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "splash247",
       "url": "https://splash247.com/feed/",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS splash247 request failed with HTTP 415"
+      "status": "ok",
+      "count": 1,
+      "filtered": 9
     },
     {
       "id": "loadstar",
@@ -61,16 +61,16 @@
     {
       "id": "gnews-hodeidah",
       "url": "https://news.google.com/rss/search?q=Hodeidah%20Sanaa%20airstrike%20Houthi&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-hodeidah request failed with HTTP 503"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "gnews-mandeb",
       "url": "https://news.google.com/rss/search?q=Bab%20el-Mandeb%20vessel%20drone%20attack&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-mandeb request failed with HTTP 503"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "reliefweb",
@@ -80,8 +80,27 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 431,
+  "count": 439,
   "events": [
+    {
+      "id": "news-1cpz9vc",
+      "kind": "news",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T01:36:00.000Z",
+      "description": "Yemen’s Houthis claim attacks on Saudi ports, airport and power station - The Guardian (The Guardian, 2026-12-31. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Guardian",
+      "axis": "Other",
+      "tags": [
+        "The Guardian",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Guardian",
+      "source": "The Guardian",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVkxUOW9SamNvSzB2X1dGX0RCLVJUN0RpWS1jZGl3dmRiVl9uU0tZTGVJd0czR2Qtc3FXYzEyRVo4ZWlmbVBfRTFjZ1NrNXFSVzVWcC1maGN2ZFZyczRTUWs3OW9ydEhBLWFVVW1ia21qcTN4Z3dmNkNLX094Sm9pTS03dXRYYTJaSUNHZktnR012OGw2U2gtMThuLUJwekxtNnY1WndNUWE?oc=5"
+    },
     {
       "id": "gdelt-1340393286",
       "kind": "event",
@@ -253,23 +272,208 @@
       }
     },
     {
-      "id": "news-1cpz9vc",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T23:53:00.000Z",
-      "description": "Yemen’s Houthis claim attacks on Saudi ports, airport and power station - The Guardian (The Guardian, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Guardian",
+      "id": "gdelt-1340401698",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T01:15:00.000Z",
+      "description": "Fight — Unspecified → Yemen near Mokha, Taizz, Yemen. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 13.3195,
+      "lng": 43.2448,
+      "action": "Fight (GDELT 190)",
+      "actor": "Unspecified",
       "axis": "Other",
       "tags": [
-        "The Guardian",
-        "headline"
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
       ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Guardian",
-      "source": "The Guardian",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVkxUOW9SamNvSzB2X1dGX0RCLVJUN0RpWS1jZGl3dmRiVl9uU0tZTGVJd0czR2Qtc3FXYzEyRVo4ZWlmbVBfRTFjZ1NrNXFSVzVWcC1maGN2ZFZyczRTUWs3OW9ydEhBLWFVVW1ia21qcTN4Z3dmNkNLX094Sm9pTS03dXRYYTJaSUNHZktnR012OGw2U2gtMThuLUJwekxtNnY1WndNUWE?oc=5"
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Mokha, Taizz, Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.hawaiitribune-herald.com/2026/12/30/nation-world-news/dozens-killed-in-saudi-strikes-on-red-sea-port-city-in-yemen-houthis-say/",
+      "gdelt": {
+        "globalEventId": "1340401698",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -4.26,
+        "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340402567",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T01:15:00.000Z",
+      "description": "Fight — Yemen → Djibouti near Mokha, Taizz, Yemen. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 13.3195,
+      "lng": 43.2448,
+      "action": "Fight (GDELT 195)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Mokha, Taizz, Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.hawaiitribune-herald.com/2026/12/30/nation-world-news/dozens-killed-in-saudi-strikes-on-red-sea-port-city-in-yemen-houthis-say/",
+      "gdelt": {
+        "globalEventId": "1340402567",
+        "eventCode": "195",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -4.26,
+        "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340402569",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T01:15:00.000Z",
+      "description": "Fight — Yemen → Saudi Arabia near Mokha, Taizz, Yemen. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 13.3195,
+      "lng": 43.2448,
+      "action": "Fight (GDELT 195)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Mokha, Taizz, Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.hawaiitribune-herald.com/2026/12/30/nation-world-news/dozens-killed-in-saudi-strikes-on-red-sea-port-city-in-yemen-houthis-say/",
+      "gdelt": {
+        "globalEventId": "1340402569",
+        "eventCode": "195",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -4.26,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340403660",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T01:30:00.000Z",
+      "description": "Force posture — Saudi Arabia → Yemen near Sanaa, Sana', Yemen. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.3547,
+      "lng": 44.2067,
+      "action": "Force posture (GDELT 152)",
+      "actor": "Saudi Arabia",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Force posture"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Sanaa, Sana', Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.hellenicshippingnews.com/jazan-danger-alert-ends-but-threats-to-saudi-oil-and-ports-remain/",
+      "gdelt": {
+        "globalEventId": "1340403660",
+        "eventCode": "152",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -7.2,
+        "tone": -4.27,
+        "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340406634",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T02:00:00.000Z",
+      "description": "Fight — Saudi Arabia → Embassy near Indian Embassy, Amanat al `Asimah, Yemen. Machine-coded by GDELT 2.1 (6 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.3285,
+      "lng": 44.1977,
+      "action": "Fight (GDELT 194)",
+      "actor": "Saudi Arabia",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Indian Embassy, Amanat al `Asimah, Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.dailyexcelsior.com/medical-condition-of-three-indians-injured-in-saudi-missile-attack-improves-embassy/",
+      "gdelt": {
+        "globalEventId": "1340406634",
+        "eventCode": "194",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -5.29,
+        "mentions": 6,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340406635",
+      "kind": "event",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T00:00:00.000Z",
+      "observedAt": "2026-12-31T02:00:00.000Z",
+      "description": "Fight — Saudi Arabia → Embassy near Indian Embassy, Amanat al `Asimah, Yemen. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.3285,
+      "lng": 44.1977,
+      "action": "Fight (GDELT 194)",
+      "actor": "Saudi Arabia",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Indian Embassy, Amanat al `Asimah, Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.dailyexcelsior.com/medical-condition-of-three-indians-injured-in-saudi-missile-attack-improves-embassy/",
+      "gdelt": {
+        "globalEventId": "1340406635",
+        "eventCode": "194",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -5.29,
+        "mentions": 2,
+        "sources": 1
+      }
     },
     {
       "id": "news-e33sjg",
@@ -289,6 +493,29 @@
       "locationStr": "The Maritime Executive",
       "source": "The Maritime Executive",
       "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNm5GeXJlRWVDcko1NE8zWDNuc3ZBb3BnTU9BZkxrSWhob05mT2l2dUxrcUxZWEdhdVQ5YUVhQjFaNWsybUJxTk0tRS0ySFJvd0ZCSmpNSTZXVWgzTGtDU3YyWUUtQ3R2ak1Hd1Q4X1pMSThDRGM0WHBQRTdHdTN4TEdmZHVfVjk0T1RWQkNySQ?oc=5"
+    },
+    {
+      "id": "news-1awkc7l",
+      "kind": "news",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T22:00:39.000Z",
+      "description": "Airstrikes reported across Yemen and Saudi Arabia, and other Mideast news - WWLP (WWLP, 2026-12-30. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "WWLP",
+      "axis": "Other",
+      "tags": [
+        "WWLP",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Yemen",
+      "source": "WWLP",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMklGN2x1bktBZTJBSlNYeDFOamhvUTl2QWZuM0dKR01keDZIOE5CQUVsQ3pRcmJyVExzclBYWFlJUFdyTHM5Z0dYWmhPVW9sNFNDb0FyUF9LNWR6YjBHdmUzWEZVYkFFRFBjSE43Ylh5N2JpcU1nSUtLb05yWVJuUHVuMF9qTmJPQ0ZsM2xiN3ZLQ1NCMmQ0aXNOQjdSNDU2S1JBT2ZtM3BFdnNFQ3VBZTh6c044bmZPWHdqWFcya2Zmdkx0Q2VqbGFTNUhpYnNnRDkw0gHYAUFVX3lxTE1PYXQtZzAtY2p0bVAtZThfWTF0QkRyaVI4WXZxVnhjbTYzSGptYWJNV1YzMnhiRDJEQ0VqTmJ2TlVhT1ZMMy1WTUgwWTFlMTdUQWJOYWk4c2tJNFItMmFNVmZqRU9KRVJLZ0NvdVF0ZXUyZE92anBDOGMtLW44YV93Z0JGckJXVFdnRHBIRC0yZDBJUl9YVTVkdGRsLWFlX2ZpZ0NTakN5MkljX1JJc3pOdFFyaEpNb3FHMTZtYjdEYS0ydWFvOUZTamxXR3U1VGhqVDFKQzAtNA?oc=5",
+      "lat": 16.34712,
+      "lng": 47.89153,
+      "coordsNote": "OSM geocode: matched \"Yemen\" → Yemen; © OpenStreetMap contributors."
     },
     {
       "id": "news-84vxri",
@@ -392,6 +619,29 @@
       "locationStr": "Council on Foreign Relations",
       "source": "Council on Foreign Relations",
       "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTTZONTlzbUQ1NXdLb0M4OHAzUUxKV2pheFBhakg2X18xRk16MWRHakJUVEJONUtDNHlWenhCQTNEZnBvM25YaF95V1MwS2N3UUdtUGpEZlVMbjBKQ25Fa2x1c2xfTUZEQlh2ZEFsek1QelA2elBZVVcyckRPeklJSWU2YmwwaUE2QU9NYThvSFUwZThRN3hTV1Q1ODc?oc=5"
+    },
+    {
+      "id": "news-m5vkv4",
+      "kind": "news",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T15:50:00.000Z",
+      "description": "Saudi airstrike kills 12 people in Yemen, Houthi health ministry says - The Detroit News (The Detroit News, 2026-12-30. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Detroit News",
+      "axis": "Other",
+      "tags": [
+        "The Detroit News",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Yemen",
+      "source": "The Detroit News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTU5Zd0FXWEk4UVpkRXhpSkI1OHBodWZWME9ZNU9qOEpLZURocElTdmx6RW1GQm83NmN2OUNfRmpfVVBnbFVtWl81MUE0c0czenAtU1JxTU9QRlVpZUJtNFY4QW5sWHJLSGRHaXVacmgybzBRY3RQYW0zYnpGeU0wV01Cd2tSNHhDMkxsV3Y2anl5X0xES3lsR3NmdXN5WjZNVzlzQURKWlJHRlZJTjcxaF9qRVNXaFdxZHFtZW5RYktvekk5Y19FSmpLNWdhNmcyVE1F?oc=5",
+      "lat": 16.34712,
+      "lng": 47.89153,
+      "coordsNote": "OSM geocode: matched \"Yemen\" → Yemen; © OpenStreetMap contributors."
     },
     {
       "id": "news-1bflvvu",
@@ -936,25 +1186,6 @@
       "sourceUrl": "https://www.france24.com/en/tanker-hit-at-saudi-arabian-port"
     },
     {
-      "id": "news-1d5qin7",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T09:26:37.000Z",
-      "description": "Middle East conflict: Houthis continue attacks on Saudi Arabia - The National (The National, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The National",
-      "axis": "Other",
-      "tags": [
-        "The National",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The National",
-      "source": "The National",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeThWM1Iwc25LTEdqMHNWYndIUzZFQWtjUTNkaDJfNkY2Z3huaHMwLWVBNWZadUx3T0lYNlR4Zzh3ZGg5cE0zbXZHSHpDc196anRZUjVzV3lwM3VCVG42SVY0U0NLVHp0NUxxdzdKQnZUdGt1ZExGVDlfZzdVZWlIZmFGV0VXMHVQR3lkMEZWY00ydw?oc=5"
-    },
-    {
       "id": "news-huo74i",
       "kind": "news",
       "date": "2026-12-30",
@@ -1159,6 +1390,25 @@
       "lat": 15.5,
       "lng": 41.5,
       "coordsNote": "Headline gazetteer match: \"Red Sea\" (region); verify via source article."
+    },
+    {
+      "id": "news-1d5qin7",
+      "kind": "news",
+      "date": "2026-12-30",
+      "isoDate": "2026-12-30T06:16:55.000Z",
+      "description": "Middle East conflict: Houthis continue attacks on Saudi Arabia - The National (The National, 2026-12-30. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The National",
+      "axis": "Other",
+      "tags": [
+        "The National",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The National",
+      "source": "The National",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeThWM1Iwc25LTEdqMHNWYndIUzZFQWtjUTNkaDJfNkY2Z3huaHMwLWVBNWZadUx3T0lYNlR4Zzh3ZGg5cE0zbXZHSHpDc196anRZUjVzV3lwM3VCVG42SVY0U0NLVHp0NUxxdzdKQnZUdGt1ZExGVDlfZzdVZWlIZmFGV0VXMHVQR3lkMEZWY00ydw?oc=5"
     },
     {
       "id": "news-1smsls8",
