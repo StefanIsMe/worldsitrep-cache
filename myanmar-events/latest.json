@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "myanmar",
-  "collectedAt": "2027-01-01T09:17:16.919Z",
+  "collectedAt": "2027-01-01T10:17:18.266Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -40,9 +40,9 @@
     {
       "id": "gnews-myanmar",
       "url": "https://news.google.com/rss/search?q=Myanmar&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-myanmar request failed with HTTP 429"
     },
     {
       "id": "gnews-war",
@@ -54,9 +54,9 @@
     {
       "id": "gnews-rakhine",
       "url": "https://news.google.com/rss/search?q=Rakhine%20Arakan%20Army&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-rakhine request failed with HTTP 429"
     },
     {
       "id": "reliefweb",
@@ -66,7 +66,7 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 172,
+  "count": 165,
   "events": [
     {
       "id": "news-9fmlau",
@@ -3657,139 +3657,6 @@
       "locationStr": "Adam Tooze | Substack",
       "source": "Adam Tooze | Substack",
       "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE85Q080d0tOSElJWFpiVnFrZEpEUHMycklUMWV0ZlJETWM3ZWNBUVE5T1FFUWkxUktwMDJDekFrX2ZxQzdUaW1lUDFqYkVQQTFYZUV2Q01ESU56aUZJWmRiN0M1Z3VLb1RNNFBfdkFudVpzVzJ3X1dOMVdSeHE?oc=5"
-    },
-    {
-      "id": "news-1qabltd",
-      "kind": "news",
-      "date": "2026-12-29",
-      "isoDate": "2026-12-29T10:13:13.000Z",
-      "description": "Myanmar Regime’s Peace Conference in Loikaw Halted by Attack - The Irrawaddy (The Irrawaddy, 2026-12-29. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Irrawaddy",
-      "axis": "Other",
-      "tags": [
-        "The Irrawaddy",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Irrawaddy",
-      "source": "The Irrawaddy",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQTVWSXk5cXJNZTRWakRZTUR4N3AyaVpNMW1UcDdxY0taN1Rrd216X1ZMNHJ1T0VHbGFmazZkNWs2SlplbjJZVHBvX2ZEMWxnN2tLNGNfX3MtamZ0SU1hdkVXaFN3aGQ1aXp0LWdkZ0RLLWY5eXZNUE92VW1lNnU1dWxNTllGaV9JcVQ5aS1INnROQnBSeHlCOXd6WTF2TzlVbkow?oc=5"
-    },
-    {
-      "id": "news-1ljwqpp",
-      "kind": "news",
-      "date": "2026-12-29",
-      "isoDate": "2026-12-29T10:12:14.000Z",
-      "description": "Myanmar Regime’s Peace Conference in Loikaw Halted by Attack (The Irrawaddy, 2026-12-29. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Irrawaddy",
-      "axis": "Other",
-      "tags": [
-        "The Irrawaddy",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Irrawaddy",
-      "source": "The Irrawaddy",
-      "sourceUrl": "https://www.irrawaddy.com/news/burma/myanmar-regimes-peace-conference-in-loikaw-halted-by-attack.html"
-    },
-    {
-      "id": "news-18fsiba",
-      "kind": "news",
-      "date": "2026-12-29",
-      "isoDate": "2026-12-29T10:05:08.000Z",
-      "description": "K-pop star Rain faces call to cancel Myanmar show from Aung San Suu Kyi’s son - South China Morning Post (South China Morning Post, 2026-12-29. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "South China Morning Post",
-      "axis": "Other",
-      "tags": [
-        "South China Morning Post",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "South China Morning Post",
-      "source": "South China Morning Post",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQclNUUUxSWnl2MHFzcldZRlV6NW1KYV9xYjRrVFdKM3BJbVI0N2oxUklqWER3NXVqOFdNWk5ZWTgwU01lMjN4U2plbWdjeEl1YkNMT2NjcFkwb2tzNTFLamYwd3BoS1laVV9nYi1qZ3pxWWoxVU9jWEFOZTJ2MGVQV25LU25nUTY1ZWo4V3REazVlaFdGNU1nVGliV05ZYk41Q2JtQmpJLVdSTlpEY0ktTkhmV0F4ODh6QnZ6SnVIRk9JeWdPM2ZsYno3NzBIdDBtdDNv0gHTAUFVX3lxTE9YTUd3Q2JuaWV2WDlCdFhncWhmZ2YzU2N0eUR5UWRuZkhZMTFTQXlPQmJFaEVCc2h0akx6dklsTGEzd1pVbWZvbGM5LXJYam9XeHU1NkxISUlBNk9TaWFmSmtyN1ZyTzVzTi1tWldzMHZaSnBhaWJydzhmZWdwSjRTdlZlUldINUpZOFpvbWpBMllGSEhLOUdhWUwtLW9BeEZCOE1fSVFPQUpvR2RQZVlXcHdpaENuNVlxeUlCMV9nR21FWm1YUFJwYkthV0FyeDVFUDA?oc=5"
-    },
-    {
-      "id": "news-1tofgp0",
-      "kind": "news",
-      "date": "2026-12-29",
-      "isoDate": "2026-12-29T09:44:35.000Z",
-      "description": "Thailand urges Myanmar to suspend operations at mines suspected of polluting cross-border rivers - 联合早报 (联合早报, 2026-12-29. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "联合早报",
-      "axis": "Other",
-      "tags": [
-        "联合早报",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "联合早报",
-      "source": "联合早报",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdjBETlZTNVdkcG84UFdOdkZOam5iVzhwb1loU3lpY1JlZmJUU0VQb3pNVm42TVBna0N3LUNWV0QzaDdodHBuQ0VjYWJoM0YxaWJ2al83UGtna0ZteFJSbmI1Tm1HeEp3LXRRdFM1dHAwTmw0Qzl1WVpXS3Rnd0VLUXZ5d185R1Y3aXRpOEIxVWVKSjZ4WkJfem1MZWdCN2l3ZkdGdFVPNzFCMDZyWXlHUG5jcTRYWC1SZjQyLUlHYVBKWXM?oc=5"
-    },
-    {
-      "id": "news-1ykl97j",
-      "kind": "news",
-      "date": "2026-12-29",
-      "isoDate": "2026-12-29T09:30:58.000Z",
-      "description": "Myanmar Regime Launches Peace Talks as Airstrikes Pound Civilians - The Irrawaddy (The Irrawaddy, 2026-12-29. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Irrawaddy",
-      "axis": "Other",
-      "tags": [
-        "The Irrawaddy",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Irrawaddy",
-      "source": "The Irrawaddy",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcTF3R1NZRGhHaHZYb2tRSGgwdFZ0RFpTckdYcmVYQkYzNktnR3hTNVRUb1ZlQloyTVNkR3NvU0otdi1ELWNQeEFNMUkxekpQekVKdzhLMTJaY3o3djdzVkRnd2sxelFkTkwwWWdvaUZBdTQ3WUJRaEF1dXNLdUczT0FaRzRma0tpODRKLW4ycnpaOTFhM0JwdVQ3eEtTQmVBWkhKZUJvX1UyRWc?oc=5"
-    },
-    {
-      "id": "news-a11mce",
-      "kind": "news",
-      "date": "2026-12-29",
-      "isoDate": "2026-12-29T09:29:35.000Z",
-      "description": "Myanmar Regime Launches Peace Talks as Airstrikes Pound Civilians (The Irrawaddy, 2026-12-29. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Irrawaddy",
-      "axis": "Other",
-      "tags": [
-        "The Irrawaddy",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Irrawaddy",
-      "source": "The Irrawaddy",
-      "sourceUrl": "https://www.irrawaddy.com/news/burma/myanmar-regime-launches-peace-talks-as-airstrikes-pound-civilians.html"
-    },
-    {
-      "id": "news-6pnmf8",
-      "kind": "news",
-      "date": "2026-12-29",
-      "isoDate": "2026-12-29T09:22:28.000Z",
-      "description": "Thailand hands Myanmar report on 33 sites tied to river pollution, Asia News - AsiaOne.com (AsiaOne.com, 2026-12-29. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "AsiaOne.com",
-      "axis": "Other",
-      "tags": [
-        "AsiaOne.com",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "AsiaOne.com",
-      "source": "AsiaOne.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOX0JzeWxfU3d1bEFoM1RQSmJLOWJfb095cUU0SGlQMnJfbjItVGdUNXZ4aGsyRFZ1SGdWeFg4dXhWVHBnRjF1a05nVkxfR1B4NjJfRlpFZVF6NTV3QnRiYXBjWGpTQWZqdnUxU21lRGhmTmlZSFZSQTk2RXdsLWxmeG1FTlNwSW5yOEVfVGJqNHo4Zw?oc=5"
     }
   ]
 }
