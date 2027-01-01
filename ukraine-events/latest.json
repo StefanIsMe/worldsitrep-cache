@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "ukraine",
-  "collectedAt": "2027-01-01T17:48:29.671Z",
+  "collectedAt": "2027-01-01T19:18:21.482Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 22
+      "count": 8
     },
     {
       "id": "kyiv-independent",
@@ -24,16 +24,14 @@
     {
       "id": "gnews-war",
       "url": "https://news.google.com/rss/search?q=Ukraine%20war&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-war request failed with HTTP 503"
+      "status": "ok",
+      "count": 50
     },
     {
       "id": "gnews-strikes",
       "url": "https://news.google.com/rss/search?q=Ukraine%20drones%20OR%20missiles%20OR%20Kyiv%20strike&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-strikes request failed with HTTP 503"
+      "status": "ok",
+      "count": 50
     },
     {
       "id": "kyiv-post",
@@ -68,23 +66,20 @@
     {
       "id": "gnews-frontline",
       "url": "https://news.google.com/rss/search?q=Ukraine%20frontline%20Pokrovsk%20Kupiansk%20offensive&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-frontline request failed with HTTP 503"
+      "status": "ok",
+      "count": 50
     },
     {
       "id": "gnews-blackout",
       "url": "https://news.google.com/rss/search?q=Ukraine%20blackout%20energy%20grid%20strikes&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-blackout request failed with HTTP 503"
+      "status": "ok",
+      "count": 50
     },
     {
       "id": "gnews-peace",
       "url": "https://news.google.com/rss/search?q=Ukraine%20peace%20talks%20ceasefire%20negotiations&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-peace request failed with HTTP 503"
+      "status": "ok",
+      "count": 50
     },
     {
       "id": "isw-assessments",
@@ -104,6 +99,162 @@
   "count": 1500,
   "events": [
     {
+      "id": "news-1jeq1c6",
+      "kind": "news",
+      "date": "2027-01-01",
+      "isoDate": "2027-01-01T18:57:00.000Z",
+      "description": "Ukraine’s energy sector withstood over 10,000 Russian attacks in 2026 (Ukrinform, 2027-01-01. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Ukrinform",
+      "axis": "Other",
+      "tags": [
+        "Ukrinform",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Ukrinform",
+      "source": "Ukrinform",
+      "sourceUrl": "https://www.ukrinform.net/rubric-economy/4201037-ukraines-energy-sector-withstood-over-10000-russian-attacks-in-2026.html"
+    },
+    {
+      "id": "news-11je4tg",
+      "kind": "news",
+      "date": "2027-01-01",
+      "isoDate": "2027-01-01T18:33:00.000Z",
+      "description": "One person killed in fire at dormitory in Kyiv (Ukrinform, 2027-01-01. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Ukrinform",
+      "axis": "Other",
+      "tags": [
+        "Ukrinform",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Kyiv",
+      "source": "Ukrinform",
+      "sourceUrl": "https://www.ukrinform.net/rubric-ato/4201034-one-person-killed-in-fire-at-dormitory-in-kyiv.html",
+      "lat": 50.45,
+      "lng": 30.52,
+      "coordsNote": "Headline gazetteer match: \"Kyiv\" (city); verify via source article."
+    },
+    {
+      "id": "news-17cdd6i",
+      "kind": "news",
+      "date": "2027-01-01",
+      "isoDate": "2027-01-01T18:10:00.000Z",
+      "description": "Norway to allocate EUR 7B for Ukraine’s defense this year – Zelensky (Ukrinform, 2027-01-01. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Ukrinform",
+      "axis": "Other",
+      "tags": [
+        "Ukrinform",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Ukrinform",
+      "source": "Ukrinform",
+      "sourceUrl": "https://www.ukrinform.net/rubric-polytics/4201032-norway-to-allocate-eur-7b-for-ukraines-defense-this-year-zelensky.html"
+    },
+    {
+      "id": "news-1uvoijy",
+      "kind": "news",
+      "date": "2027-01-01",
+      "isoDate": "2027-01-01T18:02:00.000Z",
+      "description": "Zelenskyy expects Denmark to remain top donor of military aid to Ukraine (Ukrainska Pravda, 2027-01-01. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Ukrainska Pravda",
+      "axis": "Other",
+      "tags": [
+        "Ukrainska Pravda",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Ukrainska Pravda",
+      "source": "Ukrainska Pravda",
+      "sourceUrl": "https://www.pravda.com.ua/eng/news/2027/01/01/8070385/"
+    },
+    {
+      "id": "news-1uvoimp",
+      "kind": "news",
+      "date": "2027-01-01",
+      "isoDate": "2027-01-01T17:58:00.000Z",
+      "description": "Zelenskyy speaks to Norwegian PM as Norway takes over OSCE chairmanship (Ukrainska Pravda, 2027-01-01. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Ukrainska Pravda",
+      "axis": "Other",
+      "tags": [
+        "Ukrainska Pravda",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Ukrainska Pravda",
+      "source": "Ukrainska Pravda",
+      "sourceUrl": "https://www.pravda.com.ua/eng/news/2027/01/01/8070388/"
+    },
+    {
+      "id": "news-qi7wv1",
+      "kind": "news",
+      "date": "2027-01-01",
+      "isoDate": "2027-01-01T17:48:45.000Z",
+      "description": "Both sides allege breaches, but no major attacks in Ukraine-Russia truce - The National (The National, 2027-01-01. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The National",
+      "axis": "Other",
+      "tags": [
+        "The National",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The National",
+      "source": "The National",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSFp0NHFscHU0cjlmbGVSdlJ1bXRJRjRncWZXc2tpZGp0V0IyektFZ0VFbHJiZzBGbk5XS1RXNDFQQXlQbGkxT1FDdExCbEZGQm83MW5JdHY2eXFKdGN4RGJOdGp1azRPLTlEQ2ZMcDMxdEZnZERiMWZfR3ptY0J3b1hPZkZDaEpMYXhYSnlmZzNvbHF4WmpKdXNtWnozREd2OTZpc2NiV3lEeG05SDdPUGRpcllZUTBvT3V1X001R1htWm0wQ1E?oc=5"
+    },
+    {
+      "id": "news-146w6z4",
+      "kind": "news",
+      "date": "2027-01-01",
+      "isoDate": "2027-01-01T17:45:00.000Z",
+      "description": "Co-founder of Czech initiative Gift for Putin: We are searching across Europe for old ambulances for Ukraine (Ukrinform, 2027-01-01. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Ukrinform",
+      "axis": "Other",
+      "tags": [
+        "Ukrinform",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Ukrinform",
+      "source": "Ukrinform",
+      "sourceUrl": "https://www.ukrinform.net/rubric-polytics/4201030-cofounder-of-czech-initiative-gift-for-putin-we-are-searching-across-europe-for-old-ambulances-for-ukraine.html"
+    },
+    {
+      "id": "news-uvsedy",
+      "kind": "news",
+      "date": "2027-01-01",
+      "isoDate": "2027-01-01T17:41:00.000Z",
+      "description": "Ukraine says Russian attacks killed 6 as both sides trade accusations of ceasefire violations - AP News (AP News, 2027-01-01. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "AP News",
+      "axis": "Other",
+      "tags": [
+        "AP News",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "AP News",
+      "source": "AP News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTEc1TXZoSDM2OG5rY19icDBsQXhTdVJBVVpTa2ROTnp2NTl6d1JySDQtMjFuckxPdzVPMUtuUkRaNFQ0NlY0aWpNNTh4WmVYY3dKUXdOMURjenZZbWE2ZU5ERUNaQ0RGOUhnTFdmTGNyNTNvRzJrY2pnRGRmNVdDTFBvanBteXdhNVk3UG5lblQwTTcybXhQWkt0b3pnRTF6N25lQQ?oc=5"
+    },
+    {
       "id": "news-egwc5",
       "kind": "news",
       "date": "2027-01-01",
@@ -121,6 +272,48 @@
       "locationStr": "Ukrinform",
       "source": "Ukrinform",
       "sourceUrl": "https://www.ukrinform.net/rubric-polytics/4201027-ukraine-to-be-among-lithuanias-priorities-during-its-eu-presidency-zelensky.html"
+    },
+    {
+      "id": "news-zyg0h1",
+      "kind": "news",
+      "date": "2027-01-01",
+      "isoDate": "2027-01-01T17:15:55.000Z",
+      "description": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations - PBS (PBS, 2027-01-01. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "PBS",
+      "axis": "Other",
+      "tags": [
+        "PBS",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "PBS",
+      "source": "PBS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZFlGenhzS0taT25HMl9yeDJxT1U0RjRhemF1RHdtbi1yQlptX1FUOGQ1N0JCSEF5QTVsSXBGa2g3dFUzRkxZMDlaRzN3NGNSZnlWa19ScHlTU3NmeTUtWVBGc1FVNmVPNW1NNFRUamJPRVhXSnBiQmtDMFdmUk56Z1BlZWRTTHJ2NkVVMFhuX2xDeVFXcWRXbkFidGxoRUd3blZBaS1nRDFXNF9SQ0gxTS1fWXA1alAtZTF6UzhBTmpqeVZv?oc=5"
+    },
+    {
+      "id": "news-1uvohtd",
+      "kind": "news",
+      "date": "2027-01-01",
+      "isoDate": "2027-01-01T17:15:00.000Z",
+      "description": "One killed and two injured in Russian attack on car in Sloviansk during New Year ceasefire (Ukrainska Pravda, 2027-01-01. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Ukrainska Pravda",
+      "axis": "Other",
+      "tags": [
+        "Ukrainska Pravda",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Sloviansk",
+      "source": "Ukrainska Pravda",
+      "sourceUrl": "https://www.pravda.com.ua/eng/news/2027/01/01/8070379/",
+      "lat": 48.85,
+      "lng": 37.6,
+      "coordsNote": "Headline gazetteer match: \"Sloviansk\" (city); verify via source article."
     },
     {
       "id": "news-1uvohqm",
@@ -159,6 +352,25 @@
       "locationStr": "Ukrinform",
       "source": "Ukrinform",
       "sourceUrl": "https://www.ukrinform.net/rubric-polytics/4201021-zelensky-discusses-development-of-freyja-antiballistic-missile-system-with-frederiksen.html"
+    },
+    {
+      "id": "news-12w9w9n",
+      "kind": "news",
+      "date": "2027-01-01",
+      "isoDate": "2027-01-01T16:54:00.000Z",
+      "description": "Russians and Ukrainians tell Meduza what they’ll do on the first day after the war - Meduza (Meduza, 2027-01-01. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Meduza",
+      "axis": "Other",
+      "tags": [
+        "Meduza",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Meduza",
+      "source": "Meduza",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWTFmTjljNE5iQ056YmVaVmkwSkNhV0FuaHhCU0VLR2NwVENLR1A3MVhwdTI1UXlDZ004VTBQRi1GSGlTOGpndTY2MFpoS05vNVBrWVd1UDM0R3l6YXNmX2EzaGpWcWEzSWZ5MUp4LXNlNVVUWjBXd1djVjRSbFVhX3FXaWZPVzVSUFYxNVFtY0tLa2QwZUNQUEZzSTkxSkRMSG1mai1paWo2amZ5U1BhS2FrQXdhRHFmRHJxU2RyTdIBxAFBVV95cUxOQUI1Vy1MVUxTX1VMMXhLRVp4RDh2OGFUTkxfSmdoWTNtYWlLVlFNbF9KWjI4Q0tZeEFUX2p3VkdOVUo1YVpSMjh6eUVrTUw1UlBvSy1aMnJqVWZ6QW92RVllZVN3YmIxSXlnYzZMR1doU29jRjdHVm9OWEtCOWtST2VQTWROcWxVMjBZUW1LX0VQUkVwSWlHenZKVHNkUF9xRFM0X1dPMlBhbjdPVUo0c0N2TDhwUDRUZ1loUnNDQVN5aEpT?oc=5"
     },
     {
       "id": "news-1hry8an",
@@ -450,6 +662,25 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BeU5LZU1lRk5MdHQyaHZnZ3RFamRwQzNWTTNYQmpHTlVjdVRZM0stWk5vcGNmWmNGUDZ5S3VONXlWUWZkTkpVQ0RZckk3NEpGZ0VLTTctTy1pR1k?oc=5"
     },
     {
+      "id": "news-drt8gg",
+      "kind": "news",
+      "date": "2027-01-01",
+      "isoDate": "2027-01-01T14:22:17.000Z",
+      "description": "From Manicures to Munitions: Ukraine’s Drone Makers Find a Hidden Weapon - The New York Times (The New York Times, 2027-01-01. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The New York Times",
+      "axis": "Other",
+      "tags": [
+        "The New York Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The New York Times",
+      "source": "The New York Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbC1VbXhONVFlejhLRWpPNzBicGlEUWdPSVdyQ2lKNE5XQWpfY1M5RGhYaDlZM0NBSjlPeWw3b2g2SUZ2RGp1NWJPVm1BazJoNkYzaVU4bllFWGhiQWlBMFFqUFI0cXpDeW15ckNXak5oeVY0U0xxRF9oVXY2R0NnWkNfWDU?oc=5"
+    },
+    {
       "id": "news-1xektus",
       "kind": "news",
       "date": "2027-01-01",
@@ -467,6 +698,25 @@
       "locationStr": "Kyiv Post",
       "source": "Kyiv Post",
       "sourceUrl": "https://www.kyivpost.com/post/94343"
+    },
+    {
+      "id": "news-1lnrpfy",
+      "kind": "news",
+      "date": "2027-01-01",
+      "isoDate": "2027-01-01T14:13:00.000Z",
+      "description": "Finnish president assesses prospects of war in Ukraine ending soon - Українська правда (Українська правда, 2027-01-01. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Українська правда",
+      "axis": "Other",
+      "tags": [
+        "Українська правда",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Українська правда",
+      "source": "Українська правда",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FVzJ3V05uRDl5czNuYmtDeERnWkJmNWxTaXQ5ZjJmMDBwbVgwbTNVRF92NzBid2pjMVhBdXdKMW1HUzhnak1kdHNKN0RpeXBzaEYxWEkwdUtzNWQwNXlSWnR1NDLSAXBBVV95cUxPOFdMRld1dWhJOEo0ZlhPVW9sMTMwaWNROWJyQk04OGM1OEVMbXB5NHpWZWdxU1Rvak5laGhtVEtXNkxWN04yLWpWZjc1czdESEM4M0x1cTk2bTlQaW1vNk16LVN4dG5ibms1N2dROXhH?oc=5"
     },
     {
       "id": "news-1uvogwd",
@@ -1139,6 +1389,25 @@
       "sourceUrl": "https://en.interfax.com.ua/news/general/1260861.html"
     },
     {
+      "id": "news-esp7kn",
+      "kind": "news",
+      "date": "2027-01-01",
+      "isoDate": "2027-01-01T11:32:59.000Z",
+      "description": "Is ‘control freak’ Putin losing grip on power? Signs rattled Russian oligarchs could force tyrant to end war in 2027 - The Sun (The Sun, 2027-01-01. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Sun",
+      "axis": "Other",
+      "tags": [
+        "The Sun",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Sun",
+      "source": "The Sun",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5RZVAtMGdSa0ljZjBVUjZfcjNKRlJ4aC1RNFRHWEdEQ1pacHQtendXemJPSzZ0U2hNSGR0QTRxaTBYaDZvWml2ZUxobXFDU1F2YjRCOTRhVm1ISS1RQk5oVTBsUUFqaGVvYzVSNERtV1FnUThaNDBqRkRn?oc=5"
+    },
+    {
       "id": "news-1txhmuy",
       "kind": "news",
       "date": "2027-01-01",
@@ -1476,25 +1745,6 @@
       "lat": 49.99,
       "lng": 36.23,
       "coordsNote": "Headline gazetteer match: \"Kharkiv\" (city); verify via source article."
-    },
-    {
-      "id": "news-drt8gg",
-      "kind": "news",
-      "date": "2027-01-01",
-      "isoDate": "2027-01-01T10:00:39.000Z",
-      "description": "From Manicures to Munitions: Ukraine’s Drone Makers Find a Hidden Weapon - The New York Times (The New York Times, 2027-01-01. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The New York Times",
-      "axis": "Other",
-      "tags": [
-        "The New York Times",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The New York Times",
-      "source": "The New York Times",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbC1VbXhONVFlejhLRWpPNzBicGlEUWdPSVdyQ2lKNE5XQWpfY1M5RGhYaDlZM0NBSjlPeWw3b2g2SUZ2RGp1NWJPVm1BazJoNkYzaVU4bllFWGhiQWlBMFFqUFI0cXpDeW15ckNXak5oeVY0U0xxRF9oVXY2R0NnWkNfWDU?oc=5"
     },
     {
       "id": "news-1uvoeav",
@@ -2055,25 +2305,6 @@
       "locationStr": "Kyiv Post",
       "source": "Kyiv Post",
       "sourceUrl": "https://www.kyivpost.com/post/94322"
-    },
-    {
-      "id": "news-4gca28",
-      "kind": "news",
-      "date": "2027-01-01",
-      "isoDate": "2027-01-01T08:08:32.000Z",
-      "description": "Ukraine targets Russia with more than 1,000 drones, striking oil terminal in St. Petersburg - ABC News - Breaking News, Latest News and Videos (ABC News - Breaking News, Latest News and Videos, 2027-01-01. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "ABC News - Breaking News, Latest News and Videos",
-      "axis": "Other",
-      "tags": [
-        "ABC News - Breaking News, Latest News and Videos",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "ABC News - Breaking News, Latest News and Videos",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd2JBZHpJRmxSRjRlVUdPQ2t2M3pnd0tOREZENS14dm5PcmF6cVM4dTVELUthZ3NDeGpmLVdGbktVRWJrM3FSc3JUYkNqS3BId2w2WnlvVmxEa1BFbXBwNHZfSWczaDl2X2hwRXVzOVpBNmhBZTA0emRkWUl0ODBBOUJ5YldURk52T0lrVUZBN3Jjc25qN0tJSEdxRVBBSnhEblp0TTNZZ1VUOURERkHSAbMBQVVfeXFMUHFoVzBiVmVUUDl0QkJxczhQUXRSblU2R1JobUI1bHE0UGFLQkpIdlJlWXpFTHV0YUN6akUyNllaVmNYQTctS2FObGU1dy1zV3hXUUlpNkw3MVhlaU5aREp3QjBLTXBDNzE4Y1dqZ21WR3JwU0JrOXZZRlN4MWR6aDY4Q2dtSlVxVGpLODNMZVF0S01EZm84djNsMlQ1b1AzV0ZWU1JtM09sU1ZLbjdqZEV4UFk?oc=5"
     },
     {
       "id": "news-1uvodgm",
@@ -2782,25 +3013,6 @@
       "locationStr": "Defense Express",
       "source": "Defense Express",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeXduZy1XVi1aQnh2bk4tc1hER0c1bFhsTVp3WE1VbXFfM1hJU215Rl9fVDd4NnJXT2ZvOTI4RlQ4TWlrajhQTW5IR3RRNnBNbjBmZFRxX0tEUFRJLTM1QTBSSmduaFNUeElNbEhVRVVCUGJ5REVMUENkanZobFZOS0dMSnF1X0J3U0FCM3VocWJyNVR2R2M5OTRJTlpCTE1Da3JPSkdSUVRxZFRQQXRxMnhzUVFLWDM5?oc=5"
-    },
-    {
-      "id": "news-75dzut",
-      "kind": "news",
-      "date": "2027-01-01",
-      "isoDate": "2027-01-01T02:45:08.000Z",
-      "description": "Russia, Ukraine mark the New Year after trading accusations of breaking their truce - Reuters (Reuters, 2027-01-01. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Reuters",
-      "axis": "Other",
-      "tags": [
-        "Reuters",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Reuters",
-      "source": "Reuters",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUHQ5YnQ0MUxpdTU2azRjMk1XcjJhT0NSN0M1S1JYQjZsdUxQUHFXT2cyQlFRNF9maGN6Zlg2TnJBVFRNRXVVU0NiR0VBQS1pRjd6ZUZhWG9xekFNRkloYXNVUGhrcnlsSllMckpLTjhhaE84MzhPRzF0U29tOHNRM0xwRFE2TC1lOU5VdnZRYUNZYjFHeFRzUW5pSXNaT0tVQ2pKRTRJVnhZNmxLa29JZndfTTl2cGNXdWl3?oc=5"
     },
     {
       "id": "news-6k9m0d",
@@ -12660,6 +12872,278 @@
       }
     },
     {
+      "id": "gdelt-1340606689",
+      "kind": "event",
+      "date": "2027-01-01",
+      "isoDate": "2027-01-01T00:00:00.000Z",
+      "observedAt": "2027-01-01T18:00:00.000Z",
+      "description": "Fight — Russian forces → Ukraine near Ukraine. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 49,
+      "lng": 32,
+      "action": "Fight (GDELT 194)",
+      "actor": "Russian forces",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Ukraine",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.thedailystar.net/news/world/news/russia-ukraine-accuse-each-other-thousands-new-year-truce-violations-4375316",
+      "gdelt": {
+        "globalEventId": "1340606689",
+        "eventCode": "194",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -9.06,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340610786",
+      "kind": "event",
+      "date": "2027-01-01",
+      "isoDate": "2027-01-01T00:00:00.000Z",
+      "observedAt": "2027-01-01T19:00:00.000Z",
+      "description": "Disapproval — Russian forces → Ukraine near Ukraine. Machine-coded by GDELT 2.1 (3 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 49,
+      "lng": 32,
+      "action": "Disapproval (GDELT 1123)",
+      "actor": "Russian forces",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Ukraine",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.thenationalnews.com/news/europe/2027/01/01/both-sides-allege-breaches-but-no-major-attacks-in-ukraine-russia-truce/",
+      "gdelt": {
+        "globalEventId": "1340610786",
+        "eventCode": "1123",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -7.85,
+        "mentions": 3,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340610788",
+      "kind": "event",
+      "date": "2027-01-01",
+      "isoDate": "2027-01-01T00:00:00.000Z",
+      "observedAt": "2027-01-01T19:00:00.000Z",
+      "description": "Rejection — Russian forces → Ukraine near Ukraine. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 49,
+      "lng": 32,
+      "action": "Rejection (GDELT 128)",
+      "actor": "Russian forces",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Rejection"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Ukraine",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.thenationalnews.com/news/europe/2027/01/01/both-sides-allege-breaches-but-no-major-attacks-in-ukraine-russia-truce/",
+      "gdelt": {
+        "globalEventId": "1340610788",
+        "eventCode": "128",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -5,
+        "tone": -7.85,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340610790",
+      "kind": "event",
+      "date": "2027-01-01",
+      "isoDate": "2027-01-01T00:00:00.000Z",
+      "observedAt": "2027-01-01T19:00:00.000Z",
+      "description": "Fight — Russian forces → Ukraine near Ukraine. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 49,
+      "lng": 32,
+      "action": "Fight (GDELT 194)",
+      "actor": "Russian forces",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Ukraine",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.thenationalnews.com/news/europe/2027/01/01/both-sides-allege-breaches-but-no-major-attacks-in-ukraine-russia-truce/",
+      "gdelt": {
+        "globalEventId": "1340610790",
+        "eventCode": "194",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -7.85,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340610791",
+      "kind": "event",
+      "date": "2027-01-01",
+      "isoDate": "2027-01-01T00:00:00.000Z",
+      "observedAt": "2027-01-01T19:00:00.000Z",
+      "description": "Fight — Russian forces → Ukraine near Ukraine. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 49,
+      "lng": 32,
+      "action": "Fight (GDELT 194)",
+      "actor": "Russian forces",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Ukraine",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.thenationalnews.com/news/europe/2027/01/01/both-sides-allege-breaches-but-no-major-attacks-in-ukraine-russia-truce/",
+      "gdelt": {
+        "globalEventId": "1340610791",
+        "eventCode": "194",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -7.85,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340611422",
+      "kind": "event",
+      "date": "2027-01-01",
+      "isoDate": "2027-01-01T00:00:00.000Z",
+      "observedAt": "2027-01-01T19:15:00.000Z",
+      "description": "Coercion — Cuba → Unspecified near Ukraine. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 49,
+      "lng": 32,
+      "action": "Coercion (GDELT 173)",
+      "actor": "Cuba",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Ukraine",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.rawstory.com/enrique-tarrio-2678912541/",
+      "gdelt": {
+        "globalEventId": "1340611422",
+        "eventCode": "173",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -4.48,
+        "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340611830",
+      "kind": "event",
+      "date": "2027-01-01",
+      "isoDate": "2027-01-01T00:00:00.000Z",
+      "observedAt": "2027-01-01T19:15:00.000Z",
+      "description": "Threat — Ukraine → Vladimir Putin near Ukraine. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 49,
+      "lng": 32,
+      "action": "Threat (GDELT 130)",
+      "actor": "Ukraine",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Ukraine",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.canberratimes.com.au/story/9415872/letters-andrew-barrs-act-vision-needs-more-than-growth/",
+      "gdelt": {
+        "globalEventId": "1340611830",
+        "eventCode": "130",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -3.06,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340611831",
+      "kind": "event",
+      "date": "2027-01-01",
+      "isoDate": "2027-01-01T00:00:00.000Z",
+      "observedAt": "2027-01-01T19:15:00.000Z",
+      "description": "Threat — Ukraine → Vladimir Putin near Ukraine. Machine-coded by GDELT 2.1 (3 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 49,
+      "lng": 32,
+      "action": "Threat (GDELT 130)",
+      "actor": "Ukraine",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Ukraine",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.canberratimes.com.au/story/9415872/letters-andrew-barrs-act-vision-needs-more-than-growth/",
+      "gdelt": {
+        "globalEventId": "1340611831",
+        "eventCode": "130",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -3.06,
+        "mentions": 3,
+        "sources": 1
+      }
+    },
+    {
       "id": "news-1uvobvs",
       "kind": "news",
       "date": "2026-12-31",
@@ -14375,25 +14859,6 @@
       "sourceUrl": "https://www.ukrinform.net/rubric-polytics/4200732-zelensky-discusses-preparations-for-urc-with-estonian-pm.html"
     },
     {
-      "id": "news-1q1xhwq",
-      "kind": "news",
-      "date": "2026-12-31",
-      "isoDate": "2026-12-31T15:44:07.000Z",
-      "description": "Inside Ukraine’s Largest Counteroffensive of the Year - The New York Times (The New York Times, 2026-12-31. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The New York Times",
-      "axis": "Other",
-      "tags": [
-        "The New York Times",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The New York Times",
-      "source": "The New York Times",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTFFOVlpSa0hTNUQzb2piYTh1Q09CclJ1b0NaREV4YjVubVZPVjVpVm5ZS25QT3p2T2czMGVJbkpGNkFNOFZjZ1ljeHpaSk1nRXlaX1FyTHNaSVpoVWcxcUE3bjF2WDhnNFRGcGVpQWNWYzBhNDVjRHg0WHRnc1R2YVQxaWhveGh6VWI1RkY4X0hvSjBkY2YtVQ?oc=5"
-    },
-    {
       "id": "news-vmjp9q",
       "kind": "news",
       "date": "2026-12-31",
@@ -15929,6 +16394,25 @@
       "sourceUrl": "https://www.ukrinform.net/rubric-society/4200630-ukraine-brings-home-another-350-defenders-in-latest-pow-exchange.html"
     },
     {
+      "id": "news-75dzut",
+      "kind": "news",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T10:35:00.000Z",
+      "description": "Russia, Ukraine mark the New Year after trading accusations of breaking their truce - Reuters (Reuters, 2026-12-31. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Reuters",
+      "axis": "Other",
+      "tags": [
+        "Reuters",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Reuters",
+      "source": "Reuters",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUHQ5YnQ0MUxpdTU2azRjMk1XcjJhT0NSN0M1S1JYQjZsdUxQUHFXT2cyQlFRNF9maGN6Zlg2TnJBVFRNRXVVU0NiR0VBQS1pRjd6ZUZhWG9xekFNRkloYXNVUGhrcnlsSllMckpLTjhhaE84MzhPRzF0U29tOHNRM0xwRFE2TC1lOU5VdnZRYUNZYjFHeFRzUW5pSXNaT0tVQ2pKRTRJVnhZNmxLa29JZndfTTl2cGNXdWl3?oc=5"
+    },
+    {
       "id": "news-euzo1v",
       "kind": "news",
       "date": "2026-12-31",
@@ -15984,6 +16468,25 @@
       "locationStr": "Kyiv Independent",
       "source": "Kyiv Independent",
       "sourceUrl": "https://kyivindependent.com/ukrainian-forces-regain-more-territory-in-2026-than-in-previous-3-years-altogether-commander-in-chief-says/"
+    },
+    {
+      "id": "news-1j6wu5a",
+      "kind": "news",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T10:22:14.000Z",
+      "description": "Russia and Ukraine Accuse Each Other of Violating New Year’s Ceasefire - The Moscow Times (The Moscow Times, 2026-12-31. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Moscow Times",
+      "axis": "Other",
+      "tags": [
+        "The Moscow Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Moscow Times",
+      "source": "The Moscow Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMHQ1bWlvRlVmVlB6MHRTWnc1QkNXMnRUNFJXcDBhSTZLczUtV0ppWG85T081ejVFOC1pLThCdERjYl9DQ2NTOUcxYW15ek44T2NxNjNFdmVUdk1BZW1TZy1vcHllbVJyZHBleXhBSV9aSG9HWkJ6MEViY2RhU010SHR0TVdJcnZUNWQ4bmFydlYzbENsQm91WjM0eTNPYlpsNnJydlB6Tkt6X29KZzRDNWs3NkdjckpxOGNj?oc=5"
     },
     {
       "id": "news-tmp9kg",
@@ -16064,6 +16567,25 @@
       "lat": 49.71,
       "lng": 37.62,
       "coordsNote": "Headline gazetteer match: \"Kupiansk\" (city); verify via source article."
+    },
+    {
+      "id": "news-1q1xhwq",
+      "kind": "news",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T10:01:26.000Z",
+      "description": "Inside Ukraine’s Largest Counteroffensive of the Year - The New York Times (The New York Times, 2026-12-31. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The New York Times",
+      "axis": "Other",
+      "tags": [
+        "The New York Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The New York Times",
+      "source": "The New York Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTFFOVlpSa0hTNUQzb2piYTh1Q09CclJ1b0NaREV4YjVubVZPVjVpVm5ZS25QT3p2T2czMGVJbkpGNkFNOFZjZ1ljeHpaSk1nRXlaX1FyTHNaSVpoVWcxcUE3bjF2WDhnNFRGcGVpQWNWYzBhNDVjRHg0WHRnc1R2YVQxaWhveGh6VWI1RkY4X0hvSjBkY2YtVQ?oc=5"
     },
     {
       "id": "news-uh7eqs",
@@ -16711,6 +17233,25 @@
       "lat": 46.98,
       "lng": 31.99,
       "coordsNote": "Headline gazetteer match: \"Mykolaiv\" (city); verify via source article."
+    },
+    {
+      "id": "news-4gca28",
+      "kind": "news",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T08:08:46.000Z",
+      "description": "Ukraine targets Russia with more than 1,000 drones, striking oil terminal in St. Petersburg - ABC News - Breaking News, Latest News and Videos (ABC News - Breaking News, Latest News and Videos, 2026-12-31. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "ABC News - Breaking News, Latest News and Videos",
+      "axis": "Other",
+      "tags": [
+        "ABC News - Breaking News, Latest News and Videos",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "ABC News - Breaking News, Latest News and Videos",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd2JBZHpJRmxSRjRlVUdPQ2t2M3pnd0tOREZENS14dm5PcmF6cVM4dTVELUthZ3NDeGpmLVdGbktVRWJrM3FSc3JUYkNqS3BId2w2WnlvVmxEa1BFbXBwNHZfSWczaDl2X2hwRXVzOVpBNmhBZTA0emRkWUl0ODBBOUJ5YldURk52T0lrVUZBN3Jjc25qN0tJSEdxRVBBSnhEblp0TTNZZ1VUOURERkHSAbMBQVVfeXFMUHFoVzBiVmVUUDl0QkJxczhQUXRSblU2R1JobUI1bHE0UGFLQkpIdlJlWXpFTHV0YUN6akUyNllaVmNYQTctS2FObGU1dy1zV3hXUUlpNkw3MVhlaU5aREp3QjBLTXBDNzE4Y1dqZ21WR3JwU0JrOXZZRlN4MWR6aDY4Q2dtSlVxVGpLODNMZVF0S01EZm84djNsMlQ1b1AzV0ZWU1JtM09sU1ZLbjdqZEV4UFk?oc=5"
     },
     {
       "id": "news-1bzmmwx",
@@ -39388,452 +39929,6 @@
       "locationStr": "Ukrainska Pravda",
       "source": "Ukrainska Pravda",
       "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/30/8070010/"
-    },
-    {
-      "id": "news-1xs38yy",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T04:38:00.000Z",
-      "description": "Head of Zelenskyy's office: Ukraine has minimal political and diplomatic ties with China (Ukrainska Pravda, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Ukrainska Pravda",
-      "axis": "Other",
-      "tags": [
-        "Ukrainska Pravda",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Ukrainska Pravda",
-      "source": "Ukrainska Pravda",
-      "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/30/8070009/"
-    },
-    {
-      "id": "news-cv9dsw",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T04:34:00.000Z",
-      "description": "Budanov confirms hearing of Russian plans to assassinate Zelensky (Ukrinform, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Ukrinform",
-      "axis": "Other",
-      "tags": [
-        "Ukrinform",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Ukrinform",
-      "source": "Ukrinform",
-      "sourceUrl": "https://www.ukrinform.net/rubric-ato/4200145-budanov-confirms-hearing-of-russian-plans-to-assassinate-zelensky.html"
-    },
-    {
-      "id": "news-6u6x63",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T04:03:55.000Z",
-      "description": "War, Learning and Strategy: The Top Ten of 2026 - Futura Doctrina | Mick Ryan (Futura Doctrina | Mick Ryan, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Futura Doctrina | Mick Ryan",
-      "axis": "Other",
-      "tags": [
-        "Futura Doctrina | Mick Ryan",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Futura Doctrina | Mick Ryan",
-      "source": "Futura Doctrina | Mick Ryan",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1hMTMyTnpBSWtPV3Rqbzdwa3RRU3JWTW9STFVlVnp3X1p2enlpZUQtNnVDRUx1MDEzMVZ5MHhfdERlZVhQSTNpS0VYMi12WndJM21STVIyTW02NmVHeGVhN2lRMUhRV21UTWowLV9faEtGYkk?oc=5"
-    },
-    {
-      "id": "news-1xs38y1",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T03:57:00.000Z",
-      "description": "Russia's Khanskaya air base has likely come under attack: explosion reported – video (Ukrainska Pravda, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Ukrainska Pravda",
-      "axis": "Other",
-      "tags": [
-        "Ukrainska Pravda",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Ukrainska Pravda",
-      "source": "Ukrainska Pravda",
-      "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/30/8070008/"
-    },
-    {
-      "id": "news-pfd369",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T03:43:33.000Z",
-      "description": "Ukraine-Russia war latest: Putin’s forces launch airstrikes on Kyiv ahead of New Year ceasefire - Newswav (Newswav, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Newswav",
-      "axis": "Other",
-      "tags": [
-        "Newswav",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Kyiv",
-      "source": "Newswav",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeVJpMWZhcTRIMnI1N0RoT0VJZHJKdlBxNWJFVU1tR3Vyd29acjI2STIwcUNRTmktWUdhaHRXcjhRZ2NaMW9zbDVyZm1UTXFsaVNld2RoTXZyclFIYlV2NGpSSDZ6a1FlczFXOUZmWmMtTzFqNlJRa2l1RVdVVmF2a1BENFV6V2lnX2ZCSnl3UFZkdmdCSFgwUjZuSU5XZ2IzV2JCV2NsaWhHVlhSZHhUVndyTFRUZmM?oc=5",
-      "lat": 50.45,
-      "lng": 30.52,
-      "coordsNote": "Headline gazetteer match: \"Kyiv\" (city); verify via source article."
-    },
-    {
-      "id": "news-16zg2ef",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T03:43:00.000Z",
-      "description": "Ukraine-Russia war latest: Putin’s forces launch airstrikes on Kyiv ahead of New Year ceasefire - Yahoo News UK (Yahoo News UK, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yahoo News UK",
-      "axis": "Other",
-      "tags": [
-        "Yahoo News UK",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Kyiv",
-      "source": "Yahoo News UK",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE56bmxIQXE0Z2tDeVBBV3pTTlNrTEgtTVBXS2ZrTm82QkRrVEgyTzlMX2hXdzFUU0pVczJxUGRTSENiM3drRzNkMWt5cGVhNEtYNm52ZEpid2hmUGgteTBpcHd4LTlkaV92VFdwMkdMbkl0bjlKTUR4RDZ2aFE?oc=5",
-      "lat": 50.45,
-      "lng": 30.52,
-      "coordsNote": "Headline gazetteer match: \"Kyiv\" (city); verify via source article."
-    },
-    {
-      "id": "news-1r9rzy1",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T03:29:00.000Z",
-      "description": "‘Madyar’ says Putin has not abandoned plan for land corridor to Transnistria (Ukrinform, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Ukrinform",
-      "axis": "Other",
-      "tags": [
-        "Ukrinform",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Ukrinform",
-      "source": "Ukrinform",
-      "sourceUrl": "https://www.ukrinform.net/rubric-ato/4200107-madyar-says-putin-has-not-abandoned-plan-for-land-corridor-to-transnistria.html"
-    },
-    {
-      "id": "news-1xs38x4",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T02:50:00.000Z",
-      "description": "Kryvyi Rih left without electricity after Russian attack: 223 miners trapped underground (Ukrainska Pravda, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Ukrainska Pravda",
-      "axis": "Other",
-      "tags": [
-        "Ukrainska Pravda",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Kryvyi Rih",
-      "source": "Ukrainska Pravda",
-      "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/30/8070007/",
-      "lat": 47.91,
-      "lng": 33.39,
-      "coordsNote": "Headline gazetteer match: \"Kryvyi Rih\" (city); verify via source article."
-    },
-    {
-      "id": "news-1lb1udx",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T02:27:00.000Z",
-      "description": "Spox Trehubov says Russian forces are unlikely to capture Vovchansk in 2027 (Ukrinform, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Ukrinform",
-      "axis": "Other",
-      "tags": [
-        "Ukrinform",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Vovchansk",
-      "source": "Ukrinform",
-      "sourceUrl": "https://www.ukrinform.net/rubric-ato/4199919-spox-trehubov-says-russian-forces-are-unlikely-to-capture-vovchansk-in-2027.html",
-      "lat": 50.29,
-      "lng": 36.94,
-      "coordsNote": "Headline gazetteer match: \"Vovchansk\" (city); verify via source article."
-    },
-    {
-      "id": "news-1w386sw",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T02:13:36.000Z",
-      "description": "Russian Air Attack Strikes Buildings in Kyiv, Mayor Says - GV Wire (GV Wire, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "GV Wire",
-      "axis": "Other",
-      "tags": [
-        "GV Wire",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Kyiv",
-      "source": "GV Wire",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYlhqWkJxSFVXTm14SjJlM2VHR3NwS2VwQUFoZFZldGVIWTdWZlRvcnRKaVBPOGFPY3B6cjVKVEhtb01lWXFFU2tqNEtSQksxeDdNaHFPbWtWbm0yWnliOE9mSmhfVGtudU05eDRDeVo5a0cxcDJRX1JtdGk5Y0dUZzU5Nm1FRUNRY0tmemdEcw?oc=5",
-      "lat": 50.45,
-      "lng": 30.52,
-      "coordsNote": "Headline gazetteer match: \"Kyiv\" (city); verify via source article."
-    },
-    {
-      "id": "news-1xs38w7",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T02:04:00.000Z",
-      "description": "One killed and another injured in Russian attack on Boryspil (Ukrainska Pravda, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Ukrainska Pravda",
-      "axis": "Other",
-      "tags": [
-        "Ukrainska Pravda",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Ukrainska Pravda",
-      "source": "Ukrainska Pravda",
-      "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/30/8070006/"
-    },
-    {
-      "id": "news-1y3bpn4",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T02:00:00.000Z",
-      "description": "How Elon Musk Became a One-Man Superpower in the Ukraine War - WSJ (WSJ, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "WSJ",
-      "axis": "Other",
-      "tags": [
-        "WSJ",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "WSJ",
-      "source": "WSJ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9tamUtVjNXblMtZk5SQkRvVUZVYUlnbTFCMmN5NTFGcnZjMkc4WWpScWl0WVVlYlllZlY1YTVKMGE4d2tBb2NwcWlMRWlPLWpJblZmVUJsZTl5M3Jmb2tNeXZwV1N4VS1uSU00Sm5wZkY?oc=5"
-    },
-    {
-      "id": "news-5djuih",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T02:00:00.000Z",
-      "description": "Trump hails final stages of Ukraine-Russia prisoner swap, holiday ceasefire - The Washington Post (The Washington Post, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Washington Post",
-      "axis": "Other",
-      "tags": [
-        "The Washington Post",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Washington Post",
-      "source": "The Washington Post",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOX0ZRWk92eGRkUWxHYm03LTJhV05mUnhxcHdvdnFrbi1RY0ViTFRZYnN3X3N6VEd3dW1TSU9YQk1GVFlxLTJOOUJ6OVZGajFwOHdLNmo3N2t6MjFscGYtTVR0Q3piMDJHWXBHVzdjVENsZkc4Y0liLVVVd0ZGYmdOcmpmZkRQMzZXZHhGVzM0Wk02cURQbGJEOW1mTVJDeFVtTGZJbGNGcU9zd2pmZDEtV0VzN0htNGJ2VWFkSw?oc=5"
-    },
-    {
-      "id": "news-qx7kzi",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T02:00:00.000Z",
-      "description": "Ukraine War News Today - Top Stories and Breaking Updates from Kyiv Post (Kyiv Post, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Kyiv Post",
-      "axis": "Other",
-      "tags": [
-        "Kyiv Post",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Kyiv Post",
-      "source": "Kyiv Post",
-      "sourceUrl": "https://www.kyivpost.com/thread/94198"
-    },
-    {
-      "id": "news-jc425q",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T01:48:28.000Z",
-      "description": "Zelensky’s Warning Comes True as Russian Missiles Rock Kyiv Ahead of New Year Truce - Kyiv Post (Kyiv Post, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Kyiv Post",
-      "axis": "Other",
-      "tags": [
-        "Kyiv Post",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Kyiv",
-      "source": "Kyiv Post",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBpSTFMT2NoMlVYbEhIeTRVYWQ0ZzBVa2VMVXV2cTFocVJ6dU9sdFJwNTQ2RVB3ZFI4UnQxcmltY1ktU3dQMHRNUW45MA?oc=5",
-      "lat": 50.45,
-      "lng": 30.52,
-      "coordsNote": "Headline gazetteer match: \"Kyiv\" (city); verify via source article."
-    },
-    {
-      "id": "news-wm6qkj",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T01:38:51.000Z",
-      "description": "Russian air attack strikes buildings in Kyiv, Mayor says - Sight Magazine (Sight Magazine, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Sight Magazine",
-      "axis": "Other",
-      "tags": [
-        "Sight Magazine",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Kyiv",
-      "source": "Sight Magazine",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdWw4a3M0MlZkd3J1eVE5aVRVdVRLcVNOQUxMOXJYempyUDFhQ291QkRKaXZ0WUt4NXRxVmRwVnlCclY0V1ZxMVJoTEhRQjBiTmxJem5kNFhfSWduNzlYRHBoSW5Ca2JBcWNhZ0ZETDlXcE9vY0FtbDMySEw2eGtrQUUzMHZjeE44WnYyN2szQkxPY2wy?oc=5",
-      "lat": 50.45,
-      "lng": 30.52,
-      "coordsNote": "Headline gazetteer match: \"Kyiv\" (city); verify via source article."
-    },
-    {
-      "id": "news-1brznu7",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T01:37:40.000Z",
-      "description": "Russian Offensive Campaign Assessment, December 29, 2026 - Critical Threats (Critical Threats, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Critical Threats",
-      "axis": "Other",
-      "tags": [
-        "Critical Threats",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Critical Threats",
-      "source": "Critical Threats",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZzNNREhQXzNPT2dmWGdMdmd1OGl0WklEYm1BMVd3cnhFVWlYYU9USXVwN3BMR0IxZHdkQm9iOUNDcmVjWnhubmZzbzlQWjhNa0FienNYaHJUeFNUU3lGQmlVMjlFM3Zud0t3cmNCSzd2RG9ud21ZcEdoRXFUTS1FXy1CQjQ3MnRKYXM1Rksybm1uZmJqOXZwNy1jUQ?oc=5"
-    },
-    {
-      "id": "news-92mxcb",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T01:31:00.000Z",
-      "description": "Canada-Ukraine free trade agreement has significant potential – expert (Ukrinform, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Ukrinform",
-      "axis": "Other",
-      "tags": [
-        "Ukrinform",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Ukrinform",
-      "source": "Ukrinform",
-      "sourceUrl": "https://www.ukrinform.net/rubric-economy/4199875-canadaukraine-free-trade-agreement-has-significant-potential-expert.html"
-    },
-    {
-      "id": "news-yzekfg",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T01:13:51.000Z",
-      "description": "Desperate Putin has dropped THREE TIMES more bombs on Ukraine in 2026 than hit London during the Blitz - The Sun (The Sun, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Sun",
-      "axis": "Other",
-      "tags": [
-        "The Sun",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Sun",
-      "source": "The Sun",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1kUGhBa1pxdzR5aExERDBFVTJSNzNHMmkySkN2RjgwZE9pMzZsRDNKOXNZQzExWF9oLTRTdWxCMkpaRE01RlZFOXU1OXpKR2pZdFRwOXByWnZnek1WTXRiMlk4d2RRNG1OOFVVdHZreEgtRVJTOVhGaHk4Yw?oc=5"
-    },
-    {
-      "id": "news-htw9vt",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T01:10:54.000Z",
-      "description": "Russia targets Ukraine's capital with missile attack hours before New Year truce - TRT World (TRT World, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "TRT World",
-      "axis": "Other",
-      "tags": [
-        "TRT World",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "TRT World",
-      "source": "TRT World",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lMDlWS1hBMlpiaVZVcDVhNnV0ckJhVzRmRTVUZGhfcnJnMk9ZaEJYczNlbk1rNDZieHRMU2Rmb0xITmhLbUlCVmFEQlhTSXBsMGxYSGx0ZG0?oc=5"
-    },
-    {
-      "id": "news-1xs38va",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T01:09:00.000Z",
-      "description": "Trump's envoy Witkoff announces exchange of another 1,400 prisoners between Ukraine and Russia within next two days (Ukrainska Pravda, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Ukrainska Pravda",
-      "axis": "Other",
-      "tags": [
-        "Ukrainska Pravda",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Ukrainska Pravda",
-      "source": "Ukrainska Pravda",
-      "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/30/8070005/"
-    },
-    {
-      "id": "news-1ic5qi8",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T00:59:52.000Z",
-      "description": "New Year ceasefire between Russia and Ukraine begins after day of deadly strikes - France 24 (France 24, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "France 24",
-      "axis": "Other",
-      "tags": [
-        "France 24",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "France 24",
-      "source": "France 24",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcDUwUW84bnRZOExRU0pzVG1nem0tX05nVlFaM2owdndoUFlwRVNrU1NuNDhnTzB1MWM0bFI3Zmd4RURmWXVpWHo1WUwwOUwzUFVDbEo4bmo4OUluWHFMOUlCbTNUUTIxMG1nYzJBRnFUVFVidWlHTmdLQUxiUnNzdVNEM1J4cG5hUk5jSUdFWTV3SU1EYVVaRlJnU2EycVFtMW9ubjluSDZFSjFZ?oc=5"
     }
   ]
 }
