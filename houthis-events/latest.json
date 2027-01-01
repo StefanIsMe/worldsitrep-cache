@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "houthis",
-  "collectedAt": "2027-01-01T12:17:38.421Z",
+  "collectedAt": "2027-01-01T13:17:57.681Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 3
+      "count": 5
     },
     {
       "id": "gcaptain",
@@ -20,7 +20,7 @@
       "id": "bbc-yemen",
       "url": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
       "status": "ok",
-      "count": 7,
+      "count": 8,
       "filtered": 23
     },
     {
@@ -40,9 +40,9 @@
     {
       "id": "splash247",
       "url": "https://splash247.com/feed/",
-      "status": "ok",
-      "count": 1,
-      "filtered": 9
+      "status": "failed",
+      "count": 0,
+      "error": "RSS splash247 request failed with HTTP 415"
     },
     {
       "id": "loadstar",
@@ -68,9 +68,9 @@
     {
       "id": "gnews-mandeb",
       "url": "https://news.google.com/rss/search?q=Bab%20el-Mandeb%20vessel%20drone%20attack&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-mandeb request failed with HTTP 429"
     },
     {
       "id": "reliefweb",
@@ -80,8 +80,27 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 475,
+  "count": 480,
   "events": [
+    {
+      "id": "news-yl4tif",
+      "kind": "news",
+      "date": "2027-01-01",
+      "isoDate": "2027-01-01T11:03:29.000Z",
+      "description": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say (BBC, 2027-01-01. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "BBC",
+      "axis": "Other",
+      "tags": [
+        "BBC",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "BBC",
+      "source": "BBC",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
+    },
     {
       "id": "news-1mdlis8",
       "kind": "news",
@@ -151,7 +170,7 @@
       "id": "news-1mt4aco",
       "kind": "news",
       "date": "2027-01-01",
-      "isoDate": "2027-01-01T09:12:52.000Z",
+      "isoDate": "2027-01-01T09:14:52.000Z",
       "description": "Yemen’s Houthi-run TV says 11 killed in Saudi airstrike north of Sanaa - The Times of Israel (The Times of Israel, 2027-01-01. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -1194,6 +1213,199 @@
         "mentions": 10,
         "sources": 1
       }
+    },
+    {
+      "id": "gdelt-1340581548",
+      "kind": "event",
+      "date": "2027-01-01",
+      "isoDate": "2027-01-01T00:00:00.000Z",
+      "observedAt": "2027-01-01T12:45:00.000Z",
+      "description": "Fight — Saudi Arabia → Yemen near Hodeida, Al ?udaydah, Yemen. Machine-coded by GDELT 2.1 (10 mentions, 2 sources); open the source article for details.",
+      "type": "combat",
+      "lat": 14.7978,
+      "lng": 42.9545,
+      "action": "Fight (GDELT 195)",
+      "actor": "Saudi Arabia",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Hodeida, Al ?udaydah, Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.thepeterboroughexaminer.com/news/world/israeli-strikes-kill-14-palestinians-and-other-mideast-news/article_107abd43-8f28-58cd-8ba8-5ed2dc3187fe.html",
+      "gdelt": {
+        "globalEventId": "1340581548",
+        "eventCode": "195",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -5.32,
+        "mentions": 10,
+        "sources": 2
+      }
+    },
+    {
+      "id": "gdelt-1340581549",
+      "kind": "event",
+      "date": "2027-01-01",
+      "isoDate": "2027-01-01T00:00:00.000Z",
+      "observedAt": "2027-01-01T12:45:00.000Z",
+      "description": "Fight — Saudi Arabia → Yemen near Hodeida, Al ?udaydah, Yemen. Machine-coded by GDELT 2.1 (4 mentions, 2 sources); open the source article for details.",
+      "type": "combat",
+      "lat": 14.7978,
+      "lng": 42.9545,
+      "action": "Fight (GDELT 195)",
+      "actor": "Saudi Arabia",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Hodeida, Al ?udaydah, Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.thepeterboroughexaminer.com/news/world/israeli-strikes-kill-14-palestinians-and-other-mideast-news/article_107abd43-8f28-58cd-8ba8-5ed2dc3187fe.html",
+      "gdelt": {
+        "globalEventId": "1340581549",
+        "eventCode": "195",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -5.32,
+        "mentions": 4,
+        "sources": 2
+      }
+    },
+    {
+      "id": "gdelt-1340582417",
+      "kind": "event",
+      "date": "2027-01-01",
+      "isoDate": "2027-01-01T00:00:00.000Z",
+      "observedAt": "2027-01-01T13:00:00.000Z",
+      "description": "Disapproval — Ministry → Saudi Arabia near Salif, Al ?udaydah, Yemen. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.3056,
+      "lng": 42.6707,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "Ministry",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Salif, Al ?udaydah, Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.durangoherald.com/articles/associated-press/israeli-strikes-kill-14-palestinians-and-other-mideast-news/",
+      "gdelt": {
+        "globalEventId": "1340582417",
+        "eventCode": "112",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -7.24,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340582426",
+      "kind": "event",
+      "date": "2027-01-01",
+      "isoDate": "2027-01-01T00:00:00.000Z",
+      "observedAt": "2027-01-01T13:00:00.000Z",
+      "description": "Fight — Health Minist → Yemen near Salif, Al ?udaydah, Yemen. Machine-coded by GDELT 2.1 (3 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.3056,
+      "lng": 42.6707,
+      "action": "Fight (GDELT 190)",
+      "actor": "Health Minist",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Salif, Al ?udaydah, Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.durangoherald.com/articles/associated-press/israeli-strikes-kill-14-palestinians-and-other-mideast-news/",
+      "gdelt": {
+        "globalEventId": "1340582426",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -7.24,
+        "mentions": 3,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340582880",
+      "kind": "event",
+      "date": "2027-01-01",
+      "isoDate": "2027-01-01T00:00:00.000Z",
+      "observedAt": "2027-01-01T13:00:00.000Z",
+      "description": "Disapproval — Yemen → Saudi Arabia near Salif, Al ?udaydah, Yemen. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.3056,
+      "lng": 42.6707,
+      "action": "Disapproval (GDELT 112)",
+      "actor": "Yemen",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Salif, Al ?udaydah, Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.durangoherald.com/articles/associated-press/israeli-strikes-kill-14-palestinians-and-other-mideast-news/",
+      "gdelt": {
+        "globalEventId": "1340582880",
+        "eventCode": "112",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -7.24,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "news-1iwlfun",
+      "kind": "news",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T23:57:24.000Z",
+      "description": "Coalition Accuses Houthis Of Planting Mines In Red Sea - Eurasia Review (Eurasia Review, 2026-12-31. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Eurasia Review",
+      "axis": "Other",
+      "tags": [
+        "Eurasia Review",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Red Sea",
+      "source": "Eurasia Review",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOGc3VVFBNlJqM01mNDdnT1d6Zk9McmFpcEoxSmtyYjI3WC1VM1d1VXNCR3EteEFOWHA1bzlqVENoWkNuRkFNcVo4ajRMV3F4YXNpRHNXbFVsN3JaQThqbzMxSU9yb3dIaE1XRHlZM0xwdTVCdXBaRE1QS01HMmRnazVNTjFDSU5qT1Y2RkR5MGRwazBTUV9hRkFR?oc=5",
+      "lat": 15.5,
+      "lng": 41.5,
+      "coordsNote": "Headline gazetteer match: \"Red Sea\" (region); verify via source article."
     },
     {
       "id": "news-1w8yh10",
@@ -14321,48 +14533,6 @@
       "lat": 13.32,
       "lng": 43.25,
       "coordsNote": "Headline gazetteer match: \"Mocha\" (city); verify via source article."
-    },
-    {
-      "id": "news-1w255h4",
-      "kind": "news",
-      "date": "2026-12-29",
-      "isoDate": "2026-12-29T12:31:09.000Z",
-      "description": "28 killed in Saudi airstrike on Yemen's Mocha, Houthi health ministry says - Firstpost (Firstpost, 2026-12-29. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Firstpost",
-      "axis": "Other",
-      "tags": [
-        "Firstpost",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Mokha",
-      "source": "Firstpost",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdFVjMksxYkp5VDFPdi1VOVNUREROODdQd2ZWeXQ1LXl6MnY1TDJ6cERCTldWT1BJVXZSb3R2RzhoSWZuZ1NpQ1I0a0k2WVBLc2FnZEptTHJmSDdMTUhwSzF0MF83Rk9Wc0ZKbHU1X1FPbzU0ejFzeEdwdVI3UkVJSVlYcExzYVVpR3VrNC1iUnpCLVlISFJKUTEtRnA2TFUwVnpWVWhORlloSUdzUUZoT3NGOVNiMXhSb2c?oc=5",
-      "lat": 13.32,
-      "lng": 43.25,
-      "coordsNote": "Headline gazetteer match: \"Mocha\" (city); verify via source article."
-    },
-    {
-      "id": "news-1betks5",
-      "kind": "news",
-      "date": "2026-12-29",
-      "isoDate": "2026-12-29T12:17:44.000Z",
-      "description": "Examining the Boundaries of Djibouti’s Neutrality as Houthi Links Draw Scrutiny - horn review (horn review, 2026-12-29. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "horn review",
-      "axis": "Other",
-      "tags": [
-        "horn review",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "horn review",
-      "source": "horn review",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQXZYOVBybGd6MHFnd2NibWRSaTg0YlhFUVJVc29RZVptTlRqcTZuOVI4YXBNOFNPSVhPMHgtSW5WR21USF8wMHdNcnpzNTFBTkF0eWE4TmlhalpxOExwWk9wWnVRLU14X2FPZDlEZFJyR2dMWm9xOUFLU01MN3BJQks4clBOV040SlFyZWNlbEpFTEwwSEQ2dndZTkQ4ZVlpOWkxdGpMWWxzMkNYLWIyV0Fhdw?oc=5"
     }
   ]
 }
