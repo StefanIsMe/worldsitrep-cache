@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "ukraine",
-  "collectedAt": "2027-01-01T20:18:31.320Z",
+  "collectedAt": "2027-01-01T20:24:13.225Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -24,14 +24,16 @@
     {
       "id": "gnews-war",
       "url": "https://news.google.com/rss/search?q=Ukraine%20war&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-war request failed with HTTP 503"
     },
     {
       "id": "gnews-strikes",
       "url": "https://news.google.com/rss/search?q=Ukraine%20drones%20OR%20missiles%20OR%20Kyiv%20strike&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-strikes request failed with HTTP 503"
     },
     {
       "id": "kyiv-post",
@@ -66,20 +68,23 @@
     {
       "id": "gnews-frontline",
       "url": "https://news.google.com/rss/search?q=Ukraine%20frontline%20Pokrovsk%20Kupiansk%20offensive&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-frontline request failed with HTTP 503"
     },
     {
       "id": "gnews-blackout",
       "url": "https://news.google.com/rss/search?q=Ukraine%20blackout%20energy%20grid%20strikes&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-blackout request failed with HTTP 503"
     },
     {
       "id": "gnews-peace",
       "url": "https://news.google.com/rss/search?q=Ukraine%20peace%20talks%20ceasefire%20negotiations&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-peace request failed with HTTP 503"
     },
     {
       "id": "isw-assessments",
@@ -98,6 +103,25 @@
   ],
   "count": 1500,
   "events": [
+    {
+      "id": "news-ni7jxb",
+      "kind": "news",
+      "date": "2027-01-01",
+      "isoDate": "2027-01-01T20:10:34.000Z",
+      "description": "Hybrid warfare from Russia 'may intensify significantly' in 2027, Donald Tusk says (Kyiv Independent, 2027-01-01. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Kyiv Independent",
+      "axis": "Other",
+      "tags": [
+        "Kyiv Independent",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Kyiv Independent",
+      "source": "Kyiv Independent",
+      "sourceUrl": "https://kyivindependent.com/hybrid-warfare-from-russia-may-intensify-significantly-in-2027-donald-tusk-says/"
+    },
     {
       "id": "news-imnw9q",
       "kind": "news",
@@ -40010,29 +40034,6 @@
       "locationStr": "Военное дело",
       "source": "Военное дело",
       "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcVhTODltUlNOWGxmamU4VkpwNm9EWVRmM04tUTZHRHhXdW53ZWNHQW00dVctXzVWVGpwa05HdG85aUZYQjNCNmg3c1pMR0ZzQ1NEQzE3THNEbVljN3pKZnRIUUhqSnpZOXFVYnVHYVBHWXIxQkJ4d3FDNU5aMXlyYlJlYVNzS0NYVVk3a2xYeHh3QlRNeG5EZjZ3?oc=5"
-    },
-    {
-      "id": "news-1kwqm1r",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T05:33:00.000Z",
-      "description": "At least five people killed in Russian strikes on Ukraine's Zaporizhzhia - TVP World (TVP World, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "TVP World",
-      "axis": "Other",
-      "tags": [
-        "TVP World",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Zaporizhzhia",
-      "source": "TVP World",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcHpHaVlWQjYwRmJCNWl2SVpSWW9TUWE1a2pxektXbjhBV29ZdExueXVBdkFta3hMalZpejlfRlRwblJWczVGbkZIT2MtUWtobjBqNXJ5R3pIVi1yQUt1NU9icDRrd3QzVTB5M19fenVGRjVMUWpfX0VzM05EQnlsbkJlcHN1WmN2eEtLUmJpNWtIM0FHalE?oc=5",
-      "lat": 47.84,
-      "lng": 35.14,
-      "coordsNote": "Headline gazetteer match: \"Zaporizhzhia\" (city); verify via source article."
     }
   ]
 }
