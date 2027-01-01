@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "iran",
-  "collectedAt": "2027-01-01T01:46:28.371Z",
+  "collectedAt": "2027-01-01T02:14:30.305Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 39
+      "count": 30
     },
     {
       "id": "gnews-iran",
@@ -61,9 +61,9 @@
     {
       "id": "gnews-irgc",
       "url": "https://news.google.com/rss/search?q=Iran%20IRGC%20missile%20strike%20Israel&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-irgc request failed with HTTP 429"
     },
     {
       "id": "gnews-natanz",
@@ -82,6 +82,25 @@
   ],
   "count": 1500,
   "events": [
+    {
+      "id": "news-lo58dj",
+      "kind": "news",
+      "date": "2027-01-01",
+      "isoDate": "2027-01-01T01:54:04.000Z",
+      "description": "Alleged secret Witkoff meeting lays bare Tehran's battle over talks (Iran International, 2027-01-01. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Iran International",
+      "axis": "Other",
+      "tags": [
+        "Iran International",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Iran International",
+      "source": "Iran International",
+      "sourceUrl": "https://www.iranintl.com/en/202612316824"
+    },
     {
       "id": "news-1eooauj",
       "kind": "news",
@@ -3412,6 +3431,25 @@
       "locationStr": "Israel Hayom",
       "source": "Israel Hayom",
       "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaVQxcUpGWEZMMW80YmlycGd1SzlXOGxfcHBScTJ5dmNBcGhWTHZOdklkaDFyWnN6cko5b09RRFRUZXRUOVhmYzI1Z2Myc3FhOHNEelY5RkE4SW9sa3VYUW1Va0FMN3pIb2E3UTFrNjZscXdUeEY0andfMmlMb2Z4MTlpNEhNVXQwdDNsMw?oc=5"
+    },
+    {
+      "id": "news-fgevcn",
+      "kind": "news",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T06:59:48.000Z",
+      "description": "Iran fuel crisis deepens amid war and sanctions - DW.com (DW.com, 2026-12-31. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "DW.com",
+      "axis": "Other",
+      "tags": [
+        "DW.com",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "DW.com",
+      "source": "DW.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUUs5UENpTE0wZDRNcWxmeVR6cEk4cXJ1ZmhJT21ycG9EdFRMRXdxMEU3ZS1RUng3RFJQelZTN09ZanBtdUY5V2pFdWliZVZLenNpejc5VEt6YmFYZ2dIUEROV0xDUUZVdmp5aWdILVZfS0RKLUxHOEUxc2l0amhzTE1fTGV4TVHSAYcBQVVfeXFMTnZTUXBPQ2stQm0tdGp2TGVuLWt2V1FUdmthSzdBQy1yTlBZbi0zZzZ3VFJWejl3R2VUR2p4cFdoZmVSbWU3QVRLU3hEbUxlV09uNlFUQ25weTF0YXFfZUJ3N1J0NXJqajdUU3pGSmhKUEZ0cVdYMVVxYm1hdE5Zakh0dXdMSnNR?oc=5"
     },
     {
       "id": "news-1ccijvz",
@@ -32139,25 +32177,6 @@
       "sourceUrl": "https://www.iranintl.com/en/202612303036"
     },
     {
-      "id": "news-fgevcn",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T22:09:16.000Z",
-      "description": "Iran fuel crisis deepens amid war and sanctions - DW.com (DW.com, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "DW.com",
-      "axis": "Other",
-      "tags": [
-        "DW.com",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "DW.com",
-      "source": "DW.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUUs5UENpTE0wZDRNcWxmeVR6cEk4cXJ1ZmhJT21ycG9EdFRMRXdxMEU3ZS1RUng3RFJQelZTN09ZanBtdUY5V2pFdWliZVZLenNpejc5VEt6YmFYZ2dIUEROV0xDUUZVdmp5aWdILVZfS0RKLUxHOEUxc2l0amhzTE1fTGV4TVHSAYcBQVVfeXFMTnZTUXBPQ2stQm0tdGp2TGVuLWt2V1FUdmthSzdBQy1yTlBZbi0zZzZ3VFJWejl3R2VUR2p4cFdoZmVSbWU3QVRLU3hEbUxlV09uNlFUQ25weTF0YXFfZUJ3N1J0NXJqajdUU3pGSmhKUEZ0cVdYMVVxYm1hdE5Zakh0dXdMSnNR?oc=5"
-    },
-    {
       "id": "news-1hk4nhc",
       "kind": "news",
       "date": "2026-12-30",
@@ -48816,40 +48835,6 @@
         "goldstein": -10,
         "tone": -6.96,
         "mentions": 5,
-        "sources": 1
-      }
-    },
-    {
-      "id": "gdelt-1340322356",
-      "kind": "event",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T00:00:00.000Z",
-      "observedAt": "2026-12-30T14:15:00.000Z",
-      "description": "Disapproval — Iran → Unspecified near Tehran, Tehran, Iran. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
-      "type": "other",
-      "lat": 35.75,
-      "lng": 51.5148,
-      "action": "Disapproval (GDELT 110)",
-      "actor": "Iran",
-      "axis": "Other",
-      "tags": [
-        "GDELT 2.1",
-        "machine-coded",
-        "Disapproval"
-      ],
-      "coordsTier": "approximate",
-      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
-      "locationStr": "Tehran, Tehran, Iran",
-      "source": "GDELT 2.1",
-      "sourceUrl": "https://www.dailysabah.com/world/mid-east/iraq-reports-progress-in-crisis-talks-between-pm-iran-backed-militia",
-      "gdelt": {
-        "globalEventId": "1340322356",
-        "eventCode": "110",
-        "geoType": 4,
-        "quadClass": 3,
-        "goldstein": -2,
-        "tone": -4.01,
-        "mentions": 1,
         "sources": 1
       }
     }
