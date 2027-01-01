@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "myanmar",
-  "collectedAt": "2027-01-01T10:17:18.266Z",
+  "collectedAt": "2027-01-01T11:17:25.766Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 5
+      "count": 0
     },
     {
       "id": "irrawaddy",
@@ -40,9 +40,9 @@
     {
       "id": "gnews-myanmar",
       "url": "https://news.google.com/rss/search?q=Myanmar&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-myanmar request failed with HTTP 429"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "gnews-war",
@@ -54,9 +54,9 @@
     {
       "id": "gnews-rakhine",
       "url": "https://news.google.com/rss/search?q=Rakhine%20Arakan%20Army&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-rakhine request failed with HTTP 429"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "reliefweb",
@@ -69,10 +69,48 @@
   "count": 165,
   "events": [
     {
+      "id": "news-mccbh4",
+      "kind": "news",
+      "date": "2027-01-01",
+      "isoDate": "2027-01-01T10:51:00.000Z",
+      "description": "Thai troops seize THB220m in crystal meth after Chiang Mai border clash - Nation Thailand (Nation Thailand, 2027-01-01. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Nation Thailand",
+      "axis": "Other",
+      "tags": [
+        "Nation Thailand",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Nation Thailand",
+      "source": "Nation Thailand",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1hdkFmS21VNDJuc1ZicTJKd2o1bTRCZDBUUEIzZ0NUd0ZRU2NRaTU0TmZYTmZhWHBwYW1VdDZwcTNleU9GdWNSZHpDTEFvS3Zrb0ZuRXlMZkZUSnRWbWgtWkhR?oc=5"
+    },
+    {
+      "id": "news-gpw5dv",
+      "kind": "news",
+      "date": "2027-01-01",
+      "isoDate": "2027-01-01T09:54:56.000Z",
+      "description": "Rain Stayed Silent Before Myanmar Concert, Responded Afterward: “A Purely Civilian Event” - 매일경제 (매일경제, 2027-01-01. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "매일경제",
+      "axis": "Other",
+      "tags": [
+        "매일경제",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "매일경제",
+      "source": "매일경제",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCaWhLYUtjRjVEaGRlODFwcTVsamN5YjlvbzFPYVkxMThGZS1wOVZYb052NlRabUdxdHRzZWo0Sk9vdEhfaTUzWkl5Y2haY2NaejFZSg?oc=5"
+    },
+    {
       "id": "news-9fmlau",
       "kind": "news",
       "date": "2027-01-01",
-      "isoDate": "2027-01-01T08:36:31.000Z",
+      "isoDate": "2027-01-01T09:17:08.000Z",
       "description": "Rain Defends Myanmar Concert as Fans Protest - 조선일보 (조선일보, 2027-01-01. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -193,6 +231,25 @@
       "lat": 20.5,
       "lng": 93,
       "coordsNote": "Headline gazetteer match: \"Rakhine\" (region); verify via source article."
+    },
+    {
+      "id": "news-17posx2",
+      "kind": "news",
+      "date": "2027-01-01",
+      "isoDate": "2027-01-01T05:13:00.000Z",
+      "description": "K-pop star Rain defends Myanmar New Year’s Eve performance amid political backlash - The Straits Times (The Straits Times, 2027-01-01. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Straits Times",
+      "axis": "Other",
+      "tags": [
+        "The Straits Times",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Straits Times",
+      "source": "The Straits Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdUIxaUt5TVlFSkxtZEdXS1MtUEM5bm5GeVFTSURzZnVqVUV0RkVMQ3VGZlNlb2JURS0tdEQ0NURaRW5BZmcweUZNNUNxU05KVks1Mi1qT2lQeVJjc3FhMFpVS3NUcm85MDdueEx0Rks5TW5ZcEhzX3oxMktfTXB1U0xWR1M2bzd1RW5VQ1ZqUmRxaE50Qm1JSjR3OTI4NGxSUTZHVFU0S21tdmxsdFNYTGdOVFdQbzhaWEhfNFJ4Ykh5ZHlhX3BodA?oc=5"
     },
     {
       "id": "news-50aa3s",
@@ -3596,67 +3653,6 @@
       "lat": 20.28071,
       "lng": 96.26588,
       "coordsNote": "OSM geocode: matched \"State\" → Naypyitaw, Myanmar; © OpenStreetMap contributors."
-    },
-    {
-      "id": "news-jwht1a",
-      "kind": "news",
-      "date": "2026-12-29",
-      "isoDate": "2026-12-29T10:30:46.000Z",
-      "description": "Cuba. When the US markets were railroads. Myanmar’s real estate boom & “I’m the emergency”. - Adam Tooze | Substack (Adam Tooze | Substack, 2026-12-29. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Adam Tooze | Substack",
-      "axis": "Other",
-      "tags": [
-        "Adam Tooze | Substack",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Adam Tooze | Substack",
-      "source": "Adam Tooze | Substack",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE84Smdwa1VneXpiZkFUXzQtTUs2UjdQbVY2Zk1GSG5lUGtQUW9jU0hfNnc5SmhTenFtODhVSHB1RHdoTkt4Y1F6bk9obFYyTHJ5VkVpY2lTazVQajFTYWQ5TmM2bXdlSjF2TVhQNDhHeTg1QTRmdmJQN0pKY3M?oc=5"
-    },
-    {
-      "id": "news-yfh91d",
-      "kind": "news",
-      "date": "2026-12-29",
-      "isoDate": "2026-12-29T10:29:21.000Z",
-      "description": "Rohingya Muslims Face Rising Human Trafficking Threats and Alleged Destruction of Homes and Mosques in Myanmar - ShiaWaves (ShiaWaves, 2026-12-29. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "ShiaWaves",
-      "axis": "Other",
-      "tags": [
-        "ShiaWaves",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Myanmar",
-      "source": "ShiaWaves",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOR1Njc0dQQklzSF8wMFhWb2dIbjlJMFhfZTdvM01XdElQQzh3TjBiek9yZXlLU192VF8xdEI0UXp5cXU1WGNBX2twaW82QjJqbHBNdjI2SVdMWWFWUkFUbVluSFpaUFVteDZxMjVTMHlKRmh5S1d3dEFKcWwtZGZIZjFUS3hOOGFSTXpLV3dDYnB3NTBYTkxTN2Jnbk85Z19pYlh6WjRmTVc5Q1JJZVA0ZmZIRFVJNWZFTUdWZ2dxMGhwQ01rdjZiTDhaZGkwVFVTcHdGa2F0cDVsazRJWXdxenZXQTQ5X19pSE5hUQ?oc=5",
-      "lat": 17.17505,
-      "lng": 95.99997,
-      "coordsNote": "OSM geocode: matched \"Myanmar\" → Myanmar; © OpenStreetMap contributors."
-    },
-    {
-      "id": "news-17w2yum",
-      "kind": "news",
-      "date": "2026-12-29",
-      "isoDate": "2026-12-29T10:28:27.000Z",
-      "description": "Top Links 1329 Cuba. When the US markets were railroads. Myanmar’s real estate boom & “I’m the emergency”. - Adam Tooze | Substack (Adam Tooze | Substack, 2026-12-29. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Adam Tooze | Substack",
-      "axis": "Other",
-      "tags": [
-        "Adam Tooze | Substack",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Adam Tooze | Substack",
-      "source": "Adam Tooze | Substack",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE85Q080d0tOSElJWFpiVnFrZEpEUHMycklUMWV0ZlJETWM3ZWNBUVE5T1FFUWkxUktwMDJDekFrX2ZxQzdUaW1lUDFqYkVQQTFYZUV2Q01ESU56aUZJWmRiN0M1Z3VLb1RNNFBfdkFudVpzVzJ3X1dOMVdSeHE?oc=5"
     }
   ]
 }
