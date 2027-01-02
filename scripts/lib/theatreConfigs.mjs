@@ -105,6 +105,16 @@ const ARCTIC_WATCH_MATCH = [
   'TREATIES'
 ];
 
+// Russia against NATO and EU countries (verified 2027-01-02). One term is
+// enough, so each names the campaign itself: an incursion, sabotage, a hybrid
+// attack. Country names are left out on purpose, and so is a bare DRONE.
+const NATO_RUSSIA_MATCH = [
+  '\\bNATO\\b', 'AIRSPACE (VIOLATIONS?|INCURSIONS?|BREACH|THREAT)', '(POLISH|POLAND|FINNISH|FINLAND|ESTONIAN?|LATVIAN?|LITHUANIAN?|ROMANIAN?|SWEDISH|DANISH|NORWEGIAN|GERMAN|BALTIC|ALLIED|EUROPEAN) AIRSPACE', 'SABOTAGE', 'SABOTEUR', 'HYBRID (WAR|WARFARE|ATTACKS?|THREATS?|CAMPAIGN|OPERATIONS?)',
+  'RUSSIAN? (DRONES?|MISSILES?|CRUISE MISSILES?|JETS?|FIGHTERS?|SPY|SPIES|AIRCRAFT|PLANES?|BOMBERS?|WARSHIPS?|SHIPS?|TANKERS?|HELICOPTERS?|SUBMARINES?|AGENTS?|HACKERS?|INTELLIGENCE|INCURSIONS?|PROVOCATIONS?|ESPIONAGE|CYBER ?ATTACKS?)',
+  'SHADOW FLEET', '(UNDERSEA|SUBSEA|BALTIC|UNDERWATER) CABLES?', 'GPS (JAMMING|INTERFERENCE|SPOOFING)', '\\bKH-?101\\b', '\\bGERAN\\b', '\\bSHAHEDS?\\b',
+  'ARTICLE (4|5|FOUR|FIVE)\\b', 'EASTERN (FLANK|SENTRY|SHIELD)', 'DRONE WALL', '\\bGRU\\b', '\\bFSB\\b', 'KALININGRAD', 'BALTIC AIR POLICING',
+];
+
 export const THEATRES = {
   taiwan: {
     id: 'taiwan',
@@ -703,6 +713,74 @@ export const THEATRES = {
       { names: ['Strasbourg'], lat: 48.57, lng: 7.75, label: 'Strasbourg', level: 'city' },
       { names: ['Nice'], lat: 43.7, lng: 7.27, label: 'Nice', level: 'city' },
       { names: ['Montpellier'], lat: 43.61, lng: 3.88, label: 'Montpellier', level: 'city' },
+    ],
+  },
+  nato: {
+    id: 'nato',
+    dir: 'nato-events',
+    // News only: GDELT codes events by country, and every strike, crime and
+    // football match in Poland would count as a Russian attack on it.
+    gdelt: { fips: ['PL'], defaultGeo: 'Europe', disabled: true },
+    actorMap: [
+      ['RUSSIA|KREMLIN|MOSCOW|PUTIN|\\bGRU\\b|\\bFSB\\b', 'Russia'],
+      ['\\bNATO\\b|RUTTE|SHAPE|GRYNKEWICH', 'NATO'],
+      ['POLAND|POLISH|TUSK|WARSAW', 'Poland'],
+      ['FINLAND|FINNISH|STUBB|HELSINKI', 'Finland'],
+      ['ROMANIA|BUCHAREST', 'Romania'],
+      ['ESTONIA|LATVIA|LITHUANIA|BALTIC', 'Baltic states'],
+    ],
+    // Google News sorts by relevance and returns old stories first on a quiet
+    // day, so these searches ask for the last three days only.
+    rssFeeds: [
+      gnews('gnews-nato-airspace', 'nato', 'Russia NATO airspace drone missile when:3d', NATO_RUSSIA_MATCH),
+      gnews('gnews-nato-hybrid', 'nato', 'Russia hybrid attack Europe sabotage when:3d', NATO_RUSSIA_MATCH),
+      gnews('gnews-nato-poland', 'nato', 'Russian drone missile Poland when:3d', NATO_RUSSIA_MATCH),
+      gnews('gnews-nato-nordic', 'nato', 'Russia Finland Sweden missile airspace when:3d', NATO_RUSSIA_MATCH),
+      gnews('gnews-nato-baltic', 'nato', 'Russia Estonia Latvia Lithuania airspace when:3d', NATO_RUSSIA_MATCH),
+      gnews('gnews-nato-romania', 'nato', 'Russian drone Romania Black Sea ships when:3d', NATO_RUSSIA_MATCH),
+      { id: 'notesfrompoland', theatre: 'nato', name: 'Notes from Poland', url: 'https://notesfrompoland.com/feed/', match: NATO_RUSSIA_MATCH },
+      { id: 'yle-news', theatre: 'nato', name: 'Yle News', url: 'https://feeds.yle.fi/uutiset/v1/recent.rss?publisherIds=YLE_NEWS', match: NATO_RUSSIA_MATCH },
+      { id: 'lrt-english', theatre: 'nato', name: 'LRT English', url: 'https://www.lrt.lt/en/news-in-english?rss', match: NATO_RUSSIA_MATCH },
+      { id: 'lsm-english', theatre: 'nato', name: 'LSM Latvia', url: 'https://eng.lsm.lv/rss/', match: NATO_RUSSIA_MATCH },
+      { id: 'ukdj', theatre: 'nato', name: 'UK Defence Journal', url: 'https://ukdefencejournal.org.uk/feed/', match: NATO_RUSSIA_MATCH },
+      { id: 'defensenews-europe', theatre: 'nato', name: 'Defense News', url: 'https://www.defensenews.com/arc/outboundfeeds/rss/category/global/europe/?outputType=xml', match: NATO_RUSSIA_MATCH },
+      { id: 'defence24', theatre: 'nato', name: 'Defence24', url: 'https://defence24.com/_rss', match: NATO_RUSSIA_MATCH },
+      { id: 'bbc-europe-nato', theatre: 'nato', name: 'BBC Europe', url: 'https://feeds.bbci.co.uk/news/world/europe/rss.xml', match: NATO_RUSSIA_MATCH },
+      { id: 'guardian-europe', theatre: 'nato', name: 'The Guardian', url: 'https://www.theguardian.com/world/europe-news/rss', match: NATO_RUSSIA_MATCH },
+      { id: 'dw-europe', theatre: 'nato', name: 'DW', url: 'https://rss.dw.com/rdf/rss-en-eu', match: NATO_RUSSIA_MATCH },
+    ],
+    reliefwebIso3: null, // a campaign across many countries; RSS covers it
+    osm: { countryCodes: ['pl', 'ro', 'fi', 'ee', 'lv', 'lt', 'de', 'dk', 'se', 'no'], bbox: [43.5, 4.0, 70.5, 32.0] },
+    gazetteer: [
+      { names: ['Warsaw'], lat: 52.23, lng: 21.01, label: 'Warsaw', level: 'city', capital: true },
+      { names: ['Lublin'], lat: 51.25, lng: 22.57, label: 'Lublin', level: 'city' },
+      { names: ['Rzeszów', 'Rzeszow'], lat: 50.04, lng: 22.0, label: 'Rzeszów', level: 'city' },
+      { names: ['Hrubieszów', 'Hrubieszow'], lat: 50.81, lng: 23.89, label: 'Hrubieszów', level: 'city' },
+      { names: ['Gdańsk', 'Gdansk'], lat: 54.35, lng: 18.65, label: 'Gdańsk', level: 'city' },
+      { names: ['Braniewo'], lat: 54.38, lng: 19.82, label: 'Braniewo', level: 'city' },
+      { names: ['Bucharest'], lat: 44.43, lng: 26.1, label: 'Bucharest', level: 'city', capital: true },
+      { names: ['Galați', 'Galati'], lat: 45.43, lng: 28.04, label: 'Galați', level: 'city' },
+      { names: ['Tulcea'], lat: 45.18, lng: 28.8, label: 'Tulcea', level: 'city' },
+      { names: ['Sulina'], lat: 45.16, lng: 29.65, label: 'Sulina', level: 'city' },
+      { names: ['Constanța', 'Constanta'], lat: 44.18, lng: 28.63, label: 'Constanța', level: 'city' },
+      { names: ['Helsinki'], lat: 60.17, lng: 24.94, label: 'Helsinki', level: 'city', capital: true },
+      { names: ['Pyhäjärvi', 'Pyhajarvi'], lat: 63.68, lng: 25.98, label: 'Pyhäjärvi', level: 'city' },
+      { names: ['Haapajärvi', 'Haapajarvi'], lat: 63.75, lng: 25.32, label: 'Haapajärvi', level: 'city' },
+      { names: ['Porvoo'], lat: 60.39, lng: 25.66, label: 'Porvoo', level: 'city' },
+      { names: ['Tallinn'], lat: 59.44, lng: 24.75, label: 'Tallinn', level: 'city', capital: true },
+      { names: ['Narva'], lat: 59.38, lng: 28.19, label: 'Narva', level: 'city' },
+      { names: ['Riga'], lat: 56.95, lng: 24.11, label: 'Riga', level: 'city', capital: true },
+      { names: ['Rēzekne', 'Rezekne'], lat: 56.51, lng: 27.33, label: 'Rēzekne', level: 'city' },
+      { names: ['Vilnius'], lat: 54.69, lng: 25.28, label: 'Vilnius', level: 'city', capital: true },
+      { names: ['Kaunas'], lat: 54.9, lng: 23.9, label: 'Kaunas', level: 'city' },
+      { names: ['Leipzig'], lat: 51.34, lng: 12.37, label: 'Leipzig', level: 'city' },
+      { names: ['Copenhagen'], lat: 55.68, lng: 12.57, label: 'Copenhagen', level: 'city', capital: true },
+      { names: ['Malmö', 'Malmo'], lat: 55.6, lng: 13.0, label: 'Malmö', level: 'city' },
+      { names: ['Gotland'], lat: 57.47, lng: 18.49, label: 'Gotland', level: 'region' },
+      { names: ['Gulf of Finland'], lat: 59.85, lng: 26.0, label: 'Gulf of Finland', level: 'region' },
+      { names: ['Baltic Sea'], lat: 57.0, lng: 19.5, label: 'Baltic Sea', level: 'region' },
+      { names: ['Black Sea'], lat: 44.3, lng: 30.5, label: 'Black Sea', level: 'region' },
+      { names: ['Kaliningrad'], lat: 54.71, lng: 20.51, label: 'Kaliningrad', level: 'city' },
     ],
   },
 };
