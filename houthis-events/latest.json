@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "houthis",
-  "collectedAt": "2027-01-02T11:20:39.137Z",
+  "collectedAt": "2027-01-02T12:50:54.215Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 36
+      "count": 2
     },
     {
       "id": "gcaptain",
@@ -20,8 +20,8 @@
       "id": "bbc-yemen",
       "url": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
       "status": "ok",
-      "count": 9,
-      "filtered": 25
+      "count": 8,
+      "filtered": 26
     },
     {
       "id": "gnews-houthis",
@@ -40,9 +40,9 @@
     {
       "id": "splash247",
       "url": "https://splash247.com/feed/",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS splash247 request failed with HTTP 415"
+      "status": "ok",
+      "count": 1,
+      "filtered": 9
     },
     {
       "id": "loadstar",
@@ -80,8 +80,46 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 336,
+  "count": 337,
   "events": [
+    {
+      "id": "news-r36tth",
+      "kind": "news",
+      "date": "2027-01-02",
+      "isoDate": "2027-01-02T12:43:59.000Z",
+      "description": "Burnham urged alternative to Iran strikes in Trump call, No 10 says (BBC, 2027-01-02. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "BBC",
+      "axis": "Other",
+      "tags": [
+        "BBC",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "BBC",
+      "source": "BBC",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "news-1hvjcsq",
+      "kind": "news",
+      "date": "2027-01-02",
+      "isoDate": "2027-01-02T12:31:31.000Z",
+      "description": "What we know about US and Israel's latest strikes on Iran (BBC, 2027-01-02. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "BBC",
+      "axis": "Other",
+      "tags": [
+        "BBC",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "BBC",
+      "source": "BBC",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss"
+    },
     {
       "id": "news-1ltcatk",
       "kind": "news",
@@ -100,44 +138,6 @@
       "locationStr": "BBC",
       "source": "BBC",
       "sourceUrl": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "news-1hvjcsq",
-      "kind": "news",
-      "date": "2027-01-02",
-      "isoDate": "2027-01-02T11:13:58.000Z",
-      "description": "What we know about US and Israel's latest strikes on Iran (BBC, 2027-01-02. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "BBC",
-      "axis": "Other",
-      "tags": [
-        "BBC",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "BBC",
-      "source": "BBC",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "news-r36tth",
-      "kind": "news",
-      "date": "2027-01-02",
-      "isoDate": "2027-01-02T09:57:02.000Z",
-      "description": "Burnham urged alternative to Iran strikes in Trump call, No 10 says (BBC, 2027-01-02. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "BBC",
-      "axis": "Other",
-      "tags": [
-        "BBC",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "BBC",
-      "source": "BBC",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "news-n70eij",
@@ -162,7 +162,7 @@
       "id": "news-plfmdx",
       "kind": "news",
       "date": "2027-01-02",
-      "isoDate": "2027-01-02T05:00:05.000Z",
+      "isoDate": "2027-01-02T06:35:55.000Z",
       "description": "Iran Has Upended How Oil Is Shipped With Attacks on Tankers - The New York Times (The New York Times, 2027-01-02. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -1383,6 +1383,74 @@
         "goldstein": -5,
         "tone": -3.86,
         "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340689172",
+      "kind": "event",
+      "date": "2027-01-02",
+      "isoDate": "2027-01-02T00:00:00.000Z",
+      "observedAt": "2027-01-02T11:45:00.000Z",
+      "description": "Fight — American → Yemen near Yemen. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Fight (GDELT 190)",
+      "actor": "American",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.ibtimes.co.uk/trump-blames-iran-uss-cole-bombing-war-post-before-fox-news-jennifer-griffin-issues-blunt-1842393",
+      "gdelt": {
+        "globalEventId": "1340689172",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -6.7,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340689197",
+      "kind": "event",
+      "date": "2027-01-02",
+      "isoDate": "2027-01-02T00:00:00.000Z",
+      "observedAt": "2027-01-02T11:45:00.000Z",
+      "description": "Fight — United States → Yemen near Yemen. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Fight (GDELT 190)",
+      "actor": "United States",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.ibtimes.co.uk/trump-blames-iran-uss-cole-bombing-war-post-before-fox-news-jennifer-griffin-issues-blunt-1842393",
+      "gdelt": {
+        "globalEventId": "1340689197",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -6.7,
+        "mentions": 2,
         "sources": 1
       }
     },
@@ -10298,29 +10366,6 @@
       "locationStr": "The Seattle Times",
       "source": "The Seattle Times",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbDBVNFNCeFJvc0JGSEMwclE0VVREWGdvVGNNNUxIY2JaOUNpaU82dDZ0Y044RWZmS1p1ZEpLT0h0YmZFUzcxcGVvYlpaWFczTzZSYlBkLXJnQ3RzRFRQM2xUMElOSS1kNGRLaGZ0LTl3dmtZNDBkbEdvNDlqV3hRODdheHdzTEdsdUVtTk9faTA3di1kRGE2TE0tamcydnhvbGd3cmVrek9PSmZkOE5YWFVfSjRCa0hOYlhMZ1pkaWJOdw?oc=5"
-    },
-    {
-      "id": "news-1ptw0mf",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T11:50:49.000Z",
-      "description": "Houthis claim attacks on Saudi energy sites, tell Red Sea ports to evacuate - MLQ.ai (MLQ.ai, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "MLQ.ai",
-      "axis": "Other",
-      "tags": [
-        "MLQ.ai",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Red Sea",
-      "source": "MLQ.ai",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORWVrOUVBT19HR2Y5RFZ5ckRaRmtLRVZjakc3ODFjSHdLblIyc2l3Yjg3eHQ0elhpa01wZDJpTi1jejYyUjY2WU9WemlyVWZyLVR6MlBtd0VEMFptOGhxeDA3Q3JOc2t3aDQzTnVvMEhPRWEyQjVNVGgxRl9FZXNVdE1YTmpLMVkxTlRWeGo5cUthSzg2YzY2UVpnSQ?oc=5",
-      "lat": 15.5,
-      "lng": 41.5,
-      "coordsNote": "Headline gazetteer match: \"Red Sea\" (region); verify via source article."
     }
   ]
 }

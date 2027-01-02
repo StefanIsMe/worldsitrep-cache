@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "taiwan",
-  "collectedAt": "2027-01-02T11:20:39.137Z",
+  "collectedAt": "2027-01-02T12:50:54.215Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 9
+      "count": 1
     },
     {
       "id": "taipei-times",
@@ -34,8 +34,8 @@
       "id": "scmp-china",
       "url": "https://www.scmp.com/rss/4/feed",
       "status": "ok",
-      "count": 45,
-      "filtered": 5
+      "count": 44,
+      "filtered": 6
     },
     {
       "id": "dw-asia",
@@ -48,15 +48,15 @@
       "id": "st-asia",
       "url": "https://www.straitstimes.com/news/asia/rss.xml",
       "status": "ok",
-      "count": 11,
-      "filtered": 34
+      "count": 10,
+      "filtered": 32
     },
     {
       "id": "gnews-arms",
       "url": "https://news.google.com/rss/search?q=Taiwan%20US%20arms%20sale&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-arms request failed with HTTP 429"
     },
     {
       "id": "gnews-kinmen",
@@ -68,9 +68,9 @@
     {
       "id": "gnews-hankuang",
       "url": "https://news.google.com/rss/search?q=Taiwan%20Han%20Kuang%20military%20drills&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-hankuang request failed with HTTP 429"
+      "status": "ok",
+      "count": 50,
+      "filtered": 0
     },
     {
       "id": "reliefweb",
@@ -80,8 +80,27 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 314,
+  "count": 313,
   "events": [
+    {
+      "id": "news-11p0662",
+      "kind": "news",
+      "date": "2027-01-02",
+      "isoDate": "2027-01-02T12:00:10.000Z",
+      "description": "US pressure in South China Sea will not ease despite Cuba strikes, leading scholar says (SCMP, 2027-01-02. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "SCMP",
+      "axis": "Other",
+      "tags": [
+        "SCMP",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "SCMP",
+      "source": "SCMP",
+      "sourceUrl": "https://www.scmp.com/news/china/diplomacy/article/3380119/us-pressure-south-china-sea-will-not-ease-despite-cuba-strikes-leading-scholar-says"
+    },
     {
       "id": "news-11ju9uz",
       "kind": "news",
@@ -590,6 +609,40 @@
         "goldstein": -7.2,
         "tone": -4.02,
         "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340686633",
+      "kind": "event",
+      "date": "2027-01-02",
+      "isoDate": "2027-01-02T00:00:00.000Z",
+      "observedAt": "2027-01-02T11:30:00.000Z",
+      "description": "Fight — Unspecified → Congress near Taiwan. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 24,
+      "lng": 121,
+      "action": "Fight (GDELT 192)",
+      "actor": "Unspecified",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://theconversation.com/us-and-israel-strikes-on-iran-mean-the-war-will-go-on-for-a-long-time-and-at-great-cost-299714",
+      "gdelt": {
+        "globalEventId": "1340686633",
+        "eventCode": "192",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -9.5,
+        "tone": -4.55,
+        "mentions": 2,
         "sources": 1
       }
     },
@@ -8905,63 +8958,6 @@
       "locationStr": "The Japan Times",
       "source": "The Japan Times",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWGhiY2kxMFpBMjhFLTIwSEFIeXZKaUF3U3J5b2dUa0V3MUJSLUdCOUlJVWZCVHdXNDRNLTQwWVhnTk0xRU1VNEZHbWl6N3djTlNxNVdTUlRyWHFZLUVITWlNT0otZmRuLXRQdFl0Mm4xNWtOd3BlcE1SWExoeGtXM3JPR0RwbXFvcThydUp2cXdISlk1bVJrUGsyLUhHVU1ReVE?oc=5"
-    },
-    {
-      "id": "news-clv883",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T12:30:15.000Z",
-      "description": "From tourism to ‘Chinamaxxing’, is this a very Chinese time for soft power? (SCMP, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "SCMP",
-      "axis": "Other",
-      "tags": [
-        "SCMP",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "SCMP",
-      "source": "SCMP",
-      "sourceUrl": "https://www.scmp.com/news/china/politics/article/3379789/tourism-chinamaxxing-very-chinese-time-soft-power"
-    },
-    {
-      "id": "news-18ll6cr",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T11:52:14.000Z",
-      "description": "China and Japan locked in stand-off over Osaka, Chongqing consular appointments (SCMP, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "SCMP",
-      "axis": "Other",
-      "tags": [
-        "SCMP",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "SCMP",
-      "source": "SCMP",
-      "sourceUrl": "https://www.scmp.com/news/china/diplomacy/article/3379843/china-and-japan-locked-stand-over-osaka-chongqing-consular-appointments"
-    },
-    {
-      "id": "news-1g0ob7k",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T11:21:00.000Z",
-      "description": "Chilling Pentagon report warns China’s Taiwan war games risk sparking US clash - The Independent (The Independent, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Independent",
-      "axis": "Other",
-      "tags": [
-        "The Independent",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Independent",
-      "source": "The Independent",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbHFQN0ZjVlBxQjI2WG11Ry1BTy1OU0hBaktGbjlVTEZlNHZRSkVLWUR2MUc3bk90R1gySUw4cTF1RW1GRFBnU3cxSnFtODRkREwwMzhWbjE1NEF5OU9nZ3hmZk4zdnltQzFYV0RMd0FzMVpHYWZYcXE5RTVtZEs3T3JkVEI2ek95T1ZFel8xS01zWWwxaE5j?oc=5"
     }
   ]
 }
