@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "arctic",
-  "collectedAt": "2027-01-02T04:19:28.555Z",
+  "collectedAt": "2027-01-02T05:19:49.394Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 10
+      "count": 11
     },
     {
       "id": "rci-arctic",
@@ -40,9 +40,9 @@
     {
       "id": "cryopolitics",
       "url": "https://www.cryopolitics.com/feed/",
-      "status": "ok",
-      "count": 3,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS cryopolitics request failed: fetch failed"
     },
     {
       "id": "gnews-svalbard",
@@ -480,6 +480,40 @@
         "goldstein": -10,
         "tone": -0.7,
         "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340652915",
+      "kind": "event",
+      "date": "2027-01-02",
+      "isoDate": "2027-01-02T00:00:00.000Z",
+      "observedAt": "2027-01-02T04:45:00.000Z",
+      "description": "Threat — St Petersburg → Community near Petersburg, Sankt-Peterburg, Russia. Machine-coded by GDELT 2.1 (7 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 59.8944,
+      "lng": 30.2642,
+      "action": "Threat (GDELT 1384)",
+      "actor": "St Petersburg",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Petersburg, Sankt-Peterburg, Russia",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.fox13news.com/news/st-petersburg-jewish-experience-community-plans-celebration-after-alleged-mass-shooting-plot",
+      "gdelt": {
+        "globalEventId": "1340652915",
+        "eventCode": "1384",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -7,
+        "tone": -3.5,
+        "mentions": 7,
         "sources": 1
       }
     },
@@ -6069,25 +6103,6 @@
       "lat": 72,
       "lng": -40,
       "coordsNote": "Headline gazetteer match: \"Greenland\" (region); verify via source article."
-    },
-    {
-      "id": "news-1yhyc2m",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T05:00:47.000Z",
-      "description": "Russia's Arctic LNG fleet is empty with nowhere to go days before EU ban - The Kyiv Independent (The Kyiv Independent, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Kyiv Independent",
-      "axis": "Other",
-      "tags": [
-        "The Kyiv Independent",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Kyiv Independent",
-      "source": "The Kyiv Independent",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYTg2dUJNdmxUQUgwTjVhVExudHJ2NU9OTXJ4dVRyd1JJcjluN0hOWUtTR2MwSlBVYURuajJZaWxMTXc4MTFwalpEYXlvbTI5RDM5VF9zTFBLWUs5MVJuM2VLYzFGUHRkd1hIeTFfbTA4ZVBqS05XZWRudW9WWmRhUlFqWTVibzFBM2pILUgtS0F4R192VDQ1OHBQQVJPSDdpUEE?oc=5"
     }
   ]
 }

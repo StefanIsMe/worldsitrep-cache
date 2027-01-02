@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "houthis",
-  "collectedAt": "2027-01-02T04:19:28.555Z",
+  "collectedAt": "2027-01-02T05:19:49.394Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 23
+      "count": 26
     },
     {
       "id": "gcaptain",
@@ -40,9 +40,9 @@
     {
       "id": "splash247",
       "url": "https://splash247.com/feed/",
-      "status": "ok",
-      "count": 1,
-      "filtered": 9
+      "status": "failed",
+      "count": 0,
+      "error": "RSS splash247 request failed with HTTP 415"
     },
     {
       "id": "loadstar",
@@ -80,7 +80,7 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 347,
+  "count": 345,
   "events": [
     {
       "id": "news-16pwgr1",
@@ -914,6 +914,108 @@
         "goldstein": -2,
         "tone": -8.02,
         "mentions": 6,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340652051",
+      "kind": "event",
+      "date": "2027-01-02",
+      "isoDate": "2027-01-02T00:00:00.000Z",
+      "observedAt": "2027-01-02T04:30:00.000Z",
+      "description": "Disapproval — Israel → Iran near Yemen. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Disapproval (GDELT 111)",
+      "actor": "Israel",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Disapproval"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.ironmountaindailynews.com/news/2027/01/us-and-israel-launch-joint-campaign-against-iran/",
+      "gdelt": {
+        "globalEventId": "1340652051",
+        "eventCode": "111",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -2,
+        "tone": -5.14,
+        "mentions": 2,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340652750",
+      "kind": "event",
+      "date": "2027-01-02",
+      "isoDate": "2027-01-02T00:00:00.000Z",
+      "observedAt": "2027-01-02T04:45:00.000Z",
+      "description": "Fight — President → Citizen near Yemen. Machine-coded by GDELT 2.1 (8 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Fight (GDELT 190)",
+      "actor": "President",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://pjmedia.com/josh-hammer/2027/01/01/trumps-cuba-strikes-were-well-within-his-constitutional-authority-n4961014",
+      "gdelt": {
+        "globalEventId": "1340652750",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -8.1,
+        "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340652775",
+      "kind": "event",
+      "date": "2027-01-02",
+      "isoDate": "2027-01-02T00:00:00.000Z",
+      "observedAt": "2027-01-02T04:45:00.000Z",
+      "description": "Fight — President → Yemen near Yemen. Machine-coded by GDELT 2.1 (2 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Fight (GDELT 190)",
+      "actor": "President",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://pjmedia.com/josh-hammer/2027/01/01/trumps-cuba-strikes-were-well-within-his-constitutional-authority-n4961014",
+      "gdelt": {
+        "globalEventId": "1340652775",
+        "eventCode": "190",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -8.1,
+        "mentions": 2,
         "sources": 1
       }
     },
@@ -10306,113 +10408,6 @@
       "lat": 15.5,
       "lng": 41.5,
       "coordsNote": "Headline gazetteer match: \"Red Sea\" (region); verify via source article."
-    },
-    {
-      "id": "news-9pcoln",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T05:14:16.000Z",
-      "description": "Yemen's Houthis issue Immediate Evacuation Warning for Seven Saudi Red Sea Ports; Shipping Companies urged to suspend Voyages - India Shipping News (India Shipping News, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "India Shipping News",
-      "axis": "Other",
-      "tags": [
-        "India Shipping News",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Red Sea",
-      "source": "India Shipping News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOcmp1amZjdXREOEdKNWJ2WFdTVFE4X0lMQjZUWUxLc1FNNTdndlpVaDY5dWh6R2pzR3RYSUtvNjc4SV95NV9JT09CZkVOZngtVlJSZ3RGOGZUX05waEhLMmxZcV9FWHZlYk42VFMzWjY2UUZ4TFlUWXQ0RGI4Qm5XTWRId0xIcUlUOHV0VklwNTB2emJoWFJTaFJfWThuOHNSM2p2VWtnRlc1ODlzcGZwSHZMYjhCcWdDUnlzTjhJbXVWNS1ocGVpQU1TWjFKX1Z5MjlUTFo3M2lpeVlGVFh1anJ0THkzMEZsaVludmZqeUhuaHhSVWlFMklkR283cUtQdnJrTV81VVQ?oc=5",
-      "lat": 15.5,
-      "lng": 41.5,
-      "coordsNote": "Headline gazetteer match: \"Red Sea\" (region); verify via source article."
-    },
-    {
-      "id": "news-11qmdr9",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T04:31:16.000Z",
-      "description": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports - Al Jazeera (Al Jazeera, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Al Jazeera",
-      "axis": "Other",
-      "tags": [
-        "Al Jazeera",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Red Sea",
-      "source": "Al Jazeera",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMDdhUi1laE4ydjM5Z0NTakRkWU1KTVo3aDRHcnZXbE9xLU9mei1QVHNZazFHWUlXRXBieUYySVJHLXdHTm1pQmxmVTJpcUl0aG05TXF4amY1VGZsaFJnWms5N3YyNmNTYXBmSUZ1UjdJQk5yVloyMVVSem5aR0dUZjUwS1dpQWtuME5SX2o5Vk44UmJ5NFBBZGlBM1FzVWY1dms1QVpDODdkUkMzazhlcdIBtgFBVV95cUxPU1dqbFpKZ2RlM2hjYTlUal9iaUZjUGVjX3BZWUVNdkpoSlp5aXlKa3RaQkpkUnhHY0xELUVrbElRZVJQd3hyQjlEd3hva2YzX0FYV1RZS1BZT25RLTZTcFljYnF6QndqbEZ1ZEJqOGMtb0RCOWFFZWxValhLNldwVldqdUUyYlA3SWxzMmdBV1M0TnFZLU9BcnlybTd3VlR2S09oNjd5SGJTbzYyOXFvNU5lM19ydw?oc=5",
-      "lat": 15.5,
-      "lng": 41.5,
-      "coordsNote": "Headline gazetteer match: \"Red Sea\" (region); verify via source article."
-    },
-    {
-      "id": "news-ghbey0",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T04:31:16.000Z",
-      "description": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports - Al Jazeera (Al Jazeera, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Al Jazeera",
-      "axis": "Other",
-      "tags": [
-        "Al Jazeera",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Red Sea",
-      "source": "Al Jazeera",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMDdhUi1laE4ydjM5Z0NTakRkWU1KTVo3aDRHcnZXbE9xLU9mei1QVHNZazFHWUlXRXBieUYySVJHLXdHTm1pQmxmVTJpcUl0aG05TXF4amY1VGZsaFJnWms5N3YyNmNTYXBmSUZ1UjdJQk5yVloyMVVSem5aR0dUZjUwS1dpQWtuME5SX2o5Vk44UmJ5NFBBZGlBM1FzVWY1dms1QVpDODdkUkMzazhlcQ?oc=5",
-      "lat": 15.5,
-      "lng": 41.5,
-      "coordsNote": "Headline gazetteer match: \"Red Sea\" (region); verify via source article."
-    },
-    {
-      "id": "news-1pjm8zq",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T04:30:00.000Z",
-      "description": "Saudi Arabia lifts Jazan alert; UKMTO says tanker hit at refinery - StreetInsider (StreetInsider, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "StreetInsider",
-      "axis": "Other",
-      "tags": [
-        "StreetInsider",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "StreetInsider",
-      "source": "StreetInsider",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdEludGx2Ni10MlRzdnpIUksxWl9kZ0RnODdHX2J5ZnItWUkyN2FFbGx1NV9sTHlBeGUtdnJkb00zNzdKUDRscl9JcjNEbllyUmdFWmFDa1JZak5halgzcm1Fem84MDdTVFA5S1U2LW41TUwwQTJFeUZrSUYzY1pBeG9aeEVvT0dzb3BFZVhMeWtQTGpuTFI4dVQ3WVZpWVFSTXRWNElvRnRaVXVRaERoNFRFTE9faV95NVdN?oc=5"
-    },
-    {
-      "id": "news-1fhydhl",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T04:25:33.000Z",
-      "description": "Houthis Claim Four Attacks on Saudi Infrastructure, Warn Seven Ports to Evacuate: how 25 outlets framed it - NewsCord (NewsCord, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "NewsCord",
-      "axis": "Other",
-      "tags": [
-        "NewsCord",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "NewsCord",
-      "source": "NewsCord",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQR2MxbmY1WjFZblJnRWNiWndYNEVhbFlBSlI2T2tCdFlockJMTjFmTmh0R0VDR2wwWWJEMVhrLWswWFlSTnBFaEdsUTF4ZWlkSWtybVFMazBweXB2cEdjVVJBeFJLZHhQTDRRN1JuZHhhWkRhT1JWQjh1M0FZWVpIdWJuZnZvb2JCdldvdUd3Q1N5VnR4TlY2TEtaUTA3a09rc3lES19yaFMzb05YZmtUMjBwaHAwVDBFV3lUYmFOMTgya0JnOXlWUW50UHdsLWJOcjFGb3JuYnlaQUdkY1Vz?oc=5"
     }
   ]
 }
