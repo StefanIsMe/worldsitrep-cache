@@ -27,6 +27,7 @@ export const THEATER_SLUGS = {
     "will-russia-invade-another-country-in-2026",
     "will-any-country-leave-nato-in-2025",
     "military-action-in-kaliningrad-oblast-by",
+    "ukraine-signs-peace-deal-with-russia-before-2027",
   ],
   taiwan: ["will-china-invade-taiwan-before-2027", "will-china-invade-taiwan-by-december-31-2027"],
   gaza: ["israel-x-hamas-ceasefire-phase-ii-by-october-31", "will-hamaz-disarm-by-december-31"],
