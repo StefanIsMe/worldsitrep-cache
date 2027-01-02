@@ -99,6 +99,7 @@ jobs:
         continue-on-error: true
         env:
           AISSTREAM_API_KEY: ${{ secrets.AISSTREAM_API_KEY }}
+          AIS_STREAM_URL: ${{ vars.AIS_STREAM_URL }}
         run: node scripts/collect-global-ais.mjs
       - name: Commit watchdog refresh
         if: steps.gate.outputs.fresh != 'true'

@@ -180,7 +180,7 @@ Raw feed URLs:
 - https://raw.githubusercontent.com/StefanIsMe/worldsitrep-cache/main/territory-daily/index.json (timeline day list for the site scrubber)
 - https://raw.githubusercontent.com/StefanIsMe/worldsitrep-cache/main/zone-proposals/latest.json
 - https://raw.githubusercontent.com/StefanIsMe/worldsitrep-cache/main/commercial-data/index.json
-- https://raw.githubusercontent.com/StefanIsMe/worldsitrep-cache/main/global-vessel-data/index.json (needs AISSTREAM_API_KEY; stale without it)
+- https://raw.githubusercontent.com/StefanIsMe/worldsitrep-cache/main/global-vessel-data/index.json (ended 30 December 2026: AISStream shut down; needs a successor in AIS_STREAM_URL + AISSTREAM_API_KEY)
 
 Schedules: `.github/workflows/collect-cache.yml` runs hourly (minute 7);
 `.github/workflows/collect-daily.yml` runs daily (01:23 UTC) for Taiwan MND
