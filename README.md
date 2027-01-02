@@ -49,8 +49,8 @@ No website source code lives here. Free-tier only: no API keys, no paid services
   with the match in `coordsNote`; placeless headlines and theatre-wide
   assessments honestly stay `unplaced`. The stage runs over the merged set,
   so previously collected items gain coords on later runs too.
-- `<theatre>-events/latest.json` — rolling live-wire feeds for the other 10
-  theatres (taiwan, gaza, iran, sahel, korea, arctic, us-election, houthis, myanmar, france): same
+- `<theatre>-events/latest.json` — rolling live-wire feeds for the other 12
+  theatres (taiwan, gaza, iran, sahel, korea, arctic, us-election, houthis, myanmar, france, greenland, nato): same
   envelope, retention (72h events/news, 14d reports, cap 1500, newest first),
   per-source statuses, and warehouse layout (`latest/status/index/days/`)
   as ukraine-events, driven by per-theatre configs
@@ -173,6 +173,8 @@ Raw feed URLs:
 - https://raw.githubusercontent.com/StefanIsMe/worldsitrep-cache/main/houthis-events/latest.json
 - https://raw.githubusercontent.com/StefanIsMe/worldsitrep-cache/main/myanmar-events/latest.json
 - https://raw.githubusercontent.com/StefanIsMe/worldsitrep-cache/main/france-events/latest.json
+- https://raw.githubusercontent.com/StefanIsMe/worldsitrep-cache/main/greenland-events/latest.json
+- https://raw.githubusercontent.com/StefanIsMe/worldsitrep-cache/main/nato-events/latest.json
 - https://raw.githubusercontent.com/StefanIsMe/worldsitrep-cache/main/territory-daily/latest.json
 - https://raw.githubusercontent.com/StefanIsMe/worldsitrep-cache/main/territory-daily/status.json (run-liveness record: checkedAt + snapshot id + per-class census)
 - https://raw.githubusercontent.com/StefanIsMe/worldsitrep-cache/main/territory-daily/index.json (timeline day list for the site scrubber)

@@ -24,7 +24,7 @@ const GLOBAL_MAX = 48;
 
 export const THEATRES = [
   "ukraine", "taiwan", "gaza", "iran", "sahel", "korea", "arctic",
-  "us-election", "houthis", "myanmar", "france", "greenland",
+  "us-election", "houthis", "myanmar", "france", "greenland", "nato",
 ];
 
 // Lexicons, matched case-insensitively against the title on word

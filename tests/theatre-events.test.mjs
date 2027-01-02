@@ -15,7 +15,7 @@ const cfg = (id) => getTheatre(id);
 const gdeltOpts = (id) => ({ ...cfg(id).gdelt, actorMap: cfg(id).actorMap });
 
 // --- Config validity: every theatre is fully specified ---
-assert.deepEqual([...THEATRE_IDS].sort(), ['arctic', 'france', 'gaza', 'greenland', 'houthis', 'iran', 'korea', 'myanmar', 'sahel', 'taiwan', 'us-election']);
+assert.deepEqual([...THEATRE_IDS].sort(), ['arctic', 'france', 'gaza', 'greenland', 'houthis', 'iran', 'korea', 'myanmar', 'nato', 'sahel', 'taiwan', 'us-election']);
 for (const id of THEATRE_IDS) {
   const c = cfg(id);
   assert.equal(c.dir, `${id}-events`, `${id}: warehouse dir`);
@@ -253,7 +253,7 @@ assert.equal(THEATRE_EVENTS_SCHEMA_VERSION, 1, 'envelope-compatible with ukraine
   const tmp = mkdtempSync(join(tmpdir(), 'wsr-theatres-'));
   const results = await collect({ all: true, inputPath: 'tests/fixtures/theatre-events.fixture.json', root: tmp, collectedAt: '2026-09-21T06:00:00.000Z' });
   assert.deepEqual(Object.keys(results).sort(), [...THEATRE_IDS].sort());
-  const expected = { taiwan: 3, gaza: 5, iran: 3, sahel: 4, korea: 2, arctic: 2, 'us-election': 2, houthis: 4, myanmar: 4, france: 4, greenland: 2 };
+  const expected = { taiwan: 3, gaza: 5, iran: 3, sahel: 4, korea: 2, arctic: 2, 'us-election': 2, houthis: 4, myanmar: 4, france: 4, greenland: 2, nato: 2 };
   for (const [id, count] of Object.entries(expected)) {
     const r = results[id];
     assert.equal(r.changed, true, `${id}: first run writes`);
@@ -305,6 +305,9 @@ assert.equal(THEATRE_EVENTS_SCHEMA_VERSION, 1, 'envelope-compatible with ukraine
   assert.equal(find('france', 'Paris, France').locationStr, 'Paris, France');
   assert.equal(find('france', 'Lyon (Fixture)').locationStr, 'Lyon');
   assert.equal(find('france', 'Zidane'), undefined, 'off-topic france24-en item filtered out');
+  assert.equal(find('nato', 'Hrubieszów').locationStr, 'Hrubieszów');
+  assert.equal(find('nato', 'Gulf of Finland').locationStr, 'Gulf of Finland');
+  assert.equal(find('nato', 'tram line'), undefined, 'ordinary Polish news is not the campaign');
   assert.equal(find('taiwan', 'Taipei Times Taiwan poll').coordsTier, 'unplaced');
   assert.equal(find('gaza', 'IDF strikes Hamas targets').locationStr, 'Rafah', 'filtered-in jpost item geocodes');
   assert.equal(find('gaza', 'press pool ban'), undefined, 'off-topic jpost item filtered out');

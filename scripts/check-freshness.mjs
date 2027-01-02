@@ -23,6 +23,7 @@ export const GROUPS = {
       'myanmar-events/latest.json',
       'france-events/latest.json',
       'greenland-events/latest.json',
+      'nato-events/latest.json',
       // Cross-theatre digest built from the wires above (homepage ticker and
       // "Latest from the wires"); rebuilt with them, so it ages with them.
       'headlines-data/latest.json',
