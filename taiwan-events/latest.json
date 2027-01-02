@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "taiwan",
-  "collectedAt": "2027-01-02T09:50:39.273Z",
+  "collectedAt": "2027-01-02T11:20:39.137Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 6
+      "count": 9
     },
     {
       "id": "taipei-times",
@@ -34,21 +34,21 @@
       "id": "scmp-china",
       "url": "https://www.scmp.com/rss/4/feed",
       "status": "ok",
-      "count": 44,
-      "filtered": 6
+      "count": 45,
+      "filtered": 5
     },
     {
       "id": "dw-asia",
       "url": "https://rss.dw.com/rdf/rss-en-asia",
       "status": "ok",
-      "count": 1,
-      "filtered": 9
+      "count": 2,
+      "filtered": 8
     },
     {
       "id": "st-asia",
       "url": "https://www.straitstimes.com/news/asia/rss.xml",
       "status": "ok",
-      "count": 12,
+      "count": 11,
       "filtered": 34
     },
     {
@@ -68,9 +68,9 @@
     {
       "id": "gnews-hankuang",
       "url": "https://news.google.com/rss/search?q=Taiwan%20Han%20Kuang%20military%20drills&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-hankuang request failed with HTTP 429"
     },
     {
       "id": "reliefweb",
@@ -80,8 +80,65 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 311,
+  "count": 314,
   "events": [
+    {
+      "id": "news-11ju9uz",
+      "kind": "news",
+      "date": "2027-01-02",
+      "isoDate": "2027-01-02T10:51:00.000Z",
+      "description": "Taiwan's vice president visits Austria amid China tensions (DW, 2027-01-02. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "DW",
+      "axis": "Other",
+      "tags": [
+        "DW",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "DW",
+      "source": "DW",
+      "sourceUrl": "https://www.dw.com/en/taiwan-s-vice-president-visits-austria-amid-china-tensions/a-80334913?maca=en-rss-en-asia-5133-rdf"
+    },
+    {
+      "id": "news-1ahbnln",
+      "kind": "news",
+      "date": "2027-01-02",
+      "isoDate": "2027-01-02T10:05:05.000Z",
+      "description": "Eyeing China, US turns to Asian allies to plug weapons production gaps (SCMP, 2027-01-02. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "SCMP",
+      "axis": "Other",
+      "tags": [
+        "SCMP",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "SCMP",
+      "source": "SCMP",
+      "sourceUrl": "https://www.scmp.com/news/china/military/article/3380052/eyeing-china-us-turns-asian-allies-plug-weapons-production-gaps"
+    },
+    {
+      "id": "news-d00a6k",
+      "kind": "news",
+      "date": "2027-01-02",
+      "isoDate": "2027-01-02T07:52:26.000Z",
+      "description": "China slams fresh strikes on Iran as analysts warn of forever war under ‘reckless’ Trump (SCMP, 2027-01-02. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "SCMP",
+      "axis": "Other",
+      "tags": [
+        "SCMP",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "SCMP",
+      "source": "SCMP",
+      "sourceUrl": "https://www.scmp.com/news/china/diplomacy/article/3380117/why-fresh-us-israel-strikes-iran-risk-forever-war-under-unreined-trump"
+    },
     {
       "id": "news-1anirrp",
       "kind": "news",
@@ -431,6 +488,108 @@
         "goldstein": -2,
         "tone": 2.22,
         "mentions": 8,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340683453",
+      "kind": "event",
+      "date": "2027-01-02",
+      "isoDate": "2027-01-02T00:00:00.000Z",
+      "observedAt": "2027-01-02T11:00:00.000Z",
+      "description": "Threat — Unspecified → China near Republic Of China, Taiwan (general), Taiwan. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 24,
+      "lng": 121,
+      "action": "Threat (GDELT 130)",
+      "actor": "Unspecified",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Republic Of China, Taiwan (general), Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.ghanamma.com/2027/01/02/beijings-taiwan-red-line-puts-washington-on-a-dangerous-collision-course/",
+      "gdelt": {
+        "globalEventId": "1340683453",
+        "eventCode": "130",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -4.02,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340683620",
+      "kind": "event",
+      "date": "2027-01-02",
+      "isoDate": "2027-01-02T00:00:00.000Z",
+      "observedAt": "2027-01-02T11:00:00.000Z",
+      "description": "Fight — China → China near Taipei, T'ai-pei, Taiwan. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 25.0478,
+      "lng": 121.532,
+      "action": "Fight (GDELT 192)",
+      "actor": "China",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Taipei, T'ai-pei, Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.ghanamma.com/2027/01/02/beijings-taiwan-red-line-puts-washington-on-a-dangerous-collision-course/",
+      "gdelt": {
+        "globalEventId": "1340683620",
+        "eventCode": "192",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -9.5,
+        "tone": -4.02,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340684267",
+      "kind": "event",
+      "date": "2027-01-02",
+      "isoDate": "2027-01-02T00:00:00.000Z",
+      "observedAt": "2027-01-02T11:00:00.000Z",
+      "description": "Force posture — Taiwan → Military near Taipei, T'ai-pei, Taiwan. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 25.0478,
+      "lng": 121.532,
+      "action": "Force posture (GDELT 154)",
+      "actor": "Taiwan",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Force posture"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Taipei, T'ai-pei, Taiwan",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.ghanamma.com/2027/01/02/beijings-taiwan-red-line-puts-washington-on-a-dangerous-collision-course/",
+      "gdelt": {
+        "globalEventId": "1340684267",
+        "eventCode": "154",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -7.2,
+        "tone": -4.02,
+        "mentions": 5,
         "sources": 1
       }
     },
@@ -8803,63 +8962,6 @@
       "locationStr": "The Independent",
       "source": "The Independent",
       "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbHFQN0ZjVlBxQjI2WG11Ry1BTy1OU0hBaktGbjlVTEZlNHZRSkVLWUR2MUc3bk90R1gySUw4cTF1RW1GRFBnU3cxSnFtODRkREwwMzhWbjE1NEF5OU9nZ3hmZk4zdnltQzFYV0RMd0FzMVpHYWZYcXE5RTVtZEs3T3JkVEI2ek95T1ZFel8xS01zWWwxaE5j?oc=5"
-    },
-    {
-      "id": "news-8b3vwq",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T10:41:16.000Z",
-      "description": "Pentagon says China has advanced its military capabilities as concerns grow over Taiwan - ABC News - Breaking News, Latest News and Videos (ABC News - Breaking News, Latest News and Videos, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "ABC News - Breaking News, Latest News and Videos",
-      "axis": "Other",
-      "tags": [
-        "ABC News - Breaking News, Latest News and Videos",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "ABC News - Breaking News, Latest News and Videos",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQUwxVlB1d1Q0bDczYWRBYjJKNEhyRkVlOWctR1AwYzNoLXFHeUVtNUkxOFlRQXQ2S1g5UmdXeUZheEpsR083czZFMnZ5NDR2R011MXFPQkcweDdsU0VhSm5tbmNJUEhzaVQxX3ZmbkFOU0hybXNUaGdsWFV5aUJTZHVjd0hJMVU0YVpWWE5Gb2hkWEZ3WjZoUlNoUzZCQmluVmdmQ1hiMWZMOFVCLVI5SF94QktKbWZFNE8ySNIBwgFBVV95cUxQTV9Cc2ZLZGF5Y2RfLU5IRWY1LXlEZHFfMnpwUFFjMmpOVFRESnAzMm9sa1BXbTVHbGRvenpnUnpfY2JDN1NsLXlhMGktVmZrYm1rV0xUc3FrYkNvQ01hdHpOa3ZNbXZwZGNpWnprQ1U3MC1wT2t0Qmt5VlE0MWFiOEFoTHNwc19jMXFUR3BRZlBNVWRyTFFBSDNIUFJwM2FmNG5JMmNRdWpqM2VMSEEzOUNrdDgxQkhNbHhZVjJRR2Judw?oc=5"
-    },
-    {
-      "id": "news-w6q4j9",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T10:29:31.000Z",
-      "description": "Pentagon warns of China's expanding military power, rising pressure on Taiwan - Türkiye Today (Türkiye Today, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Türkiye Today",
-      "axis": "Other",
-      "tags": [
-        "Türkiye Today",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Türkiye Today",
-      "source": "Türkiye Today",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRXlWUlFJUHkyZ2t0cHJEQjhpTTNjWjNMZDA1YXdLRnI4UG1yZjRVSXhHS3EzRWFTVURjVlhqbTd2QzVZUTNrX2lrZVZqd2RtOWZINkJIQ0pnQ3JUaEdjc2JzWlYydkNlQTdpdVluRzg4SlRSWGF6T3p2bHdIRmtBWjZnV0Q1dG5RMFJKYnlGV2c2OHk0aEVhX0h0MVpDUlpKcklrU2F4WmhkSzJVV0tVWlBKcHZMbm5oMmc?oc=5"
-    },
-    {
-      "id": "news-18kc6v9",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T10:02:06.000Z",
-      "description": "Touchdown in Antarctica for China’s Y-12E fixed-wing transport aircraft (SCMP, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "SCMP",
-      "axis": "Other",
-      "tags": [
-        "SCMP",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "SCMP",
-      "source": "SCMP",
-      "sourceUrl": "https://www.scmp.com/news/china/science/article/3379828/touchdown-antarctica-chinas-y-12e-fixed-wing-transport-aircraft"
     }
   ]
 }
