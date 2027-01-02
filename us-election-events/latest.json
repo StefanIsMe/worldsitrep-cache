@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "theatre": "us-election",
-  "collectedAt": "2027-01-02T12:50:54.215Z",
+  "collectedAt": "2027-01-02T14:20:33.025Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
@@ -13,8 +13,8 @@
       "id": "npr-politics",
       "url": "https://feeds.npr.org/1014/rss.xml",
       "status": "ok",
-      "count": 7,
-      "filtered": 3
+      "count": 8,
+      "filtered": 2
     },
     {
       "id": "eac",
@@ -26,9 +26,9 @@
     {
       "id": "gnews-election",
       "url": "https://news.google.com/rss/search?q=US%20election%20Trump%202028&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS gnews-election request failed with HTTP 429"
+      "status": "ok",
+      "count": 41,
+      "filtered": 9
     },
     {
       "id": "gnews-policy",
@@ -41,8 +41,8 @@
       "id": "thehill",
       "url": "https://thehill.com/feed/",
       "status": "ok",
-      "count": 30,
-      "filtered": 20
+      "count": 28,
+      "filtered": 22
     },
     {
       "id": "politico-congress",
@@ -101,8 +101,107 @@
       "note": "no single-country filter for this theatre"
     }
   ],
-  "count": 222,
+  "count": 219,
   "events": [
+    {
+      "id": "news-bu3zna",
+      "kind": "news",
+      "date": "2027-01-02",
+      "isoDate": "2027-01-02T14:05:34.000Z",
+      "description": "Watch Live: Trump holds press conference on Iran strikes (The Hill, 2027-01-02. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/homenews/administration/6312723-watch-live-trump-holds-press-conference-on-iran-strikes/"
+    },
+    {
+      "id": "news-1t7ykb0",
+      "kind": "news",
+      "date": "2027-01-02",
+      "isoDate": "2027-01-02T14:00:00.000Z",
+      "description": "Trump is undermining his own foreign policy legacy on Ukraine (The Hill, 2027-01-02. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "The Hill",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/opinion/6292345-trump-first-administration-russia-ukraine/"
+    },
+    {
+      "id": "news-ezseaw",
+      "kind": "news",
+      "date": "2027-01-02",
+      "isoDate": "2027-01-02T13:39:22.000Z",
+      "description": "Trump cites threat of chemical weapons and aerosolized fentanyl in justifying new Iran strikes (PBS NewsHour, 2027-01-02. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "PBS NewsHour",
+      "axis": "Other",
+      "tags": [
+        "PBS NewsHour",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "PBS NewsHour",
+      "source": "PBS NewsHour",
+      "sourceUrl": "https://www.pbs.org/newshour/world/trump-cites-threat-of-chemical-weapons-and-aerosolized-fentanyl-in-justifying-new-iran-strikes"
+    },
+    {
+      "id": "news-1ygv2lm",
+      "kind": "news",
+      "date": "2027-01-02",
+      "isoDate": "2027-01-02T13:06:16.000Z",
+      "description": "Trump to hold news conference on renewed attacks on Iran (NPR, 2027-01-02. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "NPR",
+      "axis": "Other",
+      "tags": [
+        "NPR",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "NPR",
+      "source": "NPR",
+      "sourceUrl": "https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference"
+    },
+    {
+      "id": "news-1837g4y",
+      "kind": "news",
+      "date": "2027-01-02",
+      "isoDate": "2027-01-02T13:00:00.000Z",
+      "description": "Live updates: Trump speaks on Iran strikes; Retaliatory attacks launched on US embassies in Middle East (The Hill, 2027-01-02. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "The Hill",
+      "axis": "Other",
+      "tags": [
+        "The Hill",
+        "headline",
+        "headline-geocoded"
+      ],
+      "coordsTier": "approximate",
+      "locationStr": "Middle East",
+      "source": "The Hill",
+      "sourceUrl": "https://thehill.com/homenews/administration/6312494-live-updates-trump-iran-strikes-new-congress/",
+      "lat": 39.30142,
+      "lng": -76.58885,
+      "coordsNote": "OSM geocode: matched \"Middle East\" → Middle East, Baltimore, Maryland; © OpenStreetMap contributors."
+    },
     {
       "id": "news-9pooqu",
       "kind": "news",
@@ -967,6 +1066,25 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdmFnVFJXc3RwUk5iSmJkVVFlMk4zbWVzNjdrYk9HMlJSYjdUZXZXMHV0Umh4cVRtNzBUTTJ1UC15Zm91RmpVNmQ3aUxGeEVfMU9BVGd0WWItVDI0LTUzTkFFcEtVSWNZLTFhTmxaa1dUN1YtUGxUM3Zja1dSMEdfam5YSExMLUxadW0ydGZVUEdWUTRiSmR4MUJNdkRuZHJ5NHFweERlZWc3MGxBeHJ3?oc=5"
     },
     {
+      "id": "news-mbkjwp",
+      "kind": "news",
+      "date": "2027-01-01",
+      "isoDate": "2027-01-01T16:06:19.000Z",
+      "description": "Lame-duck Trump and a Democrat Congress: What to watch in 2027 US politics - Al Jazeera (Al Jazeera, 2027-01-01. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Al Jazeera",
+      "axis": "Other",
+      "tags": [
+        "Al Jazeera",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Al Jazeera",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQanpJZEtqWG1vQThpTHVpeU90S3RPenNXRHo0YW5xMy1pTGV1VVBXOFdINE9keUtoeHRKSHNIVFNRcE1JcU1tbHlVZ1paLTlFeVdKcGhHQ0tuYlBqZUxXazk5aDNnRmw5cGUzZDNaNEJ4S185d2lRakE2OTlFZHhWZkFvZVJyUDl1OWt4VkdxWmY1aXF2SThKNHNkNDhQZGtCRWRSTjFKMGpTaGxTTVdnOVc5Z9IBuAFBVV95cUxOZEFOd3NsekxYQng4Z1FQeUk4SjlfT0pIMm81bkR6aWhmTndhbXZYXzRUVTdnVlhwM1dfbEFyM2hTZjRZUnFJTVFVMkZqUzhhQlFnd2w5NDBNelN6YWM4REVhUjhqX2F6V18zVGhCZDJsVFk1TURuVXdaZ0FwUUtKWTdOaUV3T0FrNWt4TXh0bVhLRHNwMzZrV0J5bmQ0OHFoSkUtSmxHTWdZQVBzREhLRllNVEJ5N2hU?oc=5"
+    },
+    {
       "id": "news-on0k43",
       "kind": "news",
       "date": "2027-01-01",
@@ -1121,6 +1239,25 @@
       "locationStr": "Newsweek",
       "source": "Newsweek",
       "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaG1henBBOWdKWlVTREJyLUJBa1prb0t4UmEyVktGUHhUWHNxVmpfNFFQXzE4TlAyUXhGWXlldUpWcnR6dklUTFQyc2ZhcDRPdmJKRm4tX0d2ZGtvRnZjaEhUZ2JWX0kzUXlEMWxTSTdqMHBNbHRiZnFqMDhmbTlsVzJpbVlPSDcwWXhWd2VsbHlPVTVDM1EwXzBTNDV1UnhkbFJPS1ZmM01uRXIx?oc=5"
+    },
+    {
+      "id": "news-1byqa3y",
+      "kind": "news",
+      "date": "2027-01-01",
+      "isoDate": "2027-01-01T12:25:22.000Z",
+      "description": "Federal judge lifts all blocks on Trump mail-in ballots executive order - ABC News - Breaking News, Latest News and Videos (ABC News - Breaking News, Latest News and Videos, 2027-01-01. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "ABC News - Breaking News, Latest News and Videos",
+      "axis": "Other",
+      "tags": [
+        "ABC News - Breaking News, Latest News and Videos",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "ABC News - Breaking News, Latest News and Videos",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRy04Q2xhT2NLTnYwZ3c5UTlQZUhjejc5WTN0U2F1TEpFdm0wOHJ3WHZmQ3lZbG5jdV9ISkZucmMxUHdvZnczMHBydGV6OUNVUU9yRVI3YzZuUkF6UTA4MjlwRWdpTDZfZ3B6ZjZldHYzWjQ2T0NNcmt2c0pEdWtUQ0k3R09VNXBRSHh3b1VyYnZrODVxaDE1aXpWak5hd1Rja0I2Zlp30gGrAUFVX3lxTE14RXJENTlqSkFXc3Qycmd5YnBZNkFVVjRmWTBuN1NWVXQ3d3kwcjd5LUhRY2xWQ25qWS1BVDNHM0YzeXJhRmFuMV96elpWakMxVmtyUUlEdXlpejhXTW5wUmljWXV1LUpxZVMyU0dDQTdNb2tjdVN6eGZYZlpyX21UbVNia3U4UzhSUzlfWGk3YktncnBTWEZLclhOOUxWWk5vVFlPWmRqMW8xRQ?oc=5"
     },
     {
       "id": "news-1djla56",
@@ -1481,18 +1618,18 @@
       "kind": "news",
       "date": "2026-12-31",
       "isoDate": "2026-12-31T23:37:46.000Z",
-      "description": "Vance Silent on Cuba as Trump Interventions Loom Over 2028 Bid - Bloomberg.com (Bloomberg.com, 2026-12-31. Headline + link only.)",
+      "description": "Vance Silent on Cuba as Trump Interventions Loom Over 2028 Bid - Bloomberg (Bloomberg, 2026-12-31. Headline + link only.)",
       "type": "other",
       "action": "News report",
-      "actor": "Bloomberg.com",
+      "actor": "Bloomberg",
       "axis": "Other",
       "tags": [
-        "Bloomberg.com",
+        "Bloomberg",
         "headline"
       ],
       "coordsTier": "unplaced",
-      "locationStr": "Bloomberg.com",
-      "source": "Bloomberg.com",
+      "locationStr": "Bloomberg",
+      "source": "Bloomberg",
       "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQU1E4Z1l2NHU3T1RKQWo3Z3hQZEtCYkF3M3FPcEFBLUEtbUg5U0p4MTRWTmRxMXVoRWFCbVNTSFpiVHMyekJycDNVSDhJeHFCZmRjdTdxUDBybUZ3RHFUOUpjeHZlWTJDSkdjNjFNb0E0NFY4ckRnUC1MQnRTVVpwNTB4TEl2SFBFZEVwZ0JJYjFBX0s1SnVfZ0dPVlhvSDRSZGwzZ3lFVmRGRjlnLWc?oc=5"
     },
     {
@@ -2636,6 +2773,25 @@
       "sourceUrl": "https://thehill.com/opinion/technology/6308498-china-ai-infrastructure-propaganda/"
     },
     {
+      "id": "news-11tk8np",
+      "kind": "news",
+      "date": "2026-12-31",
+      "isoDate": "2026-12-31T11:30:20.000Z",
+      "description": "‘This is anyone’s game’: Why big Democratic donors are ready to hedge their bets for 2028 - CNN (CNN, 2026-12-31. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "CNN",
+      "axis": "Other",
+      "tags": [
+        "CNN",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "CNN",
+      "source": "CNN",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOM1FFRE1ILTJtT3NmX2d6dm5ZaVAtalhlbk1aTkVtTEMzeFR4SDRNeGZOYVNGY3JFMlp6WExjV2JtV2xjYjdKd2U3eUFUajBCdEtfbExhbkpiMEx4elExLXk5eVRxOUhPZXNHaGxlT2I4YmdDdHNEV2hCTTZTOUZGY1VTS1R0UQ?oc=5"
+    },
+    {
       "id": "news-p38zvx",
       "kind": "news",
       "date": "2026-12-31",
@@ -2790,25 +2946,6 @@
       "locationStr": "AP News",
       "source": "AP News",
       "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ycUhlZzZ2V1lhd2pzVExlRFNUOVV5M0N6VHB5a2FuNFU2NDNaV0dSTV9hUVZTZHZCeVRjeWRWMnh0NUVIRW1vbmhfNFRsSVRqSWIwM21iUmMxTE4zYzhocm81ajd4U0x2R0R0Q1Bn?oc=5"
-    },
-    {
-      "id": "news-1byqa3y",
-      "kind": "news",
-      "date": "2026-12-31",
-      "isoDate": "2026-12-31T07:02:34.000Z",
-      "description": "Federal judge lifts all blocks on Trump mail-in ballots executive order - ABC News - Breaking News, Latest News and Videos (ABC News - Breaking News, Latest News and Videos, 2026-12-31. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "ABC News - Breaking News, Latest News and Videos",
-      "axis": "Other",
-      "tags": [
-        "ABC News - Breaking News, Latest News and Videos",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "ABC News - Breaking News, Latest News and Videos",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRy04Q2xhT2NLTnYwZ3c5UTlQZUhjejc5WTN0U2F1TEpFdm0wOHJ3WHZmQ3lZbG5jdV9ISkZucmMxUHdvZnczMHBydGV6OUNVUU9yRVI3YzZuUkF6UTA4MjlwRWdpTDZfZ3B6ZjZldHYzWjQ2T0NNcmt2c0pEdWtUQ0k3R09VNXBRSHh3b1VyYnZrODVxaDE1aXpWak5hd1Rja0I2Zlp30gGrAUFVX3lxTE14RXJENTlqSkFXc3Qycmd5YnBZNkFVVjRmWTBuN1NWVXQ3d3kwcjd5LUhRY2xWQ25qWS1BVDNHM0YzeXJhRmFuMV96elpWakMxVmtyUUlEdXlpejhXTW5wUmljWXV1LUpxZVMyU0dDQTdNb2tjdVN6eGZYZlpyX21UbVNia3U4UzhSUzlfWGk3YktncnBTWEZLclhOOUxWWk5vVFlPWmRqMW8xRQ?oc=5"
     },
     {
       "id": "news-124uv1b",
@@ -4182,196 +4319,6 @@
       "locationStr": "Raw Story",
       "source": "Raw Story",
       "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0zTU5XV1hlSWcxejhBOENvc3pOYnRBRmxGV21QZjJXa2daQnVtczdVcGhnVDdpOFpmckEzZEpoLU1qMVZiUTc2NFM3cjJFcHNnQng5ZUI4YkJKRzJaWlFUdjI1ZEJRUWNLdU5lM0VOSdIBggFBVV95cUxQdHItVHBYVHU5ZERXLVR0YXZVSWZXcUp3UThReU1JVmk0OWJPN1AyZFFhbDE2MFlHMnZFYUJUZThGRkZTdE80cGtJanhodEZveElubFVKRTRiYjlyZTZDZ3ZaQlFPMDVFTkNMN0hJZkVaajJ3TmprRVpiRk5ncHoxQ2hR?oc=5"
-    },
-    {
-      "id": "news-1otnbwu",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T14:03:00.000Z",
-      "description": "Times Trump Has Been Accused of Violating Constitution After Judge’s Ruling - Newsweek (Newsweek, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Newsweek",
-      "axis": "Other",
-      "tags": [
-        "Newsweek",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Newsweek",
-      "source": "Newsweek",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVUZqdU1GRlFlbFg4SEFoampzZFJ0cVUzVDhDWWJqejZiRjlRRWRPODE2YjRoRmVQYnZnMmYzZFpWdmJnQzlfWi04ZkV1MkRxN2xGSWtCcm5Sb2xRelNPU0RPaGZTM2hORzNoblQyU0xlclJpc2RmRGFDSEFDbnY3RzRIempZTEQ5M3c2YjBJOWhtZFdrLXc?oc=5"
-    },
-    {
-      "id": "news-1eo152k",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T14:00:00.000Z",
-      "description": "Enough! 2028 doesn’t need a dozen Democratic debates (The Hill, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/opinion/campaign/6306780-dnc-announces-12-primary-debates/"
-    },
-    {
-      "id": "news-1i7jian",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T13:07:23.000Z",
-      "description": "President Trump likely violating the Constitution with Truth Social posts fed first to Wall Street, judge says - KHOU (KHOU, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "KHOU",
-      "axis": "Other",
-      "tags": [
-        "KHOU",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "KHOU",
-      "source": "KHOU",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNclJYN3M2eVh0WFVtSVFjdExHRXRyQXhsd3JOMVJsVjBnLVpRWXFFM3gyREcyVXBmNWpmTXVXSUhNZTFvYlotTVZwRk5ydE5WR3NwdFpGaGUyQnVLNlRfLXVWdXVPX2VtZEppZE1CaHMxN3Z1S29LeVpVWmhlQkZ6X0tfUXpqRjd6SGpkbEZlaTNBSF90UE5JQ1VuREJSRU9hZGNTbDVYcG1lOUFLQ1hOM0Y4QjZWaXM5VWItOXdfS0g?oc=5"
-    },
-    {
-      "id": "news-cksy2w",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T13:03:00.000Z",
-      "description": "President Trump likely violating the Constitution with Truth Social posts fed first to Wall Street, judge says - 10TV (10TV, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "10TV",
-      "axis": "Other",
-      "tags": [
-        "10TV",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "10TV",
-      "source": "10TV",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYzRQcEVEdzQybWtISlJXQmt2cWdYV3g4QVZjOTg5clhZOG9BdERNbnFGNXo4NmZlcWFwUk1jd1JYc3Z6cnhvU3FNM3hpUDl1MWpTV2JJZ3RqRlpkLXVwZ1EzakF3bjB0cnQyTkRGS2YxNV84RlJxTVk3Z3FRQ0tRZkJuM1F2RjFFeTNBU2gtQU5fZS1OM01mUlRja3UxXzRSSzdkV3ZMbV9EY19SbEV3cWNpdDJobDdfN3A2OG92aUU?oc=5"
-    },
-    {
-      "id": "news-f5753q",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T13:03:00.000Z",
-      "description": "President Trump likely violating the Constitution with Truth Social posts fed first to Wall Street, judge says - KING5.com (KING5.com, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "KING5.com",
-      "axis": "Other",
-      "tags": [
-        "KING5.com",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "KING5.com",
-      "source": "KING5.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZkw4a2xmYnZXZ2luU2NwMDg4WUpJMGtHWGpJLTIxdXNNcExJNEtPejBrLWZkSXJDQWMxUjBBc0RKU2g2VTNtTVFZekdTZUtmUEcyU0pkSHZVd0NJc0FUbUpZNFBlWjNwREtibTVCM0U3a3ZpNEJwNTVwRnVUUnpBM0o5b0lyTVBTTXRWN2xDNmR3WVozUkk4amJoQXNPOWtUR3pkaTBieGpIVENwSHpPV2VBZURIMGtwdERibDVyZ1J6QQ?oc=5"
-    },
-    {
-      "id": "news-c8bwdt",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T13:00:00.000Z",
-      "description": "Has Trump lost heaven&#8217;s mandate? (The Hill, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/opinion/white-house/6301551-has-trump-lost-heavens-mandate/"
-    },
-    {
-      "id": "news-nq8c47",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T13:00:00.000Z",
-      "description": "The presidential popular vote ploy is going nowhere because it&#8217;s unconstitutional (The Hill, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/opinion/campaign/6282303-progressive-democrats-ellectoral-college-bypass/"
-    },
-    {
-      "id": "news-1goun8v",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T12:55:05.000Z",
-      "description": "Panetta: Trump military actions &#8216;a message of weakness to the world&#8217; (The Hill, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://thehill.com/homenews/administration/6307436-leon-panetta-donald-trump-military-actions-fallout/"
-    },
-    {
-      "id": "news-1u5tpuy",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T12:53:51.000Z",
-      "description": "How potential 2028 presidential candidates responded to Trump's Cuba strikes - Yahoo (Yahoo, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yahoo",
-      "axis": "Other",
-      "tags": [
-        "Yahoo",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Yahoo",
-      "source": "Yahoo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbDlya081dzVxeUQ3c0EwZGh6T1JUbXE0dEtMd2RmRFNZXzVOeEk0WUxWcTBqYnZnWWdaTTBuNW1wMFZtOTBWRVpLMUZuajJETmRXcjBDOVNvQW1ESVRwbFd0RDczQk5mVXdRendqaFJwajFqQ1RuZ1dER3dyOWRWNWZtaW9XcW81cWxfQVYydkc4S0VFVHNQMkEyVE5jWGVxMllxRUhkalBwLVc4?oc=5"
-    },
-    {
-      "id": "news-1i3rbgs",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T12:53:00.000Z",
-      "description": "How potential 2028 presidential candidates responded to Trump's Cuba strikes - CBS News (CBS News, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "CBS News",
-      "axis": "Other",
-      "tags": [
-        "CBS News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "CBS News",
-      "source": "CBS News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOb2hBVmNVSV9yQ0Rab3A5NmgzQldrQnZhaVBsSnZhWU5RMUlwaDY2TWxFLTdZcGFCeUI0X2RuNDIxX2s2VEVWSU5DMG9qVzByeEdLNmJiMnk0X0xNNENWV0FUcmtRZmEwTUhXZjNNVkIxcVgybjlEcGlVOS0tTEpoV2xSSVVOOGQy?oc=5"
     }
   ]
 }
