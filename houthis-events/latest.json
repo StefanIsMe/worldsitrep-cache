@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "houthis",
-  "collectedAt": "2027-01-02T14:20:33.025Z",
+  "collectedAt": "2027-01-02T14:52:38.677Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 4
+      "count": 9
     },
     {
       "id": "gcaptain",
@@ -54,9 +54,9 @@
     {
       "id": "france24-me",
       "url": "https://www.france24.com/en/middle-east/rss",
-      "status": "ok",
-      "count": 1,
-      "filtered": 29
+      "status": "failed",
+      "count": 0,
+      "error": "RSS france24-me request failed with HTTP 403"
     },
     {
       "id": "gnews-hodeidah",
@@ -162,7 +162,7 @@
       "id": "news-plfmdx",
       "kind": "news",
       "date": "2027-01-02",
-      "isoDate": "2027-01-02T06:35:55.000Z",
+      "isoDate": "2027-01-02T05:00:05.000Z",
       "description": "Iran Has Upended How Oil Is Shipped With Attacks on Tankers - The New York Times (The New York Times, 2027-01-02. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -1518,6 +1518,176 @@
         "quadClass": 3,
         "goldstein": -2,
         "tone": -9.29,
+        "mentions": 1,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340704632",
+      "kind": "event",
+      "date": "2027-01-02",
+      "isoDate": "2027-01-02T00:00:00.000Z",
+      "observedAt": "2027-01-02T14:30:00.000Z",
+      "description": "Rejection — Cuba → Yemen near Yemen. Machine-coded by GDELT 2.1 (9 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Rejection (GDELT 129)",
+      "actor": "Cuba",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Rejection"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.riotimesonline.com/war-powers-resolution-explained-congress-iran-cuba-2026/",
+      "gdelt": {
+        "globalEventId": "1340704632",
+        "eventCode": "129",
+        "geoType": 1,
+        "quadClass": 3,
+        "goldstein": -5,
+        "tone": -4.06,
+        "mentions": 9,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340705878",
+      "kind": "event",
+      "date": "2027-01-02",
+      "isoDate": "2027-01-02T00:00:00.000Z",
+      "observedAt": "2027-01-02T14:45:00.000Z",
+      "description": "Threat — Unspecified → Worshipper near Lahj, La?ij, Yemen. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 13.0567,
+      "lng": 44.8819,
+      "action": "Threat (GDELT 130)",
+      "actor": "Unspecified",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Lahj, La?ij, Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.arabnews.com/middle-east/yemen-army-accuses-houthis-of-planting-mines-in-villages-says-829-militia-killed-in-latest-fighting-3018582",
+      "gdelt": {
+        "globalEventId": "1340705878",
+        "eventCode": "130",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -5.62,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340705879",
+      "kind": "event",
+      "date": "2027-01-02",
+      "isoDate": "2027-01-02T00:00:00.000Z",
+      "observedAt": "2027-01-02T14:45:00.000Z",
+      "description": "Threat — Unspecified → Worshipper near Al-Musaymir, Taizz, Yemen. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 13.4377,
+      "lng": 44.3116,
+      "action": "Threat (GDELT 130)",
+      "actor": "Unspecified",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Threat"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Al-Musaymir, Taizz, Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.arabnews.com/middle-east/yemen-army-accuses-houthis-of-planting-mines-in-villages-says-829-militia-killed-in-latest-fighting-3018582",
+      "gdelt": {
+        "globalEventId": "1340705879",
+        "eventCode": "130",
+        "geoType": 4,
+        "quadClass": 3,
+        "goldstein": -4.4,
+        "tone": -5.62,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340706271",
+      "kind": "event",
+      "date": "2027-01-02",
+      "isoDate": "2027-01-02T00:00:00.000Z",
+      "observedAt": "2027-01-02T14:45:00.000Z",
+      "description": "Fight — Military → Abdullah near Al-Musaymir, Taizz, Yemen. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 13.4377,
+      "lng": 44.3116,
+      "action": "Fight (GDELT 194)",
+      "actor": "Military",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Al-Musaymir, Taizz, Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.arabnews.com/middle-east/yemen-army-accuses-houthis-of-planting-mines-in-villages-says-829-militia-killed-in-latest-fighting-3018582",
+      "gdelt": {
+        "globalEventId": "1340706271",
+        "eventCode": "194",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -5.62,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340706274",
+      "kind": "event",
+      "date": "2027-01-02",
+      "isoDate": "2027-01-02T00:00:00.000Z",
+      "observedAt": "2027-01-02T14:45:00.000Z",
+      "description": "Fight — Military → Yemen near Al-Musaymir, Taizz, Yemen. Machine-coded by GDELT 2.1 (1 mention, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 13.4377,
+      "lng": 44.3116,
+      "action": "Fight (GDELT 194)",
+      "actor": "Military",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Al-Musaymir, Taizz, Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.arabnews.com/middle-east/yemen-army-accuses-houthis-of-planting-mines-in-villages-says-829-militia-killed-in-latest-fighting-3018582",
+      "gdelt": {
+        "globalEventId": "1340706274",
+        "eventCode": "194",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -5.62,
         "mentions": 1,
         "sources": 1
       }
@@ -10198,105 +10368,6 @@
       "lat": 12.33209,
       "lng": 53.90437,
       "coordsNote": "OSM geocode: matched \"Southern Yemen\" → Southern Coastal Plain, Steroh, Hidaybu District; © OpenStreetMap contributors."
-    },
-    {
-      "id": "news-13dh28j",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T14:45:00.000Z",
-      "description": "Houthis warn 7 Saudi ports to evacuate, putting oil exports at risk - Al-Monitor (Al-Monitor, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Al-Monitor",
-      "axis": "Other",
-      "tags": [
-        "Al-Monitor",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Al-Monitor",
-      "source": "Al-Monitor",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMG5RdFduNjNVdTRaUVpOd0pQdUFrMEZ2MW1IR3lPM0Vfb1hZNUI3UExwd3BTX3NVSDlRcHNvRVhSMC1mZ1BBblJ2clZtXzVwMFA3dnpTZnVzOUI3YjZkd0lIamhNYU10VVJVRUgybXpLZXR4N0t4SnIzcVFxaHM0Nk9iSHNXLWdudU1WWG0tUEw1eGhRTGhBTFNIZWlVa2xOVHdHeVh0VUc?oc=5"
-    },
-    {
-      "id": "news-1crt3ni",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T14:44:42.000Z",
-      "description": "A vessel is ablaze after a projectile strike off the UAE coast and other Mideast news - KSL News (KSL News, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "KSL News",
-      "axis": "Other",
-      "tags": [
-        "KSL News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "KSL News",
-      "source": "KSL News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdWdiVW5LRHNLMlZndUhBcDgyc0xXTW9BVFR3RzAtS2J5Zlpnbl9TblA3aS1PVWVhMk9vYVJVZTVNN3pZdzBmdHVKdkVkcEU2NzJHSG83ekMtOWpaNUhhWC1Da1hvVk50WU5aLUtRdWtTMWVyZGs3YWR2WDVYeS1rOXNlWDV1SFdEdnN0RzVnREZGTXJyM2pTb0hVVWNSdzRFLTFGdU9UaFNpNWczTzdGQ0FYY2xPb1JmTGZGYmdDTQ?oc=5"
-    },
-    {
-      "id": "news-hbto8b",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T14:32:27.000Z",
-      "description": "Vessel ablaze after being struck off the United Arab Emirates’ coast, and other Mideast news - KHON2 (KHON2, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "KHON2",
-      "axis": "Other",
-      "tags": [
-        "KHON2",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "KHON2",
-      "source": "KHON2",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNX0N4X2MwWGVKT05hMmcxVmR2NWxBeVlJbzB2Mk1uUDZfdWF6Z1p1MjYxcDY4NGhPcTRsYmVmU19OZHNKcm12SGRZUTZZNWZTT3A2MjdwYk1EUmtBYUNESjdzTHVyTExkUE5VUnhkMnBGM1NHbHdUWU1DRTNaRXZHSE04bUE3RVFXWjdwc0Y5UzZYMElfREtRbVJ5aDE4bERheEFnY1ZtRXFIZFYxZnZ3UnEway1FbmxYeWtnZHN3RDJsbknSAcgBQVVfeXFMUGdHRFh4SGR1OVpVWGMwelZmeWtwWjloZy1lSW9vSWF1ZnVDMkxJdmswbUx5c1NKQzFsQ2M0M1VvbnNjdGoyVFA4RG9HeUxZN1NvbUdGcjlzUzBwc3lqMTEyMXYxR2RobklRbHIyNjhSZUE2QkNNdnN4c2hOeWJxODBxY2hVYm5Yb0RRZ3k4Szl5OHJmUzRGc1pQUWk2QTBUWDB6bzA5b2F6a3BrWGRobEZYSmx2Zm11WnI3VWc5V3N1TmtSVHNhWnA?oc=5"
-    },
-    {
-      "id": "news-gemusf",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T14:32:00.000Z",
-      "description": "Vessel ablaze after being struck off the United Arab Emirates’ coast, and other Mideast news - The Hill (The Hill, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Hill",
-      "axis": "Other",
-      "tags": [
-        "The Hill",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Hill",
-      "source": "The Hill",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNa1Fza0dSM2JkOU1LbkJoTV9RTGQ4S2ZLVGV4V3Y3eEkzQndGa3ZXWkMtQnRCWmVHX3hBbE5RQjl2dDk4b2hrVXlfN19Gc0J5UTNaX0lUeW1sNXRvSDA3WXZVRFFOZHdpTVl6N1IyQzRwaDc5QkZhbWUwR3dyNnkxdzFTVDJEX3l2QlVUaVBvem4wTTE3SFQ3Uy1wakdoX1hDaGsxVGFFWllEZTBoY3p5MEEza2pzWmZDM1BBVjBUMml0RXVIM1NDOHZnSlBjQkZJb1BwVtIB2gFBVV95cUxNUVNIN0VQeUlGWEJuZzgxQ1Nzamh2R2VSQXc2QzYtSmZhdVV2ai1vclEzUThfYUwyYnlBbEptOW10MjZzOHRSeWhQZWJ0elNhaFJTMHdnTTVFOGVHRHVrWTBLOWJUTEpzYndGWWV5cHNCRS02dDE3TzMwaklnOWxyTmVEUU04VFZCcnliV3JXX3BMR0xnMERCd0FOXzdYUUlSQmNlQ09ZcEZnYTNOenNtaFdRaW93ckttM2ZQVHg3enFJYS1NQmgwWTJEYWVTZkY5N3pTZktRZlN3QQ?oc=5"
-    },
-    {
-      "id": "news-1q0hlfv",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T14:27:10.000Z",
-      "description": "Houthi warning to Saudi ports raises Red Sea shipping fears - Gulf News (Gulf News, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Gulf News",
-      "axis": "Other",
-      "tags": [
-        "Gulf News",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Red Sea",
-      "source": "Gulf News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPckp3ejUyZ2Q4ZW9IX3FmcmdLV1ljSm9FR1NvU21YRjRGZDZob2hSaDN4TkFtcEVyUXZSOGd5bktZdlVVLW1xb1lkOHN6ZGF0TjBrNmdPQVZwVmJxR0VaUWE2Ty1BRkQxQ2RONk8zcUJGdTdKZElhbWJTWXpTdlppTHdYNVZiRVFEYWU3NnIzN3I3WmtFbk1BdEg2WG11WF9VaWUyZU92dU1GWDlrb1HSAcMBQVVfeXFMTWN4cHF1c1ZnVVhKUkFFWEhpU1dJYkdlYUJKUWg4RHJSTUlId0hteDZxUTFvZkJFb0hHSkJZSk1sT2JKOFpPNzhpM2xhTnYwb0U0T0w5Q1BIU2s2Ti1ZakduT2RHWndaa01FbGpMNTh4UVU3eVdMQTFGajBfSXN2WDNpOFUyYmxRb2NBcEJXbHZPSFlLWXJpQ29YRTJTaVFlNVFqLTg5N2lNUWl5NXhyVjJ2UzZvQlNaNC1rREgwRFF6dFln?oc=5",
-      "lat": 15.5,
-      "lng": 41.5,
-      "coordsNote": "Headline gazetteer match: \"Red Sea\" (region); verify via source article."
     }
   ]
 }

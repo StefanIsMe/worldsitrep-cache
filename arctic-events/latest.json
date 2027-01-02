@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "arctic",
-  "collectedAt": "2027-01-02T14:20:33.025Z",
+  "collectedAt": "2027-01-02T14:52:38.677Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 7
+      "count": 8
     },
     {
       "id": "rci-arctic",
@@ -19,9 +19,9 @@
     {
       "id": "gnews-arctic",
       "url": "https://news.google.com/rss/search?q=Arctic%20Greenland&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-arctic request failed with HTTP 429"
     },
     {
       "id": "guardian-arctic",
@@ -1284,6 +1284,40 @@
         "quadClass": 4,
         "goldstein": -10,
         "tone": -13.42,
+        "mentions": 5,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340705956",
+      "kind": "event",
+      "date": "2027-01-02",
+      "isoDate": "2027-01-02T00:00:00.000Z",
+      "observedAt": "2027-01-02T14:45:00.000Z",
+      "description": "Fight — Actor → Unspecified near Petersburg, Sankt-Peterburg, Russia. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
+      "type": "combat",
+      "lat": 59.8944,
+      "lng": 30.2642,
+      "action": "Fight (GDELT 193)",
+      "actor": "Actor",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Petersburg, Sankt-Peterburg, Russia",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://hyperallergic.com/the-painting-is-fine/",
+      "gdelt": {
+        "globalEventId": "1340705956",
+        "eventCode": "193",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": 0.49,
         "mentions": 5,
         "sources": 1
       }
@@ -6710,29 +6744,6 @@
       "locationStr": "Arctic Today",
       "source": "Arctic Today",
       "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQc3FvdHpRRENUTDJBNmRCWnlLcW83cnd3cHVENDV0dXRINnZ5dl9kNGJWWkh6TWdLeUcyZ2lXdjFrU25zeTRaWWdhZ3FqbXVGeUxMeXBaNV9PQzRGalNRbmhsN05hTGZ6OU5qMzJLaW5jYUY0bTVlU210UTJqcGI3YWJPWmdYYmZFSC04dDFCTQ?oc=5"
-    },
-    {
-      "id": "news-qyq2pa",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T14:21:08.000Z",
-      "description": "'Stop F**king Lying Every Single Day': Trump Faces Backlash Over Greenland Remark - International Business Times UK (International Business Times UK, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "International Business Times UK",
-      "axis": "Other",
-      "tags": [
-        "International Business Times UK",
-        "headline",
-        "headline-geocoded"
-      ],
-      "coordsTier": "approximate",
-      "locationStr": "Greenland",
-      "source": "International Business Times UK",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTHVmcXRaUGxCZllVdnRHcnBzRGI0WmFRWHZ6Q25lZlIxeElYX3RBeUxfWlAxcy1VdUJtRjAzRmRqZDRuX0ctZnpRaUIxVnp6Tm1hMnlacXQtM3VOSkRSZUtHYXlpaDZ1eDlMeFZzaXp3TjNOMm95TnFrd1RMNUtEVjBjSWthN1RHZ29zcWZR?oc=5",
-      "lat": 72,
-      "lng": -40,
-      "coordsNote": "Headline gazetteer match: \"Greenland\" (region); verify via source article."
     }
   ]
 }
