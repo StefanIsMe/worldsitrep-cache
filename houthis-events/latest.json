@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "houthis",
-  "collectedAt": "2027-01-02T07:16:14.254Z",
+  "collectedAt": "2027-01-02T08:20:13.623Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 35
+      "count": 36
     },
     {
       "id": "gcaptain",
@@ -40,9 +40,9 @@
     {
       "id": "splash247",
       "url": "https://splash247.com/feed/",
-      "status": "ok",
-      "count": 1,
-      "filtered": 9
+      "status": "failed",
+      "count": 0,
+      "error": "RSS splash247 request failed with HTTP 415"
     },
     {
       "id": "loadstar",
@@ -80,8 +80,46 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 348,
+  "count": 346,
   "events": [
+    {
+      "id": "news-1hvjcsq",
+      "kind": "news",
+      "date": "2027-01-02",
+      "isoDate": "2027-01-02T07:48:16.000Z",
+      "description": "What we know about US and Israel's latest strikes on Iran (BBC, 2027-01-02. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "BBC",
+      "axis": "Other",
+      "tags": [
+        "BBC",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "BBC",
+      "source": "BBC",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "news-r36tth",
+      "kind": "news",
+      "date": "2027-01-02",
+      "isoDate": "2027-01-02T07:31:51.000Z",
+      "description": "Burnham urged alternative to Iran strikes in Trump call, No 10 says (BBC, 2027-01-02. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "BBC",
+      "axis": "Other",
+      "tags": [
+        "BBC",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "BBC",
+      "source": "BBC",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
+    },
     {
       "id": "news-n70eij",
       "kind": "news",
@@ -100,25 +138,6 @@
       "locationStr": "BBC",
       "source": "BBC",
       "sourceUrl": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "news-1hvjcsq",
-      "kind": "news",
-      "date": "2027-01-02",
-      "isoDate": "2027-01-02T06:21:36.000Z",
-      "description": "What we know about US and Israel's latest strikes on Iran (BBC, 2027-01-02. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "BBC",
-      "axis": "Other",
-      "tags": [
-        "BBC",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "BBC",
-      "source": "BBC",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "news-plfmdx",
@@ -1315,23 +1334,38 @@
       }
     },
     {
-      "id": "news-r36tth",
-      "kind": "news",
-      "date": "2027-01-01",
-      "isoDate": "2027-01-01T23:42:46.000Z",
-      "description": "Burnham urged alternative to Iran strikes in Trump call, No 10 says (BBC, 2027-01-01. Headline + link only.)",
+      "id": "gdelt-1340667150",
+      "kind": "event",
+      "date": "2027-01-02",
+      "isoDate": "2027-01-02T00:00:00.000Z",
+      "observedAt": "2027-01-02T08:00:00.000Z",
+      "description": "Coercion — Saudi Arabia → Yemen near Yemen. Machine-coded by GDELT 2.1 (5 mentions, 1 source); open the source article for details.",
       "type": "other",
-      "action": "News report",
-      "actor": "BBC",
+      "lat": 15.5,
+      "lng": 47.5,
+      "action": "Coercion (GDELT 172)",
+      "actor": "Saudi Arabia",
       "axis": "Other",
       "tags": [
-        "BBC",
-        "headline"
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
       ],
-      "coordsTier": "unplaced",
-      "locationStr": "BBC",
-      "source": "BBC",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Yemen",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.thenationalnews.com/news/uae/2027/01/02/uae-wakes-up-to-further-turmoil-as-strikes-on-iran-resume/",
+      "gdelt": {
+        "globalEventId": "1340667150",
+        "eventCode": "172",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -3.86,
+        "mentions": 5,
+        "sources": 1
+      }
     },
     {
       "id": "news-1m76l4y",
@@ -10501,63 +10535,6 @@
       "lat": 15.5,
       "lng": 41.5,
       "coordsNote": "Headline gazetteer match: \"Red Sea\" (region); verify via source article."
-    },
-    {
-      "id": "news-1d5qin7",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T08:04:35.000Z",
-      "description": "Middle East conflict: Trump ‘weighing fresh military strikes on Iran’ amid escalating Hormuz attacks - The National (The National, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The National",
-      "axis": "Other",
-      "tags": [
-        "The National",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The National",
-      "source": "The National",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeThWM1Iwc25LTEdqMHNWYndIUzZFQWtjUTNkaDJfNkY2Z3huaHMwLWVBNWZadUx3T0lYNlR4Zzh3ZGg5cE0zbXZHSHpDc196anRZUjVzV3lwM3VCVG42SVY0U0NLVHp0NUxxdzdKQnZUdGt1ZExGVDlfZzdVZWlIZmFGV0VXMHVQR3lkMEZWY00ydw?oc=5"
-    },
-    {
-      "id": "news-sldso5",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T07:42:11.000Z",
-      "description": "Jazan danger alert ends but threats to Saudi oil and ports remain - The Arab Weekly (The Arab Weekly, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The Arab Weekly",
-      "axis": "Other",
-      "tags": [
-        "The Arab Weekly",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The Arab Weekly",
-      "source": "The Arab Weekly",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONEVHNkQ0QWk3S2Vnc0l5N0pnTllTdnh0QlM5LUEwWXFFd0ZoNHdtX19vUUhDS3NSdjlvZzJJVmw0V3FnelB4dHBFcGR6VjVELWVLdW1HQ0lmd0YxSVFPWXB5OGUxUnlzRXlEWjltSEgxTlhvTGpkbWFhWTdZamtyUFI1STc3bXM2YnhocA?oc=5"
-    },
-    {
-      "id": "news-1cexipy",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T07:34:28.000Z",
-      "description": "Trump says US talking to Cuba 'on daily basis' after strikes (BBC, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "BBC",
-      "axis": "Other",
-      "tags": [
-        "BBC",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "BBC",
-      "source": "BBC",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
