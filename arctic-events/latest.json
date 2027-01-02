@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "arctic",
-  "collectedAt": "2027-01-02T05:19:49.394Z",
+  "collectedAt": "2027-01-02T06:50:22.192Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 11
+      "count": 14
     },
     {
       "id": "rci-arctic",
@@ -40,9 +40,9 @@
     {
       "id": "cryopolitics",
       "url": "https://www.cryopolitics.com/feed/",
-      "status": "failed",
-      "count": 0,
-      "error": "RSS cryopolitics request failed: fetch failed"
+      "status": "ok",
+      "count": 3,
+      "filtered": 0
     },
     {
       "id": "gnews-svalbard",
@@ -73,7 +73,7 @@
       "note": "no single-country filter for this theatre"
     }
   ],
-  "count": 187,
+  "count": 190,
   "events": [
     {
       "id": "gdelt-1340632040",
@@ -514,6 +514,108 @@
         "goldstein": -7,
         "tone": -3.5,
         "mentions": 7,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340655010",
+      "kind": "event",
+      "date": "2027-01-02",
+      "isoDate": "2027-01-02T00:00:00.000Z",
+      "observedAt": "2027-01-02T05:30:00.000Z",
+      "description": "Coercion — Unspecified → Thief near Iceland. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 65,
+      "lng": -18,
+      "action": "Coercion (GDELT 173)",
+      "actor": "Unspecified",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Iceland",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.barryanddistrictnews.co.uk/news/26856424.thief-jailed-stealing-lager-food-barry-shop/",
+      "gdelt": {
+        "globalEventId": "1340655010",
+        "eventCode": "173",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -9.15,
+        "mentions": 10,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340655031",
+      "kind": "event",
+      "date": "2027-01-02",
+      "isoDate": "2027-01-02T00:00:00.000Z",
+      "observedAt": "2027-01-02T05:30:00.000Z",
+      "description": "Coercion — Unspecified → Iceland near Iceland. Machine-coded by GDELT 2.1 (4 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 65,
+      "lng": -18,
+      "action": "Coercion (GDELT 173)",
+      "actor": "Unspecified",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Iceland",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.barryanddistrictnews.co.uk/news/26856424.thief-jailed-stealing-lager-food-barry-shop/",
+      "gdelt": {
+        "globalEventId": "1340655031",
+        "eventCode": "173",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -9.15,
+        "mentions": 4,
+        "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340655425",
+      "kind": "event",
+      "date": "2027-01-02",
+      "isoDate": "2027-01-02T00:00:00.000Z",
+      "observedAt": "2027-01-02T05:30:00.000Z",
+      "description": "Coercion — Magistrate → Unspecified near Iceland. Machine-coded by GDELT 2.1 (10 mentions, 1 source); open the source article for details.",
+      "type": "other",
+      "lat": 65,
+      "lng": -18,
+      "action": "Coercion (GDELT 173)",
+      "actor": "Magistrate",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Coercion"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 1); verify via source article.",
+      "locationStr": "Iceland",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.barryanddistrictnews.co.uk/news/26856424.thief-jailed-stealing-lager-food-barry-shop/",
+      "gdelt": {
+        "globalEventId": "1340655425",
+        "eventCode": "173",
+        "geoType": 1,
+        "quadClass": 4,
+        "goldstein": -5,
+        "tone": -9.15,
+        "mentions": 10,
         "sources": 1
       }
     },
