@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "theatre": "korea",
-  "collectedAt": "2027-01-02T03:03:30.702Z",
+  "collectedAt": "2027-01-02T04:19:28.555Z",
   "sources": [
     {
       "id": "gdelt-2.1-export",
       "url": "https://data.gdeltproject.org/gdeltv2/",
       "status": "ok",
-      "count": 3
+      "count": 5
     },
     {
       "id": "yna-nk",
@@ -20,22 +20,22 @@
       "id": "yna-news",
       "url": "https://en.yna.co.kr/RSS/news.xml",
       "status": "ok",
-      "count": 29,
-      "filtered": 21
+      "count": 30,
+      "filtered": 20
     },
     {
       "id": "korea-times",
       "url": "https://feed.koreatimes.co.kr/k/allnews.xml",
       "status": "ok",
       "count": 8,
-      "filtered": 13
+      "filtered": 14
     },
     {
       "id": "gnews-korea",
       "url": "https://news.google.com/rss/search?q=North%20Korea%20missile%20Kim&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "count": 50,
-      "filtered": 0
+      "status": "failed",
+      "count": 0,
+      "error": "RSS gnews-korea request failed with HTTP 429"
     },
     {
       "id": "nknews",
@@ -94,13 +94,13 @@
       "note": "RELIEFWEB_APPNAME not set"
     }
   ],
-  "count": 514,
+  "count": 510,
   "events": [
     {
       "id": "news-1axsnz0",
       "kind": "news",
       "date": "2027-01-02",
-      "isoDate": "2027-01-02T03:02:02.000Z",
+      "isoDate": "2027-01-02T04:17:03.000Z",
       "description": "[NEW YEAR SPECIAL] What would S. Korean-led defense look like if OPCON is transferred? (Korea Times, 2027-01-02. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -119,7 +119,7 @@
       "id": "news-1bnmi0",
       "kind": "news",
       "date": "2027-01-02",
-      "isoDate": "2027-01-02T03:02:02.000Z",
+      "isoDate": "2027-01-02T04:17:03.000Z",
       "description": "Korea to hold meeting on nationals' safety amid US-Israeli strikes on Iran (Korea Times, 2027-01-02. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -138,7 +138,7 @@
       "id": "news-1cc4k5i",
       "kind": "news",
       "date": "2027-01-02",
-      "isoDate": "2027-01-02T03:02:02.000Z",
+      "isoDate": "2027-01-02T04:17:03.000Z",
       "description": "Korean films look to sustain box office momentum with star-studded January lineup (Korea Times, 2027-01-02. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -157,7 +157,7 @@
       "id": "news-1gc0g1q",
       "kind": "news",
       "date": "2027-01-02",
-      "isoDate": "2027-01-02T03:02:02.000Z",
+      "isoDate": "2027-01-02T04:17:03.000Z",
       "description": "Korea seeks to turn K-culture boom into growth for regional tourism (Korea Times, 2027-01-02. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -176,7 +176,7 @@
       "id": "news-1mz0uou",
       "kind": "news",
       "date": "2027-01-02",
-      "isoDate": "2027-01-02T03:02:02.000Z",
+      "isoDate": "2027-01-02T04:17:03.000Z",
       "description": "Watching your waistline? Tips for enjoying Korea's classic winter snacks (Korea Times, 2027-01-02. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -195,7 +195,7 @@
       "id": "news-1tryen6",
       "kind": "news",
       "date": "2027-01-02",
-      "isoDate": "2027-01-02T03:02:02.000Z",
+      "isoDate": "2027-01-02T04:17:03.000Z",
       "description": "A brief, unnecessarily detailed examination of Korean rice cake soup (Korea Times, 2027-01-02. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -214,7 +214,7 @@
       "id": "news-1vyclj5",
       "kind": "news",
       "date": "2027-01-02",
-      "isoDate": "2027-01-02T03:02:02.000Z",
+      "isoDate": "2027-01-02T04:17:03.000Z",
       "description": "Korea ready to mobilize all resources amid fresh US-Israeli strikes on Iran (Korea Times, 2027-01-02. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -233,7 +233,7 @@
       "id": "news-o31neo",
       "kind": "news",
       "date": "2027-01-02",
-      "isoDate": "2027-01-02T03:02:02.000Z",
+      "isoDate": "2027-01-02T04:17:03.000Z",
       "description": "N. Korean leader Kim visits mausoleum to honor late leaders on New Year's Day (Korea Times, 2027-01-02. Headline + link only.)",
       "type": "other",
       "action": "News report",
@@ -247,6 +247,25 @@
       "locationStr": "Korea Times",
       "source": "Korea Times",
       "sourceUrl": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20270102/n-korean-leader-kim-visits-mausoleum-to-honor-late-leaders-on-new-years-day?utm_source=rss"
+    },
+    {
+      "id": "news-zct55p",
+      "kind": "news",
+      "date": "2027-01-02",
+      "isoDate": "2027-01-02T03:23:01.000Z",
+      "description": "(LEAD) S. Korea ready to mobilize all resources amid fresh U.S.-Israeli strikes on Iran (Yonhap, 2027-01-02. Headline + link only.)",
+      "type": "other",
+      "action": "News report",
+      "actor": "Yonhap",
+      "axis": "Other",
+      "tags": [
+        "Yonhap",
+        "headline"
+      ],
+      "coordsTier": "unplaced",
+      "locationStr": "Yonhap",
+      "source": "Yonhap",
+      "sourceUrl": "https://en.yna.co.kr/view/AEN20270102001251320"
     },
     {
       "id": "news-z99a47",
@@ -564,6 +583,74 @@
         "tone": -2.27,
         "mentions": 4,
         "sources": 1
+      }
+    },
+    {
+      "id": "gdelt-1340647940",
+      "kind": "event",
+      "date": "2027-01-02",
+      "isoDate": "2027-01-02T00:00:00.000Z",
+      "observedAt": "2027-01-02T03:30:00.000Z",
+      "description": "Fight — Cuba → Congress near Pyongyang, P'yongyang-si, North Korea. Machine-coded by GDELT 2.1 (2 mentions, 2 sources); open the source article for details.",
+      "type": "combat",
+      "lat": 39.0194,
+      "lng": 125.755,
+      "action": "Fight (GDELT 190)",
+      "actor": "Cuba",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Pyongyang, P'yongyang-si, North Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.theage.com.au/world/central-america/cuba-expanded-drone-program-after-venezuela-raid-us-congress-told-20270102-p61pqe.html",
+      "gdelt": {
+        "globalEventId": "1340647940",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -3.05,
+        "mentions": 2,
+        "sources": 2
+      }
+    },
+    {
+      "id": "gdelt-1340647968",
+      "kind": "event",
+      "date": "2027-01-02",
+      "isoDate": "2027-01-02T00:00:00.000Z",
+      "observedAt": "2027-01-02T03:30:00.000Z",
+      "description": "Fight — Cuba → Venezuela near Pyongyang, P'yongyang-si, North Korea. Machine-coded by GDELT 2.1 (2 mentions, 2 sources); open the source article for details.",
+      "type": "combat",
+      "lat": 39.0194,
+      "lng": 125.755,
+      "action": "Fight (GDELT 190)",
+      "actor": "Cuba",
+      "axis": "Other",
+      "tags": [
+        "GDELT 2.1",
+        "machine-coded",
+        "Fight"
+      ],
+      "coordsTier": "approximate",
+      "coordsNote": "GDELT 2.1 ActionGeo machine geocode (type 4); verify via source article.",
+      "locationStr": "Pyongyang, P'yongyang-si, North Korea",
+      "source": "GDELT 2.1",
+      "sourceUrl": "https://www.theage.com.au/world/central-america/cuba-expanded-drone-program-after-venezuela-raid-us-congress-told-20270102-p61pqe.html",
+      "gdelt": {
+        "globalEventId": "1340647968",
+        "eventCode": "190",
+        "geoType": 4,
+        "quadClass": 4,
+        "goldstein": -10,
+        "tone": -3.05,
+        "mentions": 2,
+        "sources": 2
       }
     },
     {
@@ -12840,139 +12927,6 @@
       "locationStr": "Latest news from Azerbaijan",
       "source": "Latest news from Azerbaijan",
       "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZnd0dDl4TTJpRExwbGtpZnp3YkV0M29PS2tNQWN0Q3NFcU5qTkZ5X21hQ0QzYUp3aC1wRUJnNXd2bG41c1pHU1d2VlpfOC1MRXQ5cmhsTlF3eGFxUEZxMmlFYlNPNEZud25LYTdHVHctd3RzY3ZaaGhQSktPdE40MmJFdzZZNXlUbFNBeG1B?oc=5"
-    },
-    {
-      "id": "news-10khpce",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T03:59:06.000Z",
-      "description": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles - The New York Times (The New York Times, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "The New York Times",
-      "axis": "Other",
-      "tags": [
-        "The New York Times",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "The New York Times",
-      "source": "The New York Times",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWm5NVEdXa3VXSW91Nmd3VmFfRzlKVzdhZ3F5VFl1aTNNZWNGOTJSZFJ3V1VtOWVQVHpxREFjY2l0Q3BvdXk0S0JodXIzbVl4c2l1ZWNXQjJpYUVMQXF0ZVBKMTFFR29QLTBjNGtUc1RrdTFLVW4xVThUNzJaXzVzVjh2YjlzUVJKWWc?oc=5"
-    },
-    {
-      "id": "news-pyiixz",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T03:56:35.000Z",
-      "description": "Kim Jong Un Reveals Underground-Deployed ICBMs, as North Korea May Reshape Strategic Nuclear Operations - 뉴스1 (뉴스1, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "뉴스1",
-      "axis": "Other",
-      "tags": [
-        "뉴스1",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "뉴스1",
-      "source": "뉴스1",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzdDJjWmV4TTNoOEV1ZlVDenJlRkctQUFZTXdLa2Yzb0hlZ3FZYW5pUXZ6LTBSYWs4bEVYTm1rY1Z0RC1zdGxKRmJzT0phRzM2S25DMkx3?oc=5"
-    },
-    {
-      "id": "news-dxosg0",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T03:37:02.000Z",
-      "description": "Korea launches task force to expand cultural exchanges with China (Korea Times, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Korea Times",
-      "axis": "Other",
-      "tags": [
-        "Korea Times",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Korea Times",
-      "source": "Korea Times",
-      "sourceUrl": "https://www.koreatimes.co.kr/lifestyle/people-events/20261230/korea-launches-task-force-to-expand-cultural-exchanges-with-china?utm_source=rss"
-    },
-    {
-      "id": "news-slbiz6",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T03:37:02.000Z",
-      "description": "Koreans' favorite hangover cures: How to recover after year-end drinking (Korea Times, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Korea Times",
-      "axis": "Other",
-      "tags": [
-        "Korea Times",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Korea Times",
-      "source": "Korea Times",
-      "sourceUrl": "https://www.koreatimes.co.kr/lifestyle/20261230/koreans-favorite-hangover-cures-how-to-recover-after-year-end-drinking?utm_source=rss"
-    },
-    {
-      "id": "news-1wdon0p",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T03:22:05.000Z",
-      "description": "Key points from North Korean leader Kim Jong Un’s year-end policy speech - WHBL News (WHBL News, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "WHBL News",
-      "axis": "Other",
-      "tags": [
-        "WHBL News",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "WHBL News",
-      "source": "WHBL News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbU9MVXdHcVNTZkVDTkx1aVJGaWNDblowOUNscjdfeGdHN1U0N2Qxc0xXbW9KNndvMWJ6RDFxcTVlbXRGN1hYTW9MZ2ZvYzFwajh1RWE1SEtma3NXa1FDdHRTQm1OUWM4eElwQnBXSUpwejFUTFBEN1pwZF9rUWo5dVI3S1B5TjlOUENXS2RGLV9KdlNXajdOSlRMQmVtUVhjS2c?oc=5"
-    },
-    {
-      "id": "news-1a2fnhw",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T03:13:24.000Z",
-      "description": "(2nd LD) N. Korea's Kim says has 'good feelings' toward Trump, denounces U.S. strike on Cuba - Yonhap News Agency (Yonhap News Agency, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yonhap News Agency",
-      "axis": "Other",
-      "tags": [
-        "Yonhap News Agency",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Yonhap News Agency",
-      "source": "Yonhap News Agency",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55Qk1Nb09teGhOWmpLTm9mTmhKTkVfclJOaHZFX2ZUeEEtQzN1Z2M1cWJCbnBVV3psaVFsV2ZqLTB5Q2xGTldjMkVrSmxKd0ppZFdRR0FJY3V0dw?oc=5"
-    },
-    {
-      "id": "news-kkuqir",
-      "kind": "news",
-      "date": "2026-12-30",
-      "isoDate": "2026-12-30T03:13:24.000Z",
-      "description": "(2nd LD) N. Korea's Kim says has 'good feelings' toward Trump, denounces U.S. strike on Cuba (Yonhap, 2026-12-30. Headline + link only.)",
-      "type": "other",
-      "action": "News report",
-      "actor": "Yonhap",
-      "axis": "Other",
-      "tags": [
-        "Yonhap",
-        "headline"
-      ],
-      "coordsTier": "unplaced",
-      "locationStr": "Yonhap",
-      "source": "Yonhap",
-      "sourceUrl": "https://en.yna.co.kr/view/AEN20261230001152315"
     }
   ]
 }
