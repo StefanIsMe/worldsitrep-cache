@@ -1,13 +1,19 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { ALL_CELLS, bboxFor, shardVessels } from './lib/geoShard.mjs';
 // Credentials remain in Actions secrets. Only normalized public broadcasts are published.
+//
+// AISStream shut down for good on 31 December 2026 (github.com/aisstream/issues,
+// issue 387). A provider with the same message format takes over by setting the
+// repository variable AIS_STREAM_URL and a key of its own in AISSTREAM_API_KEY.
+// Until then the last snapshot stays, with its date.
 const key = process.env.AISSTREAM_API_KEY;
-if (!key) { console.log('Global AIS not configured; retaining the dated snapshot.'); process.exit(0); }
+const url = process.env.AIS_STREAM_URL;
+if (!key || !url) { console.log('Global AIS not configured; retaining the dated snapshot.'); process.exit(0); }
 const path = 'global-vessel-data/latest.json';
 let previous = {};
 try { previous = JSON.parse(await readFile(path, 'utf8')); } catch {}
 const vessels = new Map((previous.vessels || []).map(v => [v.mmsi, v]));
-const socket = new WebSocket('wss://stream.aisstream.io/v0/stream');
+const socket = new WebSocket(url);
 socket.binaryType = 'arraybuffer';
 let fixes = 0;
 await new Promise((resolve, reject) => {
